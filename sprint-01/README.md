@@ -1,9 +1,7 @@
 # Sprint 1 · Entregable
 
-- **Reto:** *(copia el nombre del reto de la ficha del sprint)*
-- **Qué se entrega:** *(notebook, documento…)*
+- **Reto:** *Auditoría de oportunidades de IA*
+- **Qué se entrega:** *(informe de oportunidades y Checklist ético )*
 - **Quién hizo qué:**
-  - Persona 1:
-  - Persona 2:
-  - Persona 3:
-- **Cómo reproducirlo:** *(pasos para ejecutarlo; si es un notebook, ábrelo en Colab y ejecútalo de arriba abajo)*
+Nauzet y Juanjo:Trabajo colaborativo 
+- **Cómo reproducirlo:** *Enlace de trello*
