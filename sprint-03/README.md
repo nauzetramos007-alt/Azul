@@ -1,6 +1,6 @@
 # Sprint 3 · Entregable
 
-- **Reto:** *(copia el nombre del reto de la ficha del sprint)*
+- **Reto:** *(Primer modelo en producción)*
 - **Qué se entrega:** *(notebook, documento…)*
 - **Quién hizo qué:**
   - Persona 1:
