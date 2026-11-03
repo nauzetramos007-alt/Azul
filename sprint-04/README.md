@@ -4,7 +4,7 @@
 
 ### 1. Qué se entrega
 
-La entrega del Sprint 4 consiste en una carpeta denominada `ENTREGA_SPRINT_04/`, que contendrá los siguientes archivos:
+La entrega del Sprint 4 consiste en una carpeta denominada `ENTREGA FINAL/`, que contendrá los siguientes archivos:
 
 | Archivo | Descripción |
 |---|---|
