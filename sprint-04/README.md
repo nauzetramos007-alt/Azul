@@ -1,27 +1,71 @@
 # Sprint 4 · Entregable
 
-- **Reto:** *Herramientas internas (TurisData)*
-- **Qué se entrega:** *(notebook, documento…)*
+## Reto: Herramientas internas (TurisData)
 
-- kpis.py	                        El programa Python a construir.
-- test_kpis.py                	  Las pruebas del ejercicio, sin modificar.
-- README.md	                      Explicación del programa, ejecución, pruebas y KPI.
-- salida.json	                    Los resultados generados por el programa.
-- autoevaluacion_Nauzet.md	      autoevaluación individual.
-- autoevaluacion_Juanjo.md	      autoevaluación individual.
-- reservas_turisdata.csv	        El fichero de datos, ubicado en data/.
+### 1. Qué se entrega
+
+La entrega del Sprint 4 consiste en una carpeta denominada `ENTREGA_SPRINT_04/`, que contendrá los siguientes archivos:
+
+| Archivo | Descripción |
+|---|---|
+| `kpis.py` | Programa Python que calcula los KPI del ejercicio. |
+| `test_kpis.py` | Pruebas del ejercicio. No se debe modificar. |
+| `README.md` | Explicación del programa, instrucciones de ejecución, pruebas y KPI. |
+| `salida.json` | Resultados generados por el programa. |
+| `autoevaluacion_Nauzet.md` | Autoevaluación individual de Nauzet. |
+| `autoevaluacion_Juanjo.md` | Autoevaluación individual de Juanjo. |
+| `data/reservas_turisdata.csv` | Fichero CSV con los datos de las reservas de TurisData. |
+
+### 2. Estructura de carpetas
+
+La entrega debe tener exactamente esta estructura:
+
+```text
 ENTREGA_SPRINT_04/
 │
 ├── kpis.py
 ├── test_kpis.py
 ├── README.md
 ├── salida.json
-├── autoevaluacion_tunombre.md
+├── autoevaluacion_Nauzet.md
+├── autoevaluacion_Juanjo.md
 │
 └── data/
     └── reservas_turisdata.csv
-- 
-- **Quién hizo qué:**
-  - Nauzet:
-  - Juanjo:
-- **Cómo reproducirlo:** *(pasos para ejecutarlo; si es un notebook, ábrelo en Colab y ejecútalo de arriba abajo)*
+```
+
+### 3. Reparto del trabajo
+
+| Integrante | Tareas realizadas |
+|---|---|
+| Nauzet | Pendiente de especificar. |
+| Juanjo | Pendiente de especificar. |
+
+### 4. Cómo reproducir el ejercicio
+
+1. Descargar o copiar la carpeta `ENTREGA_SPRINT_04/` en el equipo.
+2. Abrir la carpeta del proyecto en Visual Studio Code.
+3. Comprobar que Python está instalado.
+4. Ejecutar el programa:
+
+   ```bash
+   python kpis.py
+   ```
+
+5. Ejecutar las pruebas:
+
+   ```bash
+   python -m pytest test_kpis.py -v
+   ```
+
+6. Comprobar que se genera correctamente el archivo `salida.json`.
+7. Revisar los resultados obtenidos y verificar que los KPI calculados son correctos.
+
+### 5. Comprobación final
+
+Antes de entregar, verificar que:
+
+- [ ] Están todos los archivos solicitados.
+- [ ] El fichero CSV está dentro de la carpeta `data/`.
+- [ ] `test_kpis.py` no ha sido modificado.
+- [ ] El programa `kpis.py` se ejecuta correctamente
