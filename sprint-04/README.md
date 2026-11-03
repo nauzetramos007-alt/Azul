@@ -43,7 +43,7 @@ ENTREGA_SPRINT_04/
 
 ### 4. Cómo reproducir el ejercicio
 
-1. Descargar o copiar la carpeta `ENTREGA_SPRINT_04/` en el equipo.
+1. Descargar o copiar la carpeta `ENTREGA FINAL/` en el equipo.
 2. Abrir la carpeta del proyecto en Visual Studio Code.
 3. Comprobar que Python está instalado.
 4. Ejecutar el programa:
