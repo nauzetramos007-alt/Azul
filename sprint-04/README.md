@@ -61,11 +61,24 @@ ENTREGA_SPRINT_04/
 6. Comprobar que se genera correctamente el archivo `salida.json`.
 7. Revisar los resultados obtenidos y verificar que los KPI calculados son correctos.
 
-### 5. Comprobación final
+5. Comprobación final
 
 Antes de entregar, verificar que:
 
-- [ ] Están todos los archivos solicitados.
-- [ ] El fichero CSV está dentro de la carpeta `data/`.
-- [ ] `test_kpis.py` no ha sido modificado.
-- [ ] El programa `kpis.py` se ejecuta correctamente
+Están todos los archivos solicitados.
+
+El fichero CSV está dentro de la carpeta data/.
+
+test_kpis.py no ha sido modificado.
+
+El programa kpis.py se ejecuta correctamente.
+
+Las pruebas se ejecutan sin errores.
+
+salida.json contiene los resultados generados.
+
+Cada integrante ha completado su autoevaluación.
+
+El README.md explica cómo ejecutar y reproducir el ejercicio.
+
+Resultado esperado: una carpeta ENTREGA_SPRINT_04/ completa, organizada y reproducible, lista para su presentación.
