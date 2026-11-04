@@ -38,8 +38,8 @@ ENTREGA_SPRINT_04/
 
 | Integrante | Tareas realizadas |
 |---|---|
-| Nauzet | Pendiente de especificar. |
-| Juanjo | Pendiente de especificar. |
+| Nauzet | Tarea conjunta cambiando los roles |
+| Juanjo | Tarea conjunta cambiando los roles |
 
 ### 4. Cómo reproducir el ejercicio
 
