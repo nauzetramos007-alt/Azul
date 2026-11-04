@@ -46,22 +46,23 @@
 
 | Entregable (nómbralo) | ¿Está y se entiende? | Comentario breve |
 |---|---|---|
-| `kpis.py` con las 8 funciones y docstrings | `<✔ / ✘ / —>` | `<...>` |
-| `test_kpis.py` sin modificar (12 de 12) | `<✔ / ✘ / —>` | `<...>` |
-| `salida.json` con los 3 KPIs y `calidad` | `<✔ / ✘ / —>` | `<...>` |
-| `README.md` con cómo ejecutar, KPIs y errores | `<✔ / ✘ / —>` | `<...>` |
-| Autoevaluación de cada persona | `<✔ / ✘ / —>` | `<...>` |
+| `kpis.py` con las 8 funciones y docstrings | `<✔ / ✘ / —>` | `<Código a completar y probar>` |
+| `test_kpis.py` sin modificar (12 de 12) | `<✔ / ✘ / —>` | `<Es quien comprueba el codigo>` |
+| `salida.json` con los 3 KPIs y `calidad` | `<✔ / ✘ / —>` | `<Es un listado de los registros afectados>` |
+| `README.md` con cómo ejecutar, KPIs y errores | `<✔ / ✘ / —>` | `<Es la guía de uso del proyecto>` |
+| Autoevaluación de cada persona | `<✔ / ✘ / —>` | `<Reflexion del trabajo hecho>` |
 
 **Puntuación (1–4) de quien revisa:**
+Nauzet y Juanjo
 
 | Criterio | Puntuación | Comentario breve |
 |---|---|---|
-| Corrección técnica | `<1–4>` | `<...>` |
-| Reproducibilidad | `<1–4>` | `<...>` |
-| Análisis y comunicación al cliente | `<1–4>` | `<...>` |
-| IA responsable | `<1–4>` | `<...>` |
+| Corrección técnica | `<1–4>` | `<4>` |
+| Reproducibilidad | `<1–4>` | `<3>` |
+| Análisis y comunicación al cliente | `<1–4>` | `<4>` |
+| IA responsable | `<1–4>` | `<4>` |
 
-- **Lo que está muy bien:** `<...>`
+- **Lo que está muy bien:** `<>`
 - **Lo que yo cambiaría, y por qué:** `<...>`
 
 > Se valora el **trabajo**, no a la persona. Frases que ayudan: «Me ha ayudado que …», «Yo cambiaría … porque …».
