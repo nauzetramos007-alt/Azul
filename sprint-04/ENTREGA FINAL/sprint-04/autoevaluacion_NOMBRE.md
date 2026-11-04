@@ -9,7 +9,7 @@
 
 ## 1. Autoevaluación (cada persona, unos 5 minutos)
 
-**Nombre:** `<pendiente: tu nombre>`
+**Nombre:** `<Nauzet y Juanjo>`
 
 **Repaso rápido** (son las comprobaciones de «Antes de cerrar el sprint» del README del sprint):
 
