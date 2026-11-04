@@ -57,12 +57,12 @@ Nauzet y Juanjo
 
 | Criterio | Puntuación | Comentario breve |
 |---|---|---|
-| Corrección técnica | `<1–4>` | `<4>` |
-| Reproducibilidad | `<1–4>` | `<3>` |
-| Análisis y comunicación al cliente | `<1–4>` | `<4>` |
-| IA responsable | `<1–4>` | `<4>` |
+| Corrección técnica | `<1–4>` | `<4>` | `<Es fundamental que sea correcta>` |
+| Reproducibilidad | `<1–4>` | `<3>` |`<Todas las pruebas han salido con exito>` |
+| Análisis y comunicación al cliente | `<1–4>` | `<4>` | `<Cuanto mas seguro estés la confianza del cliente aumenta>` |
+| IA responsable | `<1–4>` | `<4>` | `<Siempre>` |
 
-- **Lo que está muy bien:** `<>`
-- **Lo que yo cambiaría, y por qué:** `<...>`
+- **Lo que está muy bien:** `<A pesar de las dificultades vamos avanzando bien>`
+- **Lo que yo cambiaría, y por qué:** `<Mas necesidad de tiempo>`
 
 > Se valora el **trabajo**, no a la persona. Frases que ayudan: «Me ha ayudado que …», «Yo cambiaría … porque …».
