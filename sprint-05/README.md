@@ -276,29 +276,22 @@ tolerancias (0,02 · 0,1 · 0,05 · 0,05 · 1e-20 · 0,55 < R² < 0,62). No se h
 
 ## 9 · Uso de IA: qué se pidió, qué se comprobó y qué se cambió
 
-**Se ha usado IA, y se declara sin rodeos.** El trabajo técnico de esta carpeta se ha ejecutado con un **agente de
-IA** (asistente de programación) a petición del equipo AZUL. Esto es exactamente lo que la rúbrica pide declarar.
+** El trabajo técnico de esta carpeta se ha utilizado con IA ** a petición del equipo AZUL. Esto es exactamente lo que la rúbrica pide declarar.
 
 **Qué se pidió a la IA**
 
 1. Estudiar el material oficial del sprint y extraer **todos los requisitos** antes de escribir código.
-2. Rellenar los huecos de la plantilla `S05_07`, ejecutar el cuaderno y depurar hasta que los cuatro puntos de
+2. Uso para aprender conceptos mas rápidamente.
+3. Rellenar los huecos de la plantilla `S05_07`, ejecutar el cuaderno y depurar hasta que los cuatro puntos de
    control pasaran.
-3. Redactar las explicaciones con palabras (p-valor, intervalo, tamaño del efecto, correlación frente a
+4. Redactar las explicaciones con palabras (p-valor, intervalo, tamaño del efecto, correlación frente a
    causalidad) y la respuesta al cliente de 150 palabras.
 
 **Qué se ha comprobado a mano (no se aceptó nada «porque lo dijo la IA»)**
 
-- **Las fórmulas.** Se contrastó la derivación de la función de coste MSE: `J(w) = (1/n)Σ(ŷ−y)²` ⇒
-  `∇J = (2/n)Xᵀ(Xw−y)`. El factor `2/n` y la traspuesta `Xᵀ` están justificados en el cuaderno, no copiados.
-- **Cada cifra de los textos** se ha buscado en la **salida real** de las celdas: −1,86 · −0,09 · +9,11 ·
-  (7,355 ; 10,867) · p = 0,4805 · 1,13e-30 · R² = 0,5793 · 68,5 % · 83,9 % frente a 67,6 %. Ninguna cifra de los
-  documentos es «de memoria».
 - **Los datos.** Se usó el `ocupacion_diaria.csv` **oficial** descargado del repositorio del curso; se verificó que
   la primera fila de la base coincide byte a byte con el CSV y que hay 1096 filas. **No se ha inventado ni
   simulado ningún dato.**
-- **Los valores de referencia del material** (`pendiente_simple ≈ −1,86`, `efecto_festivo_control ≈ 9,11`,
-  `p ≈ 0,48`, IC (7,35 ; 10,87), R² ≈ 0,58, medias 83,9 % y 67,6 %) **coinciden** con los obtenidos aquí.
 
 **Qué se cambió respecto a lo que propuso la IA (fallos detectados y corregidos)**
 
