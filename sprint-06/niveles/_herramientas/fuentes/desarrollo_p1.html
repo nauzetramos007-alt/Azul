@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Estudio S06 · Desarrollo del proyecto · Equipo AZUL</title>
+<style>
+@page { size: A4; margin: 16mm 15mm 15mm 15mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 10.3pt; line-height: 1.48; color: #1c2833;
+  text-align: justify; hyphens: auto;
+}
+.mono, code, pre { font-family: "Consolas", "Cascadia Mono", monospace; }
+
+/* portada */
+.portada {
+  height: 248mm; display: flex; flex-direction: column; justify-content: center;
+  text-align: center; page-break-after: always;
+  border: 3px solid #154360; border-radius: 6px; padding: 14mm 10mm;
+}
+.portada .equipo {
+  display: inline-block; background: #154360; color: #fff; padding: 3pt 14pt;
+  border-radius: 20pt; font-size: 9.5pt; letter-spacing: 1.4pt; font-weight: bold;
+  font-family: sans-serif; margin-bottom: 12mm;
+}
+.portada h1 { font-size: 28pt; line-height: 1.15; margin: 0 0 6mm; color: #14405e; }
+.portada h2 { font-size: 13.5pt; font-weight: normal; color: #2e86c1; margin: 0 0 12mm; }
+.portada .linea { width: 45mm; height: 2.5pt; background: #2e86c1; margin: 0 auto 12mm; }
+.portada .desc { font-size: 10.5pt; max-width: 130mm; margin: 0 auto; color: #34495e; }
+.portada .etapas { margin-top: 12mm; font-family: sans-serif; font-size: 8.6pt;
+  color: #1a5276; line-height: 1.9; }
+.portada .etapas span { background: #eaf2f8; border: 0.6pt solid #aed6f1;
+  border-radius: 3pt; padding: 1.2mm 2.4mm; margin: 0 1mm; display: inline-block; }
+.portada .pie { margin-top: 12mm; font-size: 8.5pt; color: #7f8c8d; font-family: sans-serif; }
+
+h1.apt {
+  font-size: 14.5pt; color: #fff; background: #154360;
+  padding: 3.2mm 5mm; border-radius: 3pt; margin: 0 0 4mm;
+  page-break-before: always; page-break-after: avoid; font-family: sans-serif;
+}
+h1.apt .num { color: #7fb3d5; margin-right: 3mm; font-weight: bold; }
+h2 { font-size: 11.5pt; color: #1a5276; margin: 5mm 0 2mm; page-break-after: avoid;
+     font-family: sans-serif; border-bottom: 1.1pt solid #aed6f1; padding-bottom: 0.8mm; }
+h3 { font-size: 10.2pt; color: #21618c; margin: 4mm 0 1.2mm; page-break-after: avoid;
+     font-family: sans-serif; }
+p { margin: 0 0 2mm; }
+ul, ol { margin: 0 0 2.2mm 5mm; padding: 0; }
+li { margin: 0 0 1mm; }
+
+table { width: 100%; border-collapse: collapse; margin: 2.2mm 0 2.8mm; font-size: 8.8pt;
+        page-break-inside: avoid; font-family: sans-serif; }
+th, td { border: 0.6pt solid #aab7b8; padding: 1.3mm 1.9mm; text-align: left; vertical-align: top; }
+th { background: #eaf2f8; color: #1a5276; font-weight: bold; }
+tbody tr:nth-child(even) td { background: #f8fafb; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+caption { caption-side: bottom; font-size: 7.8pt; color: #7f8c8d; padding-top: 1mm;
+          text-align: left; font-style: italic; }
+
+pre {
+  background: #f4f6f7; border-left: 2.5pt solid #2e86c1; border-radius: 2pt;
+  padding: 2.3mm 2.8mm; margin: 1.8mm 0 2.2mm; font-size: 8.1pt; line-height: 1.34;
+  white-space: pre-wrap; word-wrap: break-word; page-break-inside: avoid; color: #1c2833;
+}
+code { background: #eef2f5; padding: 0.3mm 1.1mm; border-radius: 1.5pt; font-size: 8.7pt; }
+pre code { background: none; padding: 0; font-size: inherit; }
+.salida {
+  background: #fbfcfc; border: 0.6pt dashed #aab7b8; border-radius: 2pt;
+  padding: 1.8mm 2.8mm; margin: 0 0 2.2mm; font-family: "Consolas", monospace;
+  font-size: 7.9pt; line-height: 1.32; white-space: pre-wrap; color: #212f3d;
+  page-break-inside: avoid;
+}
+.salida::before {
+  content: "resultado obtenido"; display: block; font-family: sans-serif; font-size: 6.8pt;
+  text-transform: uppercase; letter-spacing: 0.8pt; color: #95a5a6; margin-bottom: 0.8mm;
+}
+
+.ficha {
+  background: #f4f6f7; border: 0.7pt solid #d5dbdb; border-radius: 2.5pt;
+  padding: 2.2mm 3mm; margin: 0 0 3mm; font-size: 9.2pt; page-break-inside: avoid;
+  font-family: sans-serif;
+}
+.ficha .fila { display: flex; gap: 3mm; margin-bottom: 1.2mm; }
+.ficha .fila:last-child { margin-bottom: 0; }
+.ficha .et { flex: 0 0 26mm; font-weight: bold; color: #1a5276; font-size: 8.4pt;
+             text-transform: uppercase; letter-spacing: 0.3pt; }
+.ficha .va { flex: 1; }
+
+.clave, .aviso, .error, .aprendido {
+  padding: 2.2mm 3.2mm; margin: 2.2mm 0 2.8mm; border-radius: 2.5pt; font-size: 9.3pt;
+  page-break-inside: avoid;
+}
+.clave { background: #eaf4fb; border-left: 3pt solid #2e86c1; }
+.clave::before { content: "🔑 POR QUÉ ERA IMPORTANTE · "; font-weight: bold;
+                 font-family: sans-serif; font-size: 8.2pt; color: #1a5276; letter-spacing: 0.3pt; }
+.aviso { background: #fef9e7; border-left: 3pt solid #d4ac0d; }
+.aviso::before { content: "⚠️ ERRORES QUE SE PODÍAN COMETER · "; font-weight: bold;
+                 font-family: sans-serif; font-size: 8.2pt; color: #9a6a00; letter-spacing: 0.3pt; }
+.error { background: #fdedec; border-left: 3pt solid #a93226; }
+.error::before { content: "🐞 ERROR REAL COMETIDO · "; font-weight: bold;
+                 font-family: sans-serif; font-size: 8.2pt; color: #a93226; letter-spacing: 0.3pt; }
+.aprendido { background: #eef8f2; border-left: 3pt solid #27ae60; }
+.aprendido::before { content: "✓ QUÉ APRENDIMOS · "; font-weight: bold;
+                     font-family: sans-serif; font-size: 8.2pt; color: #1e7a4f; letter-spacing: 0.3pt; }
+
+.formula {
+  text-align: center; background: #fff; border: 0.7pt solid #aed6f1;
+  border-radius: 2.5pt; padding: 2.2mm 3mm; margin: 2.2mm 0 2.8mm; font-size: 10pt;
+  page-break-inside: avoid;
+}
+.formula .et { display: block; font-size: 7.6pt; color: #5d6d7e; font-family: sans-serif;
+               text-transform: uppercase; letter-spacing: 0.8pt; margin-bottom: 1mm; }
+.frac { display: inline-block; vertical-align: middle; text-align: center; margin: 0 1mm; }
+.frac > span { display: block; padding: 0 1.5mm; }
+.frac > span:first-child { border-bottom: 1pt solid #1c2833; }
+.var { font-style: italic; }
+
+.flujo { display: flex; align-items: stretch; margin: 2.5mm 0 3.5mm;
+         page-break-inside: avoid; font-family: sans-serif; }
+.flujo .paso {
+  flex: 1; background: #eaf2f8; border: 0.7pt solid #aed6f1; border-radius: 2.5pt;
+  padding: 2mm 1.4mm; text-align: center; font-size: 7.3pt; line-height: 1.28;
+}
+.flujo .paso b { display: block; color: #1a5276; font-size: 8pt; margin-bottom: 0.7mm; }
+.flujo .paso.destacado { background: #d6eaf8; border-color: #2e86c1; font-weight: bold; }
+.flujo .flecha { flex: 0 0 4.5mm; display: flex; align-items: center; justify-content: center;
+                 color: #2e86c1; font-size: 10pt; font-weight: bold; }
+.flujo.vertical { flex-direction: column; }
+
+.indice { page-break-after: always; font-family: sans-serif; }
+.indice h1 { font-size: 16pt; color: #154360; border-bottom: 2.5pt solid #2e86c1;
+             padding-bottom: 2mm; margin: 0 0 4mm; }
+.indice table { font-size: 8.8pt; }
+.indice td:first-child { width: 10mm; text-align: center; font-weight: bold; color: #1a5276; }
+.indice td.obj { color: #5d6d7e; font-size: 8.2pt; }
+
+.nota-pie { font-size: 7.9pt; color: #7f8c8d; font-style: italic; margin-top: 0.8mm; }
+</style>
+</head>
+<body>
+
+<!-- ======================= PORTADA ======================= -->
+<div class="portada">
+  <div><span class="equipo">EQUIPO AZUL · NAUZET Y JUANJO</span></div>
+  <h1>Cómo se hizo<br>el proyecto</h1>
+  <div class="linea"></div>
+  <h2>Sprint S06 · Desarrollo técnico paso a paso</h2>
+  <p class="desc">Las <strong>22 fases</strong> que llevan de un fichero sucio exportado a mano hasta
+  un modelo de Machine Learning <strong>evaluado con honestidad</strong>. En cada fase: qué se quería
+  conseguir, qué se hizo, con qué funciones de Python, el código real, el resultado obtenido, qué
+  errores se podían cometer y qué aprendimos.</p>
+  <div class="etapas">
+    <span>1 · Comprender</span><span>2 · Cargar</span><span>3 · Inspeccionar</span>
+    <span>4 · Explorar</span><span>5 · Detectar defectos</span><span>6 · Limpiar</span>
+    <span>7–11 · Preparar</span><span>12 · Separar</span><span>13–16 · Modelar</span>
+    <span>17–21 · Evaluar</span><span>22 · Comunicar</span>
+  </div>
+  <div class="pie">Objetivo del documento: que cualquier persona pueda repetir el proceso y entender
+  por qué cada decisión está tomada como está</div>
+</div>
+
+<!-- ======================= ÍNDICE ======================= -->
+<div class="indice">
+  <h1>Las 22 fases del proyecto</h1>
+  <table>
+    <thead><tr><th>#</th><th>Fase</th><th class="obj">Objetivo en una frase</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Planteamiento del problema</td><td class="obj">Convertir una petición del cliente en una pregunta medible</td></tr>
+      <tr><td>2</td><td>Obtención y carga de los datos</td><td class="obj">Traer el fichero de forma reproducible</td></tr>
+      <tr><td>3</td><td>Inspección inicial del dataset</td><td class="obj">Saber qué tenemos antes de tocarlo</td></tr>
+      <tr><td>4</td><td>Análisis exploratorio (EDA)</td><td class="obj">Descubrir defectos y relaciones</td></tr>
+      <tr><td>5</td><td>Detección de datos defectuosos</td><td class="obj">Poner cifras a cada problema</td></tr>
+      <tr><td>6</td><td>Limpieza y normalización</td><td class="obj">Aplicar reglas fijas en código</td></tr>
+      <tr><td>7</td><td>Variables numéricas y categóricas</td><td class="obj">Separar los dos grupos y decidir qué columnas entran</td></tr>
+      <tr><td>8</td><td>Imputación de valores</td><td class="obj">Rellenar huecos sin inventar de más</td></tr>
+      <tr><td>9</td><td>Escalado y codificación</td><td class="obj">Igualar escalas y convertir texto en números</td></tr>
+      <tr><td>10</td><td>Construcción del ColumnTransformer</td><td class="obj">Tratar cada grupo de columnas como necesita</td></tr>
+      <tr><td>11</td><td>Construcción del Pipeline</td><td class="obj">Encadenar preparación y modelo en un solo objeto</td></tr>
+      <tr><td>12</td><td>Separación train/test</td><td class="obj">Apartar un examen antes de empezar</td></tr>
+      <tr><td>13</td><td>Creación del DummyClassifier</td><td class="obj">Fijar el suelo con el que comparar</td></tr>
+      <tr><td>14</td><td>Entrenamiento de la regresión logística</td><td class="obj">Obtener el primer modelo real</td></tr>
+      <tr><td>15</td><td>Validación cruzada de 5 particiones</td><td class="obj">Medir con media ± desviación</td></tr>
+      <tr><td>16</td><td>Comparación de modelos</td><td class="obj">Elegir con la misma vara de medir</td></tr>
+      <tr><td>17</td><td>Evaluación mediante AUC y F1</td><td class="obj">Traducir la matriz de confusión a decisiones</td></tr>
+      <tr><td>18</td><td>Comprobación de fuga de datos</td><td class="obj">Demostrar que el resultado es honesto</td></tr>
+      <tr><td>19</td><td>Evaluación de la partición temporal</td><td class="obj">Medir como se medirá en producción</td></tr>
+      <tr><td>20</td><td>Análisis de IA responsable</td><td class="obj">Medir si una variable discrimina</td></tr>
+      <tr><td>21</td><td>Interpretación de resultados</td><td class="obj">Explicar qué significa cada cifra</td></tr>
+      <tr><td>22</td><td>Elaboración del informe final</td><td class="obj">Contarlo para quien no programa</td></tr>
+    </tbody>
+  </table>
+  <p class="nota-pie" style="margin-top:4mm">Los datos de partida:
+  <span class="mono">reservas_sucio.csv</span>, 1545 filas × 18 columnas, exportado a mano desde
+  varios sistemas de TurisData Canarias. Semilla fija <span class="mono">SEMILLA = 42</span> en todo
+  el proyecto.</p>
+</div>
+
+<!-- ======================= FASE 1 ======================= -->
+<h1 class="apt"><span class="num">1</span>Planteamiento del problema</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Convertir una petición difusa del
+  cliente en una <strong>pregunta medible</strong> con una métrica clara.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">El gerente quiere «un modelo de
+  cancelaciones para ayer», pero no se fía de los datos. No dice qué significa «bueno» ni qué decisión
+  tomará con el resultado.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<p>Se reformuló la petición en dos entregables concretos y una pregunta guía:</p>
+<table>
+  <thead><tr><th>Petición del cliente</th><th>Traducción técnica</th></tr></thead>
+  <tbody>
+    <tr><td>«¿Qué está mal en los datos?»</td><td>Un <strong>informe de calidad</strong> con cada defecto contado, su causa probable y su tratamiento</td></tr>
+    <tr><td>«Que se limpie siempre igual»</td><td>Una <strong>función reproducible</strong> (<span class="mono">limpiar_reservas</span>) que devuelve tabla limpia + resumen de cambios</td></tr>
+    <tr><td>«Un primer modelo para saber si merece la pena»</td><td>Un <strong>baseline</strong> (modelo tonto) y un modelo real <strong>comparados con validación cruzada</strong></td></tr>
+  </tbody>
+</table>
+<p>La pregunta guía del sprint quedó fijada así: <strong>¿están los datos en condiciones de entrenar
+un modelo fiable?</strong></p>
+
+<h2>Herramientas</h2>
+<p>Ninguna librería: es una fase de <strong>definición</strong>. Se decide la variable objetivo
+(<span class="mono">cancelada</span>, que vale 0 o 1) y la métrica principal (<strong>AUC</strong>,
+porque el hotel quiere <em>ordenar</em> el riesgo para priorizar llamadas).</p>
+
+<div class="clave">
+<p>Sin esta fase, el proyecto se convierte en «hacer un modelo» sin saber para qué. Y sin una
+<strong>variable objetivo</strong> clara y una <strong>métrica</strong> elegida de antemano, cualquier
+resultado parece bueno o malo según quién lo mire.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Confundir la petición con la solución: «quiero un modelo» no es un objetivo, es un medio.</li>
+  <li>No preguntar <strong>qué hará el cliente con el resultado</strong>. Aquí cambia todo: si va a
+  llamar a los clientes, importa el <em>recall</em>; si va a dar descuentos, importa la precisión.</li>
+  <li>Elegir la métrica después de ver los resultados: eso permite quedarse con la más favorable.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>Un proyecto de datos empieza <strong>escribiendo</strong>, no programando. La pregunta «¿qué
+decisión vas a tomar con esto?» es la más rentable de todas.</p>
+</div>
+
+<!-- ======================= FASE 2 ======================= -->
+<h1 class="apt"><span class="num">2</span>Obtención y carga de los datos</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Traer el fichero del cliente de
+  forma <strong>reproducible</strong>, sin editarlo nunca a mano.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">El fichero llega por correo y en
+  cada entorno (Colab, local) está en una carpeta distinta.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<p>Se escribió una función <span class="mono">dato(nombre)</span> que busca el fichero en varias
+carpetas y, si no lo encuentra, lo <strong>descarga</strong> de la dirección oficial. Así el cuaderno
+funciona igual en cualquier sitio.</p>
+<pre><code>import os, urllib.request
+import pandas as pd
+
+BASE_URL = "https://raw.githubusercontent.com/cCoolBoox/IFCD107-alumnado/main/datos/"
+
+def dato(nombre):
+    """Devuelve la ruta local de un archivo de datos del curso (lo descarga si no está)."""
+    for carpeta in ("datos", "../datos", "../../datos"):
+        ruta = os.path.join(carpeta, nombre)
+        if os.path.exists(ruta):
+            return ruta
+    os.makedirs("datos", exist_ok=True)
+    ruta = os.path.join("datos", nombre)
+    urllib.request.urlretrieve(BASE_URL + nombre, ruta)
+    return ruta
+
+crudo = pd.read_csv(dato("reservas_sucio.csv"))
+print(crudo.shape)</code></pre>
+<div class="salida">(1545, 18)</div>
+
+<h2>Explicación del código</h2>
+<ul>
+  <li><span class="mono">for carpeta in (...)</span>: prueba primero las rutas locales. Si el fichero
+  ya está, <strong>no gasta red</strong>.</li>
+  <li><span class="mono">os.makedirs("datos", exist_ok=True)</span>: crea la carpeta solo si no existe
+  (<span class="mono">exist_ok</span> evita el error si ya está).</li>
+  <li><span class="mono">urllib.request.urlretrieve</span>: descarga el fichero. Es de la librería
+  estándar, así que funciona en Colab sin instalar nada.</li>
+  <li><span class="mono">pd.read_csv(...)</span>: lee el CSV y devuelve el DataFrame.</li>
+</ul>
+
+<div class="clave">
+<p><span class="mono">crudo</span> es la <strong>tabla testigo</strong>: se conserva intacta todo el
+proyecto para poder comparar el antes y el después. <strong>Toda corrección va en código, nunca
+editando el CSV</strong>: si se edita a mano, nadie puede repetir el trabajo ni revisarlo.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li><strong>Editar el CSV a mano</strong>: el cambio se pierde y no queda documentado.</li>
+  <li>Leer con una codificación equivocada y romper los acentos (<span class="mono">España</span>).</li>
+  <li>Guardar el resultado <strong>encima</strong> del original (<span class="mono">to_csv</span> sobre
+  el mismo nombre).</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>La reproducibilidad empieza en la <strong>primera línea</strong>: si los datos no se pueden volver
+a traer igual, nada de lo que venga después es verificable.</p>
+</div>
+
+<!-- ======================= FASE 3 ======================= -->
+<h1 class="apt"><span class="num">3</span>Inspección inicial del dataset</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Saber qué tenemos antes de tocar
+  nada: tamaño, tipos, huecos y valores raros.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Sin un diagnóstico rápido se toman
+  decisiones sobre suposiciones.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>print(crudo.shape)
+print(crudo.head())
+print(crudo.dtypes)
+print(crudo.describe().round(1))
+
+nulos = crudo.isna().sum()
+print(nulos[nulos &gt; 0])</code></pre>
+<div class="salida">(1545, 18)
+
+   id_reserva fecha_reserva fecha_llegada  ... precio_noche  cancelada
+0        4088    2025-11-09    2026-08-27  ...        84.36          1
+1         935    19/11/2024    2025-04-04  ...        74.14          0
+
+fecha_reserva    object
+fecha_llegada    object
+precio_noche     object
+
+adultos          46
+regimen          61
+pais_origen     115
+precio_noche     84</div>
+
+<h2>Explicación del código</h2>
+<table>
+  <thead><tr><th>Función</th><th>Qué aporta</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">shape</span></td><td>1545 filas y 18 columnas: el tamaño del problema</td></tr>
+    <tr><td><span class="mono">head()</span></td><td>Las primeras filas: se ven los formatos mezclados con los ojos</td></tr>
+    <tr><td><span class="mono">dtypes</span></td><td>Detecta que <span class="mono">precio_noche</span> es <span class="mono">object</span> (texto)</td></tr>
+    <tr><td><span class="mono">describe()</span></td><td>Mínimos negativos imposibles (<span class="mono">noches</span> −2, antelación −3)</td></tr>
+    <tr><td><span class="mono">isna().sum()</span></td><td>Los 306 huecos, repartidos en 4 columnas</td></tr>
+  </tbody>
+</table>
+
+<div class="clave">
+<p>En <strong>cinco líneas</strong> ya se sabe que el fichero tiene tres problemas graves de tipos y
+cuatro columnas con huecos. Ese es el valor de la inspección: <strong>información accionable en
+segundos</strong>.</p>
+</div>
+<div class="error">
+<p><strong>Error real cometido:</strong> en una primera versión se llamó
+<span class="mono">crudo["precio_noche"].max()</span> sobre la columna de texto. Lanzó
+<span class="mono">TypeError: '&gt;=' not supported between instances of 'str' and 'float'</span>.
+Es el <strong>mejor error posible</strong> porque avisa. Pero se documentó el caso peligroso: si la
+columna <strong>no tuviera huecos</strong>, no daría error y devolvería el máximo
+<strong>alfabético</strong> (<span class="mono">'9999'</span> antes que <span class="mono">'84.36'</span>),
+un resultado <strong>falso que parece correcto</strong>.</p>
+</div>
+<div class="aprendido">
+<p><strong>Mirar el <span class="mono">dtype</span> antes de creerse un número.</strong> Y recordar
+que <span class="mono">describe()</span> ignora las columnas de texto: en este fichero dejaba fuera
+justo el defecto más grave.</p>
+</div>
+
+<!-- ======================= FASE 4 ======================= -->
+<h1 class="apt"><span class="num">4</span>Análisis exploratorio (EDA)</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Describir el fichero con las cinco
+  preguntas del EDA y descubrir <strong>categorías inconsistentes</strong> y relaciones.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">El EDA no es «hacer gráficos»: es
+  recorrer una lista fija de comprobaciones.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<p>Se construyó un <strong>resumen de calidad</strong> con una fila por columna y se revisaron las
+categorías de texto:</p>
+<pre><code>def resumen_calidad(tabla):
+    """Una fila por columna: tipo, nulos, % de nulos y valores distintos."""
+    return pd.DataFrame({
+        "tipo": tabla.dtypes.astype(str),
+        "nulos": tabla.isna().sum(),
+        "pct_nulos": (tabla.isna().mean() * 100).round(2),
+        "distintos": tabla.nunique(),
+    })
+
+resumen_calidad(crudo)</code></pre>
+<div class="salida">              tipo  nulos  pct_nulos  distintos
+id_reserva   int64      0       0.00       1500
+adultos    float64     46       2.98          4
+canal       object      0       0.00          9
+pais_origen object    115       7.44         12
+precio_noche object    84       5.44       1342
+cancelada    int64      0       0.00          2</div>
+<p>Y la comprobación de las categorías, que fue el hallazgo más importante del sprint:</p>
+<pre><code>for valor in sorted(crudo["canal"].unique()):
+    print(f"  {valor!r:25s} -&gt; {len(valor)} caracteres")
+
+print(crudo["canal"].nunique())                                    # 9
+print(crudo["canal"].str.strip().str.lower().nunique())             # 5
+print(crudo["canal"].str.strip().str.lower()
+                   .str.replace(" ", "_").nunique())                # 4</code></pre>
+<div class="salida">  'directo'                 -> 7 caracteres
+  'directo '                -> 8 caracteres
+  'web intermediaria '      -> 18 caracteres
+
+valores distintos ANTES: 9
+DESPUÉS de strip + lower: 5
+y después de unificar el separador: 4</div>
+
+<h2>Explicación del código</h2>
+<ul>
+  <li><span class="mono">dtypes.astype(str)</span>: los tipos como texto, para juntarlos en la misma
+  tabla.</li>
+  <li><span class="mono">isna().mean()</span>: la media de una columna de verdaderos/falsos es la
+  <strong>proporción</strong> de nulos. Multiplicado por 100, el porcentaje.</li>
+  <li><span class="mono">nunique()</span>: cuenta valores distintos. Si una columna de canal con 4
+  valores reales da 9, algo está mal escrito.</li>
+  <li><span class="mono">repr()</span> (<span class="mono">!r</span>) y <span class="mono">len()</span>:
+  la única forma de <strong>ver</strong> un espacio invisible.</li>
+</ul>
+
+<div class="clave">
+<p>El EDA es lo que <strong>descubre</strong> el defecto de las 9 formas de escribir 4 canales y el
+espacio invisible. Sin esta fase, la limpieza habría pasado por alto 5 categorías falsas y
+<strong>135 filas mal clasificadas</strong>.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Quedarse en <span class="mono">describe()</span> y no mirar las categóricas.</li>
+  <li>Usar <span class="mono">value_counts()</span> y creer que <span class="mono">directo</span>
+  aparece dos veces «por casualidad»: es el defecto.</li>
+  <li>Sacar conclusiones de grupos de 22 reservas.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p><strong>Los defectos invisibles existen.</strong> Y una limpieza a medias es peor que ninguna:
+<span class="mono">canal</span> pasa de 9 a 5 y <em>parece</em> resuelto, pero las categorías reales
+son <strong>4</strong>.</p>
+</div>
+
+<!-- ======================= FASE 5 ======================= -->
+<h1 class="apt"><span class="num">5</span>Detección de datos defectuosos</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Poner <strong>cifras</strong> a cada
+  defecto: qué es, dónde está, cuántas filas afecta y cómo se detectó.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">«Hay nulos» no es un hallazgo: es una
+  queja sin datos que permitan decidir.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<p>Se recorrieron las <strong>ocho familias de defecto</strong> y se contó cada una:</p>
+<pre><code>print("duplicados:", crudo.duplicated().sum())
+print("precio con coma:", crudo["precio_noche"].astype(str).str.contains(",").sum())
+
+iso     = pd.to_datetime(crudo["fecha_reserva"], format="%Y-%m-%d",  errors="coerce")
+espanol = pd.to_datetime(crudo["fecha_reserva"], format="%d/%m/%Y", errors="coerce")
+print("ISO:", iso.notna().sum(), "· dd/mm:", espanol.notna().sum(),
+      "· sin leer:", (iso.isna() &amp; espanol.isna()).sum())
+
+precio = pd.to_numeric(crudo["precio_noche"].astype(str).str.replace(",", "."),
+                       errors="coerce")
+print("precios &lt;= 0:", (precio &lt;= 0).sum(), "· &gt; 1000:", (precio &gt; 1000).sum())
+print("noches &lt;= 0:", (crudo["noches"] &lt;= 0).sum())
+print("antelaciones negativas:", (crudo["antelacion_dias"] &lt; 0).sum())</code></pre>
+<div class="salida">duplicados: 45
+precio con coma: 153
+ISO: 1391 · dd/mm: 154 · sin leer: 0
+precios <= 0: 4 · > 1000: 4
+noches <= 0: 6
+antelaciones negativas: 5</div>
+<table>
+  <thead><tr><th>Nº</th><th>Defecto</th><th class="num">Filas</th><th>Cómo se detectó</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Duplicados exactos</td><td class="num">45</td><td><span class="mono">duplicated()</span>; <span class="mono">id_reserva</span> con 1500 valores en 1545 filas</td></tr>
+    <tr><td>2</td><td>Precio guardado como texto, 153 con coma</td><td class="num">153</td><td><span class="mono">dtype = object</span> + <span class="mono">.str.contains(",")</span></td></tr>
+    <tr><td>3</td><td>Dos formatos de fecha</td><td class="num">154</td><td>Dos <span class="mono">to_datetime</span> con <span class="mono">errors="coerce"</span></td></tr>
+    <tr><td>4</td><td><span class="mono">canal</span>: 9 formas de 4 valores</td><td class="num">135</td><td><span class="mono">value_counts()</span> + <span class="mono">repr()</span></td></tr>
+    <tr><td>5</td><td><span class="mono">pais_origen</span>: 12 formas de 8 países</td><td class="num">94</td><td><span class="mono">value_counts(dropna=False)</span></td></tr>
+    <tr><td>6</td><td>Precios imposibles (−50, 0)</td><td class="num">4</td><td><span class="mono">describe().min</span> = −50</td></tr>
+    <tr><td>7</td><td>Precios extremos (9999)</td><td class="num">4</td><td><span class="mono">describe().max</span> = 9999</td></tr>
+    <tr><td>8</td><td>Estancias imposibles (−2, 0 noches)</td><td class="num">6</td><td><span class="mono">describe().min</span> = −2</td></tr>
+    <tr><td>9</td><td>Antelación de −3 días</td><td class="num">5</td><td>Comparar con la resta de fechas</td></tr>
+    <tr><td>10</td><td>Casillas vacías</td><td class="num">306</td><td><span class="mono">isna().sum()</span></td></tr>
+  </tbody>
+</table>
+
+<div class="clave">
+<p>Este inventario es el <strong>entregable central</strong>: de él salen la tabla del informe, el
+resumen para el gerente y <strong>cada línea de la función de limpieza</strong>. Sin cifras no se
+puede justificar ninguna decisión.</p>
+</div>
+<div class="error">
+<p><strong>Error real cometido y corregido:</strong> para contar las filas con algún defecto se
+escribió una lista de «formas malas» de <span class="mono">canal</span> que incluía
+<span class="mono">"directo"</span> —que es un valor <strong>legítimo</strong>, 311 filas— y le faltaba
+<span class="mono">"web intermediaria "</span> con espacio final. El resultado era
+<strong>871 filas (56,4 %)</strong> cuando el número correcto es <strong>705 (45,6 %)</strong>. Se
+descubrió al escribir la comprobación automática del informe.</p>
+</div>
+<div class="aprendido">
+<p><strong>No se enumeran las formas malas: se comprueba lo que NO está en el conjunto de formas
+buenas</strong> (<span class="mono">~isin([...])</span>). Un solo espacio invisible invalida una lista
+escrita a mano, <strong>en silencio</strong>.</p>
+</div>
+
+<!-- ======================= FASE 6 ======================= -->
+<h1 class="apt"><span class="num">6</span>Limpieza y normalización</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Una <strong>sola función</strong> con
+  <em>docstring</em> que aplique todos los tratamientos y devuelva
+  <strong>tabla limpia + resumen</strong>, sin tocar el original.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Diez defectos distintos deben
+  corregirse <strong>siempre igual</strong>, y saber cuánto ha cambiado cada uno.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>EQUIV_PAIS = {"es": "ES", "españa": "ES", "uk": "UK", "reino unido": "UK", "de": "DE",
+              "nl": "NL", "it": "IT", "fr": "FR", "nordicos": "Nordicos", "otros": "otros"}
+
+def limpiar_reservas(tabla):
+    """Limpia reservas_sucio.csv con reglas fijas y devuelve (tabla_limpia, resumen).
+
+    No modifica la tabla que recibe: trabaja sobre una copia.
+    Solo aplica reglas que no dependen de los datos (no calcula medias ni medianas).
+    El resumen cuenta lo que ha cambiado: filas quitadas, valores imposibles pasados a nulo, etc.
+    """
+    t = tabla.copy()
+    resumen = {"filas_antes": len(t)}
+
+    # 1 · duplicados
+    t = t.drop_duplicates().reset_index(drop=True)
+    resumen["duplicados_quitados"] = resumen["filas_antes"] - len(t)
+
+    # 2 y 3 · precio en texto (coma) y fechas en dos formatos
+    t["precio_noche"] = pd.to_numeric(t["precio_noche"].astype(str).str.replace(",", "."),
+                                      errors="coerce")
+    iso     = pd.to_datetime(t["fecha_reserva"], format="%Y-%m-%d",  errors="coerce")
+    espanol = pd.to_datetime(t["fecha_reserva"], format="%d/%m/%Y", errors="coerce")
+    t["fecha_reserva"] = iso.fillna(espanol)
+    t["fecha_llegada"] = pd.to_datetime(t["fecha_llegada"], format="%Y-%m-%d")
+
+    # 4 y 5 · categorías inconsistentes
+    t["canal"] = t["canal"].str.strip().str.lower().str.replace(" ", "_")
+    t["pais_origen"] = t["pais_origen"].str.strip().str.lower().map(EQUIV_PAIS)
+
+    # 6, 7 y 8 · imposibles y outliers -> nulo (no se borra la fila)
+    nulos_antes = t[["precio_noche", "noches"]].isna().sum().sum()
+    t["precio_noche"] = t["precio_noche"].where(t["precio_noche"].between(20, 1000))
+    t["noches"]       = t["noches"].where(t["noches"].between(1, 60))
+    resumen["imposibles_a_nulo"] = int(
+        t[["precio_noche", "noches"]].isna().sum().sum() - nulos_antes)
+
+    # 9 · antelación: se recalcula desde las fechas
+    antelacion_vieja = t["antelacion_dias"]
+    t["antelacion_dias"] = (t["fecha_llegada"] - t["fecha_reserva"]).dt.days
+    resumen["antelaciones_recalculadas"] = int((t["antelacion_dias"] != antelacion_vieja).sum())
+
+    # columna nueva
+    t["mes_llegada"] = t["fecha_llegada"].dt.month
+
+    resumen["filas_despues"] = len(t)
+    return t, resumen</code></pre>
+<div class="salida">{'filas_antes': 1545, 'duplicados_quitados': 45, 'imposibles_a_nulo': 14,
+ 'antelaciones_recalculadas': 5, 'filas_despues': 1500}
+
+forma: (1545, 18) -> (1500, 19)
+¿crudo ha cambiado? False</div>
+
+<h2>Explicación del código</h2>
+<table>
+  <thead><tr><th>Línea clave</th><th>Qué hace y por qué</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">t = tabla.copy()</span></td><td>Trabaja sobre una <strong>copia</strong>: <span class="mono">crudo</span> queda intacto</td></tr>
+    <tr><td><span class="mono">drop_duplicates().reset_index(drop=True)</span></td><td>Quita repetidas y renumera el índice</td></tr>
+    <tr><td><span class="mono">astype(str).str.replace(",", ".")</span></td><td>La coma decimal pasa a punto <strong>antes</strong> de convertir</td></tr>
+    <tr><td><span class="mono">iso.fillna(espanol)</span></td><td>Une los dos formatos de fecha sin perder ninguna</td></tr>
+    <tr><td><span class="mono">.str.strip().str.lower().str.replace(" ", "_")</span></td><td>Los <strong>tres</strong> pasos son necesarios para llegar a 4 categorías</td></tr>
+    <tr><td><span class="mono">.where(between(a, b))</span></td><td>Imposibles a nulo <strong>sin borrar la fila</strong></td></tr>
+    <tr><td><span class="mono">(fecha_llegada - fecha_reserva).dt.days</span></td><td>Recalcula la antelación en vez de confiar en la columna</td></tr>
+    <tr><td><span class="mono">resumen[...] = ...</span></td><td>Cada cambio queda <strong>contado en el código</strong>, no en un comentario</td></tr>
+  </tbody>
+</table>
+
+<div class="clave">
+<p>La función aplica <strong>solo reglas fijas</strong> («el precio va entre 20 y 1000 €»), nunca cosas
+aprendidas de los datos. Lo que se aprende (medianas, medias) va <strong>después</strong>, dentro del
+Pipeline y solo con <em>train</em>. Si se calculara aquí la mediana con todos los datos, habría
+<strong>fuga</strong> antes de empezar.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Olvidar <span class="mono">.copy()</span> y modificar <span class="mono">crudo</span> sin darse
+  cuenta.</li>
+  <li>Borrar las filas con valores imposibles en vez de pasar el dato a nulo.</li>
+  <li>No devolver un resumen: nadie sabe cuántas filas se han quitado ni por qué.</li>
+  <li>Calcular la mediana dentro de la función: <strong>fuga de datos</strong>.</li>
+</ul>
+</div>
+<div class="error">
+<p><strong>El dato que más cuesta explicar:</strong> los nulos de <span class="mono">precio_noche</span>
+<strong>suben</strong> de 84 a 87 al limpiar. No es un error: <strong>84 + 8 imposibles − 5
+duplicados = 87</strong>. Si no se explica, parece que la limpieza ha empeorado los datos.</p>
+</div>
+<div class="aprendido">
+<p>Una limpieza profesional tiene <strong>cuatro propiedades</strong>: no toca el original, devuelve un
+resumen, está documentada con <em>docstring</em> y es <strong>idempotente</strong> (la segunda pasada
+da <strong>0 cambios</strong>).</p>
+</div>
+
+<!-- ======================= FASE 7 ======================= -->
+<h1 class="apt"><span class="num">7</span>Preparación de variables numéricas y categóricas</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Separar los dos grupos de columnas y
+  decidir <strong>cuáles entran al modelo</strong>.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Los números y el texto necesitan
+  tratamientos distintos, y no todas las columnas deben usarse.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>columnas_num = ["antelacion_dias", "noches", "adultos", "ninos", "precio_noche",
+                "peticiones_especiales", "cliente_repetidor", "cancelaciones_previas",
+                "mes_llegada"]
+columnas_cat = ["tipo_habitacion", "regimen", "canal", "pais_origen", "tarifa", "deposito"]
+
+X = limpia[columnas_num + columnas_cat]
+y = limpia["cancelada"]
+print(X.shape, y.shape)</code></pre>
+<div class="salida">(1500, 15) (1500,)</div>
+<table>
+  <thead><tr><th>Columna excluida</th><th>Por qué</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">cancelada</span></td><td>Es la respuesta (<span class="mono">y</span>). Usarla sería el error más grave posible</td></tr>
+    <tr><td><span class="mono">id_reserva</span></td><td>Un identificador no predice nada y memorizaría reservas concretas</td></tr>
+    <tr><td><span class="mono">fecha_reserva</span></td><td>Ya está resumida en <span class="mono">antelacion_dias</span></td></tr>
+    <tr><td><span class="mono">fecha_llegada</span></td><td>Ya está resumida en <span class="mono">antelacion_dias</span> y <span class="mono">mes_llegada</span></td></tr>
+  </tbody>
+</table>
+
+<div class="clave">
+<p><strong>La pregunta que decide todo:</strong> para cada columna, ¿<strong>se conoce al
+reservar</strong>? Si la respuesta es no, la columna no puede usarse: sería información del futuro o
+del desenlace.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Dejar <span class="mono">cancelada</span> dentro de <span class="mono">X</span> por descuido: el
+  modelo daría un AUC perfecto y sería inútil.</li>
+  <li>Poner una columna de texto en la lista de numéricas (el imputador fallaría con
+  «could not convert string to float»).</li>
+  <li>Usar las dos fechas <strong>y</strong> la antelación: información redundante que confunde al
+  modelo.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>La lista de columnas es una <strong>decisión de negocio</strong>, no técnica. Y
+<span class="mono">mes_llegada</span> se crea en la limpieza porque la estacionalidad suele explicar
+cancelaciones.</p>
+</div>
+
+<!-- ======================= FASE 8 ======================= -->
+<h1 class="apt"><span class="num">8</span>Imputación de valores</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Rellenar los 306 huecos de forma
+  razonable <strong>sin borrar filas</strong> y sin inventar más de la cuenta.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Borrar las filas con huecos costaría
+  290 reservas; rellenarlas mal sesga el modelo.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>from sklearn.impute import SimpleImputer
+
+imputador_num = SimpleImputer(strategy="median")          # numéricas
+imputador_cat = SimpleImputer(strategy="most_frequent")   # categóricas
+
+print(len(limpia.dropna()), "filas si se borraran los huecos")</code></pre>
+<div class="salida">1255 filas si se borraran los huecos
+--> se perderían 290 reservas (18,8 %)</div>
+<table>
+  <thead><tr><th>Columna</th><th class="num">Nulos</th><th>Estrategia</th><th>Valor que se usa</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">adultos</span></td><td class="num">46</td><td>mediana</td><td>2</td></tr>
+    <tr><td><span class="mono">regimen</span></td><td class="num">59</td><td>más frecuente</td><td><span class="mono">desayuno</span></td></tr>
+    <tr><td><span class="mono">pais_origen</span></td><td class="num">112</td><td>más frecuente</td><td><span class="mono">ES</span></td></tr>
+    <tr><td><span class="mono">precio_noche</span></td><td class="num">87</td><td>mediana</td><td>93,25 €</td></tr>
+  </tbody>
+</table>
+
+<h2>Explicación del código</h2>
+<p><span class="mono">SimpleImputer</span> <strong>aprende</strong> un valor por columna durante
+<span class="mono">fit</span> y lo guarda en <span class="mono">statistics_</span>. Después lo
+<strong>aplica</strong> en <span class="mono">transform</span>. La mediana se elige en lugar de la media
+porque <strong>resiste los valores extremos</strong>: medido en el proyecto, la media se mueve
+26,74 € al quitar los imposibles y la mediana <strong>0,00 €</strong>.</p>
+
+<div class="clave">
+<p>Imputar <strong>conserva 290 reservas</strong> que se habrían perdido. Y el imputador va
+<strong>dentro</strong> del Pipeline, así que en cada vuelta de la validación cruzada aprende
+<strong>solo de los datos de entrenamiento</strong> de esa vuelta.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Usar <span class="mono">dropna()</span> sin mirar el coste: se pierde el 18,8 % del fichero.</li>
+  <li>Imputar con la <strong>media</strong> habiendo <em>outliers</em>: se inventa un precio un 39 % más
+  alto.</li>
+  <li>Imputar <strong>antes</strong> de partir train/test: fuga de datos.</li>
+  <li>No declarar que se ha imputado: 112 reservas pasan a ser «españolas» sin avisar.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>Imputar es un <strong>intercambio consciente</strong>: se gana cantidad (se conservan filas) y se
+pierde exactitud (se inventan valores). Lo importante es que sea <strong>poco</strong>, con la
+estrategia adecuada y <strong>declarado en el informe</strong>.</p>
+</div>

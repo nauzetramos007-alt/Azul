@@ -1,0 +1,646 @@
+<!-- ======================= D · PREPARACIÓN PARA ML ======================= -->
+<h1 class="apt"><span class="num">D</span>Preparación de datos para Machine Learning</h1>
+
+<p>Una vez limpio, el fichero sigue sin estar listo para un modelo. Faltan tres traducciones:</p>
+<div class="flujo">
+  <div class="paso"><b>1 · Imputar</b>rellenar los huecos</div>
+  <div class="flecha">→</div>
+  <div class="paso"><b>2 · Escalar</b>igualar las escalas</div>
+  <div class="flecha">→</div>
+  <div class="paso"><b>3 · Codificar</b>texto → números</div>
+</div>
+
+<h2>D.1 · Variables numéricas y categóricas en el proyecto</h2>
+<table>
+  <thead><tr><th>Grupo</th><th>Columnas</th><th>Tratamiento</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Numéricas</strong> (9)</td>
+        <td><span class="mono">antelacion_dias</span>, <span class="mono">noches</span>,
+            <span class="mono">adultos</span>, <span class="mono">ninos</span>,
+            <span class="mono">precio_noche</span>, <span class="mono">peticiones_especiales</span>,
+            <span class="mono">cliente_repetidor</span>, <span class="mono">cancelaciones_previas</span>,
+            <span class="mono">mes_llegada</span></td>
+        <td><span class="mono">SimpleImputer(median)</span> → <span class="mono">StandardScaler</span></td></tr>
+    <tr><td><strong>Categóricas</strong> (6)</td>
+        <td><span class="mono">tipo_habitacion</span>, <span class="mono">regimen</span>,
+            <span class="mono">canal</span>, <span class="mono">pais_origen</span>,
+            <span class="mono">tarifa</span>, <span class="mono">deposito</span></td>
+        <td><span class="mono">SimpleImputer(most_frequent)</span> → <span class="mono">OneHotEncoder</span></td></tr>
+  </tbody>
+</table>
+<p>Total: <strong>15 columnas de entrada</strong> que se convierten en <strong>34</strong> después de
+codificar (9 numéricas + 25 de texto).</p>
+
+<h2>D.2 · Imputación</h2>
+<div class="definicion">
+<p><strong>Imputar</strong> es rellenar un hueco con un valor razonable. En numéricas se usa la
+<strong>mediana</strong>; en categóricas, el <strong>valor más frecuente</strong>.</p>
+</div>
+<pre><code>from sklearn.impute import SimpleImputer
+
+imputador = SimpleImputer(strategy="median")
+valores = imputador.fit_transform(limpia[["precio_noche"]])
+print(valores.ravel()[:3])          # el tercer valor era un hueco
+print(imputador.statistics_)        # la mediana aprendida</code></pre>
+<div class="salida">[84.36 74.14 93.25]
+[93.25]</div>
+<table>
+  <thead><tr><th>Estrategia</th><th>Para qué columnas</th><th>Por qué</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">"median"</span></td><td>Numéricas</td><td>Resiste los <em>outliers</em></td></tr>
+    <tr><td><span class="mono">"most_frequent"</span></td><td>Categóricas</td><td>Es la categoría que menos «inventa»</td></tr>
+    <tr><td><span class="mono">"mean"</span></td><td>Numéricas sin extremos</td><td>Solo si no hay valores atípicos</td></tr>
+  </tbody>
+</table>
+<div class="aviso">
+<p><strong>Imputar inventa información, y hay que declararlo.</strong> En
+<span class="mono">pais_origen</span> el valor más frecuente es <span class="mono">ES</span>: las
+<strong>112 reservas sin país (7,5 %)</strong> pasan a contar como españolas <strong>sin que nadie lo
+haya decidido</strong>.</p>
+</div>
+<div class="clave">
+<p><strong>Dónde se calcula la mediana decide si hay fuga.</strong> En
+<span class="mono">limpiar_reservas</span> (con todos los datos) sería fuga; dentro del
+<span class="mono">Pipeline</span> (solo con train) es correcto.</p>
+</div>
+
+<h2>D.3 · Estandarización y escalado</h2>
+<div class="formula">
+  <span class="et">StandardScaler (z-score)</span>
+  <span class="var">z</span> = <span class="frac"><span><span class="var">x</span> − <span class="var">x̄</span></span><span><span class="var">s</span></span></span>
+  &nbsp;&nbsp;&nbsp;→ media 0, desviación 1
+</div>
+<div class="formula">
+  <span class="et">MinMaxScaler</span>
+  <span class="var">x</span>′ = <span class="frac"><span><span class="var">x</span> − mín</span><span>máx − mín</span></span>
+  &nbsp;&nbsp;&nbsp;→ todo entre 0 y 1
+</div>
+<p>En el fichero las escalas son incomparables:</p>
+<table>
+  <thead><tr><th></th><th class="num">antelacion_dias</th><th class="num">noches</th><th class="num">precio_noche</th><th class="num">cliente_repetidor</th></tr></thead>
+  <tbody>
+    <tr><td>min</td><td class="num">1,0</td><td class="num">1,0</td><td class="num">52,7</td><td class="num">0,0</td></tr>
+    <tr><td>mediana</td><td class="num">76,0</td><td class="num">5,0</td><td class="num">93,2</td><td class="num">0,0</td></tr>
+    <tr><td>max</td><td class="num"><strong>400,0</strong></td><td class="num">15,0</td><td class="num">232,9</td><td class="num"><strong>1,0</strong></td></tr>
+  </tbody>
+</table>
+<pre><code>from sklearn.preprocessing import StandardScaler
+
+escaladas = StandardScaler().fit_transform(imputadas)
+print(pd.DataFrame(escaladas, columns=columnas_num).agg(["mean", "std"]).round(2).iloc[:, :4])</code></pre>
+<div class="salida">      antelacion_dias  noches  adultos  ninos
+mean             0.00   -0.00     0.00   0.00
+std              1.00    1.00     1.00   1.00</div>
+<p><strong>El orden es obligatorio:</strong> imputar → escalar. El escalador no admite nulos y la
+mediana debe calcularse sobre valores reales.</p>
+<table>
+  <thead><tr><th>Situación</th><th>Escalador</th><th>Por qué</th></tr></thead>
+  <tbody>
+    <tr><td>Datos sin extremos</td><td><strong>StandardScaler</strong></td><td>El estándar; media 0 y desviación 1</td></tr>
+    <tr><td>Con <em>outliers</em></td><td><strong>StandardScaler</strong></td><td><span class="mono">MinMaxScaler</span> deja que los extremos aplasten al resto</td></tr>
+    <tr><td>Necesitas rango [0, 1]</td><td>MinMaxScaler</td><td>Rango acotado</td></tr>
+    <tr><td>Árboles, Random Forest, boosting</td><td><strong>ninguno</strong></td><td>No miden distancias</td></tr>
+    <tr><td>KNN, PCA, SVM, regresión regularizada</td><td><strong>siempre</strong></td><td>Dependen de la magnitud</td></tr>
+  </tbody>
+</table>
+<div class="ejemplo-real">
+<p><strong>Con <span class="mono">MinMaxScaler</span>, el 75 % de los precios queda por debajo de
+0,36</strong>: aplastado en la primera tercera parte del recorrido, porque el máximo (232,92 €) estira
+la escala. Con <span class="mono">StandardScaler</span>, ese 75 % queda en <strong>0,48</strong>.</p>
+</div>
+<div class="aviso">
+<p><strong>Escalar no siempre mejora.</strong> Medido con KNN: con <strong>solo las numéricas</strong>
+empeoró (0,614 → <strong>0,601</strong>); con <strong>todas</strong> las columnas mejoró (0,609 →
+<strong>0,646</strong>). Es una decisión que <strong>se mide</strong>, no una mejora garantizada.</p>
+</div>
+
+<h2>D.4 · Codificación de categorías y One-Hot Encoding</h2>
+<div class="definicion">
+<p><strong>One-Hot Encoding</strong> convierte cada categoría en <strong>su propia columna de 0 y
+1</strong>. En cada fila, exactamente una columna vale 1 (<em>one hot</em> = «uno encendido»).</p>
+</div>
+<pre><code>from sklearn.preprocessing import OneHotEncoder
+
+codificador = OneHotEncoder(sparse_output=False)
+codificado = codificador.fit_transform(mini_texto)
+print(list(codificador.get_feature_names_out()))</code></pre>
+<div class="salida">columnas generadas: ['canal_agencia', 'canal_directo', 'canal_empresa']
+
+ canal_agencia  canal_directo  canal_empresa
+           1.0            0.0            0.0
+           0.0            1.0            0.0
+           1.0            0.0            0.0
+           0.0            0.0            1.0</div>
+<table>
+  <thead><tr><th>Codificación</th><th>Lo que el modelo cree</th><th>¿Es verdad?</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">agencia=1, directo=2, empresa=3</span></td>
+        <td>«empresa» está dos veces más lejos de «agencia» que «directo»</td>
+        <td><strong>Falso</strong>: no hay distancia entre canales</td></tr>
+    <tr><td>One-hot (una columna por categoría)</td>
+        <td>Son tres cosas distintas e independientes</td>
+        <td><strong>Verdad</strong></td></tr>
+  </tbody>
+</table>
+<h3>D.4.1 · Cuántas columnas genera</h3>
+<table class="compacta">
+  <thead><tr><th>Columna</th><th class="num">Categorías</th><th class="num">Columnas</th><th>Por qué</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">tipo_habitacion</span></td><td class="num">4</td><td class="num">4</td><td>sin nulos</td></tr>
+    <tr><td><span class="mono">canal</span> (limpia)</td><td class="num">4</td><td class="num">4</td><td>normalizada antes</td></tr>
+    <tr><td><span class="mono">regimen</span></td><td class="num">4</td><td class="num">5</td><td><strong>+1 por los nulos</strong></td></tr>
+    <tr><td><span class="mono">pais_origen</span></td><td class="num">8</td><td class="num">9</td><td><strong>+1 por los nulos</strong></td></tr>
+    <tr><td><span class="mono">tarifa</span></td><td class="num">2</td><td class="num">2</td><td>sin nulos</td></tr>
+    <tr><td><span class="mono">deposito</span></td><td class="num">3</td><td class="num">3</td><td>sin nulos</td></tr>
+    <tr><td><strong>Total</strong></td><td class="num"></td><td class="num"><strong>27</strong></td><td>sin imputar antes</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>25 no es 27.</strong> Dentro del <span class="mono">ColumnTransformer</span>, el
+<span class="mono">SimpleImputer</span> rellena los nulos <strong>antes</strong> de codificar, así que
+el codificador ya no encuentra ninguno y desaparecen las dos columnas «valor ausente»
+(<span class="mono">regimen_nan</span>, <span class="mono">pais_origen_nan</span>). Total:
+<strong>9 + 25 = 34</strong>, que es el número del cuaderno del reto. <strong>Imputar antes de
+codificar borra la categoría «sin dato»</strong>: es una decisión de diseño y hay que documentarla.</p>
+</div>
+<h3>D.4.2 · <span class="mono">handle_unknown</span></h3>
+<table>
+  <thead><tr><th>Opción</th><th>Qué pasa con una categoría nueva</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">"error"</span> (por defecto)</td><td><strong>ValueError</strong> y el cuaderno se para en producción ❌</td></tr>
+    <tr><td><strong><span class="mono">"ignore"</span></strong></td><td>La fila sale <strong>todo a 0</strong> y el modelo sigue funcionando ✅</td></tr>
+  </tbody>
+</table>
+
+<h2>D.5 · <span class="mono">ColumnTransformer</span></h2>
+<div class="definicion">
+<p>Un <strong>ColumnTransformer</strong> aplica <strong>tratamientos distintos a grupos de
+columnas</strong>. Cada rama es una tupla de tres cosas:
+<span class="mono">(nombre, qué hace, a qué columnas se aplica)</span>.</p>
+</div>
+<pre><code>from sklearn.compose import ColumnTransformer
+from sklearn.pipeline import Pipeline
+
+preprocesado = ColumnTransformer([
+    ("num", Pipeline([("imp", SimpleImputer(strategy="median")),
+                      ("esc", StandardScaler())]), columnas_num),
+    ("cat", Pipeline([("imp", SimpleImputer(strategy="most_frequent")),
+                      ("oh", OneHotEncoder(handle_unknown="ignore"))]), columnas_cat),
+])</code></pre>
+<div class="salida">forma de entrada: (1500, 15)
+forma de salida : (1500, 34) = 9 numéricas + 25 de texto
+
+['num__antelacion_dias', 'num__noches', 'num__adultos', ...,
+ 'cat__deposito_sin_deposito', 'cat__deposito_total']</div>
+<div class="clave">
+<p>Cada columna generada lleva el <strong>prefijo de su rama</strong>
+(<span class="mono">num__</span>, <span class="mono">cat__</span>): así se sabe de dónde viene cada
+columna del modelo. <span class="mono">get_feature_names_out()</span> devuelve esos nombres, y su
+número coincide con las columnas de la matriz.</p>
+</div>
+<div class="aviso">
+<p><strong>Trampa importante:</strong> el <span class="mono">ColumnTransformer</span>
+<strong>selecciona las columnas por nombre</strong>. Añadir una columna al DataFrame
+<strong>NO</strong> hace que entre en el modelo: hay que incluirla también en la lista. Esto se
+descubrió en el proyecto al intentar una demostración de fuga y ver que el AUC <strong>no se
+movía</strong>.</p>
+</div>
+
+<!-- ======================= E · SEPARACIÓN Y VALIDACIÓN ======================= -->
+<h1 class="apt"><span class="num">E</span>Separación y validación</h1>
+
+<h2>E.1 · Qué son train y test</h2>
+<table>
+  <thead><tr><th>Conjunto</th><th>Para qué</th><th>Cuántas filas en el proyecto</th><th>Cuántas veces se mira</th></tr></thead>
+  <tbody>
+    <tr><td><strong>train</strong></td><td>El modelo aprende</td><td class="num">1200 (80 %)</td><td>Muchas</td></tr>
+    <tr><td><strong>test</strong></td><td>Se examina al final</td><td class="num">300 (20 %)</td><td><strong>Una</strong></td></tr>
+  </tbody>
+</table>
+
+<h2>E.2 · Por qué se separan los datos</h2>
+<pre><code>memorion = Pipeline([("prep", preparador),
+                     ("knn", KNeighborsClassifier(n_neighbors=1))])
+memorion.fit(X_train, y_train)
+print(memorion.score(X_train, y_train), memorion.score(X_test, y_test))</code></pre>
+<div class="salida">acierto en TRAIN (datos ya vistos): 1.0000
+acierto en TEST  (datos nuevos)   : 0.5367</div>
+<div class="clave">
+<p>KNN con <strong>1 vecino</strong> memoriza: para una fila de train, el vecino más cercano
+<strong>es ella misma</strong>. Acierta el <strong>100 %</strong> en train y el <strong>53,7 %</strong>
+en test. Eso es <strong>sobreajuste</strong> (<em>overfitting</em>). Si solo se hubiera mirado el
+train, se diría «acierta todo». Y sería mentira.</p>
+</div>
+
+<h2>E.3 · <span class="mono">train_test_split</span></h2>
+<pre><code>from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42, stratify=y)
+
+print(X.shape, X_train.shape, X_test.shape)
+print(round(y_train.mean(), 3), round(y_test.mean(), 3))</code></pre>
+<div class="salida">(1500, 15) (1200, 15) (300, 15)
+0.471 0.47</div>
+<table>
+  <thead><tr><th>Parámetro</th><th>Qué hace</th><th>Valor usado</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">test_size</span></td><td>Fracción que va al test</td><td>0,2</td></tr>
+    <tr><td><span class="mono">random_state</span></td><td>Fija el sorteo para que sea reproducible</td><td>42 (<span class="mono">SEMILLA</span>)</td></tr>
+    <tr><td><span class="mono">stratify</span></td><td>Conserva la proporción de clases</td><td><span class="mono">y</span></td></tr>
+  </tbody>
+</table>
+<p><strong>El tamaño es un compromiso</strong>, medido:</p>
+<table>
+  <thead><tr><th class="num">test_size</th><th class="num">filas train</th><th class="num">filas test</th><th class="num">canceladas en test</th></tr></thead>
+  <tbody>
+    <tr><td class="num">0,1</td><td class="num">1350</td><td class="num">150</td><td class="num">0,473</td></tr>
+    <tr><td class="num">0,2</td><td class="num">1200</td><td class="num">300</td><td class="num">0,470</td></tr>
+    <tr><td class="num">0,3</td><td class="num">1050</td><td class="num">450</td><td class="num">0,471</td></tr>
+    <tr><td class="num">0,5</td><td class="num">750</td><td class="num">750</td><td class="num">0,471</td></tr>
+  </tbody>
+</table>
+<p><strong>Más test = medida más fiable, pero menos datos para aprender.</strong> Con 150 filas de
+test, cada reserva mueve el resultado 0,0067.</p>
+
+<h2>E.4 · Estratificación</h2>
+<pre><code>sin = train_test_split(X, y, test_size=0.2, random_state=42)
+con = train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)</code></pre>
+<div class="salida">SIN stratify -> train: 0.4617 · test: 0.5067
+CON stratify -> train: 0.4708 · test: 0.470
+proporción real en todo el fichero: 0.4707</div>
+<table>
+  <thead><tr><th class="num">semilla</th><th class="num">test SIN stratify</th><th class="num">test CON stratify</th></tr></thead>
+  <tbody>
+    <tr><td class="num">0</td><td class="num"><strong>0,5133</strong></td><td class="num">0,47</td></tr>
+    <tr><td class="num">2</td><td class="num"><strong>0,4467</strong></td><td class="num">0,47</td></tr>
+    <tr><td class="num">4</td><td class="num">0,4933</td><td class="num">0,47</td></tr>
+    <tr><td class="num">5 – 9</td><td class="num">0,4567 – 0,4633</td><td class="num">0,47</td></tr>
+    <tr><td><strong>desviación</strong></td><td class="num"><strong>0,02144</strong></td><td class="num"><strong>0,00000</strong></td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p>Sin estratificar, la proporción del test baila entre <strong>0,4433 y 0,5133</strong> (desviación
+2,1 puntos). Con <span class="mono">stratify</span> es <strong>0,47 siempre</strong>: es una
+<strong>garantía</strong>, no una probabilidad. Con clases raras es <strong>obligatorio</strong>: con
+una clase del 4,93 %, <span class="mono">KFold</span> deja [15, 12, 20, 15, 12] positivos por trozo y
+<span class="mono">StratifiedKFold</span> deja [15, 15, 15, 15, 14].</p>
+</div>
+
+<h2>E.5 · Validación cruzada y K-Fold</h2>
+<div class="definicion">
+<p><strong>Validación cruzada:</strong> trocear el train en <span class="var">k</span> partes y
+repetir <span class="var">k</span> veces «entrenar con <span class="var">k</span>−1 y puntuar con la
+que sobra». Salen <span class="var">k</span> notas y se resume con <strong>media ±
+desviación</strong>.</p>
+</div>
+<pre><code>from sklearn.model_selection import StratifiedKFold, cross_val_score
+
+cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+auc = cross_val_score(modelo, X_train, y_train, cv=cv, scoring="roc_auc")
+print(np.round(auc, 3), round(auc.mean(), 3), round(auc.std(), 3))</code></pre>
+<div class="salida">[0.746 0.756 0.806 0.751 0.732]  media 0.758  desviación 0.025</div>
+<table>
+  <thead><tr><th>Esquema</th><th>Qué hace</th><th>Cuándo</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">KFold</span></td><td>Reparte al azar (o por orden)</td><td>Datos equilibrados</td></tr>
+    <tr><td><strong><span class="mono">StratifiedKFold</span></strong></td><td>Conserva la proporción de clases</td><td><strong>Siempre</strong> en clasificación</td></tr>
+    <tr><td><span class="mono">TimeSeriesSplit</span></td><td>Entrena con lo anterior y valida con lo posterior</td><td><strong>Datos con fecha</strong></td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>La desviación dice cuánto fiarse de la media.</strong> Y hay que darla siempre: «AUC 0,758
+± 0,025» cuenta la historia completa; «AUC 0,758» a secas puede ser casualidad.</p>
+</div>
+
+<h2>E.6 · Validación temporal</h2>
+<pre><code>ordenado = limpia.sort_values("fecha_reserva").reset_index(drop=True)
+corte = int(len(ordenado) * 0.8)
+train_t, test_t = ordenado.iloc[:corte], ordenado.iloc[corte:]</code></pre>
+<div class="salida">train temporal: (1200, 19) · test temporal: (300, 19)
+fechas train: 2024-01-01 -> 2025-08-07
+fechas test : 2025-08-08 -> 2025-12-30
+canceladas: train 0.463 · test 0.5</div>
+<table>
+  <thead><tr><th>Partición</th><th class="num">AUC</th><th>Qué examina</th></tr></thead>
+  <tbody>
+    <tr><td>Aleatoria</td><td class="num"><strong>0,7525</strong></td><td>mezcla pasado y futuro</td></tr>
+    <tr><td><strong>Temporal</strong></td><td class="num"><strong>0,7365</strong></td><td>todo posterior al train</td></tr>
+    <tr><td>diferencia</td><td class="num">−0,0160</td><td>la aleatoria es más optimista</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p>La temporal da <strong>peor</strong> nota y es la <strong>más honesta</strong>: en la aleatoria el
+modelo puede entrenar con diciembre de 2025 y examinarse con enero de 2024 — está usando información
+del futuro. <strong>La estimación realista es 0,737, no 0,752.</strong> Y el test temporal tiene
+<strong>50,0 %</strong> de canceladas frente al <strong>46,3 %</strong> del train: el reparto
+<strong>no es estable en el tiempo</strong>, cosa que la partición aleatoria oculta.</p>
+</div>
+<div class="error">
+<p><strong>Error de interpretación frecuente:</strong> comparar dos particiones temporales con
+distinto corte. Con 70 % el test empieza en 2025-05-25 (AUC 0,759) y con 80 % en 2025-08-08 (AUC
+0,737). <strong>No son comparables</strong>: no solo cambia la cantidad de datos, cambia el periodo
+examinado. Para comparar dos configuraciones, <strong>el corte debe ser el mismo</strong>.</p>
+</div>
+
+<!-- ======================= F · PIPELINE Y MODELOS ======================= -->
+<h1 class="apt"><span class="num">F</span>Pipeline y modelos</h1>
+
+<h2>F.1 · Qué es un Pipeline</h2>
+<div class="definicion">
+<p>Un <strong>Pipeline</strong> es una <strong>cadena de montaje</strong>: la tabla entra por un lado,
+pasa por varias máquinas (imputar, escalar, codificar) y sale al modelo. Se monta una vez y se ejecuta
+siempre en el mismo orden.</p>
+</div>
+<pre><code>from sklearn.pipeline import Pipeline
+
+modelo = Pipeline([
+    ("prep", preprocesado),                              # ColumnTransformer
+    ("clf", LogisticRegression(max_iter=1000)),          # el modelo, SIEMPRE el último
+])
+print(modelo)</code></pre>
+<div class="salida">Pipeline(steps=[('prep', ColumnTransformer(...)),
+                ('clf', LogisticRegression(max_iter=1000))])</div>
+
+<h2>F.2 · Cómo funciona</h2>
+<table>
+  <thead><tr><th>Método</th><th>Qué hace</th><th>Cuándo se usa</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">.fit(X, y)</span></td><td><strong>Aprende</strong> (devuelve el propio objeto)</td><td>Con <strong>train</strong>, una vez</td></tr>
+    <tr><td><span class="mono">.transform(X)</span></td><td><strong>Aplica</strong> lo aprendido</td><td>Con train y con test</td></tr>
+    <tr><td><span class="mono">.fit_transform(X)</span></td><td>Aprende y aplica</td><td>Solo en pasos intermedios</td></tr>
+    <tr><td><span class="mono">.predict(X)</span></td><td>Predice la clase</td><td>Con test o datos nuevos</td></tr>
+    <tr><td><span class="mono">.predict_proba(X)</span></td><td>Da la probabilidad</td><td>Con test o datos nuevos</td></tr>
+  </tbody>
+</table>
+<pre><code>modelo.fit(numericas)
+print(modelo.named_steps["imputar"].statistics_)   # la mediana que ha aprendido</code></pre>
+<div class="salida">medianas aprendidas por el imputador:
+antelacion_dias          76.00
+noches                    5.00
+precio_noche             93.25
+...</div>
+<p><strong>El Pipeline guarda lo que ha aprendido</strong> dentro de sí mismo
+(<span class="mono">statistics_</span>, <span class="mono">mean_</span>). Al predecir datos nuevos
+<strong>aplica esos números</strong>, no los recalcula.</p>
+
+<h2>F.3 · Ventajas</h2>
+<table>
+  <thead><tr><th>Ventaja</th><th>Detalle</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Comodidad</strong></td><td>Preparar y modelar es <strong>una sola llamada</strong></td></tr>
+    <tr><td><strong>Reutilización</strong></td><td>El mismo objeto entrena y predice reservas nuevas aplicando lo aprendido</td></tr>
+    <tr><td><strong>Reproducibilidad</strong></td><td>El orden de pasos queda escrito en el código, no en la memoria de quien lo hizo</td></tr>
+    <tr><td><strong>Evita la fuga de datos</strong></td><td><strong>La razón de fondo.</strong> El ajuste ocurre dentro de cada partición: es imposible saltárselo sin reescribir la cadena</td></tr>
+    <tr><td><strong>Búsqueda de hiperparámetros</strong></td><td><span class="mono">GridSearchCV</span> acepta rutas como <span class="mono">clf__C</span></td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>La prueba de que no hay fuga:</strong> en cada vuelta de la validación cruzada, la mediana
+aprendida de <span class="mono">antelacion_dias</span> es <strong>distinta</strong>:
+69,0 / 73,0 / 75,0 / 72,5 / 74,5. Cinco valores distintos = cinco ajustes independientes. Si el
+preprocesado estuviera ajustado fuera del Pipeline, las cinco serían idénticas.</p>
+</div>
+
+<h2>F.4 · DummyClassifier y el modelo baseline</h2>
+<div class="definicion">
+<p>El <strong>baseline</strong> (o «modelo tonto») es el modelo de referencia que <strong>no aprende
+nada</strong>. Es el <strong>suelo</strong>: si el modelo real no lo supera, no aporta.</p>
+</div>
+<pre><code>from sklearn.dummy import DummyClassifier
+
+tonto = Pipeline([("prep", preparador),
+                  ("clf", DummyClassifier(strategy="prior"))]).fit(X_train, y_train)</code></pre>
+<table>
+  <thead><tr><th>Estrategia</th><th>Qué hace</th><th class="num">Acierto en test</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">most_frequent</span></td><td>Responde siempre la clase más frecuente</td><td class="num">0,5300</td></tr>
+    <tr><td><span class="mono">prior</span></td><td>Igual, con probabilidades según la proporción</td><td class="num">0,5300</td></tr>
+    <tr><td><span class="mono">stratified</span></td><td>Sortea respetando las proporciones</td><td class="num">0,5433</td></tr>
+    <tr><td><span class="mono">uniform</span></td><td>Sortea 50/50</td><td class="num">0,5133</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><span class="mono">most_frequent</span> responde <strong>siempre «no cancela»</strong> (la clase más
+frecuente: 52,92 % del train) y acierta <strong>0,53 sin mirar ni una columna</strong>. Pero su
+<strong>AUC es 0,5000</strong> (azar puro) y su <strong>F1 es 0,0000</strong>. El acierto
+<strong>disimula</strong> que el modelo es inútil.</p>
+</div>
+
+<h2>F.5 · Regresión logística</h2>
+<div class="definicion">
+<p>Modelo de <strong>clasificación</strong> que calcula la <strong>probabilidad</strong> de pertenecer
+a una clase. Es simple, rápido e <strong>interpretable</strong>: sus coeficientes dicen qué sube y qué
+baja el riesgo.</p>
+</div>
+<pre><code>modelo.fit(X_train, y_train)
+print(round(modelo.score(X_test, y_test), 4))          # acierto
+print(modelo.predict_proba(X_test)[:, 1][:3])          # probabilidades</code></pre>
+<div class="salida">acierto en test: 0.68
+AUC en test    : 0.7525
+probabilidades: [0.404 0.752 0.388]</div>
+<p><strong>Qué ha aprendido</strong> (coeficientes sobre columnas escaladas, así que son
+comparables):</p>
+<table>
+  <thead><tr><th>Variable</th><th class="num">Coeficiente</th><th>Lectura de negocio</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">antelacion_dias</span></td><td class="num"><strong>+0,854</strong></td><td>Reservar con antelación <strong>sube</strong> el riesgo</td></tr>
+    <tr><td><span class="mono">deposito_sin_deposito</span></td><td class="num">+0,720</td><td>No dejar depósito <strong>sube</strong> el riesgo</td></tr>
+    <tr><td><span class="mono">canal_web_intermediaria</span></td><td class="num">+0,493</td><td>Reservar por intermediario <strong>sube</strong></td></tr>
+    <tr><td><span class="mono">deposito_total</span></td><td class="num"><strong>−0,887</strong></td><td>Dejar el depósito entero <strong>lo baja</strong></td></tr>
+    <tr><td><span class="mono">canal_directo</span></td><td class="num">−0,804</td><td>Reservar en directo <strong>lo baja</strong></td></tr>
+    <tr><td><span class="mono">tipo_habitacion_suite</span></td><td class="num">−0,422</td><td>La suite cancela menos</td></tr>
+  </tbody>
+</table>
+<div class="aviso">
+<p>Aparecen <span class="mono">pais_origen_IT</span> (+0,451) y <span class="mono">pais_origen_FR</span>
+(+0,248) como factores de riesgo. Es exactamente el motivo por el que se <strong>evaluó quitar
+<span class="mono">pais_origen</span></strong> (apartado I).</p>
+</div>
+
+<h2>F.6 · KNN</h2>
+<div class="definicion">
+<p><strong>KNN</strong> (<em>K-Nearest Neighbors</em>) clasifica cada reserva mirando las
+<span class="var">k</span> más parecidas del entrenamiento y votando entre ellas. <strong>Mide
+distancias</strong>, así que necesita escalado.</p>
+</div>
+<table>
+  <thead><tr><th class="num">vecinos</th><th class="num">AUC media</th><th>Qué pasa</th></tr></thead>
+  <tbody>
+    <tr><td class="num">1</td><td class="num">0,579</td><td>memoriza (train 1,0000 / test 0,5367)</td></tr>
+    <tr><td class="num">5</td><td class="num">0,640</td><td>—</td></tr>
+    <tr><td class="num">25</td><td class="num"><strong>0,704</strong></td><td>buen equilibrio</td></tr>
+    <tr><td class="num">75</td><td class="num"><strong>0,715</strong></td><td>la predicción es un promedio</td></tr>
+  </tbody>
+</table>
+
+<h2>F.7 · Comparación de modelos</h2>
+<table>
+  <thead><tr><th>Modelo</th><th class="num">AUC media</th><th class="num">Desviación</th><th>Observación</th></tr></thead>
+  <tbody>
+    <tr><td><strong>regresión logística</strong></td><td class="num"><strong>0,758</strong></td><td class="num">0,025</td><td>la mejor, y la más simple</td></tr>
+    <tr><td>bosque aleatorio</td><td class="num">0,740</td><td class="num">0,027</td><td>no supera a la RL</td></tr>
+    <tr><td>árbol (profundidad 3)</td><td class="num">0,684</td><td class="num">0,045</td><td>—</td></tr>
+    <tr><td>KNN (5 vecinos)</td><td class="num">0,640</td><td class="num">0,017</td><td>el más estable, el peor</td></tr>
+    <tr><td>árbol (sin límite)</td><td class="num">0,597</td><td class="num">0,025</td><td>memoriza</td></tr>
+    <tr><td>tonto (<span class="mono">prior</span>)</td><td class="num">0,500</td><td class="num">0,000</td><td>el suelo</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>Todos con el mismo <span class="mono">prep</span>, la misma partición y la misma
+métrica.</strong> Si uno usara un preprocesado distinto, la diferencia podría ser del preprocesado y no
+del modelo. Y la conclusión contraintuitiva: <strong>«modelo más complejo» no significa «mejor
+modelo»</strong>.</p>
+</div>
+<div class="ejemplo-real">
+<p><strong>Búsqueda de hiperparámetros:</strong> <span class="mono">GridSearchCV</span> sobre
+<span class="mono">C</span> encontró 0,1 como mejor valor (AUC 0,7595) frente a 0,7581 con
+<span class="mono">C=1</span>. La mejora (<strong>0,0014</strong>) es mucho menor que la desviación
+(0,0286): <strong>el hiperparámetro apenas importa</strong>. Saberlo también es un resultado.</p>
+</div>
+
+<!-- ======================= G · EVALUACIÓN ======================= -->
+<h1 class="apt"><span class="num">G</span>Evaluación de modelos</h1>
+
+<h2>G.1 · La matriz de confusión</h2>
+<table>
+  <thead><tr><th></th><th>predice NO</th><th>predice SÍ</th></tr></thead>
+  <tbody>
+    <tr><th>real NO</th><td><strong>VN</strong> Verdadero Negativo · 106</td><td><strong>FP</strong> Falso Positivo · 53</td></tr>
+    <tr><th>real SÍ</th><td><strong>FN</strong> Falso Negativo · 43</td><td><strong>VP</strong> Verdadero Positivo · 98</td></tr>
+  </tbody>
+</table>
+<p><strong>Regla para no equivocarse:</strong> <em>F</em>also = se equivoca; <em>V</em>erdadero =
+acierta. <em>P</em>ositivo = dijo que sí; <em>N</em>egativo = dijo que no.</p>
+<table>
+  <thead><tr><th>Casilla</th><th class="num">Valor</th><th>Qué significa para el hotel</th></tr></thead>
+  <tbody>
+    <tr><td>VN</td><td class="num">106</td><td>Acierto</td></tr>
+    <tr><td>FP</td><td class="num">53</td><td><strong>Falsa alarma</strong>: una llamada que no hacía falta</td></tr>
+    <tr><td>FN</td><td class="num">43</td><td><strong>Se le escapó</strong>: una habitación vacía</td></tr>
+    <tr><td>VP</td><td class="num">98</td><td>Acierto</td></tr>
+  </tbody>
+</table>
+
+<h2>G.2 · Las cuatro métricas</h2>
+<div class="formula">
+  <span class="et">Acierto (accuracy)</span>
+  <span class="frac"><span>VP + VN</span><span>VP + VN + FP + FN</span></span>
+  = <span class="frac"><span>98 + 106</span><span>300</span></span> = <strong>0,6800</strong>
+</div>
+<div class="formula">
+  <span class="et">Precisión (precision)</span>
+  <span class="frac"><span>VP</span><span>VP + FP</span></span>
+  = <span class="frac"><span>98</span><span>98 + 53</span></span> = <strong>0,6490</strong>
+  &nbsp;&nbsp;&nbsp;
+  <span class="et">Recall (sensibilidad)</span>
+  <span class="frac"><span>VP</span><span>VP + FN</span></span>
+  = <span class="frac"><span>98</span><span>98 + 43</span></span> = <strong>0,6950</strong>
+</div>
+<div class="formula">
+  <span class="et">F1-score (media armónica de precisión y recall)</span>
+  F<sub>1</sub> = 2 · <span class="frac"><span>P · R</span><span>P + R</span></span>
+  = 2 · <span class="frac"><span>0,6490 · 0,6950</span><span>0,6490 + 0,6950</span></span> = <strong>0,6712</strong>
+</div>
+<table>
+  <thead><tr><th>Métrica</th><th>Qué mide</th><th>Cuándo sirve</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Acierto</strong></td><td>% de aciertos totales</td><td>Solo si las clases están equilibradas</td></tr>
+    <tr><td><strong>Precisión</strong></td><td>De los que marco como sí, cuántos aciertan</td><td>Cuando una falsa alarma es caras</td></tr>
+    <tr><td><strong>Recall</strong></td><td>De los que son sí, a cuántos pillo</td><td>Cuando <strong>no detectar</strong> es caro</td></tr>
+    <tr><td><strong>F1</strong></td><td>Equilibrio entre las dos</td><td>Cuando importan las dos</td></tr>
+    <tr><td><strong>AUC</strong></td><td>Si el modelo ordena bien el riesgo</td><td>Cuando hay que <strong>priorizar</strong></td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>¿Por qué la media armónica y no la aritmética?</strong> Porque castiga los extremos. Si
+precisión = 1 y recall = 0, la media aritmética daría 0,5 («parece medio bueno») pero el F1 da
+<strong>0</strong>, que es lo que merece un modelo que no detecta nada.</p>
+</div>
+<div class="clave">
+<p><strong>La frase para el cliente:</strong> «de cada <strong>141</strong> cancelaciones reales,
+detecta <strong>98 (69,5 %)</strong> y se le escapan <strong>43 (30,5 %)</strong>». Eso es mucho más
+útil que «acierta el 68 %».</p>
+</div>
+
+<h2>G.3 · El umbral de decisión</h2>
+<p>El modelo no dice «sí» o «no»: da una <strong>probabilidad</strong>. El umbral (0,5 por defecto) es
+<strong>la decisión</strong> de a partir de qué probabilidad se avisa.</p>
+<table>
+  <thead><tr><th class="num">umbral</th><th class="num">dice «cancela»</th><th class="num">precisión</th><th class="num">recall</th><th class="num">F1</th></tr></thead>
+  <tbody>
+    <tr><td class="num">0,3</td><td class="num">215</td><td class="num">0,572</td><td class="num"><strong>0,872</strong></td><td class="num">0,691</td></tr>
+    <tr><td class="num">0,4</td><td class="num">180</td><td class="num">0,617</td><td class="num">0,787</td><td class="num"><strong>0,692</strong></td></tr>
+    <tr><td class="num"><strong>0,5</strong></td><td class="num">151</td><td class="num">0,649</td><td class="num">0,695</td><td class="num">0,671</td></tr>
+    <tr><td class="num">0,6</td><td class="num">118</td><td class="num">0,695</td><td class="num">0,582</td><td class="num">0,633</td></tr>
+    <tr><td class="num">0,7</td><td class="num">82</td><td class="num">0,732</td><td class="num">0,426</td><td class="num">0,538</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>Bajar el umbral</strong> → el modelo avisa más → sube el <em>recall</em> y baja la
+precisión. <strong>El 0,5 no es una ley</strong>: es una convención. Se elige según el
+<strong>coste del error</strong>. Aquí, una llamada de más cuesta poco y una habitación vacía cuesta
+mucho → conviene bajar el umbral (0,30–0,40).</p>
+</div>
+<div class="error">
+<p><strong>La trampa:</strong> buscar el umbral que maximiza el F1 <strong>sobre el test</strong> da
+0,34 con F1 0,7093. Pero eso es <strong>hacer trampa</strong>: se elige con el examen delante. El
+umbral se elige con <strong>validación cruzada sobre train</strong>.</p>
+</div>
+
+<h2>G.4 · ROC y AUC</h2>
+<p>La <strong>curva ROC</strong> se construye recorriendo <strong>todos</strong> los umbrales posibles
+y dibujando, en cada uno:</p>
+<ul>
+  <li><strong>Eje Y</strong> = <em>recall</em> = VP / (VP + FN) → cuántas cancelaciones pillo.</li>
+  <li><strong>Eje X</strong> = falsos positivos = FP / (FP + VN) → cuántas falsas alarmas genero.</li>
+</ul>
+<div class="formula">
+  <span class="et">AUC = área bajo la curva ROC</span>
+  AUC = <strong>0,7525</strong> (modelo) &nbsp;·&nbsp; <strong>0,5000</strong> (modelo tonto)
+</div>
+<table>
+  <thead><tr><th>AUC</th><th>Qué significa</th></tr></thead>
+  <tbody>
+    <tr><td>0,5</td><td><strong>Azar</strong>: la diagonal</td></tr>
+    <tr><td>0,7 – 0,8</td><td>Aceptable para problemas con señal débil</td></tr>
+    <tr><td>0,9 +</td><td>Muy bueno… <strong>o fuga de datos</strong></td></tr>
+    <tr><td>1,0</td><td>Perfecto (<strong>sospechoso</strong>)</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>El AUC del tonto es exactamente 0,5</strong> porque da <strong>la misma probabilidad a todas
+las reservas</strong> (0,4708). Sin variedad en las probabilidades <strong>no hay orden</strong>, y sin
+orden no hay AUC: 0,5 es el azar <strong>por definición</strong>.</p>
+</div>
+
+<h2>G.5 · Media y desviación estándar</h2>
+<div class="formula">
+  <span class="et">Media</span>
+  <span class="var">x̄</span> = <span class="frac"><span>Σ <span class="var">x</span><sub>i</sub></span><span><span class="var">n</span></span></span>
+  &nbsp;&nbsp;&nbsp;
+  <span class="et">Desviación típica</span>
+  <span class="var">s</span> = √<span class="frac"><span>Σ (<span class="var">x</span><sub>i</sub> − <span class="var">x̄</span>)²</span><span><span class="var">n</span></span></span>
+</div>
+<p>En la validación cruzada, la <strong>media</strong> es la nota central y la
+<strong>desviación</strong> dice <strong>cuánto fiarse de ella</strong>:</p>
+<table>
+  <thead><tr><th>Lo que ves</th><th>Lo que significa</th></tr></thead>
+  <tbody>
+    <tr><td>Media alta, desviación pequeña</td><td>Resultado <strong>fiable</strong></td></tr>
+    <tr><td>Media alta, desviación grande</td><td><strong>Inestable</strong>: depende de qué filas toquen</td></tr>
+    <tr><td>Dos modelos con medias parecidas y desviaciones grandes</td><td><strong>No se puede afirmar</strong> cuál es mejor</td></tr>
+    <tr><td>Un modelo gana en <strong>todas</strong> las vueltas</td><td>Diferencia <strong>sólida</strong></td></tr>
+  </tbody>
+</table>
+<div class="ejemplo-real">
+<p><strong>Comparación emparejada</strong> (la forma correcta de comparar): la regresión logística
+gana a KNN(25) en <strong>5 de 5</strong> vueltas (diferencia media +0,0542 ± 0,0174) → conclusión
+sólida. Frente al bosque aleatorio gana solo en <strong>3 de 5</strong>, con diferencias de signo
+cambiante → <strong>no se puede afirmar</strong> que una sea mejor; la conclusión honesta es «son
+comparables, y si empatan se elige el más simple».</p>
+</div>
+<div class="aviso">
+<p><strong>Una sola partición no sirve para comparar.</strong> El mismo modelo, con los mismos datos, da
+AUC de <strong>0,706 a 0,811</strong> solo por cambiar qué filas caen en el test.</p>
+</div>

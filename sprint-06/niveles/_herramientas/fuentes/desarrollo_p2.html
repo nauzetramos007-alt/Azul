@@ -1,0 +1,484 @@
+<!-- ======================= FASE 9 ======================= -->
+<h1 class="apt"><span class="num">9</span>Escalado y codificación</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Igualar las escalas de los números y
+  convertir el texto en columnas de 0 y 1.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">La antelación llega a 400 y el «cliente
+  repetidor» vale 0 o 1: el modelo da más peso a la primera <strong>solo por sus unidades</strong>.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>from sklearn.preprocessing import StandardScaler, OneHotEncoder
+
+escaladas = StandardScaler().fit_transform(imputadas)
+print(pd.DataFrame(escaladas, columns=columnas_num).agg(["mean", "std"]).round(2).iloc[:, :4])
+
+codificador = OneHotEncoder(handle_unknown="ignore", sparse_output=False)
+codificadas = codificador.fit_transform(limpia[columnas_cat])
+print(len(codificador.get_feature_names_out()))</code></pre>
+<div class="salida">      antelacion_dias  noches  adultos  ninos
+mean             0.00   -0.00     0.00   0.00
+std              1.00    1.00     1.00   1.00
+
+27          <- columnas generadas por las 6 categóricas</div>
+
+<h2>Explicación del código</h2>
+<table>
+  <thead><tr><th>Elemento</th><th>Qué hace</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">StandardScaler().fit_transform(...)</span></td><td>Aprende media y desviación y aplica el z-score: <span class="var">z</span> = (<span class="var">x</span> − <span class="var">x̄</span>) / <span class="var">s</span></td></tr>
+    <tr><td><span class="mono">OneHotEncoder(sparse_output=False)</span></td><td>Una columna 0/1 por categoría. <span class="mono">False</span> devuelve una matriz normal, más fácil de inspeccionar</td></tr>
+    <tr><td><span class="mono">handle_unknown="ignore"</span></td><td>No falla si en test aparece una categoría nueva: la fila sale todo a 0</td></tr>
+    <tr><td><span class="mono">get_feature_names_out()</span></td><td>Devuelve los nombres de las columnas generadas</td></tr>
+  </tbody>
+</table>
+<div class="formula">
+  <span class="et">Fórmulas</span>
+  <strong>StandardScaler:</strong> <span class="var">z</span> =
+  <span class="frac"><span><span class="var">x</span> − <span class="var">x̄</span></span><span><span class="var">s</span></span></span>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>MinMaxScaler:</strong> <span class="var">x</span>′ =
+  <span class="frac"><span><span class="var">x</span> − mín</span><span>máx − mín</span></span>
+</div>
+
+<div class="clave">
+<p>El <strong>orden</strong> es obligatorio (imputar → escalar → codificar) y las dos operaciones
+<strong>aprenden</strong> de los datos, así que van dentro del Pipeline. Escalar sin la imputación previa
+falla porque el escalador no admite nulos.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Codificar las categorías como 1, 2, 3: se inventa un <strong>orden falso</strong> entre canales.</li>
+  <li>Usar <span class="mono">MinMaxScaler</span> con <em>outliers</em>: el 75 % de los precios queda
+  por debajo de 0,36.</li>
+  <li>Escalar con todos los datos: <strong>fuga</strong>.</li>
+  <li>Suponer que escalar siempre mejora: con KNN y solo las numéricas, el AUC <strong>bajó</strong> de
+  0,614 a 0,601.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p><strong>Escalar es una decisión que se mide, no una mejora garantizada.</strong> Y el one-hot
+<strong>genera dispersión</strong>: la matriz resultante es 77,8 % ceros.</p>
+</div>
+
+<!-- ======================= FASE 10 ======================= -->
+<h1 class="apt"><span class="num">10</span>Construcción del ColumnTransformer</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Aplicar <strong>tratamientos
+  distintos a grupos de columnas</strong> en una sola pieza.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">El mismo preprocesado no sirve para
+  números y texto: unos necesitan mediana y escala, otros frecuencia y one-hot.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>from sklearn.compose import ColumnTransformer
+from sklearn.pipeline import Pipeline
+
+preprocesado = ColumnTransformer([
+    ("num", Pipeline([("imp", SimpleImputer(strategy="median")),
+                      ("esc", StandardScaler())]), columnas_num),
+    ("cat", Pipeline([("imp", SimpleImputer(strategy="most_frequent")),
+                      ("oh", OneHotEncoder(handle_unknown="ignore"))]), columnas_cat),
+])
+
+matriz = preprocesado.fit_transform(X)
+print(X.shape, "-&gt;", matriz.shape)
+print(list(preprocesado.get_feature_names_out())[:3])</code></pre>
+<div class="salida">forma de entrada: (1500, 15)
+forma de salida : (1500, 34) = 9 numéricas + 25 de texto
+
+['num__antelacion_dias', 'num__noches', 'num__adultos']</div>
+
+<h2>Explicación del código</h2>
+<p>Cada «ventanilla» es una tupla de <strong>tres</strong> cosas:
+<span class="mono">(nombre, qué hace, a qué columnas se aplica)</span>.</p>
+<ul>
+  <li><strong>Rama <span class="mono">num</span></strong>: mediana para los huecos y escalado para
+  igualar magnitudes.</li>
+  <li><strong>Rama <span class="mono">cat</span></strong>: valor más frecuente para los huecos y one-hot
+  para el texto.</li>
+  <li><strong>Prefijos <span class="mono">num__</span> y <span class="mono">cat__</span></strong>: cada
+  columna generada dice de qué rama viene.</li>
+</ul>
+
+<div class="clave">
+<p>El ColumnTransformer es lo que permite <strong>una sola preparación coherente</strong> para 15
+columnas de naturaleza distinta, y que esa preparación se pueda reutilizar y ajustar sola en cada
+partición.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li><strong>25 no es 27</strong>: dentro del ColumnTransformer el imputador rellena los nulos
+  <strong>antes</strong> de codificar, así que desaparecen las columnas «valor ausente»
+  (<span class="mono">regimen_nan</span>, <span class="mono">pais_origen_nan</span>). Total, 9 + 25 = 34.</li>
+  <li>Poner una columna de texto en la rama numérica: <span class="mono">could not convert string to
+  float: 'desayuno'</span>.</li>
+  <li>Añadir una columna al DataFrame sin incluirla en la lista: <strong>no entra en el modelo</strong>
+  y el resultado no cambia.</li>
+  <li>Usar <span class="mono">.named_steps</span> en un ColumnTransformer: no existe, es
+  <span class="mono">.named_transformers_</span>.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>El detalle del <strong>27 frente a 25</strong> enseña que el <strong>orden de los pasos cambia los
+datos</strong>: imputar antes de codificar borra la categoría «sin dato». Es una decisión de diseño, no
+un accidente.</p>
+</div>
+
+<!-- ======================= FASE 11 ======================= -->
+<h1 class="apt"><span class="num">11</span>Construcción del Pipeline</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Encadenar preparación y modelo en
+  <strong>un solo objeto</strong> que se ajuste correctamente.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Si la preparación se hace fuera, es
+  fácil usar el test sin querer.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>from sklearn.linear_model import LogisticRegression
+
+modelo = Pipeline([
+    ("prep", preprocesado),
+    ("clf",  LogisticRegression(max_iter=1000)),
+])
+
+modelo.fit(X_train, y_train)
+print(modelo.predict_proba(X_test)[:, 1][:5])</code></pre>
+<div class="salida">probabilidades: [0.404 0.752 0.388 0.139 0.085]
+clases que conoce: [0 1]</div>
+<table>
+  <thead><tr><th>Método</th><th>Qué hace</th><th>Cuándo</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">.fit(X, y)</span></td><td>Aprende (devuelve el propio objeto)</td><td>Con train, una vez</td></tr>
+    <tr><td><span class="mono">.transform(X)</span></td><td>Aplica lo aprendido</td><td>Con train y test</td></tr>
+    <tr><td><span class="mono">.predict(X)</span></td><td>Predice la clase</td><td>Test o datos nuevos</td></tr>
+    <tr><td><span class="mono">.predict_proba(X)</span></td><td>Da la probabilidad</td><td>Test o datos nuevos</td></tr>
+  </tbody>
+</table>
+
+<div class="clave">
+<p><strong>Es lo más importante del proyecto.</strong> Con el preprocesado dentro del Pipeline, la
+<strong>fuga de datos se vuelve imposible por diseño</strong>: en cada vuelta de la validación cruzada
+el ajuste ocurre solo con los datos de entrenamiento de esa vuelta. Nadie tiene que acordarse de nada.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Hacer <span class="mono">.fit()</span> con el test.</li>
+  <li>Llamar <span class="mono">.fit_transform()</span> sobre el test (reaprende con el test).</li>
+  <li>Poner el modelo en medio de la cadena: el modelo va <strong>siempre el último</strong>.</li>
+</ul>
+</div>
+<div class="error">
+<p><strong>Error real cometido:</strong> el Pipeline <strong>no guarda una copia</strong> de sus pasos,
+sino una <strong>referencia</strong>. Al reajustar <span class="mono">preprocesado.fit_transform(X)</span>
+con todos los datos «solo para mirar la forma de la matriz», el modelo ya entrenado
+<strong>cambió sin que se le llamara a <span class="mono">fit</span></strong>: su predicción pasó de
+0,4041 a 0,3985. La solución es <strong><span class="mono">clone()</span></strong> antes de reajustar
+una copia.</p>
+</div>
+<div class="aprendido">
+<p>Un cuaderno es <strong>estado compartido</strong>. Reajustar un objeto que usa un modelo entrenado
+lo cambia <strong>en silencio</strong>. Es una fuga de datos provocada por un
+<span class="mono">fit</span> de más en otra celda: el fallo más difícil de detectar del sprint.</p>
+</div>
+
+<!-- ======================= FASE 12 ======================= -->
+<h1 class="apt"><span class="num">12</span>Separación train/test</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Apartar un <strong>examen</strong>
+  antes de calcular nada que se aprenda de los datos.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Medir con los mismos datos del
+  entrenamiento da una nota falsa de optimista.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=SEMILLA, stratify=y)
+
+print(X_train.shape, X_test.shape)
+print(round(y_train.mean(), 3), round(y_test.mean(), 3))</code></pre>
+<div class="salida">(1200, 15) (300, 15)
+0.471 0.47</div>
+
+<h2>Explicación del código</h2>
+<ul>
+  <li><span class="mono">test_size=0.2</span>: 300 filas para examinar y 1200 para aprender.</li>
+  <li><span class="mono">random_state=SEMILLA</span> (42): fija el sorteo para que cualquiera obtenga la
+  misma partición.</li>
+  <li><span class="mono">stratify=y</span>: mantiene la proporción de canceladas (0,471 / 0,470). Sin
+  él, la proporción del test bailaba entre 0,4433 y 0,5133 según la semilla.</li>
+</ul>
+
+<div class="clave">
+<p>La separación es lo que hace <strong>honesta</strong> cualquier medida posterior. Sin ella, todos
+los números del proyecto serían sospechosos.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Calcular la mediana <strong>antes</strong> de partir: fuga de datos.</li>
+  <li>No fijar <span class="mono">random_state</span>: cada ejecución da cifras distintas y el informe
+  deja de ser reproducible.</li>
+  <li>Usar el test más de una vez: la primera es un examen; a partir de la segunda, es estudiar con las
+  respuestas.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>Y una medición importante: el <strong>mismo modelo</strong>, con los mismos datos, da AUC de
+<strong>0,706 a 0,811</strong> solo por cambiar qué filas caen en el test. <strong>Una sola partición
+no sirve para comparar modelos.</strong></p>
+</div>
+
+<!-- ======================= FASE 13 ======================= -->
+<h1 class="apt"><span class="num">13</span>Creación del DummyClassifier</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Fijar el <strong>suelo</strong> con el
+  que comparar: cuánto acierta alguien que no hace nada.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Un número suelto no significa nada sin
+  saber qué se consigue sin aprender.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>from sklearn.dummy import DummyClassifier
+
+for estrategia in ["most_frequent", "prior", "stratified", "uniform"]:
+    tonto = Pipeline([("prep", preparador),
+                      ("clf", DummyClassifier(strategy=estrategia, random_state=SEMILLA))])
+    tonto.fit(X_train, y_train)
+    print(f"{estrategia:14s}: acierto {tonto.score(X_test, y_test):.4f}")</code></pre>
+<div class="salida">most_frequent : acierto 0.5300 · predice siempre [0]
+prior         : acierto 0.5300 · predice siempre [0]
+stratified    : acierto 0.5433 · predice siempre [0, 1]
+uniform       : acierto 0.5133 · predice siempre [0, 1]</div>
+<table>
+  <thead><tr><th>Modelo</th><th class="num">Acierto</th><th class="num">AUC</th><th class="num">F1</th></tr></thead>
+  <tbody>
+    <tr><td><strong>tonto (<span class="mono">prior</span>)</strong></td><td class="num">0,5300</td><td class="num"><strong>0,5000</strong></td><td class="num"><strong>0,0000</strong></td></tr>
+    <tr><td>regresión logística</td><td class="num">0,6800</td><td class="num"><strong>0,7525</strong></td><td class="num"><strong>0,6712</strong></td></tr>
+  </tbody>
+</table>
+
+<h2>Explicación del código</h2>
+<p><span class="mono">DummyClassifier</span> <strong>no mira las variables</strong>: solo mira qué clase
+es más frecuente. <span class="mono">most_frequent</span> responde <strong>siempre «no cancela»</strong>
+(52,92 % del train) y por eso acierta 0,53. Su <strong>AUC es 0,5000</strong> porque da la
+<strong>misma probabilidad a todas las reservas</strong> (0,4708): sin variedad no hay orden, y sin
+orden no hay AUC.</p>
+
+<div class="clave">
+<p>Sin este suelo, el 0,68 de acierto del modelo real parecería mediocre y el 0,53 del tonto parecería
+aceptable. <strong>El baseline es lo que convierte un número en información.</strong></p>
+</div>
+<div class="aviso">
+<ul>
+  <li>No poner baseline y presentar el modelo sin referencia.</li>
+  <li>Mirar solo el acierto: 0,53 «parece» medio bueno y el modelo es inútil.</li>
+  <li>Pensar que el 0,5 de AUC del tonto es casualidad: es su definición.</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>Y el experimento definitivo: con una <strong>clase rara del 4,93 %</strong>, el modelo tonto acierta
+el <strong>95 %</strong> y su F1 es <strong>0</strong>. <strong>Un acierto alto puede significar
+simplemente que la clase rara es poco frecuente.</strong></p>
+</div>
+
+<!-- ======================= FASE 14 ======================= -->
+<h1 class="apt"><span class="num">14</span>Entrenamiento de la regresión logística</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Obtener el <strong>primer modelo
+  real</strong> y entender qué ha aprendido.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Elegir un modelo que se pueda explicar
+  al cliente, no solo que dé un número.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>modelo.fit(X_train, y_train)
+
+print("acierto:", round(modelo.score(X_test, y_test), 4))
+print("AUC    :", round(roc_auc_score(y_test, modelo.predict_proba(X_test)[:, 1]), 4))
+
+nombres = list(modelo.named_steps["prep"].get_feature_names_out())
+coefs   = modelo.named_steps["clf"].coef_[0]
+tabla = pd.DataFrame({"variable": nombres, "coef": coefs.round(3)})
+print(tabla.sort_values("coef", ascending=False).head(6))</code></pre>
+<div class="salida">acierto: 0.68
+AUC    : 0.7525
+
+                    variable   coef
+        num__antelacion_dias  0.854
+  cat__deposito_sin_deposito  0.720
+cat__canal_web_intermediaria  0.493
+         cat__pais_origen_IT  0.451
+
+... y las que más lo bajan:
+      cat__deposito_total -0.887
+       cat__canal_directo -0.804
+cat__tarifa_no_reembolsable -0.460
+ cat__tipo_habitacion_suite -0.422</div>
+
+<h2>Explicación del código</h2>
+<ul>
+  <li><span class="mono">modelo.fit(X_train, y_train)</span> entrena <strong>toda la cadena</strong>:
+  primero ajusta el preprocesado y después el clasificador.</li>
+  <li><span class="mono">predict_proba(X_test)[:, 1]</span> toma la columna 1 = probabilidad de
+  <strong>cancelar</strong>.</li>
+  <li><span class="mono">get_feature_names_out()</span> da los nombres de las 34 columnas generadas.</li>
+  <li><span class="mono">coef_[0]</span> son los coeficientes: como las columnas están
+  <strong>escaladas</strong>, son comparables entre sí.</li>
+</ul>
+
+<div class="clave">
+<p>La regresión logística es <strong>interpretable</strong>: dice que reservar con mucha antelación
+<strong>sube</strong> el riesgo (+0,854) y que dejar el depósito entero lo <strong>baja</strong>
+(−0,887). Eso se puede explicar al gerente; una «caja negra» no.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>No escalar y luego interpretar los coeficientes: dejan de ser comparables.</li>
+  <li>Confundir el signo: positivo = más riesgo de cancelar.</li>
+  <li>Presentar los coeficientes como <strong>causas</strong>: describen asociación, no causalidad.</li>
+  <li>Ver <span class="mono">pais_origen_IT</span> (+0,451) y no preguntarse si eso es aceptable
+  (fase 20).</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>Un modelo <strong>interpretable</strong> vale más que uno ligeramente mejor que no se puede
+explicar. Y los coeficientes son una excelente herramienta para <strong>auditar el sentido de
+negocio</strong>: si el modelo dijera que «dejar depósito sube el riesgo», habría que sospechar.</p>
+</div>
+
+<!-- ======================= FASE 15 ======================= -->
+<h1 class="apt"><span class="num">15</span>Validación cruzada de cinco particiones</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Medir con <strong>media ±
+  desviación</strong> en lugar de con una sola nota frágil.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">Una sola partición puede dar 0,706 o
+  0,811 con el mismo modelo.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>from sklearn.model_selection import StratifiedKFold, cross_val_score
+
+cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=SEMILLA)
+auc_tonto  = cross_val_score(tonto,  X_train, y_train, cv=cv, scoring="roc_auc")
+auc_modelo = cross_val_score(modelo, X_train, y_train, cv=cv, scoring="roc_auc")
+
+print(np.round(auc_modelo, 3))
+print(round(auc_modelo.mean(), 3), round(auc_modelo.std(), 3))</code></pre>
+<div class="salida">[0.746 0.756 0.806 0.751 0.732]
+media 0.758 · desviación 0.025
+
+modelo tonto  : media 0.500 · desviación 0.000
+regresión log.: media 0.758 · desviación 0.025
+F1 tonto 0.000 · F1 modelo 0.660 ± 0.029</div>
+
+<h2>Explicación del código</h2>
+<ul>
+  <li><span class="mono">StratifiedKFold(n_splits=5)</span>: cinco trozos con la
+  <strong>misma proporción de clases</strong>. Con <span class="mono">KFold</span> la proporción de
+  validación bailaba entre 0,4375 y 0,5208; con estratificado es <strong>0,4708 las cinco veces</strong>.</li>
+  <li><span class="mono">cross_val_score</span>: entrena con 4 trozos y puntúa con el que sobra, cinco
+  veces. Devuelve <strong>cinco notas</strong>.</li>
+  <li><span class="mono">.mean()</span> y <span class="mono">.std()</span>: la nota central y cuánto
+  varía.</li>
+  <li>Se usa <strong><span class="mono">X_train</span>, nunca <span class="mono">X_test</span></strong>.</li>
+</ul>
+
+<div class="clave">
+<p>La desviación es lo que permite decir «0,758 ± 0,025» en lugar de «0,758». Y como el preprocesado va
+<strong>dentro</strong> del Pipeline, en cada vuelta aprende <strong>su propia</strong> mediana:
+69,0 / 73,0 / 75,0 / 72,5 / 74,5. <strong>Esa es la prueba visible de que no hay fuga.</strong></p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Usar <span class="mono">KFold</span> y no <span class="mono">StratifiedKFold</span> en
+  clasificación.</li>
+  <li>Dar solo la media, sin la desviación.</li>
+  <li>Hacer la validación cruzada sobre <span class="mono">X</span> completo (incluyendo el test).</li>
+</ul>
+</div>
+<div class="aprendido">
+<p>La <strong>frase del informe</strong> sale de aquí: «AUC medio de 0,758 ± 0,025 frente a
+0,500 ± 0,000 del modelo tonto, y F1 de 0,660 ± 0,029 frente a 0,000».</p>
+</div>
+
+<!-- ======================= FASE 16 ======================= -->
+<h1 class="apt"><span class="num">16</span>Comparación de modelos</h1>
+
+<div class="ficha">
+  <div class="fila"><div class="et">Objetivo</div><div class="va">Elegir el modelo con la
+  <strong>misma vara de medir</strong>: mismo preprocesado, misma partición, misma métrica.</div></div>
+  <div class="fila"><div class="et">Problema</div><div class="va">«Más complejo» no significa «mejor», y
+  comparar mal lleva a elegir por moda.</div></div>
+</div>
+
+<h2>Qué se hizo</h2>
+<pre><code>def nuevo_pipeline(clasificador):
+    """Mismo preprocesado para todos: así la comparación es justa."""
+    return Pipeline([
+        ("prep", ColumnTransformer([
+            ("num", Pipeline([("imp", SimpleImputer(strategy="median")),
+                              ("esc", StandardScaler())]), columnas_num),
+            ("cat", Pipeline([("imp", SimpleImputer(strategy="most_frequent")),
+                              ("oh", OneHotEncoder(handle_unknown="ignore"))]), columnas_cat),
+        ])),
+        ("clf", clasificador),
+    ])
+
+candidatos = {
+    "tonto (prior)":        DummyClassifier(strategy="prior"),
+    "regresión logística":  LogisticRegression(max_iter=1000),
+    "KNN (5 vecinos)":      KNeighborsClassifier(),
+    "árbol (profundidad 3)": DecisionTreeClassifier(max_depth=3, random_state=SEMILLA),
+    "árbol (sin límite)":   DecisionTreeClassifier(random_state=SEMILLA),
+}
+
+for nombre, clf in candidatos.items():
+    auc = cross_val_score(nuevo_pipeline(clf), X_train, y_train, cv=cv, scoring="roc_auc")
+    print(nombre, round(auc.mean(), 3), "+-", round(auc.std(), 3))</code></pre>
+<div class="salida">                       AUC media  desv.
+regresión logística        0.758  0.025
+árbol (profundidad 3)      0.684  0.045
+KNN (5 vecinos)            0.640  0.017
+árbol (sin límite)         0.597  0.025
+tonto (prior)              0.500  0.000</div>
+<table>
+  <thead><tr><th>Además se probó</th><th class="num">AUC media</th><th>Conclusión</th></tr></thead>
+  <tbody>
+    <tr><td>árbol (profundidad 5)</td><td class="num">0,683 ± 0,030</td><td>—</td></tr>
+    <tr><td><strong>bosque aleatorio</strong> (200 árboles)</td><td class="num">0,740 ± 0,027</td><td><strong>no supera</strong> a la regresión logística</td></tr>
+    <tr><td>KNN con 75 vecinos</td><td class="num">0,715 ± 0,024</td><td>mejora al aumentar vecinos</td></tr>
+  </tbody>
+</table>
+
+<h2>Explicación del código</h2>
+<p>La función <span class="mono">nuevo_pipeline</span> garantiza que <strong>el único elemento que
+cambia es el clasificador</strong>. Si cada modelo usara un preprocesado distinto, la diferencia podría
+ser del preprocesado y no del modelo. Y se usa la misma <span class="mono">cv</span> para todos:
+mismas cinco particiones.</p>
+
+<div class="clave">
+<p>Permite responder a la pregunta del cliente con datos: <strong>¿merece la pena un modelo
+complejo?</strong> Aquí, no: la regresión logística gana y además es la más fácil de explicar.</p>
+</div>
+<div class="aviso">
+<ul>
+  <li>Comparar modelos con preprocesados distintos.</li>
+  <li>Comparar con una sola partición (la diferencia puede ser ruido).</li>
+  <li>Elegir el modelo por ser «más moderno».</li>
+  <li>Un árbol sin límite de profundidad: memoriza (train 1,0000 / test 0,6100).</li>
+</ul>
+</div>
+<div class="aprendido">
+<p><strong>«Modelo más complejo» no significa «mejor modelo».</strong> Con 1200 filas y señal débil
+repartida, un modelo simple y bien regularizado gana. Y si dos modelos empatan, <strong>se elige el más
+simple</strong>.</p>
+</div>

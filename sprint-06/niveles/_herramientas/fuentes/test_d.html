@@ -1,0 +1,388 @@
+
+/* =====================================================================
+   ESTADO Y UTILIDADES
+   ===================================================================== */
+const estado = {
+  modo: "completo",
+  quien: "",
+  preguntas: [],
+  indice: 0,
+  respuestas: [],   /* {id, elegida, correcta, nivel, tema} */
+  seleccion: null,
+  confirmada: false
+};
+
+const NOMBRE_NIVEL = { basico: "🟢 Básico", medio: "🟡 Medio", avanzado: "🔴 Avanzado" };
+const NOMBRE_MODO  = {
+  completo: "Examen completo (60 preguntas)",
+  basico:   "Nivel básico (20 preguntas)",
+  medio:    "Nivel medio (20 preguntas)",
+  avanzado: "Nivel avanzado (20 preguntas)"
+};
+const LETRAS = ["A", "B", "C", "D"];
+
+function $(id) { return document.getElementById(id); }
+
+/* Barajado Fisher-Yates: garantiza que NINGUNA pregunta se repita */
+function barajar(lista) {
+  const copia = lista.slice();
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = copia[i]; copia[i] = copia[j]; copia[j] = tmp;
+  }
+  return copia;
+}
+
+function mostrar(pantalla) {
+  ["pantallaInicio", "pantallaExamen", "pantallaResultado", "pantallaRevision"]
+    .forEach(function (id) { $(id).classList.add("oculto"); });
+  $(pantalla).classList.remove("oculto");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+/* =====================================================================
+   PANTALLA DE INICIO
+   ===================================================================== */
+Array.prototype.slice.call(document.querySelectorAll(".modo")).forEach(function (boton) {
+  boton.addEventListener("click", function () {
+    Array.prototype.slice.call(document.querySelectorAll(".modo"))
+      .forEach(function (b) { b.classList.remove("sel"); });
+    boton.classList.add("sel");
+    estado.modo = boton.getAttribute("data-modo");
+  });
+});
+
+Array.prototype.slice.call(document.querySelectorAll("[data-quien]")).forEach(function (boton) {
+  boton.addEventListener("click", function () {
+    estado.quien = boton.getAttribute("data-quien");
+    $("quienElegido").textContent = estado.quien;
+  });
+});
+
+$("btnEmpezar").addEventListener("click", iniciarExamen);
+
+function iniciarExamen() {
+  let pool = PREGUNTAS;
+  if (estado.modo !== "completo") {
+    pool = PREGUNTAS.filter(function (q) { return q.nivel === estado.modo; });
+  }
+  estado.preguntas = barajar(pool);
+  estado.indice = 0;
+  estado.respuestas = [];
+  estado.seleccion = null;
+  estado.confirmada = false;
+  mostrar("pantallaExamen");
+  pintarPregunta();
+}
+
+/* =====================================================================
+   PANTALLA DE EXAMEN
+   ===================================================================== */
+function pintarPregunta() {
+  const q = estado.preguntas[estado.indice];
+  const total = estado.preguntas.length;
+
+  estado.seleccion = null;
+  estado.confirmada = false;
+
+  /* progreso */
+  $("barraProg").style.width = ((estado.indice) / total * 100) + "%";
+  $("contador").textContent = "Pregunta " + (estado.indice + 1) + " de " + total;
+
+  /* etiquetas */
+  const etNivel = $("etNivel");
+  etNivel.textContent = NOMBRE_NIVEL[q.nivel];
+  etNivel.className = "etiqueta et-" + q.nivel;
+  $("etTema").textContent = q.tema;
+
+  /* enunciado */
+  $("enunciado").innerHTML = q.p;
+
+  /* opciones */
+  const contenedor = $("opciones");
+  contenedor.innerHTML = "";
+  q.ops.forEach(function (op, i) {
+    const boton = document.createElement("button");
+    boton.className = "opcion";
+    boton.innerHTML = '<span class="letra">' + LETRAS[i] + "</span><span>" + op.t + "</span>";
+    boton.addEventListener("click", function () {
+      if (estado.confirmada) return;
+      Array.prototype.slice.call(contenedor.children).forEach(function (b) {
+        b.classList.remove("sel");
+      });
+      boton.classList.add("sel");
+      estado.seleccion = i;
+      $("btnConfirmar").disabled = false;
+    });
+    contenedor.appendChild(boton);
+  });
+
+  /* botones */
+  $("btnConfirmar").disabled = true;
+  $("btnConfirmar").classList.remove("oculto");
+  $("btnSiguiente").classList.add("oculto");
+  $("btnVerResultado").classList.add("oculto");
+  $("zonaFeedback").innerHTML = "";
+}
+
+$("btnConfirmar").addEventListener("click", function () {
+  if (estado.seleccion === null || estado.confirmada) return;
+  confirmarRespuesta();
+});
+
+function confirmarRespuesta() {
+  const q = estado.preguntas[estado.indice];
+  const elegida = estado.seleccion;
+  const acierto = elegida === q.c;
+
+  estado.confirmada = true;
+  estado.respuestas.push({
+    id: q.id, nivel: q.nivel, tema: q.tema,
+    elegida: elegida, correcta: q.c, acierto: acierto
+  });
+
+  /* colorear opciones */
+  Array.prototype.slice.call($("opciones").children).forEach(function (boton, i) {
+    boton.classList.add("bloq");
+    boton.classList.remove("sel");
+    if (i === q.c) boton.classList.add("correcta");
+    else if (i === elegida) boton.classList.add("incorrecta");
+  });
+
+  /* feedback */
+  const caja = $("zonaFeedback");
+  let html = '<div class="feedback ' + (acierto ? "ok" : "ko") + '">';
+  html += '<div class="cabecera">' + (acierto
+    ? "✅ Correcto"
+    : "❌ Incorrecto — la respuesta correcta es la " + LETRAS[q.c]) + "</div>";
+
+  q.ops.forEach(function (op, i) {
+    const esCorrecta = (i === q.c);
+    const esElegida  = (i === elegida);
+    let marca = "";
+    if (esCorrecta) marca = "✅ " + LETRAS[i] + " · correcta";
+    else if (esElegida) marca = "❌ " + LETRAS[i] + " · tu respuesta";
+    else marca = "◻ " + LETRAS[i];
+    html += '<div class="explica ' + (esCorrecta ? "ok" : "no") + '">' +
+            '<span class="marca">' + marca + "</span>" + op.e + "</div>";
+  });
+  html += "</div>";
+  caja.innerHTML = html;
+
+  /* navegación */
+  $("btnConfirmar").classList.add("oculto");
+  const esUltima = (estado.indice === estado.preguntas.length - 1);
+  $("barraProg").style.width =
+    ((estado.indice + 1) / estado.preguntas.length * 100) + "%";
+
+  if (esUltima) {
+    $("btnVerResultado").classList.remove("oculto");
+  } else {
+    $("btnSiguiente").classList.remove("oculto");
+  }
+}
+
+$("btnSiguiente").addEventListener("click", function () {
+  estado.indice++;
+  pintarPregunta();
+});
+
+$("btnVerResultado").addEventListener("click", finalizar);
+
+$("btnAbandonar").addEventListener("click", function () {
+  if (estado.respuestas.length === 0 ||
+      window.confirm("¿Seguro que quieres salir? Se perderá el progreso del examen.")) {
+    mostrar("pantallaInicio");
+  }
+});
+
+/* =====================================================================
+   RESULTADO
+   ===================================================================== */
+function finalizar() {
+  const total = estado.respuestas.length;
+  const aciertos = estado.respuestas.filter(function (r) { return r.acierto; }).length;
+  const nota = Math.round((aciertos / total) * 10 * 10) / 10;
+  const pct = Math.round((aciertos / total) * 1000) / 10;
+
+  $("notaCifra").textContent = String(nota).replace(".", ",");
+  $("notaPct").textContent = aciertos + " de " + total + " correctas · " +
+                             String(pct).replace(".", ",") + " %";
+
+  const clasif = $("clasificacion");
+  let texto, clase;
+  if (nota < 5)       { texto = "Necesitas reforzar los conceptos"; clase = "n0"; }
+  else if (nota < 7)  { texto = "Conocimientos básicos adquiridos"; clase = "n1"; }
+  else if (nota < 9)  { texto = "Buen dominio"; clase = "n2"; }
+  else                { texto = "Dominio excelente"; clase = "n3"; }
+  clasif.textContent = texto;
+  clasif.className = "clasif " + clase;
+
+  pintarTablaNiveles();
+  pintarTemasDebiles();
+  pintarTablaTemas();
+
+  mostrar("pantallaResultado");
+}
+
+function barraMini(proporcion) {
+  const clase = proporcion < 0.5 ? "baja" : (proporcion < 0.75 ? "media" : "alta");
+  return '<div class="barra-mini ' + clase + '"><i style="width:' +
+         Math.round(proporcion * 100) + '%"></i></div>';
+}
+
+function pintarTablaNiveles() {
+  const niveles = ["basico", "medio", "avanzado"];
+  let html = "<thead><tr><th>Nivel</th><th class='num'>Acertadas</th>" +
+             "<th class='num'>Total</th><th class='num'>% acierto</th><th></th></tr></thead><tbody>";
+  niveles.forEach(function (nivel) {
+    const delNivel = estado.respuestas.filter(function (r) { return r.nivel === nivel; });
+    if (!delNivel.length) {
+      html += "<tr><td>" + NOMBRE_NIVEL[nivel] +
+              "</td><td class='num'>—</td><td class='num'>—</td>" +
+              "<td class='num'>—</td><td>no incluido en este modo</td></tr>";
+      return;
+    }
+    const ok = delNivel.filter(function (r) { return r.acierto; }).length;
+    const prop = ok / delNivel.length;
+    html += "<tr><td>" + NOMBRE_NIVEL[nivel] +
+            "</td><td class='num'>" + ok + "</td>" +
+            "<td class='num'>" + delNivel.length + "</td>" +
+            "<td class='num'>" + Math.round(prop * 100) + " %</td>" +
+            "<td>" + barraMini(prop) + "</td></tr>";
+  });
+  html += "</tbody>";
+  $("tablaNiveles").innerHTML = html;
+}
+
+function agruparPorTema() {
+  const mapa = {};
+  estado.respuestas.forEach(function (r) {
+    if (!mapa[r.tema]) mapa[r.tema] = { ok: 0, total: 0 };
+    mapa[r.tema].total++;
+    if (r.acierto) mapa[r.tema].ok++;
+  });
+  return mapa;
+}
+
+function pintarTemasDebiles() {
+  const mapa = agruparPorTema();
+  const debiles = Object.keys(mapa).filter(function (tema) {
+    return mapa[tema].ok / mapa[tema].total < 0.7;
+  });
+  const caja = $("temasDebiles");
+
+  if (!debiles.length) {
+    caja.innerHTML = '<p style="color:#1e7a4f;font-weight:600">🎉 Ningún tema por debajo del 70 % ' +
+                     'de acierto. Puedes repasar el tema con menos nota para consolidarlo.</p>';
+    return;
+  }
+
+  let html = "<p>Temas con menos del 70 % de acierto. Vuelve al manual de conceptos en estos " +
+             "apartados:</p><ul>";
+  debiles.forEach(function (tema) {
+    html += "<li><strong>" + tema + "</strong> — " + mapa[tema].ok + " de " +
+            mapa[tema].total + " (" + Math.round(mapa[tema].ok / mapa[tema].total * 100) +
+            " %).</li>";
+  });
+  html += "</ul>";
+  caja.innerHTML = html;
+}
+
+function pintarTablaTemas() {
+  const mapa = agruparPorTema();
+  const temas = Object.keys(mapa).sort();
+  let html = "<thead><tr><th>Tema</th><th class='num'>Acertadas</th>" +
+             "<th class='num'>Total</th><th class='num'>% acierto</th><th></th></tr></thead><tbody>";
+  temas.forEach(function (tema) {
+    const prop = mapa[tema].ok / mapa[tema].total;
+    html += "<tr><td>" + tema + "</td><td class='num'>" + mapa[tema].ok + "</td>" +
+            "<td class='num'>" + mapa[tema].total + "</td>" +
+            "<td class='num'>" + Math.round(prop * 100) + " %</td>" +
+            "<td>" + barraMini(prop) + "</td></tr>";
+  });
+  html += "</tbody>";
+  $("tablaTemas").innerHTML = html;
+}
+
+/* =====================================================================
+   REVISIÓN
+   ===================================================================== */
+$("btnRevisar").addEventListener("click", function () {
+  pintarRevision();
+  mostrar("pantallaRevision");
+});
+
+function pintarRevision() {
+  const contenedor = $("listaRevision");
+  contenedor.innerHTML = "";
+
+  estado.respuestas.forEach(function (r, n) {
+    const q = estado.preguntas.filter(function (p) { return p.id === r.id; })[0];
+    if (!q) return;
+
+    const caja = document.createElement("div");
+    caja.className = "repaso";
+
+    let html = '<div class="cab">';
+    html += '<span class="etiqueta et-' + q.nivel + '">' + NOMBRE_NIVEL[q.nivel] + "</span>";
+    html += '<span class="etiqueta et-tema">' + q.tema + "</span>";
+    html += "<span>Pregunta " + (n + 1) + " · " + q.id + "</span>";
+    html += "</div>";
+
+    html += '<div class="p">' + q.p + "</div>";
+
+    html += '<div class="fila ' + (r.acierto ? "ok" : "no") + '"><b>Tu respuesta:</b> ' +
+            LETRAS[r.elegida] + " — " + (r.acierto ? "correcta ✅" : "incorrecta ❌") + "</div>";
+    if (!r.acierto) {
+      html += '<div class="fila ok"><b>Correcta:</b> ' + LETRAS[r.correcta] + " — " +
+              q.ops[r.correcta].t.replace(/<[^>]+>/g, "") + "</div>";
+    }
+
+    q.ops.forEach(function (op, i) {
+      const esCorrecta = (i === q.c);
+      html += '<div class="explica ' + (esCorrecta ? "ok" : "no") + '">' +
+              '<span class="marca">' + (esCorrecta ? "✅" : "◻") + " " + LETRAS[i] +
+              "</span>" + op.e + "</div>";
+    });
+
+    caja.innerHTML = html;
+    contenedor.appendChild(caja);
+  });
+}
+
+/* =====================================================================
+   REPETIR / VOLVER
+   ===================================================================== */
+function repetir() {
+  iniciarExamen();
+}
+$("btnRepetir").addEventListener("click", repetir);
+$("btnRepetir2").addEventListener("click", repetir);
+$("btnVolverResultado").addEventListener("click", function () { mostrar("pantallaResultado"); });
+$("btnVolverInicio").addEventListener("click", function () { mostrar("pantallaInicio"); });
+
+/* =====================================================================
+   ATAJOS DE TECLADO (1-4 para elegir, Enter para confirmar/siguiente)
+   ===================================================================== */
+document.addEventListener("keydown", function (e) {
+  if ($("pantallaExamen").classList.contains("oculto")) return;
+
+  if (["1", "2", "3", "4"].indexOf(e.key) !== -1 && !estado.confirmada) {
+    const botones = $("opciones").children;
+    const i = parseInt(e.key, 10) - 1;
+    if (botones[i]) botones[i].click();
+  }
+  if (e.key === "Enter") {
+    if (!$("btnConfirmar").classList.contains("oculto") && !$("btnConfirmar").disabled) {
+      confirmarRespuesta();
+    } else if (!$("btnSiguiente").classList.contains("oculto")) {
+      $("btnSiguiente").click();
+    } else if (!$("btnVerResultado").classList.contains("oculto")) {
+      finalizar();
+    }
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,547 @@
+<!-- ======================= B · PANDAS Y EDA ======================= -->
+<h1 class="apt"><span class="num">B</span>pandas y análisis exploratorio (EDA)</h1>
+
+<h2>B.1 · Series y DataFrames</h2>
+<p><strong>pandas</strong> es la librería de Python para trabajar con tablas. Tiene dos estructuras:</p>
+<table>
+  <thead><tr><th>Estructura</th><th>Qué es</th><th>Ejemplo</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Series</strong></td><td>Una sola columna, con su índice</td>
+        <td><span class="mono">crudo["noches"]</span></td></tr>
+    <tr><td><strong>DataFrame</strong></td><td>Una tabla completa: varias columnas</td>
+        <td><span class="mono">crudo</span> (1545 × 18)</td></tr>
+  </tbody>
+</table>
+<pre><code>import pandas as pd
+
+mini = pd.DataFrame({
+    "id":     [1, 2, 3],
+    "noches": [2, 3, 5],
+    "tipo":   ["estandar", "suite", "estandar"],
+})
+
+print(mini.shape)     # (3, 3)  -> (filas, columnas)
+print(mini.dtypes)    # int64, int64, object</code></pre>
+<div class="salida">   id  noches      tipo
+0   1       2  estandar
+1   2       3     suite
+2   3       5  estandar
+shape: (3, 3)
+id         int64
+noches     int64
+tipo      object</div>
+<p>Los números <span class="mono">0, 1, 2</span> de la izquierda <strong>no son datos</strong>: son
+el <strong>índice</strong>, la etiqueta de cada fila. Al filtrar o quitar filas el índice se queda con
+huecos; por eso, después de limpiar, se renumera con <span class="mono">reset_index(drop=True)</span>.</p>
+
+<h2>B.2 · Lectura de archivos</h2>
+<pre><code>crudo = pd.read_csv("datos/reservas_sucio.csv")
+print(crudo.shape)     # (1545, 18)</code></pre>
+<div class="aviso">
+<p>En el cuaderno del sprint los datos se descargan solos con una función <span class="mono">dato()</span>
+que busca el fichero en <span class="mono">datos/</span> y, si no está, lo baja de la dirección oficial.
+Así el cuaderno funciona igual en Colab y en local, y <strong>el CSV nunca se edita a mano</strong>.</p>
+</div>
+
+<h2>B.3 · Inspección de datos</h2>
+<table>
+  <thead><tr><th>Función</th><th>Qué devuelve</th><th>Pregunta que contesta</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">shape</span></td><td>(filas, columnas)</td><td>¿Qué tamaño tiene?</td></tr>
+    <tr><td><span class="mono">head()</span></td><td>Las primeras filas</td><td>¿Cómo se ve?</td></tr>
+    <tr><td><span class="mono">info()</span></td><td>Tipo y valores no vacíos por columna</td><td>¿Qué tipo tiene y qué falta?</td></tr>
+    <tr><td><span class="mono">dtypes</span></td><td>El tipo de cada columna</td><td>¿Algún número está como texto?</td></tr>
+    <tr><td><span class="mono">describe()</span></td><td>min, cuartiles, media, max de las numéricas</td><td>¿Hay valores raros?</td></tr>
+    <tr><td><span class="mono">isna().sum()</span></td><td>Nulos por columna</td><td>¿Qué falta y cuánto?</td></tr>
+    <tr><td><span class="mono">nunique()</span></td><td>Valores distintos por columna</td><td>¿Hay categorías de más?</td></tr>
+    <tr><td><span class="mono">value_counts()</span></td><td>Cuántas veces aparece cada valor</td><td>¿Cómo se escriben las categorías?</td></tr>
+  </tbody>
+</table>
+
+<h3>B.3.1 · <span class="mono">shape</span>, <span class="mono">head</span> y <span class="mono">dtypes</span></h3>
+<pre><code>print(crudo.shape)
+print(crudo.head())
+print(crudo.dtypes)</code></pre>
+<div class="salida">(1545, 18)
+
+   id_reserva fecha_reserva fecha_llegada  ...  precio_noche  cancelada
+0        4088    2025-11-09    2026-08-27  ...         84.36          1
+1         935    19/11/2024    2025-04-04  ...         74.14          0
+2        4058    22/01/2025    2025-08-12  ...           NaN          0
+
+fecha_reserva    object
+fecha_llegada    object
+precio_noche     object</div>
+<div class="ejemplo-real">
+<p>En <strong>cinco filas</strong> ya se ven tres defectos: la fecha aparece en <strong>dos
+formatos</strong> (<span class="mono">2025-11-09</span> y <span class="mono">19/11/2024</span>), el
+precio tiene un <strong>hueco</strong> (<span class="mono">NaN</span>) y el precio está guardado como
+<strong>texto</strong>.</p>
+</div>
+
+<h3>B.3.2 · <span class="mono">describe</span></h3>
+<pre><code>print(crudo.describe().round(1))</code></pre>
+<div class="salida">       antelacion_dias  noches  adultos   ninos
+count           1545.0  1545.0   1499.0  1545.0
+mean              88.8     5.5      2.2     0.5
+min               -3.0    -2.0      1.0     0.0
+50%               76.0     5.0      2.0     0.0
+max              400.0    15.0      4.0     3.0</div>
+<p>Dos lecturas inmediatas:</p>
+<ul>
+  <li><strong>Hay valores imposibles</strong>: el mínimo de <span class="mono">noches</span> es
+  <strong>−2</strong> y el de <span class="mono">antelacion_dias</span> es <strong>−3</strong>.</li>
+  <li><strong>Hay huecos</strong>: <span class="mono">count</span> de <span class="mono">adultos</span>
+  marca 1499 en vez de 1545 → 46 nulos.</li>
+</ul>
+<div class="aviso">
+<p><span class="mono">describe()</span> solo mira las columnas <strong>numéricas</strong>. En este
+fichero <strong>ocho columnas quedan fuera</strong>, y entre ellas está
+<span class="mono">precio_noche</span>, que es justo el defecto más grave. Un EDA que solo use
+<span class="mono">describe()</span> está ciego a la mitad del problema.</p>
+</div>
+
+<h3>B.3.3 · El resumen de calidad: el diagnóstico completo</h3>
+<pre><code>def resumen_calidad(tabla):
+    """Una fila por columna: tipo, nulos, % de nulos y valores distintos."""
+    return pd.DataFrame({
+        "tipo": tabla.dtypes.astype(str),
+        "nulos": tabla.isna().sum(),
+        "pct_nulos": (tabla.isna().mean() * 100).round(2),
+        "distintos": tabla.nunique(),
+    })</code></pre>
+<table class="compacta">
+  <thead><tr><th>columna</th><th>tipo</th><th class="num">nulos</th><th class="num">% nulos</th><th class="num">distintos</th><th>Qué avisa</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">id_reserva</span></td><td>int64</td><td class="num">0</td><td class="num">0,00</td><td class="num"><strong>1500</strong></td><td>45 identificadores repetidos → duplicados</td></tr>
+    <tr><td><span class="mono">fecha_reserva</span></td><td>object</td><td class="num">0</td><td class="num">0,00</td><td class="num">753</td><td>texto: hay que convertir</td></tr>
+    <tr><td><span class="mono">adultos</span></td><td>float64</td><td class="num"><strong>46</strong></td><td class="num">2,98</td><td class="num">4</td><td>decimal para contar personas</td></tr>
+    <tr><td><span class="mono">regimen</span></td><td>object</td><td class="num"><strong>61</strong></td><td class="num">3,95</td><td class="num">4</td><td>huecos</td></tr>
+    <tr><td><span class="mono">canal</span></td><td>object</td><td class="num">0</td><td class="num">0,00</td><td class="num"><strong>9</strong></td><td>4 canales reales escritos de 9 formas</td></tr>
+    <tr><td><span class="mono">pais_origen</span></td><td>object</td><td class="num"><strong>115</strong></td><td class="num">7,44</td><td class="num"><strong>12</strong></td><td>8 países escritos de 12 formas</td></tr>
+    <tr><td><span class="mono">precio_noche</span></td><td><strong>object</strong></td><td class="num"><strong>84</strong></td><td class="num">5,44</td><td class="num">1342</td><td><strong>un precio guardado como texto</strong></td></tr>
+    <tr><td><span class="mono">cancelada</span></td><td>int64</td><td class="num">0</td><td class="num">0,00</td><td class="num">2</td><td>es la variable objetivo</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>Ese cuadro es el inventario de defectos en una pantalla.</strong> El EDA no «hace gráficos
+bonitos»: recorre <strong>una lista fija de comprobaciones</strong> y cada columna que se sale de lo
+esperado es un defecto documentado.</p>
+</div>
+
+<h2>B.4 · Selección y filtrado</h2>
+<pre><code>print(crudo["noches"].sum())                  # una columna
+print(crudo[["fecha_reserva", "precio_noche"]])  # dos corchetes -> DataFrame
+print(crudo[crudo["noches"] > 7])             # filtrar filas
+
+# varias condiciones: cada una entre paréntesis y unidas con &amp; (y) o | (o)
+caras = crudo[(crudo["noches"] >= 7) &amp; (crudo["ninos"] > 0)]
+print(len(caras))
+
+# isin() para varias categorías a la vez
+de_agencia = crudo[crudo["canal"].isin(["agencia", "empresa"])]
+print(len(de_agencia))</code></pre>
+<div class="clave">
+<p><strong>Truco imprescindible:</strong> <span class="mono">(crudo["ninos"] &gt; 0).sum()</span>
+cuenta las filas que cumplen la condición, porque en Python <span class="mono">True</span> vale 1.
+En el proyecto da <strong>436 reservas con niños de 1545 (28,2 %)</strong>.</p>
+</div>
+
+<h2>B.5 · Agrupaciones</h2>
+<p><span class="mono">groupby</span> significa «para cada grupo, calcula esto». Es la herramienta
+central del EDA porque permite comparar.</p>
+<pre><code>por_canal = crudo.groupby("canal")["cancelada"].agg(["mean", "count"]).round(3)
+print(por_canal.sort_values("count", ascending=False))</code></pre>
+<div class="salida">                      mean  count
+canal
+web_intermediaria    0.469    718
+directo              0.476    311
+agencia              0.452    297
+empresa              0.437     84
+WEB_INTERMEDIARIA    0.500     34
+Web Intermediaria    0.424     33
+web intermediaria    0.464     28
+Directo              0.500     24
+directo              0.563     16</div>
+<div class="clave">
+<p><strong>Dos lecturas de la misma tabla:</strong></p>
+<ul>
+  <li><strong>Estadística:</strong> la media de una columna de 0 y 1 <strong>es la proporción de
+  unos</strong>. <span class="mono">directo</span> cancela el 47,6 % de sus 311 reservas.</li>
+  <li><strong>Calidad:</strong> <span class="mono">directo</span> aparece <strong>dos veces</strong>
+  y <span class="mono">web_intermediaria</span> <strong>cuatro</strong>. El EDA ha encontrado un
+  defecto.</li>
+</ul>
+</div>
+
+<h3>B.5.1 · Una media sin tamaño de muestra no es una medida</h3>
+<pre><code>sol = crudo.groupby("pais_origen")["cancelada"].agg(["mean", "count"]).round(3)
+print("países con menos de 30 reservas:", int((sol["count"] < 30).sum()))</code></pre>
+<div class="salida">              mean  count
+pais_origen
+España       0.615     26
+IT           0.603     78
+Reino Unido  0.500     22
+DE           0.493    223
+UK           0.484    316
+uk           0.478     23
+FR           0.474     57
+Nordicos     0.466     88
+ES           0.444    351
+es           0.435     23
+otros        0.434    145
+NL           0.372     78
+
+países con menos de 30 reservas: 4</div>
+<div class="error">
+<p>«España» aparece como el país que <strong>más</strong> cancela (61,5 %)… pero son solo
+<strong>26 reservas</strong> y es una variante escrita a mano de <span class="mono">ES</span>, que
+tiene <strong>351 reservas y cancela el 44,4 %</strong>. Al unificar: <strong>ES = 45,5 % sobre 400
+reservas</strong>. Con 22–26 casos, cada cancelación mueve la tasa 4 puntos: por debajo de ~30 casos
+una tasa es una <strong>anécdota</strong>.</p>
+</div>
+
+<h2>B.6 · Valores únicos</h2>
+<pre><code>print(crudo["canal"].nunique())        # 9
+print(crudo["canal"].value_counts())   # cuántas veces cada uno
+for valor in sorted(crudo["canal"].unique()):
+    print(f"{valor!r} -> {len(valor)} caracteres")</code></pre>
+<div class="salida">  'Directo'                 -> 7 caracteres
+  'WEB_INTERMEDIARIA'       -> 17 caracteres
+  'Web Intermediaria'       -> 17 caracteres
+  'agencia'                 -> 7 caracteres
+  'directo'                 -> 7 caracteres
+  'directo '                -> 8 caracteres
+  'empresa'                 -> 7 caracteres
+  'web intermediaria '      -> 18 caracteres
+  'web_intermediaria'       -> 17 caracteres</div>
+<div class="clave">
+<p><span class="mono">repr()</span> pone comillas y <strong>muestra los espacios</strong>;
+<span class="mono">len()</span> los cuenta. <span class="mono">'directo '</span> tiene 8 caracteres y
+<span class="mono">'directo'</span> tiene 7: la diferencia es un espacio final invisible.</p>
+</div>
+
+<h2>B.7 · Qué es el análisis exploratorio de datos (EDA)</h2>
+<p>El <strong>EDA</strong> es la fase en la que se <strong>mira la tabla antes de tocarla</strong>.
+No se arregla nada: se describe. Siempre con las mismas cinco preguntas:</p>
+<table>
+  <thead><tr><th class="num">#</th><th>Pregunta</th><th>Herramientas</th><th>Resultado en el proyecto</th></tr></thead>
+  <tbody>
+    <tr><td class="num">1</td><td>¿Qué forma tiene?</td><td><span class="mono">shape</span>, <span class="mono">head()</span></td><td>(1545, 18)</td></tr>
+    <tr><td class="num">2</td><td>¿Qué tipo tiene cada columna?</td><td><span class="mono">dtypes</span>, <span class="mono">info()</span></td><td>3 columnas de texto que deberían ser fecha/número</td></tr>
+    <tr><td class="num">3</td><td>¿Qué falta?</td><td><span class="mono">isna().sum()</span></td><td>306 casillas en 4 columnas</td></tr>
+    <tr><td class="num">4</td><td>¿Qué valores raros hay?</td><td><span class="mono">describe()</span>, <span class="mono">value_counts()</span>, <span class="mono">nunique()</span></td><td>mínimos negativos, 9 canales, 12 países</td></tr>
+    <tr><td class="num">5</td><td>¿Cómo se relacionan?</td><td><span class="mono">groupby</span>, <span class="mono">crosstab</span>, <span class="mono">corr</span>, gráficos</td><td>antelación 0,307; <em>suite</em> cancela menos</td></tr>
+  </tbody>
+</table>
+
+<h3>B.7.1 · El gráfico adecuado para cada tipo de dato</h3>
+<table>
+  <thead><tr><th>Quiero enseñar…</th><th>Gráfico</th><th>Función</th></tr></thead>
+  <tbody>
+    <tr><td>El reparto de <strong>una numérica</strong></td><td>Histograma</td><td><span class="mono">sns.histplot</span></td></tr>
+    <tr><td>Una numérica <strong>por grupos</strong></td><td>Diagrama de caja</td><td><span class="mono">sns.boxplot</span></td></tr>
+    <tr><td>Cuántos hay de <strong>cada categoría</strong></td><td>Barras</td><td><span class="mono">sns.countplot</span></td></tr>
+    <tr><td><strong>Dos categóricas</strong> juntas</td><td>Barras apiladas</td><td><span class="mono">pd.crosstab(...).plot(stacked=True)</span></td></tr>
+    <tr><td><strong>Dos numéricas</strong> juntas</td><td>Dispersión</td><td><span class="mono">sns.scatterplot</span></td></tr>
+    <tr><td><strong>Muchas numéricas</strong> a la vez</td><td>Mapa de calor</td><td><span class="mono">sns.heatmap</span></td></tr>
+  </tbody>
+</table>
+
+<h3>B.7.2 · Correlación</h3>
+<p>La correlación mide <strong>si dos variables se mueven juntas</strong> y va de <strong>−1 a
++1</strong>. El coeficiente de Pearson entre dos variables con <span class="var">n</span> datos es:</p>
+<div class="formula">
+  <span class="et">Coeficiente de correlación de Pearson</span>
+  <span class="var">r</span> =
+  <span class="frac"><span>Σ (<span class="var">x</span><sub>i</sub> − <span class="var">x̄</span>)(<span class="var">y</span><sub>i</sub> − <span class="var">ȳ</span>)</span>
+    <span>√Σ (<span class="var">x</span><sub>i</sub> − <span class="var">x̄</span>)² · √Σ (<span class="var">y</span><sub>i</sub> − <span class="var">ȳ</span>)²</span></span>
+</div>
+<p><strong>Explicación antes de aplicarla:</strong> el <em>numerador</em> suma, para cada fila, el
+producto de «cuánto se desvía <span class="var">x</span> de su media» por «cuánto se desvía
+<span class="var">y</span> de la suya». Si las dos se desvían en el mismo sentido, el producto es
+positivo. El <em>denominador</em> normaliza para que el resultado quede entre −1 y +1
+<strong>sin depender de las unidades</strong>.</p>
+<pre><code>numericas = crudo.select_dtypes("number").drop(columns=["id_reserva"])
+print(numericas.corr(numeric_only=True)["cancelada"].sort_values(ascending=False))</code></pre>
+<div class="salida">cancelada                1.000
+antelacion_dias          0.307
+cancelaciones_previas    0.023
+noches                   0.004
+adultos                  0.001
+cliente_repetidor       -0.015
+ninos                   -0.038
+peticiones_especiales   -0.058</div>
+<div class="clave">
+<p><strong>Y esto NO significa que el modelo no sirva.</strong> Significa que la señal está
+<strong>repartida</strong> entre muchas variables y hay que combinarlas: con las 15 columnas juntas el
+modelo llega a un <strong>AUC de 0,758</strong> frente al 0,500 del azar. Una correlación máxima de
+0,307 no lo habría permitido predecir.</p>
+</div>
+<table>
+  <thead><tr><th>Tentación</th><th>Por qué es falsa</th></tr></thead>
+  <tbody>
+    <tr><td>«r alto ⇒ una variable causa la otra»</td><td>Correlación ≠ causalidad: hace falta un mecanismo</td></tr>
+    <tr><td>«r bajo ⇒ no hay relación»</td><td>Pearson solo ve lo <strong>lineal</strong>; una relación en U da r ≈ 0</td></tr>
+    <tr><td>«r alto ⇒ puedo predecir»</td><td>Si r se calculó con todos los datos (incluido el test), hay <strong>fuga</strong></td></tr>
+  </tbody>
+</table>
+<p><strong>Pearson frente a Spearman:</strong> Pearson mide relación lineal; Spearman correlaciona
+<strong>rangos</strong> y detecta relaciones monótonas aunque no sean rectas. En el proyecto las dos
+coinciden con diferencias ≤ 0,012 → la relación es aproximadamente lineal.</p>
+
+<!-- ======================= C · LIMPIEZA ======================= -->
+<h1 class="apt"><span class="num">C</span>Limpieza y calidad de datos</h1>
+
+<div class="flujo">
+  <div class="paso"><b>1</b>Quitar duplicados exactos</div>
+  <div class="flecha">→</div>
+  <div class="paso"><b>2</b>Arreglar tipos y categorías</div>
+  <div class="flecha">→</div>
+  <div class="paso"><b>3</b>Imposibles a nulo</div>
+  <div class="flecha">→</div>
+  <div class="paso"><b>4</b>Recalcular derivadas</div>
+</div>
+<p class="nota-pie">El orden no es decorativo: cada paso necesita el resultado del anterior. No se
+puede comparar un precio con 20 si todavía es texto.</p>
+
+<h2>C.1 · Valores nulos</h2>
+<p>Un <strong>nulo</strong> (<span class="mono">NaN</span>) es una casilla vacía.</p>
+<pre><code>nulos = crudo.isna().sum()
+print(nulos[nulos > 0])
+print("total:", crudo.isna().sum().sum(), "· filas con algún hueco:",
+      crudo.isna().any(axis=1).sum())</code></pre>
+<div class="salida">adultos          46
+regimen          61
+pais_origen     115
+precio_noche     84
+
+total de casillas vacías: 306
+filas con algún hueco: 290</div>
+<table>
+  <thead><tr><th>Opción</th><th>Código</th><th>Resultado real</th><th>Veredicto</th></tr></thead>
+  <tbody>
+    <tr><td>A · borrar filas con huecos</td><td><span class="mono">dropna()</span></td><td>quedan <strong>1255</strong> de 1545 → se pierden <strong>290 reservas (18,8 %)</strong></td><td>❌</td></tr>
+    <tr><td>B · borrar columnas enteras</td><td><span class="mono">dropna(axis=1)</span></td><td>ninguna columna supera el 10 %</td><td>no hace falta</td></tr>
+    <tr><td>C · <strong>imputar</strong></td><td><span class="mono">SimpleImputer</span></td><td>se rellena dentro del pipeline</td><td>✅</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>Por qué A es mala:</strong> se perderían 290 reservas solo porque les falta <strong>uno de
+cuatro campos</strong>. Y esos huecos pueden ser <strong>informativos</strong>: si las reservas de
+agencia no guardan el país, borrarlas eliminaría ese grupo y sesgaría el análisis.</p>
+</div>
+
+<h2>C.2 · Duplicados</h2>
+<pre><code>print(crudo.duplicated().sum())              # 45
+print(crudo.duplicated(keep=False).sum())    # 90
+sin_dup = crudo.drop_duplicates().reset_index(drop=True)
+print(crudo.shape, "->", sin_dup.shape)      # (1545, 18) -> (1500, 18)</code></pre>
+<table>
+  <thead><tr><th>Función</th><th>Qué hace</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">duplicated()</span></td><td>Marca <span class="mono">True</span> en las filas que repiten una anterior</td></tr>
+    <tr><td><span class="mono">duplicated(keep=False)</span></td><td>Marca <strong>todas</strong> las del grupo, también la primera</td></tr>
+    <tr><td><span class="mono">drop_duplicates()</span></td><td>Quita las marcadas</td></tr>
+  </tbody>
+</table>
+<div class="ejemplo-real">
+<p>Las 45 filas sobran y las 90 implicadas salen de 45 × 2: cada duplicado es una
+<strong>pareja</strong>, no un trío. Y la pista estaba en el EDA: <span class="mono">id_reserva</span>
+tenía <strong>1500 valores distintos en 1545 filas</strong>.</p>
+</div>
+<div class="aviso">
+<p><span class="mono">drop_duplicates()</span> compara <strong>las 18 columnas</strong>. Si dos
+reservas se parecen en 17 pero difieren en una, <strong>no son duplicadas</strong>, y eso es lo
+correcto. Por eso el duplicado hay que <strong>confirmarlo con el cliente</strong>: no se puede saber
+desde los datos si el fichero se exportó dos veces o si hay dos reservas iguales de verdad.</p>
+</div>
+
+<h2>C.3 · Espacios invisibles</h2>
+<p>Es el defecto más difícil de ver. <span class="mono">nunique()</span> dice 9 pero a la vista hay 8
+nombres: dos valores llevan un <strong>espacio al final</strong>.</p>
+<pre><code>print(crudo["canal"].nunique())                                   # 9
+print(crudo["canal"].str.strip().str.lower().nunique())            # 5
+print(crudo["canal"].str.strip().str.lower()
+                   .str.replace(" ", "_").nunique())               # 4</code></pre>
+<table>
+  <thead><tr><th>Paso</th><th>Qué arregla</th><th class="num">Valores</th><th>Sin él…</th></tr></thead>
+  <tbody>
+    <tr><td>—</td><td>nada</td><td class="num">9</td><td>—</td></tr>
+    <tr><td><span class="mono">.str.strip()</span></td><td>espacios de los extremos</td><td class="num">—</td><td><span class="mono">"directo "</span> ≠ <span class="mono">"directo"</span></td></tr>
+    <tr><td><span class="mono">+.str.lower()</span></td><td>mayúsculas</td><td class="num">5</td><td><span class="mono">"Directo"</span> ≠ <span class="mono">"directo"</span></td></tr>
+    <tr><td><span class="mono">+.str.replace(" ", "_")</span></td><td>separador</td><td class="num"><strong>4</strong></td><td><span class="mono">"web intermediaria"</span> ≠ <span class="mono">"web_intermediaria"</span></td></tr>
+  </tbody>
+</table>
+<div class="aviso">
+<p><strong>La limpieza a medias es el error más peligroso de este tema.</strong> Con
+<span class="mono">strip()</span> + <span class="mono">lower()</span> el número baja de 9 a
+<strong>5</strong> y <em>parece</em> que ya está limpio. Solo al unificar el separador se llega a las
+<strong>4 categorías reales</strong>. No basta con ver que el número mejora: hay que comprobar
+<strong>el número final que se espera</strong>.</p>
+</div>
+
+<h2>C.4 · Errores de escritura y categorías inconsistentes</h2>
+<table>
+  <thead><tr><th>Columna</th><th>Formas encontradas</th><th class="num">Antes</th><th class="num">Después</th><th>Tratamiento</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">canal</span></td>
+        <td><span class="mono">Directo</span>, <span class="mono">WEB_INTERMEDIARIA</span>,
+            <span class="mono">Web Intermediaria</span>, <span class="mono">web intermediaria </span>…</td>
+        <td class="num">9</td><td class="num"><strong>4</strong></td>
+        <td><span class="mono">strip() + lower() + replace(" ","_")</span></td></tr>
+    <tr><td><span class="mono">pais_origen</span></td>
+        <td><span class="mono">España</span>, <span class="mono">es</span>, <span class="mono">ES</span>,
+            <span class="mono">Reino Unido</span>, <span class="mono">uk</span>, <span class="mono">UK</span></td>
+        <td class="num">12</td><td class="num"><strong>8</strong></td>
+        <td><span class="mono">map(EQUIV_PAIS)</span></td></tr>
+  </tbody>
+</table>
+<pre><code>EQUIV_PAIS = {"es": "ES", "españa": "ES", "uk": "UK", "reino unido": "UK", "de": "DE",
+              "nl": "NL", "it": "IT", "fr": "FR", "nordicos": "Nordicos", "otros": "otros"}
+
+pais = crudo["pais_origen"].str.strip().str.lower().map(EQUIV_PAIS)
+print("nulos antes:", crudo["pais_origen"].isna().sum(), "· después:", pais.isna().sum())</code></pre>
+<div class="salida">12 -> 8
+nulos antes: 115 · después: 115</div>
+<div class="clave">
+<p><strong>La comprobación obligatoria:</strong> los nulos <strong>no aumentan</strong> (115 → 115).
+Eso demuestra que todas las variantes estaban contempladas. Lo que <strong>no</strong> esté en el
+diccionario se convierte en nulo <strong>en silencio</strong>: si mañana llega <span class="mono">PT</span>,
+esas reservas se quedarían sin país.</p>
+</div>
+
+<h2>C.5 · Normalización de textos</h2>
+<table>
+  <thead><tr><th>Operación</th><th>Método</th><th>Para qué</th></tr></thead>
+  <tbody>
+    <tr><td>Quitar espacios</td><td><span class="mono">.str.strip()</span></td><td>Elimina el espacio invisible de los extremos</td></tr>
+    <tr><td>Unificar mayúsculas</td><td><span class="mono">.str.lower()</span></td><td><span class="mono">Directo</span> y <span class="mono">directo</span> pasan a ser lo mismo</td></tr>
+    <tr><td>Unificar separador</td><td><span class="mono">.str.replace(" ", "_")</span></td><td><span class="mono">web intermediaria</span> → <span class="mono">web_intermediaria</span></td></tr>
+    <tr><td>Equivalencias</td><td><span class="mono">.map(diccionario)</span></td><td>Códigos ISO frente a nombres de país</td></tr>
+    <tr><td>Filtro de patrón</td><td><span class="mono">.str.contains()</span></td><td>Detectar la coma decimal en los precios (153 casos)</td></tr>
+  </tbody>
+</table>
+
+<h2>C.6 · Detección y tratamiento de defectos</h2>
+<h3>C.6.1 · Tipos incorrectos</h3>
+<pre><code>precio = pd.to_numeric(
+    crudo["precio_noche"].astype(str).str.replace(",", "."),
+    errors="coerce",
+)
+print(precio.dtype, precio.max(), precio.median())</code></pre>
+<div class="salida">float64 9999.0 93.33</div>
+<table>
+  <thead><tr><th>Paso</th><th>Qué hace</th><th>Por qué hace falta</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">.astype(str)</span></td><td>Todo a texto</td><td>Para poder usar <span class="mono">.str</span> aunque haya huecos</td></tr>
+    <tr><td><span class="mono">.str.replace(",", ".")</span></td><td>Coma decimal → punto</td><td>Excel en español escribe <span class="mono">52,7</span>; Python necesita <span class="mono">52.7</span></td></tr>
+    <tr><td><span class="mono">pd.to_numeric(..., errors="coerce")</span></td><td>Texto → número</td><td>Lo que no se pueda convertir queda nulo en vez de romper</td></tr>
+  </tbody>
+</table>
+<div class="error">
+<p><strong>El orden importa.</strong> Si se pone <span class="mono">errors="coerce"</span>
+<strong>sin</strong> arreglar antes la coma, se pierden los precios con coma <strong>en
+silencio</strong>: medido en el proyecto, <strong>153 precios</strong> (1308 válidos en vez de 1461).</p>
+</div>
+<p><strong>Los tres modos de <span class="mono">errors</span>:</strong></p>
+<table>
+  <thead><tr><th>Modo</th><th>Qué hace</th><th>Cuándo</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">"raise"</span> (por defecto)</td><td>Lanza un error al primer valor malo</td><td>Cuando <strong>quieres</strong> enterarte</td></tr>
+    <tr><td><strong><span class="mono">"coerce"</span></strong></td><td>Convierte lo que puede y pone nulo en el resto</td><td><strong>El que se usa al limpiar</strong></td></tr>
+    <tr><td><span class="mono">"ignore"</span></td><td>Devuelve la columna tal cual</td><td><strong>Nunca</strong>: deja la columna mezclada sin avisar</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>Un número guardado como texto da dos síntomas distintos:</strong></p>
+<ul>
+  <li>Con huecos, <span class="mono">.max()</span> lanza
+  <span class="mono">TypeError: '&gt;=' not supported between instances of 'str' and 'float'</span>.
+  <strong>Avisa fuerte, y eso es bueno.</strong></li>
+  <li><strong>Sin</strong> huecos, no daría error y devolvería el máximo
+  <strong>alfabético</strong> (<span class="mono">'9999'</span> sale antes que
+  <span class="mono">'84.36'</span>). Un resultado <strong>falso que parece correcto</strong> es mucho
+  peor que un error. <strong>Mira el <span class="mono">dtype</span> antes de creerte un número.</strong></li>
+</ul>
+</div>
+
+<h3>C.6.2 · Fechas en dos formatos</h3>
+<pre><code>iso     = pd.to_datetime(crudo["fecha_reserva"], format="%Y-%m-%d",  errors="coerce")
+espanol = pd.to_datetime(crudo["fecha_reserva"], format="%d/%m/%Y", errors="coerce")
+print("ISO:", iso.notna().sum(), "· dd/mm:", espanol.notna().sum(),
+      "· sin leer:", (iso.isna() &amp; espanol.isna()).sum())
+
+fecha_reserva = iso.fillna(espanol)
+print("rango:", fecha_reserva.min().date(), "->", fecha_reserva.max().date())</code></pre>
+<div class="salida">ISO: 1391 · dd/mm/aaaa: 154 · sin leer: 0
+rango: 2024-01-01 -> 2025-12-30
+de las 154 en formato español, con día > 12: 97</div>
+<div class="clave">
+<p><strong>Cómo se sabe que el formato es <span class="mono">dd/mm</span> y no
+<span class="mono">mm/dd</span>:</strong> porque <strong>97 de las 154</strong> fechas tienen día
+mayor que 12, y eso es imposible en un mes. Y si alguien confundiera día y mes,
+<strong>no habría ningún error</strong>: las fechas serían válidas pero <strong>equivocadas</strong>
+(<span class="mono">02/11/2025</span> se convertiría en 11 de febrero en vez de 2 de noviembre).</p>
+</div>
+<div class="aviso">
+<p><strong>La comprobación invisible:</strong> <span class="mono">fecha_llegada</span> se convierte
+<strong>sin</strong> <span class="mono">errors="coerce"</span>. Eso significa que si <strong>una
+sola</strong> no se pudiera leer, el cuaderno se pararía. No se para → las 1545 se leen con formato
+ISO. El código obliga a <strong>confirmar</strong> que ese formato es único.</p>
+</div>
+
+<h3>C.6.3 · Valores imposibles y <em>outliers</em></h3>
+<table>
+  <thead><tr><th>Concepto</th><th>Definición</th><th>Ejemplo real</th><th>Tratamiento</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Valor imposible</strong></td><td>No puede ser verdad</td><td>Precio de −50 € y 0 €; <span class="mono">noches</span> de −2 y 0; antelación de −3 días</td><td>Pasar a nulo</td></tr>
+    <tr><td><strong><em>Outlier</em></strong></td><td>Muy raro pero <strong>posible</strong></td><td>Precio de 9999 €</td><td>Decidir y <strong>preguntar</strong></td></tr>
+  </tbody>
+</table>
+<pre><code>precio_limpio  = precio.where(precio.between(20, 1000))
+noches_limpias = crudo["noches"].where(crudo["noches"].between(1, 60))
+print("filas totales:", len(precio_limpio), "=", len(crudo))   # 1545 = 1545</code></pre>
+<div class="clave">
+<p><span class="mono">.where(condición)</span> deja el valor si la condición se cumple y pone nulo si
+no. <strong>No se borra ninguna fila:</strong> se estropea un dato, no la reserva entera.</p>
+<p><strong>Y la comprobación de regalo:</strong> el total de imposibles es <strong>8 precios + 6
+noches = 14</strong>. Como el rango es 20–1000, ese 14 demuestra que <strong>no hay ningún precio
+entre 0 y 20</strong> que se haya anulado por error.</p>
+</div>
+<p><strong>Media frente a mediana</strong>, medido:</p>
+<div class="formula">
+  <span class="et">Mediana = valor central al ordenar · Media = suma / número</span>
+  CON imposibles: media <strong>129,6</strong> · mediana <strong>93,33</strong><br>
+  SIN imposibles: media <strong>102,86</strong> · mediana <strong>93,33</strong><br>
+  la media se mueve <strong>26,74 €</strong> · la mediana se mueve <strong>0,00 €</strong>
+</div>
+<div class="clave">
+<p>Por eso <span class="mono">SimpleImputer(strategy="median")</span> es la opción por defecto en
+numéricas: con la media, cada hueco se rellenaría con <strong>129,6 €</strong> cuando el precio típico
+es <strong>93,33 €</strong>.</p>
+</div>
+
+<h2>C.7 · Validación de datos</h2>
+<p><strong>Validar</strong> es comprobar que lo que se ha hecho es correcto. Cuatro comprobaciones
+obligatorias antes de dar una limpieza por buena:</p>
+<table>
+  <thead><tr><th>Comprobación</th><th>Cómo</th><th>Resultado en el proyecto</th></tr></thead>
+  <tbody>
+    <tr><td>El original no se ha tocado</td><td><span class="mono">crudo.equals(testigo)</span></td><td><span class="mono">False</span> → no ha cambiado ✔</td></tr>
+    <tr><td>El número final es el esperado</td><td>Contar valores distintos</td><td><span class="mono">canal</span> 9 → <strong>4</strong> (no 5)</td></tr>
+    <tr><td>Los nulos solo cambian por causas explicadas</td><td>Comparar antes/después</td><td><span class="mono">precio_noche</span> 84 → 87 = +8 imposibles −5 duplicados</td></tr>
+    <tr><td>La función es <strong>idempotente</strong></td><td>Aplicarla dos veces</td><td>Segunda pasada: <strong>0 cambios</strong></td></tr>
+  </tbody>
+</table>
+<div class="definicion">
+<p><strong>Idempotencia:</strong> aplicar la función dos veces da el mismo resultado que aplicarla
+una. Es la prueba de que la limpieza <strong>solo hace lo que dice</strong>. Si el cliente reenvía el
+fichero ya limpio, nada se estropea.</p>
+</div>
+<div class="error">
+<p><strong>El dato que más cuesta explicar:</strong> al limpiar, los nulos de
+<span class="mono">precio_noche</span> <strong>suben</strong> de 84 a 87. No es un error:
+<strong>84 + 8 imposibles − 5 duplicados = 87</strong>. Si nadie sabe explicarlo, parece que la
+limpieza ha empeorado los datos.</p>
+</div>

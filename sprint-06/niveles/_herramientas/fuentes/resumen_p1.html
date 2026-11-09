@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Estudio S06 · Resumen · Equipo AZUL</title>
+<style>
+@page { size: A4; margin: 17mm 15mm 16mm 15mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 10.5pt; line-height: 1.5; color: #1c2833;
+  text-align: justify; hyphens: auto;
+}
+.mono, code, pre { font-family: "Consolas", "Cascadia Mono", monospace; }
+
+/* ---------------- portada ---------------- */
+.portada {
+  height: 245mm; display: flex; flex-direction: column; justify-content: center;
+  text-align: center; page-break-after: always;
+  border: 3px solid #1a5276; border-radius: 6px; padding: 14mm 10mm;
+}
+.portada .equipo {
+  display: inline-block; background: #1a5276; color: #fff; padding: 3pt 14pt;
+  border-radius: 20pt; font-size: 9.5pt; letter-spacing: 1.4pt; font-weight: bold;
+  font-family: sans-serif; margin-bottom: 12mm;
+}
+.portada h1 { font-size: 30pt; line-height: 1.15; margin: 0 0 6mm; color: #154360; }
+.portada h2 { font-size: 14pt; font-weight: normal; color: #2e86c1; margin: 0 0 12mm; }
+.portada .linea { width: 45mm; height: 2.5pt; background: #2e86c1; margin: 0 auto 12mm; }
+.portada .desc { font-size: 11pt; max-width: 135mm; margin: 0 auto; color: #34495e; }
+.portada .caja-datos {
+  margin-top: 14mm; font-family: sans-serif; font-size: 9pt; color: #34495e;
+  border-top: 1px solid #aed6f1; border-bottom: 1px solid #aed6f1; padding: 5mm 0;
+}
+.portada .caja-datos b { color: #1a5276; }
+.portada .pie { margin-top: 12mm; font-size: 8.5pt; color: #7f8c8d; font-family: sans-serif; }
+
+/* ---------------- estructura ---------------- */
+h1.apt {
+  font-size: 15pt; color: #fff; background: #1a5276;
+  padding: 3.5mm 5mm; border-radius: 3pt; margin: 0 0 4mm;
+  page-break-before: always; page-break-after: avoid; font-family: sans-serif;
+}
+h1.apt .num { color: #aed6f1; margin-right: 3mm; }
+h2 { font-size: 12pt; color: #1a5276; margin: 6mm 0 2mm; page-break-after: avoid;
+     font-family: sans-serif; border-bottom: 1.2pt solid #aed6f1; padding-bottom: 1mm; }
+h3 { font-size: 10.5pt; color: #21618c; margin: 4.5mm 0 1.5mm; page-break-after: avoid;
+     font-family: sans-serif; }
+h4 { font-size: 10pt; color: #34495e; margin: 3.5mm 0 1mm; page-break-after: avoid;
+     font-family: sans-serif; }
+p { margin: 0 0 2.2mm; }
+ul, ol { margin: 0 0 2.5mm 5mm; padding: 0; }
+li { margin: 0 0 1.1mm; }
+
+/* ---------------- tablas ---------------- */
+table { width: 100%; border-collapse: collapse; margin: 2.5mm 0 3mm; font-size: 9pt;
+        page-break-inside: avoid; font-family: sans-serif; }
+th, td { border: 0.6pt solid #aab7b8; padding: 1.4mm 2mm; text-align: left; vertical-align: top; }
+th { background: #eaf2f8; color: #1a5276; font-weight: bold; }
+tbody tr:nth-child(even) td { background: #f8fafb; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+caption { caption-side: bottom; font-size: 8pt; color: #7f8c8d; padding-top: 1mm;
+          text-align: left; font-style: italic; }
+table.compacta { font-size: 8.5pt; }
+table.compacta th, table.compacta td { padding: 1.1mm 1.6mm; }
+
+/* ---------------- código ---------------- */
+pre {
+  background: #f4f6f7; border-left: 2.5pt solid #2e86c1; border-radius: 2pt;
+  padding: 2.5mm 3mm; margin: 2mm 0 2.5mm; font-size: 8.4pt; line-height: 1.38;
+  white-space: pre-wrap; word-wrap: break-word; page-break-inside: avoid;
+  color: #1c2833;
+}
+code { background: #eef2f5; padding: 0.3mm 1.2mm; border-radius: 1.5pt; font-size: 8.8pt; }
+pre code { background: none; padding: 0; font-size: inherit; }
+.salida {
+  background: #fbfcfc; border: 0.6pt dashed #aab7b8; border-radius: 2pt;
+  padding: 2mm 3mm; margin: 0 0 2.5mm; font-family: "Consolas", monospace;
+  font-size: 8.2pt; line-height: 1.35; white-space: pre-wrap; color: #212f3d;
+  page-break-inside: avoid;
+}
+.salida::before {
+  content: "resultado"; display: block; font-family: sans-serif; font-size: 7pt;
+  text-transform: uppercase; letter-spacing: 0.8pt; color: #95a5a6; margin-bottom: 1mm;
+}
+
+/* ---------------- recuadros ---------------- */
+.clave, .aviso, .error, .definicion {
+  padding: 2.4mm 3.4mm; margin: 2.5mm 0 3mm; border-radius: 2.5pt; font-size: 9.6pt;
+  page-break-inside: avoid;
+}
+.clave { background: #eaf4fb; border-left: 3pt solid #2e86c1; }
+.clave::before { content: "🔑 CLAVE · "; font-weight: bold; font-family: sans-serif;
+                 font-size: 8.5pt; color: #1a5276; letter-spacing: 0.4pt; }
+.aviso { background: #fef9e7; border-left: 3pt solid #d4ac0d; }
+.aviso::before { content: "⚠️ ATENCIÓN · "; font-weight: bold; font-family: sans-serif;
+                 font-size: 8.5pt; color: #9a6a00; letter-spacing: 0.4pt; }
+.error { background: #fdedec; border-left: 3pt solid #a93226; }
+.error::before { content: "🐞 ERROR FRECUENTE · "; font-weight: bold; font-family: sans-serif;
+                 font-size: 8.5pt; color: #a93226; letter-spacing: 0.4pt; }
+.definicion { background: #f4f6f7; border: 0.6pt solid #d5dbdb; }
+.definicion::before { content: "DEFINICIÓN · "; font-weight: bold; font-family: sans-serif;
+                      font-size: 8.5pt; color: #5d6d7e; letter-spacing: 0.4pt; }
+
+/* ---------------- fórmulas ---------------- */
+.formula {
+  text-align: center; background: #fff; border: 0.7pt solid #aed6f1;
+  border-radius: 2.5pt; padding: 2.6mm 3mm; margin: 2.5mm 0 3mm; font-size: 10.5pt;
+  page-break-inside: avoid;
+}
+.formula .et { display: block; font-size: 8pt; color: #5d6d7e; font-family: sans-serif;
+               text-transform: uppercase; letter-spacing: 0.8pt; margin-bottom: 1mm; }
+.frac { display: inline-block; vertical-align: middle; text-align: center; margin: 0 1mm; }
+.frac > span { display: block; padding: 0 1.6mm; }
+.frac > span:first-child { border-bottom: 1pt solid #1c2833; }
+.var { font-style: italic; }
+
+/* ---------------- diagramas ---------------- */
+.flujo { display: flex; align-items: stretch; gap: 0; margin: 3mm 0 4mm;
+         page-break-inside: avoid; font-family: sans-serif; }
+.flujo .paso {
+  flex: 1; background: #eaf2f8; border: 0.7pt solid #aed6f1; border-radius: 2.5pt;
+  padding: 2.2mm 1.6mm; text-align: center; font-size: 7.6pt; line-height: 1.3;
+}
+.flujo .paso b { display: block; color: #1a5276; font-size: 8.2pt; margin-bottom: 0.8mm; }
+.flujo .flecha { flex: 0 0 5mm; display: flex; align-items: center; justify-content: center;
+                 color: #2e86c1; font-size: 11pt; font-weight: bold; }
+.flujo.vertical { flex-direction: column; }
+.flujo.vertical .flecha { flex: 0 0 5mm; }
+
+/* ---------------- índice ---------------- */
+.indice { page-break-after: always; font-family: sans-serif; }
+.indice h1 { font-size: 17pt; color: #1a5276; border-bottom: 2.5pt solid #2e86c1;
+             padding-bottom: 2mm; margin: 0 0 5mm; }
+.indice ol { list-style: none; margin: 0; padding: 0; font-size: 10pt; }
+.indice > ol > li { margin: 0 0 2.6mm; padding-left: 12mm; position: relative; }
+.indice > ol > li > .n {
+  position: absolute; left: 0; top: 0; width: 9mm; height: 6.2mm; background: #1a5276;
+  color: #fff; border-radius: 1.6pt; text-align: center; line-height: 6.2mm;
+  font-weight: bold; font-size: 9pt;
+}
+.indice > ol > li > .t { font-weight: bold; color: #1a5276; font-size: 10.5pt; }
+.indice > ol > li > .s { color: #5d6d7e; font-size: 8.8pt; }
+.indice ul { list-style: none; margin: 1mm 0 0; padding: 0; }
+.indice ul li { font-size: 8.8pt; color: #34495e; padding-left: 4mm; position: relative; }
+.indice ul li::before { content: "·"; position: absolute; left: 1mm; color: #2e86c1; }
+
+/* ---------------- glosario ---------------- */
+dl.glos { margin: 0; font-size: 9.2pt; }
+dl.glos dt { font-weight: bold; color: #1a5276; margin-top: 2.2mm; font-family: sans-serif;
+             font-size: 9.4pt; page-break-after: avoid; }
+dl.glos dd { margin: 0.6mm 0 0 0; color: #2c3e50; }
+dl.glos .dos-col { columns: 2; column-gap: 8mm; }
+
+.nota-pie { font-size: 8pt; color: #7f8c8d; font-style: italic; margin-top: 1mm; }
+.ejemplo-real { background: #f0f9f4; border: 0.6pt solid #a9dfbf; border-radius: 2.5pt;
+                padding: 2.4mm 3.4mm; margin: 2.5mm 0; font-size: 9.4pt;
+                page-break-inside: avoid; }
+.ejemplo-real::before { content: "EN EL PROYECTO · "; font-weight: bold; font-family: sans-serif;
+  font-size: 8.5pt; color: #1e7a4f; letter-spacing: 0.4pt; }
+</style>
+</head>
+<body>
+
+<!-- ======================= PORTADA ======================= -->
+<div class="portada">
+  <div><span class="equipo">EQUIPO AZUL · NAUZET Y JUANJO</span></div>
+  <h1>Datos listos<br>para modelar</h1>
+  <div class="linea"></div>
+  <h2>Sprint S06 · Apuntes completos para estudiar</h2>
+  <p class="desc">Todo el contenido del sprint en un solo documento: desde qué es un
+  <em>DataFrame</em> hasta por qué una fuga de datos arruina un modelo. Con fórmulas
+  explicadas, código Python, tablas comparativas y los resultados reales del proyecto
+  de TurisData.</p>
+  <div class="caja-datos">
+    <b>Pregunta guía</b> · ¿están los datos en condiciones de entrenar un modelo fiable?<br>
+    <b>Datos</b> · <span class="mono">reservas_sucio.csv</span> · 1545 filas × 18 columnas<br>
+    <b>Resultado</b> · AUC 0,758 ± 0,025 frente a 0,500 del modelo tonto
+  </div>
+  <div class="pie">Documento de estudio · todos los resultados están ejecutados, no estimados</div>
+</div>
+
+<!-- ======================= ÍNDICE ======================= -->
+<div class="indice">
+  <h1>Índice</h1>
+  <ol>
+    <li><span class="n">A</span><span class="t">Fundamentos del análisis de datos</span>
+      <span class="s">Qué es analizar datos · dataset · fila y columna · variables numéricas y
+      categóricas · calidad del dato · datos sucios</span></li>
+    <li><span class="n">B</span><span class="t">pandas y análisis exploratorio (EDA)</span>
+      <span class="s">Series y DataFrames · lectura · inspección · <span class="mono">head</span>,
+      <span class="mono">info</span>, <span class="mono">describe</span>, <span class="mono">shape</span>
+      · selección, filtrado y agrupaciones · valores únicos · EDA</span></li>
+    <li><span class="n">C</span><span class="t">Limpieza y calidad de datos</span>
+      <span class="s">Nulos · duplicados · espacios invisibles · errores de escritura · categorías
+      inconsistentes · normalización · detección y tratamiento · validación</span></li>
+    <li><span class="n">D</span><span class="t">Preparación de datos para Machine Learning</span>
+      <span class="s">Numéricas y categóricas · imputación · estandarización · escalado ·
+      codificación · One-Hot · <span class="mono">StandardScaler</span> ·
+      <span class="mono">SimpleImputer</span> · <span class="mono">ColumnTransformer</span></span></li>
+    <li><span class="n">E</span><span class="t">Separación y validación</span>
+      <span class="s">train y test · por qué se separan · <span class="mono">train_test_split</span>
+      · estratificación · validación cruzada · K-Fold · validación temporal</span></li>
+    <li><span class="n">F</span><span class="t">Pipeline y modelos</span>
+      <span class="s">Qué es un Pipeline · cómo funciona · ventajas ·
+      <span class="mono">DummyClassifier</span> · baseline · regresión logística · KNN ·
+      comparación de modelos</span></li>
+    <li><span class="n">G</span><span class="t">Evaluación de modelos</span>
+      <span class="s">Accuracy · precision · recall · F1 · matriz de confusión · ROC · AUC ·
+      media y desviación · interpretación</span></li>
+    <li><span class="n">H</span><span class="t">Fuga de datos (<em>data leakage</em>)</span>
+      <span class="s">Qué es · cómo se produce · por qué es peligrosa · ejemplos · prevención ·
+      resultados sospechosamente buenos</span></li>
+    <li><span class="n">I</span><span class="t">Inteligencia Artificial responsable</span>
+      <span class="s">Sesgos · variables sensibles · evaluación · comparación con y sin la
+      variable · interpretación responsable</span></li>
+    <li><span class="n">J</span><span class="t">Aplicación práctica del Sprint 06</span>
+      <span class="s">Resultados reales · hallazgos de limpieza · KNN · fuga de datos ·
+      validación temporal</span></li>
+    <li><span class="n">K</span><span class="t">Glosario y resumen fundamental</span>
+      <span class="s">Términos técnicos · las diez ideas que hay que llevarse</span></li>
+  </ol>
+</div>
+
+<!-- ======================= A · FUNDAMENTOS ======================= -->
+<h1 class="apt"><span class="num">A</span>Fundamentos del análisis de datos</h1>
+
+<h2>A.1 · Qué es el análisis de datos</h2>
+<p>El <strong>análisis de datos</strong> es el proceso de <strong>convertir datos en
+decisiones</strong>. Consiste en recoger datos, ordenarlos, describirlos, comprobar si son fiables y
+extraer conclusiones que alguien pueda usar.</p>
+<p>En un proyecto de Inteligencia Artificial el análisis de datos <strong>no es una fase previa que
+se hace y se olvida</strong>: es el trabajo principal. Se suele decir que limpiar datos ocupa entre
+el <strong>60 y el 80 %</strong> del esfuerzo de un proyecto real.</p>
+
+<div class="definicion">
+<p>El flujo de trabajo de un proyecto sigue las etapas de CRISP-DM, simplificadas:
+<strong>entender el problema → entender los datos → prepararlos → modelar → evaluar →
+comunicar</strong>. Este sprint se centra en las tres del medio.</p>
+</div>
+
+<h2>A.2 · Qué es un conjunto de datos (<em>dataset</em>)</h2>
+<p>Un <strong>dataset</strong> es una colección organizada de datos sobre un mismo tema. En nuestro
+caso, el fichero <span class="mono">reservas_sucio.csv</span> contiene <strong>1545 reservas</strong>
+de un hotel de TurisData Canarias, con <strong>18 datos por reserva</strong>.</p>
+
+<h2>A.3 · Qué es una fila y qué es una columna</h2>
+<table>
+  <thead><tr><th>Concepto</th><th>Qué es</th><th>En este proyecto</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Fila</strong> (registro, observación, caso)</td>
+        <td>Un elemento concreto del que se han tomado datos</td>
+        <td>Una <strong>reserva</strong>. Hay 1545</td></tr>
+    <tr><td><strong>Columna</strong> (variable, campo, atributo)</td>
+        <td>Un dato que se mide en todos los casos</td>
+        <td><span class="mono">noches</span>, <span class="mono">canal</span>,
+            <span class="mono">precio_noche</span>… Hay 18</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p>Una tabla se resume siempre con <strong>(filas, columnas)</strong>. Aquí,
+<span class="mono">(1545, 18)</span>. Si alguien dice «un fichero de 1545» sin aclarar qué cuenta,
+la mitad de las veces se está equivocando.</p>
+</div>
+
+<h2>A.4 · Variables numéricas y categóricas</h2>
+<table>
+  <thead><tr><th>Tipo</th><th>Qué contiene</th><th>Ejemplos del fichero</th><th>Qué se puede hacer</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Numérica</strong></td>
+        <td>Números con los que se opera</td>
+        <td><span class="mono">noches</span>, <span class="mono">adultos</span>,
+            <span class="mono">precio_noche</span>, <span class="mono">antelacion_dias</span></td>
+        <td>Sumar, promediar, escalar</td></tr>
+    <tr><td><strong>Categórica</strong></td>
+        <td>Etiquetas que identifican un grupo</td>
+        <td><span class="mono">canal</span>, <span class="mono">tipo_habitacion</span>,
+            <span class="mono">pais_origen</span>, <span class="mono">tarifa</span></td>
+        <td style="text-align:left">Contar, agrupar, <strong>codificar</strong> para el modelo</td></tr>
+    <tr><td><strong>Fecha</strong></td>
+        <td>Un instante en el tiempo</td>
+        <td><span class="mono">fecha_reserva</span>, <span class="mono">fecha_llegada</span></td>
+        <td>Restar para obtener días, sacar el mes</td></tr>
+  </tbody>
+</table>
+<div class="aviso">
+<p>Una columna numérica puede estar <strong>guardada como texto</strong> y entonces se comporta como
+categoría. En este fichero, <span class="mono">precio_noche</span> está en formato
+<span class="mono">object</span> (texto) aunque contenga números: es el defecto más grave del
+conjunto.</p>
+</div>
+
+<h2>A.5 · Qué significa «calidad de los datos»</h2>
+<p>Un dato tiene <strong>calidad</strong> cuando es <strong>correcto, completo, coherente, único y
+oportuno</strong>. Se traduce en cinco preguntas concretas:</p>
+<table>
+  <thead><tr><th>Dimensión</th><th>Pregunta</th><th>Defecto típico</th><th>Medida en el proyecto</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Exactitud</strong></td><td>¿El valor es verdad?</td><td>Precio de 9999 €</td><td>8 precios imposibles</td></tr>
+    <tr><td><strong>Completitud</strong></td><td>¿Falta información?</td><td>Campo vacío</td><td>306 casillas vacías en 4 columnas</td></tr>
+    <tr><td><strong>Coherencia</strong></td><td>¿Concuerdan dos columnas?</td><td>Antelación de −3 días con fechas correctas</td><td>5 filas incoherentes</td></tr>
+    <tr><td><strong>Unicidad</strong></td><td>¿Está repetido?</td><td>La misma reserva dos veces</td><td>45 filas duplicadas</td></tr>
+    <tr><td><strong>Consistencia de formato</strong></td><td>¿Está siempre escrito igual?</td><td><span class="mono">directo</span> / <span class="mono">Directo</span></td><td>9 formas de 4 canales</td></tr>
+  </tbody>
+</table>
+
+<h2>A.6 · Qué son los datos sucios</h2>
+<p>Los <strong>datos sucios</strong> son datos que <strong>no están listos para usarse</strong> sin
+una corrección previa. Aparecen por causas muy humanas:</p>
+<ul>
+  <li><strong>Exportaciones a mano</strong> desde varios sistemas distintos (el caso de TurisData).</li>
+  <li><strong>Formularios con campos opcionales</strong> → huecos.</li>
+  <li><strong>Configuración regional distinta</strong> → fechas <span class="mono">dd/mm</span> frente a
+  <span class="mono">mm/dd</span>, coma decimal frente a punto.</li>
+  <li><strong>Errores de tecleo</strong> → un signo menos de más, un cero de más.</li>
+  <li><strong>Doble exportación</strong> → filas repetidas.</li>
+</ul>
+
+<div class="ejemplo-real">
+<p>El fichero llega con <strong>10 defectos distintos</strong> y <strong>705 de las 1545 filas
+(45,6 %)</strong> afectadas por al menos uno. No se puede usar tal cual: cualquier modelo entrenado
+sin limpiar daría resultados poco fiables.</p>
+</div>
+
+<div class="clave">
+<p><strong>La regla de oro del sprint:</strong> toda corrección va <strong>escrita en código</strong>,
+nunca editando el CSV a mano. Si se corrige a mano, nadie puede repetirlo, revisarlo ni aplicarlo al
+fichero del mes siguiente.</p>
+</div>

@@ -1,0 +1,474 @@
+<!-- ======================= H · FUGA DE DATOS ======================= -->
+<h1 class="apt"><span class="num">H</span>Fuga de datos (<em>data leakage</em>)</h1>
+
+<div class="definicion">
+<p>Hay <strong>fuga de datos</strong> cuando, al entrenar, el modelo recibe información que
+<strong>no tendrá disponible en el momento de predecir</strong>. El resultado parece bueno y no sirve
+para nada.</p>
+</div>
+<p><strong>La analogía:</strong> es un examen en el que el alumno <strong>ve las respuestas mientras
+estudia</strong>. Saca un 10, pero no ha aprendido, y el día del examen de verdad suspende.</p>
+
+<h2>H.1 · Cómo se produce</h2>
+<div class="flujo vertical">
+  <div class="paso"><b>Fuga de preprocesado</b>una mediana, una media o un catálogo de categorías calculado con <strong>todos</strong> los datos (test incluido)</div>
+  <div class="flecha">↓</div>
+  <div class="paso"><b>Fuga temporal</b>el modelo entrena con reservas <strong>posteriores</strong> a las que se usan para examinarlo</div>
+  <div class="flecha">↓</div>
+  <div class="paso"><b>Fuga de objetivo</b>una columna que <strong>contiene la respuesta</strong> o se deriva de ella</div>
+  <div class="flecha">↓</div>
+  <div class="paso"><b>Fuga por grupo</b>varias filas del <strong>mismo cliente</strong> repartidas entre train y test</div>
+</div>
+
+<h2>H.2 · Por qué es peligrosa</h2>
+<pre><code>escalador_malo  = StandardScaler().fit(X[["antelacion_dias"]])        # vio train + test
+escalador_bueno = StandardScaler().fit(X_train[["antelacion_dias"]])  # solo train
+print(escalador_malo.mean_[0], escalador_bueno.mean_[0])</code></pre>
+<div class="salida">media que resta el MALO (vio train + test): 89.041333
+media que resta el BUENO (solo train)     : 87.136667
+diferencia: 1.904667</div>
+<table>
+  <thead><tr><th>Forma</th><th class="num">AUC media</th><th class="num">Desviación</th></tr></thead>
+  <tbody>
+    <tr><td><strong>MAL</strong> · preprocesado ajustado con todos los datos</td><td class="num">0,75819</td><td class="num">0,02515</td></tr>
+    <tr><td><strong>BIEN</strong> · preprocesado dentro del Pipeline</td><td class="num">0,75815</td><td class="num">0,02495</td></tr>
+    <tr><td><strong>diferencia</strong></td><td class="num"><strong>+0,00004</strong></td><td class="num"></td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>La diferencia es 0,00004.</strong> Es decir: la fuga <strong>no da un número
+escandaloso</strong>. Y <strong>eso es precisamente lo peligroso</strong>: un resultado
+<em>ligeramente</em> optimista que <strong>nadie detecta</strong> mirando la tabla.</p>
+<p><strong>El problema no es cuánto cambia el número: es que ese número ya no es una medida
+honesta.</strong> El preprocesado ha visto datos que no debería.</p>
+</div>
+
+<h2>H.3 · Ejemplos reales del proyecto</h2>
+<table>
+  <thead><tr><th>Tipo de fuga</th><th>Experimento</th><th class="num">Resultado</th></tr></thead>
+  <tbody>
+    <tr><td>Preprocesado</td><td>Escalar e imputar con todos los datos</td><td class="num">0,75819 vs 0,75815</td></tr>
+    <tr><td>Temporal</td><td>Partición aleatoria con datos con fecha</td><td class="num">0,7525 vs <strong>0,7365</strong></td></tr>
+    <tr><td>Objetivo (exacta)</td><td>Columna que copia la respuesta</td><td class="num"><strong>AUC 1,0000</strong></td></tr>
+    <tr><td>Objetivo (con ruido)</td><td>Columna que copia la respuesta con un 25 % de errores</td><td class="num">AUC 0,8394</td></tr>
+    <tr><td>Objetivo (por construcción)</td><td>Etiqueta fabricada con <span class="mono">antelacion_dias</span></td><td class="num">AUC 0,9932</td></tr>
+    <tr><td>Validación cruzada temporal</td><td><span class="mono">StratifiedKFold</span> sobre datos ordenados</td><td class="num">0,7578 vs <strong>0,7506</strong></td></tr>
+  </tbody>
+</table>
+<div class="error">
+<p><strong>Detalle técnico que nos pasó de verdad:</strong> al añadir la columna de fuga, el primer
+intento dio <strong>0,7581 con y sin ella</strong>: el AUC no se movió. El motivo es que el
+<span class="mono">ColumnTransformer</span> <strong>selecciona las columnas por nombre</strong>, así que
+añadir una columna al DataFrame <strong>no basta</strong>. Lección doble: (1) si el resultado no cambia
+al añadir una columna, sospecha que <strong>no está entrando</strong>; (2) estos objetos bloquean
+columnas nuevas sin avisar.</p>
+</div>
+
+<h2>H.4 · Cómo prevenirla</h2>
+<table>
+  <thead><tr><th>✓</th><th>Comprobación</th><th>Cómo</th></tr></thead>
+  <tbody>
+    <tr><td>☐</td><td>¿Ningún <span class="mono">.fit()</span> recibe la tabla completa?</td><td>Buscar <span class="mono">.fit(X)</span>; debe ser <span class="mono">.fit(X_train)</span></td></tr>
+    <tr><td>☐</td><td>¿Toda la preparación está dentro del Pipeline?</td><td>Imputar, escalar y codificar como pasos</td></tr>
+    <tr><td>☐</td><td>¿La partición respeta el tiempo si hay fechas?</td><td>Ordenar y cortar, o <span class="mono">TimeSeriesSplit</span></td></tr>
+    <tr><td>☐</td><td>¿Alguna columna se conoce solo <strong>después</strong> del evento?</td><td>Preguntar por cada una: «¿se conoce al reservar?»</td></tr>
+    <tr><td>☐</td><td>¿El AUC es sospechosamente alto (&gt; 0,95)?</td><td>Investigar <strong>antes</strong> de celebrar</td></tr>
+    <tr><td>☐</td><td>¿El test se ha mirado una sola vez?</td><td>Contar las veces</td></tr>
+    <tr><td>☐</td><td>¿Hay filas del mismo cliente en train y test?</td><td><span class="mono">GroupKFold</span></td></tr>
+    <tr><td>☐</td><td>¿Se ha reajustado algún paso compartido?</td><td><span class="mono">clone()</span> antes de ajustar copias</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>El antídoto definitivo no es una comprobación: es una estructura.</strong> Si el
+preprocesado va <strong>dentro</strong> del Pipeline y la partición respeta el tiempo, la fuga se
+vuelve <strong>imposible por diseño</strong>. Se evita <strong>por construcción</strong>, no por
+olfato.</p>
+</div>
+
+<h2>H.5 · Por qué un resultado demasiado bueno es sospechoso</h2>
+<table>
+  <thead><tr><th>AUC observado</th><th>Interpretación razonable</th></tr></thead>
+  <tbody>
+    <tr><td>0,50</td><td>El modelo no distingue nada: es el suelo del azar</td></tr>
+    <tr><td>0,70 – 0,80</td><td><strong>Lo normal</strong> en un problema de comportamiento humano con señal débil</td></tr>
+    <tr><td>0,90 – 0,95</td><td>Sospechoso: revisar tipos de fuga</td></tr>
+    <tr><td>&gt; 0,95</td><td><strong>Casi siempre fuga</strong>, no excelencia</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p>Un modelo con <strong>AUC 0,74 que se sostiene en producción vale infinitamente más</strong> que uno
+de 0,76 que se cae al desplegarlo. <strong>La fuga no es un problema académico: es el motivo número uno
+de que proyectos de IA fracasen al pasar a producción.</strong></p>
+</div>
+
+<!-- ======================= I · IA RESPONSABLE ======================= -->
+<h1 class="apt"><span class="num">I</span>Inteligencia Artificial responsable</h1>
+
+<h2>I.1 · Sesgos</h2>
+<div class="definicion">
+<p>Un <strong>sesgo</strong> es una desviación sistemática que hace que el modelo funcione peor —o
+trate peor— a un grupo de personas sin que nadie lo haya decidido.</p>
+</div>
+<table>
+  <thead><tr><th>Tipo de sesgo</th><th>Qué es</th><th>Ejemplo en este proyecto</th></tr></thead>
+  <tbody>
+    <tr><td><strong>De representación</strong></td><td>Un grupo aparece poco en los datos</td><td>Países con 22–26 reservas: su tasa es una anécdota</td></tr>
+    <tr><td><strong>De medida</strong></td><td>La variable no mide lo que creemos</td><td>Imputar el país con <span class="mono">ES</span> convierte 112 reservas en «españolas»</td></tr>
+    <tr><td><strong>Histórico</strong></td><td>Los datos reflejan desigualdades del pasado</td><td>Si un canal se asocia a un tipo de cliente, el modelo lo reproduce</td></tr>
+    <tr><td><strong>De agregación</strong></td><td>Se mezclan cosas distintas</td><td>Categorías mal escritas dividen un mismo país en tres</td></tr>
+  </tbody>
+</table>
+
+<h2>I.2 · Variables sensibles o potencialmente discriminatorias</h2>
+<table>
+  <thead><tr><th>Columna</th><th>¿Se conoce al reservar?</th><th>Riesgo</th><th>Decisión</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">cancelada</span></td><td>No: es la respuesta</td><td>Error máximo posible</td><td><strong>Excluida</strong></td></tr>
+    <tr><td><span class="mono">id_reserva</span></td><td>Sí, pero no predice</td><td>Memorizaría reservas concretas</td><td><strong>Excluida</strong></td></tr>
+    <tr><td><span class="mono">pais_origen</span></td><td>Sí</td><td><strong>Nacionalidad</strong>: puede penalizar a un grupo</td><td><strong>Evaluada y excluida</strong></td></tr>
+    <tr><td><span class="mono">antelacion_dias</span>, <span class="mono">noches</span>, <span class="mono">tarifa</span>…</td><td>Sí</td><td>Bajo</td><td>Se usan</td></tr>
+  </tbody>
+</table>
+
+<h2>I.3 · Evaluación de variables con números</h2>
+<table>
+  <thead><tr><th>País</th><th class="num">Tasa de cancelación</th><th class="num">Reservas</th></tr></thead>
+  <tbody>
+    <tr><td>IT</td><td class="num"><strong>0,60</strong></td><td class="num">77</td></tr>
+    <tr><td>DE</td><td class="num">0,49</td><td class="num">219</td></tr>
+    <tr><td>UK</td><td class="num">0,48</td><td class="num">349</td></tr>
+    <tr><td>ES</td><td class="num">0,45</td><td class="num">388</td></tr>
+    <tr><td>NL</td><td class="num"><strong>0,37</strong></td><td class="num">75</td></tr>
+  </tbody>
+</table>
+<p><strong>Tres hechos, ninguno es una opinión:</strong></p>
+<ol>
+  <li>Hay <strong>23 puntos</strong> de diferencia entre Italia (0,60) y Países Bajos (0,37). Sobre
+  grupos de 77 y 75 reservas, parte de esa diferencia puede ser <strong>simple casualidad
+  muestral</strong>, no una «cultura de cancelación».</li>
+  <li>Faltan <strong>112 reservas sin país (7,5 %)</strong>. El imputador rellena con
+  <span class="mono">ES</span>, el más frecuente: pasan a contar como españolas <strong>sin que nadie
+  lo haya decidido</strong>.</li>
+  <li>El modelo <strong>funciona igual sin el país</strong> (abajo).</li>
+</ol>
+
+<h2>I.4 · Comparación de modelos con y sin la variable</h2>
+<table>
+  <thead><tr><th>Modelo</th><th class="num">AUC media ± desviación</th></tr></thead>
+  <tbody>
+    <tr><td>Con <span class="mono">pais_origen</span></td><td class="num">0,758 ± 0,025</td></tr>
+    <tr><td><strong>Sin <span class="mono">pais_origen</span></strong></td><td class="num"><strong>0,759 ± 0,026</strong></td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>La columna no aporta precisión</strong> —la diferencia de 0,001 está muy dentro de la
+desviación: es ruido— <strong>y sí aporta riesgo</strong>. Decisión: <strong>dejar
+<span class="mono">pais_origen</span> fuera del modelo</strong>. Se puede seguir usando para el
+análisis y el informe, <strong>nunca como variable predictora</strong>.</p>
+<p><strong>Esto es la clave del nivel avanzado:</strong> no basta con decir «podría discriminar»; hay
+que <strong>medirlo</strong>.</p>
+</div>
+
+<h2>I.5 · Imputaciones que pueden sesgar (hay que declararlas)</h2>
+<table>
+  <thead><tr><th>Columna</th><th class="num">Nulos</th><th>Imputación</th><th>Consecuencia</th></tr></thead>
+  <tbody>
+    <tr><td><span class="mono">adultos</span></td><td class="num">46</td><td>mediana = 2</td><td>Los grupos grandes pasan a parecer de 2 adultos</td></tr>
+    <tr><td><span class="mono">precio_noche</span></td><td class="num">87</td><td>mediana = 93,25 €</td><td>87 reservas acaban con un precio inventado</td></tr>
+    <tr><td><span class="mono">regimen</span></td><td class="num">59</td><td><span class="mono">desayuno</span></td><td>Se pierde la información de «no sabemos el régimen»</td></tr>
+    <tr><td><span class="mono">pais_origen</span></td><td class="num">112</td><td><span class="mono">ES</span></td><td>112 reservas pasan a contar como españolas</td></tr>
+  </tbody>
+</table>
+
+<h2>I.6 · Interpretación responsable de resultados</h2>
+<table>
+  <thead><tr><th>✅ Interpretación responsable</th><th>❌ Interpretación irresponsable</th></tr></thead>
+  <tbody>
+    <tr><td>«Detecta 98 de 141 cancelaciones (69,5 %) y se le escapan 43»</td><td>«El modelo es bueno»</td></tr>
+    <tr><td>«La estimación realista es 0,737 (temporal), no 0,752»</td><td>«Obtenemos 0,752»</td></tr>
+    <tr><td>«Italia cancela más, pero sobre 77 reservas; puede ser casualidad»</td><td>«Los italianos cancelan más»</td></tr>
+    <tr><td>«Recomendamos no usar el país: no aporta y sí arriesga»</td><td>«El modelo decide, nosotros no»</td></tr>
+    <tr><td>«Declaramos que se usó IA para X y se revisó con Y»</td><td>Ocultar el uso de IA</td></tr>
+  </tbody>
+</table>
+<div class="definicion">
+<p><strong>Un modelo no es una opinión neutral: es una decisión automatizada.</strong> Si decide a
+quién se llama, a quién se ofrece un descuento o a quién se marca como riesgo, tiene consecuencias
+reales sobre personas.</p>
+</div>
+
+<!-- ======================= J · APLICACIÓN PRÁCTICA ======================= -->
+<h1 class="apt"><span class="num">J</span>Aplicación práctica del Sprint 06</h1>
+
+<h2>J.1 · El resultado del modelo</h2>
+<table>
+  <thead><tr><th>Modelo</th><th class="num">AUC media</th><th class="num">F1 media</th><th class="num">Acierto</th></tr></thead>
+  <tbody>
+    <tr><td><strong>DummyClassifier</strong> (<span class="mono">prior</span>)</td><td class="num"><strong>0,500 ± 0,000</strong></td><td class="num"><strong>0,000 ± 0,000</strong></td><td class="num">0,53</td></tr>
+    <tr><td><strong>Regresión logística</strong></td><td class="num"><strong>0,758 ± 0,025</strong></td><td class="num"><strong>0,660 ± 0,029</strong></td><td class="num">0,68</td></tr>
+  </tbody>
+</table>
+<div class="formula">
+  <span class="et">La frase del informe</span>
+  «Nuestro modelo obtiene un <strong>AUC medio de 0,758 ± 0,025</strong> frente a
+  <strong>0,500 ± 0,000</strong> del modelo tonto, y un <strong>F1 de 0,660 ± 0,029</strong> frente a
+  <strong>0,000</strong>.»
+</div>
+<p><strong>Interpretación:</strong> el modelo tonto <strong>no distingue nada</strong> (0,5 es azar puro
+por definición) y el nuestro <strong>ordena las reservas mucho mejor que el azar</strong>. En el
+<em>test</em>, que se toca una sola vez: <strong>AUC 0,752</strong> y <strong>F1 0,671</strong>, con una
+matriz de confusión 106 / 53 / 43 / 98.</p>
+
+<h2>J.2 · Hallazgos de limpieza</h2>
+<table>
+  <thead><tr><th>Defecto</th><th class="num">Filas afectadas</th><th>Tratamiento</th></tr></thead>
+  <tbody>
+    <tr><td>Filas duplicadas exactas</td><td class="num"><strong>45</strong></td><td><span class="mono">drop_duplicates()</span> → quedan 1500</td></tr>
+    <tr><td>Precios con coma decimal (texto)</td><td class="num"><strong>153</strong></td><td>Coma → punto y <span class="mono">to_numeric</span></td></tr>
+    <tr><td>Fechas en formato español</td><td class="num"><strong>154</strong></td><td>Dos <span class="mono">to_datetime</span> + <span class="mono">fillna</span> (1391 ISO + 154 = 1545)</td></tr>
+    <tr><td><span class="mono">canal</span> escrito de 9 formas</td><td class="num"><strong>135</strong></td><td>Normalizar → <strong>4</strong> categorías</td></tr>
+    <tr><td><span class="mono">pais_origen</span> escrito de 12 formas</td><td class="num"><strong>94</strong></td><td><span class="mono">map()</span> → <strong>8</strong> países</td></tr>
+    <tr><td>Precios imposibles (−50 €, 0 €)</td><td class="num"><strong>4</strong></td><td>Pasar a nulo</td></tr>
+    <tr><td>Precios extremos (9999 €)</td><td class="num"><strong>4</strong></td><td>Pasar a nulo + pregunta al cliente</td></tr>
+    <tr><td>Estancias imposibles (−2, 0 noches)</td><td class="num"><strong>6</strong></td><td>Pasar a nulo</td></tr>
+    <tr><td>Antelaciones de −3 días</td><td class="num"><strong>5</strong></td><td>Recalcular desde las fechas</td></tr>
+    <tr><td>Casillas vacías</td><td class="num"><strong>306</strong></td><td>Imputar en el Pipeline (no se borra ninguna fila)</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>Filas con al menos un defecto: 705 de 1545 (45,6 %).</strong> Más de la mitad del fichero
+está bien; la otra mitad necesita corrección. Y solo se eliminan <strong>45 filas</strong>, todas por
+ser duplicados exactos: <strong>ningún valor imposible hace que se borre una reserva</strong>.</p>
+</div>
+
+<h2>J.3 · Hallazgos de los modelos</h2>
+<table>
+  <thead><tr><th>Prueba</th><th class="num">Resultado</th><th>Conclusión</th></tr></thead>
+  <tbody>
+    <tr><td>Matriz de confusión</td><td class="num">106 / 53 / 43 / 98</td><td>53 falsas alarmas (33,3 % de las que no cancelan)</td></tr>
+    <tr><td>Umbral 0,5 → 0,7</td><td class="num">recall 0,695 → 0,426</td><td>El umbral es una decisión de negocio</td></tr>
+    <tr><td>KNN (1 vecino)</td><td class="num">train 1,000 · test 0,537</td><td>Sobreajuste</td></tr>
+    <tr><td>KNN con más vecinos</td><td class="num">0,579 → 0,715</td><td>Del sobreajuste al punto dulce</td></tr>
+    <tr><td>Árbol sin límite</td><td class="num">train 1,000 · test 0,610</td><td>Sobreajuste severo</td></tr>
+    <tr><td><span class="mono">max_depth</span> de 2 a 8</td><td class="num">mejor 4 (0,6894)</td><td>Curva sesgo-varianza</td></tr>
+    <tr><td>Bosque aleatorio</td><td class="num">0,740 ± 0,027</td><td><strong>No</strong> supera a la regresión logística</td></tr>
+    <tr><td>PCA</td><td class="num">8 de 9 componentes</td><td>No compensa</td></tr>
+    <tr><td><span class="mono">GridSearchCV</span> sobre <span class="mono">C</span></td><td class="num">+0,0014</td><td>Afinar apenas aporta</td></tr>
+  </tbody>
+</table>
+
+<h2>J.4 · Hallazgos de fuga de datos y validación temporal</h2>
+<table>
+  <thead><tr><th>Prueba</th><th class="num">Resultado</th><th>Qué enseña</th></tr></thead>
+  <tbody>
+    <tr><td>Fuga de preprocesado</td><td class="num">0,75819 vs 0,75815</td><td>Diferencia <strong>0,00004</strong>: invisible, y aun así un error</td></tr>
+    <tr><td>Con <span class="mono">MinMaxScaler</span></td><td class="num">−0,00013</td><td>La fuga <strong>no garantiza</strong> una nota mejor</td></tr>
+    <tr><td>Partición temporal</td><td class="num">0,7365 vs 0,7525</td><td>La estimación <strong>honesta</strong> es 0,737</td></tr>
+    <tr><td>Fuga de objetivo</td><td class="num">AUC 1,0000</td><td>Un AUC perfecto es una alarma</td></tr>
+    <tr><td>Etiqueta fabricada con una columna</td><td class="num">AUC 0,9932</td><td>El modelo <strong>recupera</strong> la regla, no predice</td></tr>
+    <tr><td><span class="mono">TimeSeriesSplit</span></td><td class="num">0,7506 vs 0,7578</td><td>La CV aleatoria con fechas es optimista</td></tr>
+    <tr><td>Medianas aprendidas por vuelta</td><td class="num">69,0 / 73,0 / 75,0 / 72,5 / 74,5</td><td>Prueba de que el Pipeline <strong>no</strong> tiene fuga</td></tr>
+  </tbody>
+</table>
+
+<h2>J.5 · Qué puede y qué no puede hacer este modelo</h2>
+<table>
+  <thead><tr><th>✅ Puede</th><th>❌ No puede</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Priorizar</strong> a qué clientes llamar primero</td><td><strong>Cancelar reservas</strong> automáticamente</td></tr>
+    <tr><td>Detectar ~7 de cada 10 cancelaciones</td><td>Detectarlas todas: se le escapan 43 de 141</td></tr>
+    <tr><td>Dar una probabilidad orientativa de riesgo</td><td>Dar probabilidades exactas (no está calibrado)</td></tr>
+    <tr><td>Funcionar como primer modelo de referencia</td><td>Predecir con datos de otro hotel o de otro año</td></tr>
+  </tbody>
+</table>
+<div class="clave">
+<p><strong>La respuesta a la pregunta del sprint:</strong> los datos <strong>no</strong> están en
+condiciones tal y como llegan (el 45,6 % de las filas tiene algún defecto), y <strong>sí</strong>
+después de limpiar y montar la cadena correctamente. El modelo resultante
+<strong>ordena el riesgo mucho mejor que el azar (AUC 0,74–0,75)</strong>, sirve para
+<strong>priorizar</strong> y <strong>no</strong> sirve para automatizar cancelaciones.</p>
+</div>
+
+<!-- ======================= K · GLOSARIO Y RESUMEN ======================= -->
+<h1 class="apt"><span class="num">K</span>Glosario y resumen fundamental</h1>
+
+<h2>K.1 · Glosario de términos</h2>
+<dl class="glos">
+  <dt>Acierto (<em>accuracy</em>)</dt>
+  <dd>Proporción de predicciones correctas sobre el total. Engaña con clases desbalanceadas.</dd>
+
+  <dt>AUC (<em>Area Under the Curve</em>)</dt>
+  <dd>Área bajo la curva ROC. Mide si el modelo ordena bien el riesgo: 0,5 = azar, 1 = perfecto. No depende del umbral.</dd>
+
+  <dt>Baseline (modelo tonto)</dt>
+  <dd>Modelo de referencia que no aprende nada. Es el suelo con el que comparar.</dd>
+
+  <dt>Categoría inconsistente</dt>
+  <dd>El mismo valor escrito de varias formas. Para el ordenador son valores distintos.</dd>
+
+  <dt>ColumnTransformer</dt>
+  <dd>Pieza de scikit-learn que aplica tratamientos distintos a grupos de columnas.</dd>
+
+  <dt>DataFrame</dt>
+  <dd>Tabla de pandas con filas y columnas.</dd>
+
+  <dt>Dispersión (<em>sparse</em>)</dt>
+  <dd>Matriz con muchísimos ceros, como la que produce el one-hot encoding (aquí, 77,8 % ceros).</dd>
+
+  <dt>Dtype</dt>
+  <dd>Tipo de dato de una columna: <span class="mono">int64</span>, <span class="mono">float64</span>, <span class="mono">object</span>, <span class="mono">datetime64</span>, <span class="mono">category</span>.</dd>
+
+  <dt>Duplicado</dt>
+  <dd>Fila idéntica a otra en todas sus columnas.</dd>
+
+  <dt><span class="mono">errors="coerce"</span></dt>
+  <dd>«Si no sabes convertir esto, ponlo como nulo en vez de dar error». Convierte errores en nulos silenciosos: hay que contarlos.</dd>
+
+  <dt>Escalado</dt>
+  <dd>Poner las columnas numéricas en una escala parecida.</dd>
+
+  <dt>Estratificar (<span class="mono">stratify</span>)</dt>
+  <dd>Repartir train y test conservando la proporción de cada clase.</dd>
+
+  <dt>F1-score</dt>
+  <dd>Media armónica de precisión y recall. Castiga los extremos.</dd>
+
+  <dt>Fuga de datos (<em>data leakage</em>)</dt>
+  <dd>Usar al entrenar información que no estará disponible al predecir. Silenciosa y muy peligrosa.</dd>
+
+  <dt>Hiperparámetro</dt>
+  <dd>Perilla que se elige antes de entrenar (<span class="mono">max_depth</span>, <span class="mono">C</span>, <span class="mono">n_neighbors</span>).</dd>
+
+  <dt>Idempotencia</dt>
+  <dd>Aplicar una función dos veces da el mismo resultado que aplicarla una.</dd>
+
+  <dt>Imputar</dt>
+  <dd>Rellenar un hueco con un valor razonable: mediana en numéricas, más frecuente en categóricas.</dd>
+
+  <dt>KNN</dt>
+  <dd>Modelo que clasifica mirando las <span class="var">k</span> filas más parecidas. Mide distancias: necesita escalado.</dd>
+
+  <dt>Matriz de confusión</dt>
+  <dd>Tabla con los cuatro resultados posibles: VN, FP, FN, VP.</dd>
+
+  <dt>Mediana</dt>
+  <dd>Valor central al ordenar los datos. Resiste los <em>outliers</em>; la media no.</dd>
+
+  <dt>MinMaxScaler</dt>
+  <dd>Escalador que comprime todo a [0, 1]. Sensible a los valores extremos.</dd>
+
+  <dt>Nulo (<span class="mono">NaN</span>)</dt>
+  <dd>Casilla vacía.</dd>
+
+  <dt>One-Hot Encoding</dt>
+  <dd>Convertir cada categoría en su propia columna de 0 y 1.</dd>
+
+  <dt>Outlier</dt>
+  <dd>Valor muy raro pero posible. Distinto de <strong>valor imposible</strong>.</dd>
+
+  <dt>Overfitting (sobreajuste)</dt>
+  <dd>Aprender de memoria el entrenamiento en vez de la regla general. Se detecta cuando train es mucho mejor que test.</dd>
+
+  <dt>PCA</dt>
+  <dd>Análisis de componentes principales: columnas nuevas ordenadas por varianza explicada. Exige escalar antes.</dd>
+
+  <dt>Pipeline</dt>
+  <dd>Cadena de pasos que se ejecuta siempre igual. Evita la fuga de datos por diseño.</dd>
+
+  <dt>Precisión (<em>precision</em>)</dt>
+  <dd>De los que marco como sí, cuántos lo son. Mide las falsas alarmas.</dd>
+
+  <dt>Recall (sensibilidad)</dt>
+  <dd>De los que son sí, a cuántos detecto. Mide los casos que se escapan.</dd>
+
+  <dt>Regresión logística</dt>
+  <dd>Modelo de clasificación lineal que da una probabilidad. Interpretable a través de sus coeficientes.</dd>
+
+  <dt>ROC</dt>
+  <dd>Curva del recall frente a los falsos positivos para todos los umbrales. Su área es el AUC.</dd>
+
+  <dt>Semilla (<span class="mono">random_state</span>)</dt>
+  <dd>Número que fija el azar para que el resultado sea reproducible.</dd>
+
+  <dt><span class="mono">SimpleImputer</span></dt>
+  <dd>Pieza de scikit-learn que rellena huecos. Aprende los valores: va dentro del Pipeline.</dd>
+
+  <dt><span class="mono">StandardScaler</span></dt>
+  <dd>Escalador z-score: media 0, desviación 1. La opción por defecto.</dd>
+
+  <dt><span class="mono">TimeSeriesSplit</span></dt>
+  <dd>Validación cruzada que respeta el orden temporal.</dd>
+
+  <dt>train / test</dt>
+  <dd>Datos con los que el modelo aprende y datos apartados para examinarlo. El test se toca una sola vez.</dd>
+
+  <dt>Umbral (<em>threshold</em>)</dt>
+  <dd>Probabilidad a partir de la cual el modelo dice «sí». Es una decisión, no una constante.</dd>
+
+  <dt>Validación cruzada</dt>
+  <dd>Repetir la medida <span class="var">k</span> veces con trozos distintos para obtener media ± desviación.</dd>
+
+  <dt>Valor imposible</dt>
+  <dd>Dato que no puede ser verdad. Se pasa a nulo sin borrar la fila.</dd>
+
+  <dt>Varianza</dt>
+  <dd>Dispersión de los datos respecto a su media. Su raíz es la desviación típica.</dd>
+</dl>
+
+<h2>K.2 · Resumen de los conceptos fundamentales</h2>
+<div class="clave">
+<p><strong>Las diez ideas que hay que llevarse de este sprint</strong></p>
+</div>
+<ol>
+  <li><strong>El EDA descubre defectos, no solo describe.</strong> Un <span class="mono">nunique()</span>
+  que da 9 cuando a la vista hay 8 está avisando de un <strong>espacio invisible</strong>.</li>
+
+  <li><strong>Mira el <span class="mono">dtype</span> antes de creerte un número.</strong> Un precio en
+  texto da error al pedir el máximo… y sin huecos daría un resultado <strong>falso que parece
+  correcto</strong>, que es peor.</li>
+
+  <li><strong>Una limpieza a medias engaña.</strong> <span class="mono">canal</span> pasa de 9 a
+  <strong>5</strong> y sigue mal; solo llega a <strong>4</strong> al unificar el separador. Comprueba
+  siempre el <strong>número final esperado</strong>.</li>
+
+  <li><strong>Los valores imposibles se pasan a nulo, no se borra la fila.</strong> Y se
+  <strong>cuenta</strong> lo que se ha hecho.</li>
+
+  <li><strong>La mediana resiste los <em>outliers</em>; la media no.</strong> Aquí: la media se mueve
+  26,74 € y la mediana 0,00 €.</li>
+
+  <li><strong>Escalar no siempre mejora.</strong> Es una <strong>decisión que se mide</strong>: con KNN
+  y solo las numéricas, el AUC bajó de 0,614 a 0,601.</li>
+
+  <li><strong>Una sola partición no sirve para comparar modelos.</strong> El mismo modelo da AUC de
+  <strong>0,706 a 0,811</strong> según la semilla. Hace falta validación cruzada con media ±
+  desviación.</li>
+
+  <li><strong>El acierto engaña.</strong> Un modelo que no detecta nada acierta el <strong>95 %</strong>
+  con F1 = 0. Con clases desbalanceadas se miran <strong>F1, recall y AUC</strong>.</li>
+
+  <li><strong>La fuga de datos es silenciosa.</strong> Puede ser de <strong>0,00004</strong> y seguir
+  siendo un error grave; con <span class="mono">MinMaxScaler</span> incluso <strong>empeora</strong> la
+  nota. Se evita <strong>por diseño</strong>: Pipeline + partición temporal + test una sola vez.</li>
+
+  <li><strong>Un AUC de 0,99 es una alarma, no un premio</strong>, y <strong>un informe se verifica con
+  código</strong>: el primer informe decía «871 filas defectuosas» y el código demostró que son
+  <strong>705</strong>.</li>
+</ol>
+
+<div class="ejemplo-real">
+<p><strong>Y la idea que resume todo el sprint:</strong> la pregunta era <em>«¿están los datos en
+condiciones de entrenar un modelo fiable?»</em>. La respuesta es <strong>no tal y como llegan</strong>
+(705 de 1545 filas con algún defecto) y <strong>sí después de limpiar y montar la cadena
+correctamente</strong>, con un modelo que <strong>ordena mucho mejor que el azar (AUC
+0,74–0,75)</strong>, que sirve para <strong>priorizar a quién llamar</strong> y que <strong>no</strong>
+sirve para automatizar cancelaciones.</p>
+</div>
+
+<p class="nota-pie" style="margin-top:8mm;text-align:center;font-size:9pt">
+Equipo AZUL — Nauzet y Juanjo · Sprint S06 · Datos listos para modelar<br>
+Apuntes de estudio · todos los resultados están ejecutados sobre <span class="mono">reservas_sucio.csv</span>
+</p>
+
+</body>
+</html>
