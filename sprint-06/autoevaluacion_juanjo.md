@@ -30,10 +30,10 @@
 
 | Criterio | Mi puntuación (1–4) | Por qué (una frase) | Qué haría para subir un punto |
 |---|---|---|---|
-| Corrección técnica | `……` | `……` | `……` |
-| Reproducibilidad | `……` | `……` | `……` |
-| Análisis y comunicación al cliente | `……` | `……` | `……` |
-| IA responsable | `……` | `……` | `……` |
+| Corrección técnica |`4` | `……` | `……` |
+| Reproducibilidad | `4` | `……` | `……` |
+| Análisis y comunicación al cliente | `4` | `……` | `……` |
+| IA responsable | `4` | `……` | `……` |
 
 > **Pista para puntuarte (no la copies tal cual, decide tú):** mira la columna que se cumpla
 > **entera** en `entrega_y_rubrica.md`. La reproducibilidad, por ejemplo, tiene nivel 4 si el
