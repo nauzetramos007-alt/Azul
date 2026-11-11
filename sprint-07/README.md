@@ -16,6 +16,8 @@ Los dos integrantes trabajamos **conjuntamente** todo el sprint: las decisiones 
 |---|---|
 | [`reto_S07.ipynb`](reto_S07.ipynb) | **El cuaderno del reto.** 112 celdas (43 de código) con las dos herramientas completas: precio (**3 modelos** en la comparación principal: baseline, lineal e interacciones, más el ejercicio complementario de Ridge y Lasso) y cancelación (**3 modelos**: baseline, logística y k-NN, más los tratamientos de desbalanceo), curvas ROC/PR, umbral por coste, sensibilidad, economía y comprobaciones. **Ejecutado de arriba abajo: 0 errores, 12 gráficos.** |
 | [`informe_modelado.md`](informe_modelado.md) | **El informe para el gerente, en 2–3 páginas.** Qué funciona, cuánto cuesta cada error en euros, umbral elegido, sensibilidad, *overbooking* como análisis orientativo, IA responsable, límites y **revisión con la rúbrica**. |
+| [`informe_modelado.pdf`](informe_modelado.md) | **El informe para el gerente, en 2–3 páginas.** Qué funciona, cuánto cuesta cada error en euros, umbral elegido, sensibilidad, *overbooking* como análisis orientativo, IA responsable, límites y **revisión con la rúbrica**.
+
 | `README.md` | Este fichero: cómo ejecutar, versiones, quién hizo qué y uso de la IA. |
 | [`autoevaluacion_nauzet.md`](autoevaluacion_nauzet.md) | Autoevaluación **y coevaluación** de Nauzet, las dos completas (la coevaluación se hace sobre los entregables ya cerrados, con la rúbrica delante). |
 | [`autoevaluacion_juanjo.md`](autoevaluacion_juanjo.md) | Autoevaluación **y coevaluación** de Juanjo, las dos completas (misma base de revisión cruzada). |
