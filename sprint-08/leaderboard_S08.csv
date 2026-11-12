@@ -1,0 +1,9 @@
+modelo,familia,auc_cv_media,auc_cv_desv,ap_cv_media,seg_ajuste,ms_pred_1000,tamano_kb,explicabilidad_1a5,notas,auc_test
+logistica,lineal,0.7546,0.0136,0.7183,0.034,7.2,4.1,4,Coeficientes y odds ratio legibles,0.7623
+lightgbm_ajustado,ensemble_boosting,0.747,0.0152,0.7094,0.075,12.6,123.4,2,RandomizedSearchCV · 20 combinaciones,
+lightgbm,ensemble_boosting,0.7451,0.0143,0.7062,0.062,11.5,107.2,2,Árboles pequeños en cadena (boosting),
+random_forest_ajustado,ensemble_bagging,0.7435,0.0129,0.6994,0.27,41.9,1581.3,2,GridSearchCV · rejilla de 8 combinaciones,
+random_forest,ensemble_bagging,0.7373,0.0119,0.6916,0.572,50.9,11846.9,2,200 árboles que votan (bagging),
+svm_rbf,svm,0.7346,0.0118,0.6883,4.215,397.5,1008.7,1,Caja negra; la más lenta y la más pesada en predicción,
+arbol_podado,arbol,0.7194,0.0095,0.6668,0.028,6.9,10.9,5,Reglas que se leen; podado con min_samples_leaf=80,
+baseline,referencia,0.5,0.0,0.459,0.025,6.6,3.1,5,No aprende: predice siempre la tasa media de cancelación,
