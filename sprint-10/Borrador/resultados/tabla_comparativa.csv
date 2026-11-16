@@ -1,0 +1,3 @@
+,AUC,AP,F1,exactitud,entrenamiento (s),parámetros / árboles
+Boosting de árboles,0.7383,0.7216,0.6392,0.6717,0.4471,200 iteraciones × árboles de profundidad ≤ 4
+MLP (media de 3 semillas),0.7445,0.7247,0.616,0.6717,8.6328,4.417 pesos

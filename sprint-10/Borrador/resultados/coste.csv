@@ -1,0 +1,6 @@
+,Boosting de árboles,MLP (3 semillas)
+entrenamiento (s),0.4470560550689697,8.632775465647379
+inferencia por 960 reservas (ms),7.90168046951294,290.656840801239
+tamaño del modelo,200 iteraciones × árboles de profundidad ≤ 4,4.417 pesos × 3 modelos
+piezas a mantener,"una librería clásica (scikit-learn), 1 objeto",TensorFlow/Keras + preprocesado + 3 modelos + versiones
+explicabilidad,alta: importancia de variables y reglas de los árboles,baja: no hay una regla legible; hacen falta técnicas post-hoc
