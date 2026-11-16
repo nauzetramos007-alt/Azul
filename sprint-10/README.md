@@ -201,33 +201,13 @@ a 25,52 €), pero el boosting vuelve a ganar en el reto.
 ## 8 · Estructura de la carpeta
 
 ```text
-Solucion_010/
-├── README.md                        ← este documento
-├── reto_vale_la_pena.ipynb          ← cuaderno del reto, ejecutado
-├── informe_comparativo.md           ← informe comparativo + revisión con la rúbrica
+├── README.md
+├── reto_vale_la_pena.ipynb
+├── informe_comparativo.md
 ├── autoevaluacion_Nauzet.md
 ├── autoevaluacion_Juanjo.md
 ├── curvas_aprendizaje.png
 ├── mlp_final.keras
-├── data/
-│   └── reservas_turisdata.csv       ← datos oficiales, sin modificar
-├── practicas/
-│   ├── RESULTADOS_practicas.md      ← acta de los 25 ejercicios y 3 mini-retos
-│   ├── S10_01_red_desde_cero_en_clase.ipynb
-│   ├── S10_02_mlp_keras_en_clase.ipynb
-│   ├── S10_03_regularizacion_en_clase.ipynb
-│   ├── S10_01_red_desde_cero.ipynb
-│   ├── S10_02_mlp_keras.ipynb
-│   └── S10_03_regularizacion.ipynb
-├── resultados/
-│   ├── tabla_comparativa.csv        ← AUC/AP/F1/exactitud/tiempo/parámetros
-│   ├── variantes_validacion.csv     ← las 5 recetas comparadas con la validación
-│   ├── diagnostico_sobreajuste.csv  ← épocas, mejor época, brecha y diagnóstico
-│   ├── tabla_regresion.csv          ← MAE y RMSE en la prueba
-│   └── coste.csv                    ← tabla de coste de los dos enfoques
-└── herramientas/
-    ├── generar_cuaderno_reto.py
-    ├── ejecutar_cuaderno_reto.py
-    ├── construir_cuaderno_practicas.py
-    └── verificar_practicas.py
+└── data/
+    └── reservas_turisdata.csv
 ```
