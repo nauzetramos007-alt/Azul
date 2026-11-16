@@ -63,5 +63,3 @@
 > Se valora el **trabajo**, no a la persona.
 
 ---
-
-*Nota de honestidad: este documento se ha redactado a partir del trabajo real del equipo (cifras ejecutadas y comprobadas). Las dos líneas personales («lo que más me costó» e «IA») y la firma debe confirmarlas cada persona antes de hacer su `commit`, porque son valoraciones propias.*
