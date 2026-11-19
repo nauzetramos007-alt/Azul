@@ -112,11 +112,26 @@ Solucion_S11/
 
 **Lo primero que mejoraríamos:** corregir las etiquetas dudosas de `camping` y `casa_rural` y volver a medir, para separar cuánto del error es del modelo y cuánto de las etiquetas; después, repetir todo con **fotos reales con licencia**.
 
-**¿Qué contiene un archivo .keras?
-- Arquitectura: cómo está construida la red neuronal (capas y neuronas).
-- Pesos y sesgos: los valores que ha aprendido durante el entrenamiento.
-- Configuración: parámetros necesarios para reconstruir el modelo.
-- Estado del optimizador: si se guarda durante el entrenamiento.
+## 10 KERAS
+Un archivo .keras permite guardar un modelo de inteligencia artificial creado con Keras después de entrenarlo.
+¿Qué contiene?
+- Arquitectura: capas y neuronas de la red neuronal.
+- Pesos y sesgos: valores aprendidos durante el entrenamiento.
+- Configuración: parámetros del modelo.
+- Optimizador: estado del entrenamiento, si se guarda.
+Operaciones principales
+# Guardar el modelomodelo.save("modelo.keras")# Cargar el modelofrom keras.models import load_modelmodelo = load_model("modelo.keras")# Realizar prediccionesmodelo.predict(datos_nuevos)
+
+
+Diferencias entre archivos
+Extensión	Función
+.ipynb	Cuaderno de prácticas.
+.py	Código Python.
+.keras	Modelo de IA guardado.
+.csv	Archivo de datos.
+
+Idea clave para el test
+El archivo .keras permite guardar y recuperar un modelo de Keras, conservando su arquitectura y los pesos aprendidos, para reutilizarlo sin tener que entrenarlo desde cero.
 
 ---
 
