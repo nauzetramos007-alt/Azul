@@ -112,6 +112,12 @@ Solucion_S11/
 
 **Lo primero que mejoraríamos:** corregir las etiquetas dudosas de `camping` y `casa_rural` y volver a medir, para separar cuánto del error es del modelo y cuánto de las etiquetas; después, repetir todo con **fotos reales con licencia**.
 
+**¿Qué contiene un archivo .keras?
+- Arquitectura: cómo está construida la red neuronal (capas y neuronas).
+- Pesos y sesgos: los valores que ha aprendido durante el entrenamiento.
+- Configuración: parámetros necesarios para reconstruir el modelo.
+- Estado del optimizador: si se guarda durante el entrenamiento.
+
 ---
 
 *Equipo AZUL · Nauzet y Juanjo · Sprint 11 · IFCD107.*
