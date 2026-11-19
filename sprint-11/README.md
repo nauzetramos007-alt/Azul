@@ -120,7 +120,7 @@ Un archivo .keras permite guardar un modelo de inteligencia artificial creado co
 - Configuración: parámetros del modelo.
 - Optimizador: estado del entrenamiento, si se guarda.
 Operaciones principales
-# Guardar el modelomodelo.save("modelo.keras")# Cargar el modelofrom keras.models import load_modelmodelo = load_model("modelo.keras")# Realizar prediccionesmodelo.predict(datos_nuevos)
+Guardar el modelomodelo.save("modelo.keras")# Cargar el modelofrom keras.models import load_modelmodelo = load_model("modelo.keras")# Realizar prediccionesmodelo.predict(datos_nuevos)
 
 
 Diferencias entre archivos
