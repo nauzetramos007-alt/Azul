@@ -1,9 +1,11 @@
 # Sprint 12 · Reto «Escuchar al cliente» · **EQUIPO AZUL · Nauzet y Juanjo**
 
+**Material oficial del sprint:** https://github.com/cCoolBoox/IFCD107-alumnado/tree/main/sprints/S12
+
 ## Cómo ejecutar todo (cinco líneas)
 
 1. **Datos:** la carpeta `data/` (junto a los cuadernos) trae los **cuatro** archivos que usa este sprint —`resenas.csv`, `ocupacion_diaria.csv`, `politica_alojamiento.md` y `preguntas_referencia.csv`—; los cuadernos los leen de disco y **no descargan nada**, así que funcionan **sin internet** y no hay ninguna clave en el repositorio.
-2. **Orden:** abrir y ejecutar con *Reiniciar y ejecutar todo*, uno detrás de otro: `resenas.ipynb` (~11 s) → `ocupacion.ipynb` (~2 min) → `asistente_rag.ipynb` (~11 s); los cuadernos completados de las prácticas están en `practicas/` y se ejecutan igual (los dos que usan TensorFlow tardan 1–2 min más).
+2. **Orden:** abrir y ejecutar con *Reiniciar y ejecutar todo*, uno detrás de otro: `resenas.ipynb` (~11 s) → `ocupacion.ipynb` (~2 min) → `asistente_rag.ipynb` (~11 s). Los cuadernos de práctica del sprint **no forman parte de esta entrega**.
 3. **Archivos que se generan solos:** `resenas.ipynb` escribe `grafico_resenas.png`; `ocupacion.ipynb`, `prevision_ocupacion.png`; `asistente_rag.ipynb`, `evaluacion_asistente.csv`. El informe y la nota usan esas cifras.
 4. **Debe salir exactamente esto** (`SEMILLA = 42`): exactitud de prueba del sentimiento **0,992** (rival tonto 0,469) · MAE a 7 días **3,18** (SARIMAX) frente a **4,45** (mejor *baseline*) y **3,41** (GRU) · asistente **24 aciertos de 25**, **0** alucinaciones y **1** fallo de recuperación · umbral elegido **0,175** · **3 de 3** ataques frenados y **0** falsos positivos del filtro.
 5. **Versiones con las que se ha ejecutado:** Python 3.12.4 · numpy 2.0.0 · pandas 2.2.2 · matplotlib 3.9.0 · scikit-learn 1.9.1 · statsmodels 0.15.0 · seaborn 0.13.2 · tensorflow 2.21.0. La GRU usa las semillas 42, 43 y 44 (su horquilla es de 0,13 puntos: en otra máquina puede cambiar el último decimal).
@@ -24,7 +26,6 @@ Los **8 ficheros del equipo** + **1 hoja por persona** (equipo de 2 → 10 fiche
 | `README.md` | Este fichero |
 | `autoevaluacion_nauzet.md` · `autoevaluacion_juanjo.md` | Una hoja por persona, con la coevaluación dentro |
 | `data/` | Los cuatro datos del curso, sin modificar |
-| `practicas/` (extra) | Los 7 cuadernos oficiales `S12_01`–`S12_07` **con los ejercicios resueltos y ejecutados**. La rúbrica dice que los cuadernos de práctica no se suben: están como material de estudio |
 
 ## Reparto del trabajo y revisión
 
@@ -38,7 +39,7 @@ Los **8 ficheros del equipo** + **1 hoja por persona** (equipo de 2 → 10 fiche
 ## Uso de la IA
 
 - **Cómo se ha usado:** el material se ha elaborado con asistencia de IA a partir de los cuadernos, el solucionario y la rúbrica oficiales del sprint.
-- **Qué está comprobado:** que los 12 cuadernos se ejecutan de arriba abajo sin errores y **sin internet**; que todas las cifras de los documentos salen de la salida de los cuadernos (comprobación automática, cifra a cifra); que no hay claves ni llamadas de red; y que los datos son sintéticos y sin datos personales.
+- **Qué está comprobado:** que los tres cuadernos de esta entrega se ejecutan de arriba abajo sin errores y **sin internet**; que todas las cifras de los documentos salen de la salida de los cuadernos (comprobación automática, cifra a cifra); que no hay claves ni llamadas de red; y que los datos son sintéticos y sin datos personales.
 - **Qué queda por hacer:** la lectura crítica, la verificación manual y la revisión con la rúbrica son tarea del equipo, no de la IA, y **están pendientes**.
 
 ## Revisión con la rúbrica
