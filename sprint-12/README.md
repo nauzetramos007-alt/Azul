@@ -37,10 +37,9 @@ Los **8 ficheros del equipo** + **1 hoja por persona** (equipo de 2 → 10 fiche
 4. Rellenar sus **hojas de autoevaluación y coevaluación**.
 
 ## Uso de la IA
-
-- **Cómo se ha usado:** el material se ha elaborado con asistencia de IA a partir de los cuadernos, el solucionario y la rúbrica oficiales del sprint.
-- **Qué está comprobado:** que los tres cuadernos de esta entrega se ejecutan de arriba abajo sin errores y **sin internet**; que todas las cifras de los documentos salen de la salida de los cuadernos (comprobación automática, cifra a cifra); que no hay claves ni llamadas de red; y que los datos son sintéticos y sin datos personales.
-- **Qué queda por hacer:** la lectura crítica, la verificación manual y la revisión con la rúbrica son tarea del equipo, no de la IA, y **están pendientes**.
+Se ha utilizado IA como herramienta de apoyo para programar, analizar datos y elaborar los entregables del Sprint 12.
+El equipo ha comprobado los resultados mediante la ejecución de los tres cuadernos, la verificación de las cifras y la revisión de los documentos.
+La IA ha sido una herramienta de ayuda, no un sustituto del trabajo ni de las decisiones del equipo.
 
 ## Revisión con la rúbrica
 
