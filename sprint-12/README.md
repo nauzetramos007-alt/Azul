@@ -21,7 +21,7 @@ Los **8 ficheros del equipo** + **1 hoja por persona** (equipo de 2 → 10 fiche
 | `asistente_rag.ipynb` | Reto parte C y G: RAG con umbral, 25 preguntas evaluadas y 3 ataques de *prompt injection* |
 | `evaluacion_asistente.csv` | Las 25 preguntas evaluadas (acierto, sin fuente, alucinación) |
 | `nota_ia_responsable.md` | Una página: riesgos concretos con su medida y su cifra, y lo que las medidas **no** cubren |
-| `LEEME.md` | Este fichero |
+| `README.md` | Este fichero |
 | `autoevaluacion_nauzet.md` · `autoevaluacion_juanjo.md` | Una hoja por persona, con la coevaluación dentro |
 | `data/` | Los cuatro datos del curso, sin modificar |
 | `practicas/` (extra) | Los 7 cuadernos oficiales `S12_01`–`S12_07` **con los ejercicios resueltos y ejecutados**. La rúbrica dice que los cuadernos de práctica no se suben: están como material de estudio |
