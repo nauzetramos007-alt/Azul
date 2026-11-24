@@ -30,10 +30,9 @@ Semilla: `SEMILLA = 42` (en los dos cuadernos). Versiones con las que se ejecut�
 
 ## Uso de IA
 
-- **Qué se pidió:** ayuda para explicar la importancia por permutación, revisar la redacción de los títulos, comprobar la coherencia entre el texto y las cifras del cuaderno y hacer de **lector no técnico** en la prueba de los 30 segundos.
-- **Qué se revisó:** cada cifra sale de la ejecución del cuaderno (apartados 9, 10, 11 y 14); todo se calcula sobre el test, con el modelo y el umbral elegidos en **validación**; los datos son sintéticos y no hay datos personales ni claves.
-- **Qué se cambió:** un título propuesto decía «el depósito evita las cancelaciones», y el gráfico mide lo que **pesa** en el modelo, no la causa; y tras la prueba de los 30 segundos se quitó la sigla «AP» y se explicó el AUC en la misma casilla.
-- **Cómo se comprobó:** los dos cuadernos se ejecutaron de arriba abajo tras cada cambio y se comparó el PNG generado con el que se entrega (idéntico byte a byte) y las cifras una por una con el informe.
+Se ha utilizado IA como herramienta de apoyo para programar, analizar datos y elaborar los entregables del Sprint 12.
+El equipo ha comprobado los resultados mediante la ejecución de los tres cuadernos, la verificación de las cifras y la revisión de los documentos.
+La IA ha sido una herramienta de ayuda, no un sustituto del trabajo ni de las decisiones del equipo.
 
 ## Notas sobre las evaluaciones (para que nada se dé por hecho que no se hizo)
 
