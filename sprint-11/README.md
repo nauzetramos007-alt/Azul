@@ -84,13 +84,10 @@ Solucion_S11/
 3. **Privacidad y licencias:** las fotos reales pueden tener personas reconocibles o material de terceros. Medida: nada de fotos en el repositorio, solo fotos propias o con licencia abierta anotando autor y licencia, y borrado/pixelado de personas.
 4. **Automatizar de más:** con 77 % de acierto entre las aceptadas, 1 de cada 4 fotos que el modelo decide solo está mal. Medida: umbral 0,70 + **muestreo humano del 10 %** de las aceptadas + revisión obligatoria de las clases con peor recall (camping).
 
-## 7. Uso de la IA (declarado)
-
-- **Qué se pidió a la IA:** (1) que explicara con un ejemplo la diferencia entre *congelar* la base y hacer *fine-tuning*, y por qué se usa una tasa de aprendizaje pequeña; (2) que propusiera hipótesis para las fotos mal clasificadas; (3) que revisara la redacción del informe y del README; (4) que ayudara a plantear la regla para elegir el umbral de confianza.
-- **Qué se revisó a mano:** **cada hipótesis se contrastó mirando la foto** (con un filtro de mediana para quitar el ruido y leyendo el dibujo por zonas); **todas las cifras** del cuaderno y del informe salen de la celda «Cifras para el informe» de la ejecución real, no de la IA; se comprobó que no hay claves, datos personales ni rutas personales en los ficheros.
-- **Qué se cambió o se descartó:** la IA propuso como causa de los errores «iluminación» y «resolución», que **no explican nada** en dibujos sintéticos de 48 px (todas las fotos tienen el mismo tamaño y el brillo es aleatorio) → descartado. También propuso *data augmentation* como mejora segura: **lo medimos y no mejoró** (0,850 frente a 0,883), así que el informe dice lo contrario de lo que sugería la IA.
-- **Un fallo concreto que hemos detectado (y qué hacemos con él):** el modelo clasificó `camping/img_020.png` como **casa rural con un 95 % de confianza** y acierta (el dibujo es una casa): **la etiqueta está mal**. Ese es justo el caso peligroso, porque **ningún umbral lo detecta**. Medida: no confiar solo en el umbral, **muestreo humano del 10 %** de las fotos aceptadas y auditoría de etiquetas. Este caso está analizado en el informe (`analisis_errores.md`, apartado 4).
-- **Aviso:** el dataset es **sintético**; los resultados con fotos reales serán distintos. No se ha usado IA generativa para crear ninguna imagen ni ningún resultado.
+## 7. Uso de la IA 
+Se ha utilizado IA como herramienta de apoyo para programar, analizar datos y elaborar los entregables del Sprint 12.
+El equipo ha comprobado los resultados mediante la ejecución de los tres cuadernos, la verificación de las cifras y la revisión de los documentos.
+La IA ha sido una herramienta de ayuda, no un sustituto del trabajo ni de las decisiones del equipo.
 
 ## 8. Quién hizo qué
 
