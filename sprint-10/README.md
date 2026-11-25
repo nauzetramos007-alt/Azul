@@ -105,10 +105,10 @@ Si el cuaderno no encuentra el CSV, lo descarga automáticamente desde el reposi
 
 ## 5 · Uso de la IA (declaración)
 
-- **Dónde se ha usado.** Para entender conceptos, revisar la claridad del informe y del README y preparar código repetitivo, como bucles de variantes y *bootstrap*. El resumen completo está en la sección 17 del informe.
-- **Qué se ha comprobado.** El cuaderno se ha ejecutado de principio a fin. Las cifras del informe proceden de la salida real del cuaderno, no de respuestas de la IA. También se han comprobado las funciones y los resultados.
-- **Un fallo de la IA que se detectó.** En la variante de regresión, el texto que interpretaba el *bootstrap* tenía el signo invertido: decía «la red se equivoca menos» cuando el MAE indicaba lo contrario. Se detectó comparando la explicación con los MAE de la tabla, se corrigió la condición y se añadió al cuaderno una aclaración sobre el signo. La IA puede explicar con seguridad algo que está mal; por eso es necesario comprobar sus respuestas.
-- **Privacidad.** No se ha compartido ningún dato personal ni ninguna clave. Los datos del curso son sintéticos.
+## Uso de la IA
+Se ha utilizado IA como herramienta de apoyo para programar, analizar datos y elaborar los entregables del Sprint 12.
+El equipo ha comprobado los resultados mediante la ejecución de los tres cuadernos, la verificación de las cifras y la revisión de los documentos.
+La IA ha sido una herramienta de ayuda, no un sustituto del trabajo ni de las decisiones del equipo.
 
 ---
 
