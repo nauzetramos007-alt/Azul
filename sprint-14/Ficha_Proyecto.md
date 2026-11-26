@@ -25,7 +25,7 @@
 
 | **Fuente (enlace)** | **Licencia** | **Tamaño** | **Variables clave** | **Limitaciones previstas** |
 |---|---|---|---|---|
-| [TodoFP – Ministerio de Educación](https://todofp.es/inicio.html) | Por verificar | 214 registros | Familia, grado, denominación, código, duración, modalidad, módulos y titulación | Datos incompletos, cambios normativos y necesidad de verificar las fuentes oficiales |
+| [TodoFP – Ministerio de Educación](https://todofp.es/inicio.html) | CC BY 4.0 (Reutilización abierta sector público)| 214 registros | Familia, grado, denominación, código, duración, modalidad, módulos y titulación | Datos incompletos, cambios normativos y necesidad de verificar las fuentes oficiales |
 
 *Base de datos estructurada con 15 campos relevantes por ciclo formativo. Detalle en `plan_datos_licencias.md`.*
 
