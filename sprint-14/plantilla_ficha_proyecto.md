@@ -24,8 +24,10 @@
 - **Decisión concreta que mejorará** (y qué pasa hoy sin el modelo):Mejorara la rapidez a la hora de encontar informacion y al dia de hoy sin este modelo la gente puede tardar mas tiempo y encontrar informacion de otros FP y no se dan cuenta  
 
 ## 4. Datos
+
 | Fuente (enlace) | Licencia | Tamaño | Variables clave | Limitaciones previstas |
-|Oficiales - https://todofp.es/inicio.html|CC BY 4.0|---|---|---|
+| :--- | :--- | :--- | :--- | :--- |
+| [Oficiales - TodoFP](https://todofp.es/inicio.html) | CC BY 4.0 (Reutilización abierta sector público) | — | — | — |
 | | | | | |
 
 *Debe ser real, accesible y con licencia. Detalle en `plan_datos_licencias.md`.*
