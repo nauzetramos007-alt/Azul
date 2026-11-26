@@ -17,7 +17,8 @@
 
 ## 2. Brief elegido y pregunta de negocio
 - **Brief:** 3 Asistente FP
-- **Pregunta de negocio en una frase:** *«¿Podemos ayudar al alumnado a encontrar y elegir el ciclo de Formación Profesional (FP) que mejor se adapte a sus intereses y necesidades?
+- **Pregunta de negocio en una frase:**
+- *«¿Podemos ayudar al alumnado a encontrar y elegir el ciclo de Formación Profesional (FP) que mejor se adapte a sus intereses y necesidades?
 
 ## 3. Cliente y decisión que se apoyará
 - **Quién usará el resultado:** Todas las personas que quieran buscar informacion sobre las FP
