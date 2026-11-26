@@ -3,25 +3,25 @@
 > **Entrega antes de las 14:30 del día 1.** El docente responde **go / no-go** al empezar el día 2. Máximo una página: si no cabe, resume.
 > Borra las notas en cursiva al rellenar.
 
-**Equipo (nombre de la consultora):** ______ · **Fecha:** ______ · **Versión:** 1
+**Equipo (nombre de la consultora):** Azul · **Fecha:** 26/11/2026 · **Versión:** 1
 
 ## 1. Equipo y roles iniciales
 | Persona | Rol en el Sprint 14 | Rotación prevista (S15 / S16) |
 |---|---|---|
-| | Scrum Master | |
-| | Responsable técnico | |
-| | Responsable de datos | |
-| | Responsable de IA responsable | |
+| | Scrum Master |Nauzet |
+| | Responsable técnico |Juanjo |
+| | Responsable de datos |Nauzet |
+| | Responsable de IA responsable |Juanjo |
 
 *(Con 3 personas, una asume dos roles. Los roles rotan cada sprint.)*
 
 ## 2. Brief elegido y pregunta de negocio
-- **Brief:** 1 Demanda turística · 2 Cultivos · 3 Asistente FP · 4 Energía · Libre (tacha lo que no).
-- **Pregunta de negocio en una frase:** *«¿Podemos … para que el cliente pueda …?»* ______
+- **Brief:** 3 Asistente FP
+- **Pregunta de negocio en una frase:** *«¿Podemos … para que el cliente pueda …?»* Crearemos una herramienta para orienatr al alumnado sobre las FP y creemos que si lo haremos pero el limite es el tiempo
 
 ## 3. Cliente y decisión que se apoyará
-- **Quién usará el resultado:** ______
-- **Decisión concreta que mejorará** (y qué pasa hoy sin el modelo): ______
+- **Quién usará el resultado:** Todas las personas que quieran buscar informacion sobre las FP
+- **Decisión concreta que mejorará** (y qué pasa hoy sin el modelo): 
 
 ## 4. Datos
 | Fuente (enlace) | Licencia | Tamaño | Variables clave | Limitaciones previstas |
