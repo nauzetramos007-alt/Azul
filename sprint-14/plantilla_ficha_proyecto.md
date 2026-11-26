@@ -19,6 +19,8 @@
 - **Brief:** 3 Asistente FP
 - **Pregunta de negocio en una frase:** *«¿Podemos … para que el cliente pueda …?»* Crearemos una herramienta para orienatr al alumnado sobre las FP y creemos que si lo haremos pero el limite es el tiempo
 
+¿Podemos ayudar al alumnado a encontrar y elegir el ciclo de Formación Profesional (FP) que mejor se adapte a sus intereses y necesidades?
+
 ## 3. Cliente y decisión que se apoyará
 - **Quién usará el resultado:** Todas las personas que quieran buscar informacion sobre las FP
 - **Decisión concreta que mejorará** (y qué pasa hoy sin el modelo):Mejorara la rapidez a la hora de encontar informacion y al dia de hoy sin este modelo la gente puede tardar mas tiempo y encontrar informacion de otros FP y no se dan cuenta  
