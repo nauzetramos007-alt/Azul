@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2021-7556 Real Decreto 262/2021, de 13 de abril, por el que se establece el Curso de especialización en Implementación de redes 5G y se fijan los aspectos básicos del currículo." />
+    <title>BOE-A-2021-7556 Real Decreto 262/2021, de 13 de abril, por el que se establece el Curso de especialización en Implementación de redes 5G y se fijan los aspectos básicos del currículo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-7556"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2021-7556" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#date_document" content="2021-04-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#number" content="262" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4170"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5923"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2021-7556" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2021-04-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#number" content="262" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4170"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5923"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2021/04/13/262"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 262/2021, de 13 de abril, por el que se establece el Curso de especialización en Implementación de redes 5G y se fijan los aspectos básicos del currículo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2021-05-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/262/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2021-7556" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2021-7556" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2021-7556" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2021-7556" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2021-7556" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2021-7556" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2021-7556" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2021-7556</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2021-7555"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2021-7557"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2021-7556</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 262/2021, de 13 de abril, por el que se establece el Curso de especialización en Implementación de redes 5G y se fijan los aspectos básicos del currículo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 109, de 7 de mayo de 2021, páginas 54582 a 54598 (17 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Formación Profesional</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2021-7556</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2021/04/13/262" title="Permalink ELI">https://www.boe.es/eli/es/rd/2021/04/13/262</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2021/05/07/pdfs/BOE-A-2021-7556.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2021-7556" href="/diario_boe/epub.php?id=BOE-A-2021-7556">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2021-7556">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su redacción dada por la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en su artículo 39.6 que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">La Ley Orgánica 4/2011, de 11 de marzo, complementaria de la Ley de Economía Sostenible, por la que se modifican las Leyes Orgánicas 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, 2/2006, de 3 de mayo, de Educación, y 6/1985, de 1 de julio, del Poder Judicial, modificó determinados aspectos de la Ley Orgánica 5/2002, de 19 de junio. Entre ellos se encontraba la adición de un nuevo apartado 3 al artículo 10 de la misma, según el cual el Gobierno, previa consulta a las comunidades autónomas y mediante Real Decreto, podía crear cursos de especialización para completar las competencias de quienes dispusieran de un título de formación profesional.</p>
+        <p class="parrafo">Por tanto, y a efectos de la Clasificación Internacional Normalizada de la Educación (CINE-11), los cursos de especialización se considerarán un programa secuencial de los títulos de referencia que dan acceso a los mismos.</p>
+        <p class="parrafo">Por su parte, la Ley Orgánica 2/2006, de 3 de mayo en su artículo 6.3 y 6.4 establece, en relación con la formación profesional, que el Gobierno fijará los objetivos, competencias, contenidos, resultados de aprendizaje y criterios de evaluación del currículo básico. Los contenidos del currículo básico requerirán el 50 por 100 de los horarios para las comunidades autónomas que tengan lengua cooficial y el 60 por 100 para aquellas que no la tengan.</p>
+        <p class="parrafo">El Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, regula en su artículo 27 los cursos de especialización de formación profesional e indica los requisitos y condiciones a que deben ajustarse dichos cursos de especialización. En el mismo artículo se indica que versarán sobre áreas que impliquen profundización en el campo de conocimiento de los títulos de referencia, o bien una ampliación de las competencias que se incluyen en los mismos. Por tanto, en cada curso de especialización se deben especificar los títulos de formación profesional que dan acceso al mismo.</p>
+        <p class="parrafo">En este sentido los cursos de especialización deben responder de forma rápida a las innovaciones que se produzcan en el sistema productivo, así como a ámbitos emergentes que complementen la formación incluida en los títulos de referencia.</p>
+        <p class="parrafo">Asimismo, el artículo 9 del citado real decreto, establece la estructura de los cursos de especialización y se indica en el artículo 27 que, dada la naturaleza de los mismos, se requiere la especificación completa de la formación; no obstante, las administraciones educativas podrán incorporar especificaciones puntuales en razón de las características del sector productivo de su territorio.</p>
+        <p class="parrafo">A estos efectos, procede determinar para cada curso de especialización de formación profesional su identificación, el perfil profesional, el entorno profesional, la prospectiva en el sector o sectores, las enseñanzas del curso de especialización y los parámetros básicos de contexto formativo.</p>
+        <p class="parrafo">Así, este real decreto, conforme a lo previsto en el Real Decreto 1147/2011, de 29 de julio, establece y regula, en los aspectos y elementos básicos antes indicados, el curso de especialización de formación profesional del sistema educativo en Implementación de redes 5G.</p>
+        <p class="parrafo">En relación con el contenido de carácter básico del presente Real Decreto, se ha recurrido a una norma reglamentaria para establecer bases estatales conforme con el Tribunal Constitucional, que admite que «excepcionalmente» las bases puedan establecerse mediante normas reglamentarias en determinados supuestos, como ocurre en el presente caso, cuando «resulta complemento indispensable para asegurar el mínimo común denominador establecido en las normas legales básicas» (STC 25/1983, de 7 de abril, 32/1983, de 28 de abril, y 42/1988, de 22 de marzo).</p>
+        <p class="parrafo">Asimismo, cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, entre ellos los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En la tramitación de este real decreto se han cumplido los trámites establecidos en la Ley 50/1997, de 27 de noviembre, del Gobierno, en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.</p>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <p class="parrafo">En el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas, ha emitido dictamen el Consejo Escolar del Estado y han informado el Consejo General de la Formación Profesional, y el Ministerio de Política Territorial y Función Pública.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación y Formación Profesional, y previa deliberación del Consejo de Ministros en su reunión del día 13 de abril de 2021,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Este real decreto tiene por objeto el establecimiento del curso de especialización de formación profesional en Implementación de redes 5G, con carácter oficial y validez en todo el territorio nacional, así como de los aspectos básicos de su currículo.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Identificación del curso de especialización, perfil profesional, entorno profesional y prospectiva del curso de especialización en el sector o sectores</h5>
+        <h5 class="articulo">Artículo 2. Identificación.</h5>
+        <p class="parrafo">El curso de especialización en Implementación de redes 5G queda identificado para todo el territorio nacional por los siguientes elementos:</p>
+        <p class="parrafo_2">Denominación: Implementación de redes 5G.</p>
+        <p class="parrafo">Nivel: Formación Profesional de Grado Medio.</p>
+        <p class="parrafo">Duración: 300 horas.</p>
+        <p class="parrafo">Familia Profesional: Electricidad y Electrónica. (Únicamente a efectos de clasificación de las enseñanzas de formación profesional)</p>
+        <p class="parrafo">Referente en la Clasificación Internacional Normalizada de la Educación: P-3.5.4</p>
+        <h5 class="articulo">Artículo 3. Perfil profesional del curso de especialización.</h5>
+        <p class="parrafo">El perfil profesional del curso de especialización en Implementación de redes 5G queda determinado por su competencia general y sus competencias profesionales, personales y sociales.</p>
+        <h5 class="articulo">Artículo 4. Competencia general.</h5>
+        <p class="parrafo">La competencia general de este curso de especialización consiste en implementar y mantener la infraestructura de las redes 5G y los equipos de interconexión que residen en los centros de datos aplicando la normativa y reglamentación vigente, los protocolos de calidad, privacidad, seguridad digital y riesgos laborales, asegurando su funcionalidad y respeto al medio ambiente.</p>
+        <h5 class="articulo">Artículo 5. Competencias profesionales, personales y sociales.</h5>
+        <p class="parrafo">Las competencias profesionales, personales y sociales de este curso de especialización son las que se relacionan a continuación:</p>
+        <p class="parrafo_2">a) Obtener los datos necesarios para realizar las operaciones asociadas al montaje y mantenimiento de las instalaciones de una red 5G a partir de la documentación técnica.</p>
+        <p class="parrafo">b) Instalar, configurar y mantener los elementos componentes de la infraestructura (canalizaciones, cableado, mástiles, antenas, radioenlaces, soporte lógico, entre otros) de una red 5G en condiciones de calidad, seguridad y respeto al medio ambiente.</p>
+        <p class="parrafo">c) Instalar, configurar y mantener los equipos de acceso a redes de comunicación y los protocolos de comunicaciones que faciliten la conectividad entre la parte pública y privada de una red 5G.</p>
+        <p class="parrafo">d) Verificar el funcionamiento de la infraestructura realizando pruebas funcionales y de comprobación para su puesta en servicio.</p>
+        <p class="parrafo">e) Elaborar la documentación técnica y administrativa para cumplir con la reglamentación vigente asociada a los procesos de montaje y de mantenimiento de las instalaciones de una red 5G.</p>
+        <p class="parrafo">f) Aplicar los protocolos y las medidas preventivas de riesgos laborales y protección ambiental durante el proceso productivo para evitar daños en las personas y en el entorno laboral y ambiental.</p>
+        <p class="parrafo">g) Actuar con responsabilidad y autonomía en el ámbito de su competencia, organizando y desarrollando el trabajo asignado cooperando o trabajando en equipo con otros profesionales en el entorno de trabajo.</p>
+        <p class="parrafo">h) Adaptarse a las nuevas situaciones laborales originadas por cambios tecnológicos y organizativos en los procesos productivos, actualizando sus conocimientos utilizando los recursos existentes para el aprendizaje a lo largo de la vida y las tecnologías de la comunicación y de la información.</p>
+        <p class="parrafo">i) Resolver de forma responsable las incidencias relativas a su actividad, identificando las causas que las provocan dentro del ámbito de su competencia y autonomía.</p>
+        <p class="parrafo">j)  Comunicarse eficazmente, respetando la autonomía y competencia de las distintas personas que intervienen en el ámbito de su trabajo.</p>
+        <p class="parrafo">k) Aplicar procedimientos de calidad, de accesibilidad universal y de «diseño para todas las personas» en las actividades profesionales incluidas en los procesos de producción o prestación de servicios.</p>
+        <h5 class="articulo">Artículo 6. Entorno profesional.</h5>
+        <p class="parrafo">1. Las personas que hayan obtenido el certificado que acredita la superación de este curso de especialización podrán ejercer su actividad en empresas, públicas y privadas, del sector de la Economía y la Industria digital, cuyas actividades tengan una tendencia a la instalación y mantenimiento de las redes 5G.</p>
+        <p class="parrafo">2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:</p>
+        <p class="parrafo_2">a) Técnico instalador en infraestructuras de redes 5G.</p>
+        <p class="parrafo">b) Técnico mantenedor en infraestructuras de redes 5G.</p>
+        <p class="parrafo">c) Operador en remoto de interconexiones de redes 5G.</p>
+        <p class="parrafo">d) Técnico Instalador de dispositivos de interconexión de redes 5G.</p>
+        <p class="parrafo">e) Técnico Mantenedor de dispositivos de interconexión de redes 5G.</p>
+        <h5 class="articulo">Artículo 7. Prospectiva del curso de especialización en el sector o sectores.</h5>
+        <p class="parrafo">Las administraciones educativas tendrán en cuenta, para la implantación de la oferta, la valoración de las siguientes consideraciones en su territorio:</p>
+        <p class="parrafo_2">a) Las redes 5G introducen nuevas tecnologías e infraestructuras en las que se apoyarán las principales soluciones habilitadoras para la transformación digital como Internet de las cosas, <em>Big Data</em>, robótica y realidad virtual. Este nuevo paradigma de las comunicaciones requerirá conocimientos específicos tanto para su instalación como para su mantenimiento.</p>
+        <p class="parrafo">b) La tecnología 5G permitirá y establecerá comunicaciones críticas en tiempo real, por lo que se requerirá que el servicio esté siempre disponible y, en caso de fallar, estar el menor tiempo posible deshabilitado. Para ello se necesitarán especialistas que conozcan la tecnología y puedan actuar con rapidez y sin fallos.</p>
+        <p class="parrafo">c) Dado que las redes 5G requerirán un mayor número de antenas desplegadas y de más infraestructura, será necesario de un elevado número de especialistas que puedan dar cobertura a la red en casos de instalación y mantenimiento.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Enseñanzas del curso de especialización y parámetros básicos de contexto</h5>
+        <h5 class="articulo">Artículo 8. Objetivos generales.</h5>
+        <p class="parrafo">Los objetivos generales de este curso de especialización son los siguientes:</p>
+        <p class="parrafo_2">a) Analizar la normativa y la documentación técnica de la infraestructura de redes 5G para la obtención de datos asociados a las operaciones de montaje y mantenimiento.</p>
+        <p class="parrafo">b) Ubicar y fijar elementos físicos de la infraestructura (canalizaciones, cableado, mástiles, antenas, radioenlaces, entre otros) de una red 5G para su instalación y mantenimiento.</p>
+        <p class="parrafo">c) Identificar y evaluar el soporte lógico asociado a una red 5G para su instalación, configuración y mantenimiento.</p>
+        <p class="parrafo">d) Identificar y analizar equipos de acceso a redes de comunicación para instalar, configurar y mantener la conectividad entre la parte pública y privada de una red 5G.</p>
+        <p class="parrafo">e) Identificar y analizar los protocolos de comunicaciones para instalar, configurar y mantener la conectividad entre la parte pública y privada de una red 5G.</p>
+        <p class="parrafo">f) Aplicar pruebas funcionales y de comprobación de la infraestructura para verificar su funcionamiento.</p>
+        <p class="parrafo">g) Redactar informes técnicos de instalación, configuración y mantenimiento siguiendo los procedimientos establecidos para elaborar la documentación técnica y administrativa asociada a los procesos de montaje y de mantenimiento de las instalaciones de una red 5G.</p>
+        <p class="parrafo">h) Analizar los riesgos ambientales y laborales asociados a la actividad profesional, relacionándolos con las causas que los producen, a fin de fundamentar las medidas preventivas que se van a adoptar, y aplicar los protocolos correspondientes para evitar daños en uno mismo, en las demás personas, en el entorno y en el medio ambiente.</p>
+        <p class="parrafo">i) Analizar y utilizar los recursos existentes para el aprendizaje a lo largo de la vida y las tecnologías de la información y la comunicación para aprender y actualizar sus conocimientos, reconociendo las posibilidades de mejora profesional y personal, para adaptarse a diferentes situaciones profesionales y laborales.</p>
+        <p class="parrafo">j) Desarrollar trabajos en equipo y valorar su organización, participando con tolerancia y respeto, y tomar decisiones colectivas o individuales para actuar con responsabilidad y autonomía.</p>
+        <p class="parrafo">k) Adoptar y valorar soluciones creativas ante problemas y contingencias que se presentan en el desarrollo de los procesos de trabajo, para resolver de forma responsable las incidencias de su actividad.</p>
+        <p class="parrafo">l) Aplicar técnicas de comunicación, adaptándose a los contenidos que se van a transmitir, a su finalidad y a las características de los receptores, para asegurar la eficacia del proceso.</p>
+        <p class="parrafo">m) Analizar y aplicar las técnicas necesarias para dar respuesta a la accesibilidad universal y al «diseño para todas las personas».</p>
+        <p class="parrafo">n) Aplicar y analizar las técnicas necesarias para mejorar los procedimientos de calidad del trabajo en el proceso de aprendizaje y del sector productivo de referencia.</p>
+        <h5 class="articulo">Artículo 9. Módulos profesionales.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este curso de especialización:</p>
+        <p class="parrafo_2">a) Quedan desarrollados en el anexo I de este real decreto, cumpliendo lo previsto en el artículo 10.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">b) Son los que a continuación se relacionan:</p>
+        <p class="parrafo_2">5053. Implementación de redes 5G.</p>
+        <p class="parrafo">5054. Mantenimiento de infraestructuras y redes 5G.</p>
+        <p class="parrafo_2">2. Las administraciones educativas podrán implantar de manera íntegra el curso de especialización objeto de este real decreto en cuanto a diseño curricular y duración. En caso de optar por complementar el currículo básico en el marco de sus competencias se regirán por lo dispuesto en el artículo 6.3 y 6.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Espacios y equipamientos.</h5>
+        <p class="parrafo">1. Los espacios necesarios para el desarrollo de las enseñanzas de este curso de especialización son los establecidos en el anexo II de este real decreto.</p>
+        <p class="parrafo">2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza aprendizaje con la ergonomía y la movilidad requeridas dentro del mismo.</p>
+        <p class="parrafo">b) Deberán cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo.</p>
+        <p class="parrafo">c) Deberán respetar los espacios o superficies de seguridad que exijan las máquinas y equipos en funcionamiento.</p>
+        <p class="parrafo">d) Respetarán la normativa sobre prevención de riesgos laborales, la normativa sobre seguridad y salud en el puesto de trabajo y cuantas otras normas sean de aplicación.</p>
+        <p class="parrafo_2">3. Los espacios formativos establecidos podrán ser ocupados por diferentes grupos que cursen el mismo u otros cursos de especialización, o etapas educativas.</p>
+        <p class="parrafo">4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.</p>
+        <p class="parrafo">5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar al alumnado la adquisición de los resultados de aprendizaje y la calidad de la enseñanza. Además deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) El equipamiento (equipos, máquinas, etc.) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y de prevención de riesgos y con cuantas otras sean de aplicación.</p>
+        <p class="parrafo">b) La cantidad y características del equipamiento deberán estar en función del número de personas matriculadas y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.</p>
+        <p class="parrafo_2">6. Las administraciones competentes velarán para que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.</p>
+        <h5 class="articulo">Artículo 11. Profesorado.</h5>
+        <p class="parrafo">1. La docencia de los módulos profesionales que constituyen las enseñanzas de este curso de especialización corresponde al profesorado del Cuerpo de Catedráticos de Enseñanza Secundaria, del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">2. Las titulaciones requeridas para acceder a los cuerpos docentes citados son, con carácter general, las establecidas en el artículo 13 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">3. El profesorado especialista tendrá atribuida la competencia docente de los módulos profesionales especificados en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">4. El profesorado especialista deberá cumplir los requisitos generales exigidos para el ingreso en la función pública docente establecidos en el artículo 12 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">5. Además, con el fin de garantizar que se da respuesta a las necesidades de los procesos involucrados en el módulo profesional, es necesario que el profesorado especialista acredite al inicio de cada nombramiento una experiencia profesional reconocida en el campo laboral correspondiente, debidamente actualizada, de al menos dos años de ejercicio profesional en los cuatro años inmediatamente anteriores al nombramiento.</p>
+        <p class="parrafo">6. Para el profesorado de los centros de titularidad privada, de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios para la impartición de los módulos profesionales que conforman el curso de especialización son las incluidas en el anexo III B) de este real decreto. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los objetivos de los módulos profesionales expresados en resultados de aprendizaje, y, si dichos elementos citados no estuvieran incluidos, además de la titulación deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.</p>
+        <p class="parrafo">7. Las administraciones competentes velarán para que el profesorado que imparta los módulos profesionales cumpla con los requisitos especificados y garantizar así la calidad de estas enseñanzas.</p>
+        <p class="parrafo">8. Dada la naturaleza de estos cursos de especialización, el profesorado de centros públicos y privados deberá demostrar que posee los conocimientos suficientes sobre los contenidos de los módulos profesionales a impartir en dicho curso.</p>
+        <h5 class="articulo">Artículo 12. Requisitos de los centros que impartan los cursos de especialización.</h5>
+        <p class="parrafo">Los centros docentes que oferten estos cursos de especialización deberán cumplir, además de lo establecido en este real decreto, el requisito de impartir alguno de los títulos que dan acceso a los mismos y que figuran en el artículo 13 de este real decreto.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Acceso</h5>
+        <h5 class="articulo">Artículo 13. Requisitos de acceso al curso de especialización.</h5>
+        <p class="parrafo">Para acceder al curso de especialización en Implementación de redes 5G es necesario estar en posesión de alguno de los siguientes títulos:</p>
+        <p class="parrafo_2">a) Título de Técnico en Sistemas Microinformáticos y Redes, establecido por el Real Decreto 1691/2007, de 14 de diciembre, por el que se establece el título de Técnico en Sistemas Microinformáticos y Redes y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">b) Título de Técnico en Instalaciones Eléctricas y Automáticas, establecido por el Real Decreto 177/2008, de 8 de febrero, por el que se establece el título de Técnico en Instalaciones Eléctricas y Automáticas y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">c) Título de Técnico en Instalaciones de Telecomunicaciones, establecido por el Real Decreto 1632/2009, de 30 de octubre, por el que se establece el título de Técnico en Instalaciones de Telecomunicaciones y se fijan sus enseñanzas mínimas.</p>
+        <h5 class="articulo">Disposición adicional primera. Regulación del ejercicio de la profesión.</h5>
+        <p class="parrafo">El curso de especialización establecido en este real decreto no constituye una regulación del ejercicio de profesión regulada alguna.</p>
+        <h5 class="articulo">Disposición adicional segunda. Oferta a distancia de este curso de especialización.</h5>
+        <p class="parrafo">Los módulos profesionales que forman las enseñanzas de este curso de especialización podrán ofertarse a distancia, siempre que se garantice que el alumnado pueda conseguir los resultados de aprendizaje de estos, de acuerdo con lo dispuesto en este real decreto. Para ello, las administraciones educativas, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias y dictarán las instrucciones precisas.</p>
+        <h5 class="articulo">Disposición adicional tercera. Accesibilidad universal en las enseñanzas de este curso de especialización.</h5>
+        <p class="parrafo">1. Las administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este curso de especialización los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en «diseño para todas las personas».</p>
+        <p class="parrafo">2. Asimismo, dichas administraciones adoptarán las medidas necesarias para que este alumnado pueda acceder y cursar dicho curso de especialización en las condiciones establecidas en la disposición final segunda del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Titulaciones habilitantes a efectos de docencia</h5>
+        <p class="parrafo">1. A los efectos del artículo 11.2 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.2 de la Ley Orgánica, 2/2006, de 3 de mayo, de Educación y en la disposición adicional decimoquinta de la Ley Orgánica 4/2007, de 12 de abril, por la que se modifica la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, excepcionalmente habilitarán a efectos de docencia en centros de titularidad pública las titulaciones recogidas en el anexo III A) de este real decreto para las distintas especialidades del profesorado.</p>
+        <p class="parrafo">2. A los efectos del artículo 11.6 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.2 de la Ley Orgánica, 2/2006, de 3 de mayo y en la disposición adicional decimoquinta de la Ley Orgánica 4/2007, de 12 de abril, excepcionalmente habilitarán a efectos de docencia para impartir módulos profesionales en centros de titularidad privada, de otras administraciones distintas a la educativa las titulaciones recogidas en el anexo III B) de este real decreto.</p>
+        <h5 class="articulo">Disposición final primera. Título competencial.</h5>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <h5 class="articulo">Disposición final segunda. Implantación del nuevo currículo.</h5>
+        <p class="parrafo">Las administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2022-2023. No obstante, podrán anticipar al año académico 2021-2022 la implantación de este curso de especialización.</p>
+        <h5 class="articulo">Disposición final tercera. Entrada en vigor.</h5>
+        <p class="parrafo">Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 13 de abril de 2021.</p>
+        <p class="firma_rey">FELIPE R.</p>
+        <p class="firma_ministro">La Ministra de Educación y Formación Profesional,</p>
+        <p class="firma_ministro">MARÍA ISABEL CELAÁ DIÉGUEZ</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo">
+          <strong>Módulo profesional: Implementación de redes 5G.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5053.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Instala elementos de infraestructuras de redes 5G siguiendo procedimientos establecidos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado las etapas del proceso de instalación de los componentes de una red 5G según las especificaciones de la documentación técnica.</p>
+        <p class="parrafo">b)	Se ha realizado el acopio de recursos y medios necesarios para acometer el montaje de la infraestructura de una red 5G.</p>
+        <p class="parrafo">c)	Se ha realizado el replanteo de la instalación que garantice la viabilidad del montaje.</p>
+        <p class="parrafo">d)	Se han realizado operaciones de montaje de mástiles, antenas, radioenlaces, soporte lógico, entre otros.</p>
+        <p class="parrafo">e)	Se ha tendido el cableado de la infraestructura de una red 5G.</p>
+        <p class="parrafo">f)	Se han comprobado los parámetros correspondientes a la alimentación eléctrica, sujeción mecánica y otros que aseguren la prestación del servicio de comunicaciones.</p>
+        <p class="parrafo">g)	Se ha aplicado la normativa de seguridad en el proceso de instalación.</p>
+        <p class="parrafo">h)	Se han configurado los interfaces de los elementos del soporte lógico que permitan la gestión de forma remota.</p>
+        <p class="parrafo">i)	Verifica el montaje de las instalaciones y equipos cumpliendo los procedimientos establecidos.</p>
+        <p class="parrafo">j)	Se ha documentado el trabajo de instalación según protocolos establecidos.</p>
+        <p class="parrafo">2. Instala nodos de interconexión de redes 5G asegurando la conexión entre la parte pública y la privada.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha comprobado la compatibilidad de los dispositivos según la documentación técnica.</p>
+        <p class="parrafo">b)	Se han instalado y verificado los interfaces y módulos de adaptación de las líneas de comunicación.</p>
+        <p class="parrafo">c)	Se ha verificado que el dispositivo cumple con los parámetros correspondientes.</p>
+        <p class="parrafo">d)	Se han realizado las conexiones entre las líneas de comunicaciones y el dispositivo que permite la comunicación entre la red pública y privada.</p>
+        <p class="parrafo">e)	Se ha documentado el trabajo de instalación realizado de acuerdo con los procedimientos establecidos.</p>
+        <p class="parrafo">3. Configura dispositivos de comunicaciones de redes 5G ajustando los servicios de conectividad.</p>
+        <p class="parrafo">Criterios de evaluación: </p>
+        <p class="parrafo">a)	Se han habilitado los servicios de conectividad para configurar el equipo de comunicaciones.</p>
+        <p class="parrafo">b)	Se han configurado los parámetros funcionales de los dispositivos de comunicaciones.</p>
+        <p class="parrafo">c)	Se han comprobado los Indicadores Clave de Rendimiento (KPI) para la toma de decisiones en cuanto a los umbrales de funcionamiento y mejoras del rendimiento.</p>
+        <p class="parrafo">d)	Se han establecido alarmas y alertas para asegurar la prestación de los servicios.</p>
+        <p class="parrafo">e)	Se han utilizado herramientas de gestión remota para cargar y modificar los parámetros de configuración de los dispositivos de comunicaciones.</p>
+        <p class="parrafo">f)	Se han realizado pruebas finales de los dispositivos para verificar los servicios y los parámetros de funcionamiento.</p>
+        <p class="parrafo">g)	Se han documentado los procesos de configuración y de prueba de los dispositivos de comunicaciones.</p>
+        <p class="parrafo">4. Configura y verifica protocolos de comunicaciones de nodos de interconexión de redes 5G asegurando su funcionalidad.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han configurado los protocolos de comunicación de los enrutadores de conexión con redes externas.</p>
+        <p class="parrafo">b)	Se han configurado los protocolos de comunicación que permiten la interconexión de redes locales virtuales a través de redes públicas.</p>
+        <p class="parrafo">c)	Se ha proporcionado conectividad con el exterior según indicaciones de la empresa operadora de comunicaciones.</p>
+        <p class="parrafo">d)	Se ha verificado la funcionalidad de los dispositivos de interconexión mediante pruebas de los servicios.</p>
+        <p class="parrafo">e)	Se han documentado las tareas realizadas de acuerdo con los procedimientos establecidos.</p>
+        <p class="parrafo">5. Realiza operaciones de ajuste y puesta en servicio de instalaciones y equipos de redes 5G aplicando procedimientos establecidos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han comprobado las rutas alternativas y los elementos redundantes verificando la disponibilidad de las mismas.</p>
+        <p class="parrafo">b)	Se ha comprobado la capacidad de las líneas y los parámetros funcionales de los servicios ajustándolos a los niveles prefijados según normativa de calidad.</p>
+        <p class="parrafo">c)	Se han establecido los parámetros de seguridad física y las restricciones de acceso.</p>
+        <p class="parrafo">d)	Se ha verificado la conectividad y el estado de los equipos según normativa y parámetros de prestación del servicio.</p>
+        <p class="parrafo">e)	Se han documentado los procesos de comprobación y verificación con el fin de registrar las tareas realizadas de acuerdo con los procedimientos establecidos.</p>
+        <p class="parrafo">6. Cumple las normas de prevención de riesgos laborales y de protección ambiental, identificando los riesgos asociados, las medidas y los equipos para prevenirlos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="pÁrrafo">a)	Se han identificado los riesgos y el nivel de peligrosidad que suponen la manipulación de los materiales, herramientas, útiles, y máquinas.</p>
+        <p class="pÁrrafo">b)	Se han manejado las máquinas respetando las normas de seguridad.</p>
+        <p class="pÁrrafo">c)	Se han identificado las causas más frecuentes de accidentes en la manipulación de materiales y herramientas, entre otros.</p>
+        <p class="pÁrrafo">d)	Se han descrito los elementos de seguridad (protecciones, alarmas, pasos de emergencia, entre otros) de las máquinas y los equipos de protección individual (calzado, protección ocular e indumentaria, entre otros) que se deben emplear en las distintas operaciones de montaje y mantenimiento.</p>
+        <p class="pÁrrafo">e)	Se ha relacionado la manipulación de materiales, herramientas y máquinas con las medidas de seguridad y de protección personal requeridas. </p>
+        <p class="pÁrrafo">f)	Se han determinado las medidas de seguridad y de protección personal que se deben adoptar en la preparación y ejecución de las operaciones de montaje y mantenimiento de las instalaciones de una red 5G, así como de sus instalaciones asociadas.</p>
+        <p class="pÁrrafo">g)	Se han identificado las posibles fuentes de contaminación del entorno ambiental.</p>
+        <p class="pÁrrafo">h)	Se han clasificado los residuos generados para su retirada selectiva.</p>
+        <p class="parrafo">i)	Se ha valorado el orden y la limpieza de instalaciones y equipos como primer factor de prevención de riesgos.</p>
+        <p class="parrafo">
+          <strong>Duración: 110 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Instalación de elementos de la infraestructura de redes 5G:</p>
+        <p class="parrafo">–	Etapas del proceso de instalación.</p>
+        <p class="parrafo">–	Montaje de elementos físicos de la infraestructura de redes 5G:</p>
+        <p class="parrafo">•	Documentación técnica:</p>
+        <p class="parrafo">○	Manuales de fabricantes.</p>
+        <p class="parrafo">○	Manuales de calidad.</p>
+        <p class="parrafo">○	Planes de montaje.</p>
+        <p class="parrafo">○	Planos y esquemas de la instalación.</p>
+        <p class="parrafo">•	Elementos de la instalación:</p>
+        <p class="parrafo">○	Mástiles.</p>
+        <p class="parrafo">○	Antenas.</p>
+        <p class="parrafo">○	Radioenlaces.</p>
+        <p class="parrafo">○	Cableado. Estándares.</p>
+        <p class="parrafo">○	Soporte lógico.</p>
+        <p class="parrafo">○	Alimentación eléctrica.</p>
+        <p class="parrafo">○	Sujeción mecánica.</p>
+        <p class="parrafo">–	Normativas de seguridad:</p>
+        <p class="parrafo">•	En instalaciones y equipos electrónicos.</p>
+        <p class="parrafo">•	En trabajos verticales y en alturas.</p>
+        <p class="parrafo">–	Informe técnico de instalación de componentes de la infraestructura.</p>
+        <p class="parrafo">Instalación de nodos de interconexión de redes 5G:</p>
+        <p class="parrafo">–	Dispositivos de interconexión de redes 5G:</p>
+        <p class="parrafo">•	Requisitos de implantación.</p>
+        <p class="parrafo">•	Compatibilidad entre redes públicas y privadas.</p>
+        <p class="parrafo">•	Especificaciones de fábrica de unidades de conexionado.</p>
+        <p class="parrafo">•	Interfaces y módulos de adaptación.</p>
+        <p class="parrafo">–	Informes técnicos de instalación de nodos de interconexión.</p>
+        <p class="parrafo">Configuración de dispositivos de comunicaciones de redes 5G:</p>
+        <p class="parrafo">–	Servicios de conectividad en redes 5G.</p>
+        <p class="parrafo">–	Indicadores Clave de Rendimiento (KPI):</p>
+        <p class="parrafo">•	Tipos.</p>
+        <p class="parrafo">•	Parámetros.</p>
+        <p class="parrafo">•	Valores óptimos.</p>
+        <p class="parrafo">–	Dispositivos de comunicación a redes externas:</p>
+        <p class="parrafo">•	Configuración. Virtualización de redes. Redes definidas por software.</p>
+        <p class="parrafo">•	Parámetros funcionales:</p>
+        <p class="parrafo">○	A redes externas configurados.</p>
+        <p class="parrafo">○	A redes externas mantenidos.</p>
+        <p class="parrafo">•	Herramientas de gestión remota.</p>
+        <p class="parrafo">•	Pruebas de configuración de servicios.</p>
+        <p class="parrafo">•	Documentación técnica.</p>
+        <p class="parrafo">Configuración y verificación de los protocolos de comunicaciones de nodos de interconexión de redes 5G:</p>
+        <p class="parrafo">–	Protocolos de comunicación en redes 5G:</p>
+        <p class="parrafo">•	Redes públicas.</p>
+        <p class="parrafo">•	Redes privadas.</p>
+        <p class="parrafo">–	Conectividad con el exterior.</p>
+        <p class="parrafo">–	Principales operadoras de comunicaciones 5G.</p>
+        <p class="parrafo">–	Planes de pruebas de servicios de interconexión.</p>
+        <p class="parrafo">–	Documentación de los procesos realizados.</p>
+        <p class="parrafo">Realización de operaciones de ajuste y puesta en servicio de las instalaciones y equipos de redes 5G:</p>
+        <p class="parrafo">–	Parámetros de prestación de servicio.</p>
+        <p class="parrafo">–	Disponibilidad del servicio:</p>
+        <p class="parrafo">•	Rutas alternativas.</p>
+        <p class="parrafo">•	Elementos redundantes.</p>
+        <p class="parrafo">–	Parámetros funcionales.</p>
+        <p class="parrafo">–	Especificaciones técnicas de los fabricantes.</p>
+        <p class="parrafo">–	Seguridad y restricciones de acceso.</p>
+        <p class="parrafo">–	Informes técnicos puesta en servicio.</p>
+        <p class="parrafo">Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo">–	Identificación de riesgos asociados al montaje y mantenimiento de instalaciones de una red 5G.</p>
+        <p class="parrafo">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">–	Prevención de riesgos laborales en las operaciones de montaje y mantenimiento de las instalaciones de una red 5G. Trabajos en altura, riesgos eléctricos, entre otros.</p>
+        <p class="parrafo">–	Equipos de protección individual.</p>
+        <p class="parrafo">–	Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">–	Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">–	Métodos / normas de orden y limpieza.</p>
+        <p class="parrafo">–	Protección ambiental.</p>
+        <p class="parrafo">–	Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <p class="parrafo">Orientaciones pedagógicas:</p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de instalación, y configurar de la infraestructura de redes 5G.</p>
+        <p class="parrafo">Las funciones de instalación y configuración de redes 5G incluye aspectos como:</p>
+        <p class="parrafo">–	La identificación de las etapas del proceso de instalación de redes 5G de los elementos, recursos y medios necesarios.</p>
+        <p class="parrafo">–	La instalación, montaje y configuración de los elementos componentes de las infraestructuras y de redes 5G.</p>
+        <p class="parrafo">–	El ajuste, medida y verificación de parámetros de redes 5G.</p>
+        <p class="parrafo">–	La verificación de la funcionalidad de las redes 5G.</p>
+        <p class="parrafo">–	La realización de documentos técnicos y administrativos.</p>
+        <p class="parrafo">–	La aplicación de la normativa y documentación técnica sobre calidad, seguridad y prevención de riesgos laborales y protección medio ambiental.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a estas funciones se aplican en:</p>
+        <p class="parrafo">–	La instalación de infraestructuras de redes 5G.</p>
+        <p class="parrafo">–	La configuración de infraestructuras de redes 5G.</p>
+        <p class="parrafo">–	La asistencia técnica en remoto en la resolución de incidencias de redes 5G.</p>
+        <p class="parrafo">–	La instalación y configuración de dispositivos de interconexión de redes 5G.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), c), d), e), f), g), h), i), j), k), l), m) y n) del curso de especialización, y las competencias profesionales, personales y sociales a), b), c), d), e), f), g), h), i), j) y k) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo profesional versarán sobre:</p>
+        <p class="parrafo">–	Interpretación de la documentación técnica y normativa de instalación, montaje y configuración de redes 5G.</p>
+        <p class="parrafo">–	Elaboración e interpretación de esquemas de las instalaciones.</p>
+        <p class="parrafo">–	Análisis y aplicación de los protocolos para garantizar la conectividad de redes 5G entre la parte pública y privada.</p>
+        <p class="parrafo">–	Instalación y configuración de redes 5G.</p>
+        <p class="parrafo">–	Verificación de la funcionalidad de redes 5G.</p>
+        <p class="parrafo">–	Elaboración de documentación técnica y administrativa.</p>
+        <p class="parrafo">–	Cumplimiento de la normativa de seguridad, calidad, prevención de riesgos laborales y protección ambiental</p>
+        <p class="parrafo">
+          <strong>Módulo profesional: Mantenimiento de infraestructuras y redes 5G.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5054.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Realiza operaciones de mantenimiento preventivo de instalaciones y equipos de redes 5G aplicando planes establecidos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han analizado los planes de mantenimiento preventivo establecidos.</p>
+        <p class="parrafo">b)	Se han establecido las fases a ejecutar para realizar el mantenimiento de la infraestructura, equipos y servicios a mantener.</p>
+        <p class="parrafo">c)	Se han identificado las medidas a realizar en los equipos e instalaciones y las operaciones de mantenimiento indicadas en la normativa.</p>
+        <p class="parrafo">d)	Se han documentado las tareas y valores obtenidos en las distintas fases de aplicación de los planes de mantenimiento.</p>
+        <p class="parrafo">e)	Se han documentado propuestas de mejora en el rendimiento de la red 5G.</p>
+        <p class="parrafo">2. Repara averías en infraestructuras y equipos de redes 5G relacionando las disfunciones detectadas con las causas que las producen.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha obtenido la información de los sistemas de alertas y alarmas para la localización de averías y disfunciones.</p>
+        <p class="parrafo">b)	Se ha identificado la causa de la avería o disfunción.</p>
+        <p class="parrafo">c)	Se ha reparado la avería o disfunción.</p>
+        <p class="parrafo">d)	Se han realizado pruebas funcionales para verificar la conectividad de los dispositivos a las redes.</p>
+        <p class="parrafo">e)	Se han recogido los resultados de las inspecciones realizadas.</p>
+        <p class="parrafo">3. Resuelve incidencias en elementos de infraestructuras y equipos de redes 5G aplicando procedimientos establecidos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha realizado un diagnóstico y localización de la incidencia y/o alerta.</p>
+        <p class="parrafo">b)	Se han realizado las medidas de los parámetros de funcionamiento.</p>
+        <p class="parrafo">c)	Se han utilizado herramientas medios y equipos de gestión remota de incidencias.</p>
+        <p class="parrafo">d)	Se ha tenido en cuenta la documentación técnica y normativa.</p>
+        <p class="parrafo">e)	Se ha resuelto la incidencia.</p>
+        <p class="parrafo">f)	Se ha documentado la detección, diagnóstico y solución de la incidencia.</p>
+        <p class="parrafo">4. Comprueba las instalaciones afectadas por averías e incidencias, manteniendo la conectividad de las redes.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado las instalaciones afectadas por las averías, disfunciones e incidencias.</p>
+        <p class="parrafo">b)	Se han utilizado herramientas, medios y equipos de comprobación de acceso remoto.</p>
+        <p class="parrafo">c)	Se ha verificado que se cumplen los requisitos de conectividad.</p>
+        <p class="parrafo">d)	Se ha comprobado que la capacidad de las líneas cumple con los niveles prefijados.</p>
+        <p class="parrafo">e)	Se ha comprobado que se mantienen los parámetros funcionales de los servicios.</p>
+        <p class="parrafo">f)	Se ha verificado que se cumplen los valores de los parámetros de seguridad física y restricciones de acceso.</p>
+        <p class="parrafo">g)	Se ha verificado la puesta en servicio de las instalaciones.</p>
+        <p class="parrafo">h)	Se han documentado los procesos de comprobación y verificación con el fin de registrar las tareas realizadas.</p>
+        <p class="parrafo">
+          <strong>Duración: 55 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Operaciones de mantenimiento preventivo:</p>
+        <p class="parrafo">–	Calidad de una red 5G. Planes de calidad.</p>
+        <p class="parrafo">–	Planes de mantenimiento.</p>
+        <p class="parrafo">–	Mejoras de rendimiento.</p>
+        <p class="parrafo">–	Documentación de los resultados.</p>
+        <p class="parrafo">Reparación de averías en infraestructuras y equipos de redes 5G:</p>
+        <p class="parrafo">–	Averías características de la infraestructura de una red 5G:</p>
+        <p class="parrafo">•	Tipologías de averías.</p>
+        <p class="parrafo">•	Diagnóstico y localización de averías. Herramientas de acceso remoto.</p>
+        <p class="parrafo">–	Reparación de averías. Equipos utilizados.</p>
+        <p class="parrafo">–	Documentación de los resultados.</p>
+        <p class="parrafo">Resolución de incidencias:</p>
+        <p class="parrafo">–	Incidencias:</p>
+        <p class="parrafo">•	Tipos.</p>
+        <p class="parrafo">•	Parámetros de detección.</p>
+        <p class="parrafo">•	Fuentes de detección. Usuarios, Herramientas de gestión, alertas.</p>
+        <p class="parrafo">•	Soluciones a las incidencias.</p>
+        <p class="parrafo">–	Herramientas para gestión remota de incidencias.</p>
+        <p class="parrafo">–	Informe técnico de resolución de incidencias.</p>
+        <p class="parrafo">Comprobación de las instalaciones y equipos de redes 5G:</p>
+        <p class="parrafo">–	Herramientas e instrumentos de comprobación de acceso remoto.</p>
+        <p class="parrafo">–	Procedimientos de comprobación de una red 5G:</p>
+        <p class="parrafo">•	Parámetros funcionales y de prestación de servicio.</p>
+        <p class="parrafo">–	Especificaciones técnicas de fabricantes.</p>
+        <p class="parrafo">–	Documentación de las comprobaciones realizadas.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas. </strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de mantenimiento de infraestructura y redes 5G.</p>
+        <p class="parrafo">Las funciones del mantenimiento de infraestructuras y de redes 5G incluye aspectos como:</p>
+        <p class="parrafo">–	La identificación de las etapas del proceso de mantenimiento de redes 5G de los elementos, recursos y medios necesarios.</p>
+        <p class="parrafo">–	La selección del tipo de mantenimiento de la infraestructura y redes 5G </p>
+        <p class="parrafo">–	La localización de averías y disfunciones de la infraestructura y redes 5G.</p>
+        <p class="parrafo">–	La asistencia técnica en remoto cuando proceda de la infraestructura y redes 5G.</p>
+        <p class="parrafo">–	El ajuste, medida y verificación de parámetros de la infraestructura y redes 5G. </p>
+        <p class="parrafo">–	La verificación de la funcionalidad de la infraestructura y redes 5G </p>
+        <p class="parrafo">–	La realización de documentos técnicos y administrativos. </p>
+        <p class="parrafo">–	La aplicación de la normativa y documentación técnica sobre calidad, seguridad y prevención de riesgos laborales y protección medio ambiental.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a estas funciones se aplican en:</p>
+        <p class="parrafo">–	El mantenimiento de infraestructuras de redes 5G.</p>
+        <p class="parrafo">–	La configuración de infraestructuras de redes 5G.</p>
+        <p class="parrafo">–	La asistencia técnica en remoto en la resolución de incidencias de redes 5G.</p>
+        <p class="parrafo">–	El mantenimiento de dispositivos de interconexión de redes 5G.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), c), d), e), f), g), h), i), j), k), l), m) y n) del curso de especialización, y las competencias profesionales, personales y sociales a), b), c), d), e), f), g), h), i), j) y k) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo profesional versarán sobre:</p>
+        <p class="parrafo">–	Operaciones de mantenimiento de la infraestructura de redes 5G.</p>
+        <p class="parrafo">–	Localización de averías y disfunciones.</p>
+        <p class="parrafo">–	Corrección de anomalías de la infraestructura de redes.</p>
+        <p class="parrafo">–	Asistencia técnica en remoto de resolución de incidencias.</p>
+        <p class="parrafo">–	Reinstalación y reconfiguración de dispositivos de interconexión.</p>
+        <p class="parrafo">–	Verificación de la funcionalidad de redes.</p>
+        <p class="parrafo">–	Cumplimiento de la normativa de seguridad, calidad, prevención de riesgos laborales y protección ambiental.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla">Superficie m²</p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">30 alumnos</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">20 alumnos</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">120</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">90</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Equipamientos</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Sistemas de proyección.</p>
+            <p class="cuerpo_tabla_izq">Ordenadores instalados en red.</p>
+            <p class="cuerpo_tabla_izq">Medios audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq">Antenas, radioenlaces 4G y 5G.</p>
+            <p class="cuerpo_tabla_izq">Cableado de fibra óptica.</p>
+            <p class="cuerpo_tabla_izq">Internet, Ethernet.</p>
+            <p class="cuerpo_tabla_izq">Estación base distribuida.</p>
+            <p class="cuerpo_tabla_izq">RACKS.</p>
+            <p class="cuerpo_tabla_izq">Aplicaciones para pruebas de conectividad.</p>
+            <p class="cuerpo_tabla_izq">Herramientas, medios y equipos de pruebas de conectividad.</p>
+            <p class="cuerpo_tabla_izq">Herramientas para trabajos eléctricos y mecánicos.</p>
+            <p class="cuerpo_tabla_izq">Equipos de fuerza.</p>
+            <p class="cuerpo_tabla_izq">Antenas GPS.</p>
+            <p class="cuerpo_tabla_izq">Dispositivos inalámbricos.</p>
+            <p class="cuerpo_tabla_izq">Dispositivos de conexión redes externas.</p>
+            <p class="cuerpo_tabla_izq">Analizadores de cableado.</p>
+            <p class="cuerpo_tabla_izq">Aplicaciones específicas para medida de parámetros de redes móviles.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III A)</h5>
+        <h5 class="anexo_tit">Especialidades del profesorado con atribución docente en los módulos profesionales del curso de especialización en Implementación de redes 5G </h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulo profesional</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Especialidad del profesorado</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Cuerpo</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5053. Implementación de redes 5G.</p>
+            <p class="cuerpo_tabla_izq">5054. Mantenimiento de infraestructuras y redes 5G.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">○ Equipos Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">○ Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">○ Sistemas y Aplicaciones informáticas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">○ Profesores Técnicos de Formación Profesional</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">○ Profesor Especialista.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III B)</h5>
+        <h5 class="anexo_tit">Titulaciones requeridas para impartir los módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos Profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5053. Implementación de redes 5G. </p>
+            <p class="cuerpo_tabla_izq">5054. Mantenimiento de infraestructuras y redes 5G.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">○ Doctor, Licenciado, Ingeniero, Arquitecto o el título de Grado correspondiente u otros títulos equivalentes a efectos de docencia.</p>
+            <p class="cuerpo_tabla_izq">○ Diplomado Universitario, Arquitecto Técnico o Ingeniero Técnico u otros títulos equivalentes a efectos de docencia.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 13/04/2021</li>
+  <li>Fecha de publicación: 07/05/2021</li>
+  <li>Fecha de entrada en vigor: 08/05/2021</li>
+  <li>Aplicable en la forma indicada en la disposición final 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 2, 9, 11, el anexo III, las referencias indicadas y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 2, 9, 11, el anexo III, las referencias indicadas y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>el Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+      <li>la Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>el art. 10.3 de la Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Currículo</li>
+  <li>Electrónica</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Informática</li>
+  <li>Redes de telecomunicación</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

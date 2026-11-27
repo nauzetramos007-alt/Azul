@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2021-7557 Real Decreto 263/2021, de 13 de abril, por el que se establece el Curso de especialización en Modelado de la información de la construcción (BIM) y se fijan los aspectos básicos del currículo." />
+    <title>BOE-A-2021-7557 Real Decreto 263/2021, de 13 de abril, por el que se establece el Curso de especialización en Modelado de la información de la construcción (BIM) y se fijan los aspectos básicos del currículo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-7557"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2021-7557" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#date_document" content="2021-04-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#number" content="263" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1617"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3085"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2021-7557" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2021-04-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#number" content="263" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1617"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3085"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2021/04/13/263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 263/2021, de 13 de abril, por el que se establece el Curso de especialización en Modelado de la información de la construcción (BIM) y se fijan los aspectos básicos del currículo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2021-05-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2021/04/13/263/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2021-7557" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2021-7557" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2021-7557" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2021-7557" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2021-7557" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2021-7557" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2021-7557" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2021-7557</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2021-7556"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2021-7558"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2021-7557</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 263/2021, de 13 de abril, por el que se establece el Curso de especialización en Modelado de la información de la construcción (BIM) y se fijan los aspectos básicos del currículo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 109, de 7 de mayo de 2021, páginas 54599 a 54629 (31 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Formación Profesional</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2021-7557</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2021/04/13/263" title="Permalink ELI">https://www.boe.es/eli/es/rd/2021/04/13/263</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2021/05/07/pdfs/BOE-A-2021-7557.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2021-7557" href="/diario_boe/epub.php?id=BOE-A-2021-7557">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2021-7557">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, en su redacción dada por la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en su artículo 39.6 que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">La Ley Orgánica 4/2011, de 11 de marzo, complementaria de la Ley de Economía Sostenible, por la que se modifican las Leyes Orgánicas 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional; 2/2006, de 3 de mayo, de Educación, y 6/1985, de 1 de julio, del Poder Judicial, modificó determinados aspectos de la Ley Orgánica 5/2002, de 19 de junio. Entre ellos se encontraba la adición de un nuevo apartado 3 al artículo 10 de la misma, según el cual el Gobierno, previa consulta a las comunidades autónomas y mediante Real Decreto, podía crear cursos de especialización para completar las competencias de quienes dispusieran de un título de formación profesional.</p>
+        <p class="parrafo">Por tanto, y a efectos de la Clasificación Internacional Normalizada de la Educación (CINE-11), los cursos de especialización se considerarán un programa secuencial de los títulos de referencia que dan acceso a los mismos.</p>
+        <p class="parrafo">Por su parte, la Ley Orgánica 2/2006, de 3 de mayo, en su artículo 6.3 y 6.4 establece, en relación con la formación profesional, que el Gobierno fijará los objetivos, competencias, contenidos, resultados de aprendizaje y criterios de evaluación del currículo básico. Los contenidos del currículo básico requerirán el 50 por 100 de los horarios para las comunidades autónomas que tengan lengua cooficial y el 60 por 100 para aquellas que no la tengan.</p>
+        <p class="parrafo">El Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, regula en su artículo 27 los cursos de especialización de formación profesional e indica los requisitos y condiciones a que deben ajustarse dichos cursos de especialización. En el mismo artículo se indica que versarán sobre áreas que impliquen profundización en el campo de conocimiento de los títulos de referencia, o bien una ampliación de las competencias que se incluyen en los mismos. Por tanto, en cada curso de especialización se deben especificar los títulos de formación profesional que dan acceso al mismo.</p>
+        <p class="parrafo">En este sentido los cursos de especialización deben responder de forma rápida a las innovaciones que se produzcan en el sistema productivo, así como a ámbitos emergentes que complementen la formación incluida en los títulos de referencia.</p>
+        <p class="parrafo">Asimismo, el artículo 9 del citado real decreto, establece la estructura de los cursos de especialización y se indica en el artículo 27, que dada la naturaleza de los mismos, se requiere la especificación completa de la formación; no obstante, las administraciones educativas podrán incorporar especificaciones puntuales en razón de las características del sector productivo de su territorio.</p>
+        <p class="parrafo">A estos efectos, procede determinar para cada curso de especialización de formación profesional su identificación, el perfil profesional, el entorno profesional, la prospectiva en el sector o sectores, las enseñanzas del curso de especialización y los parámetros básicos de contexto formativo.</p>
+        <p class="parrafo">Con el fin de facilitar el reconocimiento de créditos entre el curso de especialización y las enseñanzas conducentes a títulos universitarios y viceversa, y de acuerdo con el artículo 10.3.g) del Real Decreto 1147/2011, de 29 de julio, se establecerá la equivalencia de cada módulo profesional con los créditos del Sistema Europeo de Transferencia y Acumulación de Créditos (ECTS) para todo el Estado.</p>
+        <p class="parrafo">Así, este real decreto, conforme a lo previsto en el Real Decreto 1147/2011, de 29 de julio, establece y regula, en los aspectos y elementos básicos antes indicados, el curso de especialización de formación profesional del sistema educativo en Modelado de la información de la construcción (BIM).</p>
+        <p class="parrafo">En relación con el contenido de carácter básico del presente Real Decreto, se ha recurrido a una norma reglamentaria para establecer bases estatales conforme con el Tribunal Constitucional, que admite que «excepcionalmente» las bases puedan establecerse mediante normas reglamentarias en determinados supuestos, como ocurre en el presente caso, cuando «resulta complemento indispensable para asegurar el mínimo común denominador establecido en las normas legales básicas» (STC 25/1983, de 7 de abril, 32/1983, de 28 de abril, y 42/1988, de 22 de marzo).</p>
+        <p class="parrafo">Asimismo, cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, entre ellos los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En la tramitación de este real decreto se han cumplido los trámites establecidos en la Ley 50/1997, de 27 de noviembre, del Gobierno; en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.</p>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <p class="parrafo">En el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas, ha emitido dictamen el Consejo Escolar del Estado y han informado el Consejo General de la Formación Profesional, y el Ministerio de Política Territorial y Función Pública.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación y Formación Profesional, y previa deliberación del Consejo de Ministros en su reunión del día 13 de abril de 2021,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Este real decreto tiene por objeto el establecimiento del curso de especialización de formación profesional en Modelado de la información de la construcción (BIM) con carácter oficial y validez en todo el territorio nacional, así como de los aspectos básicos de su currículo.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Identificación del curso de especialización, perfil profesional, entorno profesional y prospectiva del curso de especialización en el sector o sectores</h5>
+        <h5 class="articulo">Artículo 2. Identificación.</h5>
+        <p class="parrafo">El curso de especialización en Modelado de la información de la construcción (BIM) queda identificado para todo el territorio nacional por los siguientes elementos:</p>
+        <p class="parrafo_2">Denominación: Modelado de la información de la construcción (BIM).</p>
+        <p class="parrafo">Nivel: Formación Profesional de Grado Superior.</p>
+        <p class="parrafo">Duración: 600 horas.</p>
+        <p class="parrafo">Familia Profesional: Instalación y Mantenimiento. (Únicamente a efectos de clasificación de las enseñanzas de formación profesional.)</p>
+        <p class="parrafo">Rama de conocimiento: Ingeniería y Arquitectura.</p>
+        <p class="parrafo">Equivalencia en créditos ECTS: 36.</p>
+        <p class="parrafo">Referente en la Clasificación Internacional Normalizada de la Educación: P-5.5.4.</p>
+        <h5 class="articulo">Artículo 3. Perfil profesional del curso de especialización.</h5>
+        <p class="parrafo">El perfil profesional del curso de especialización en Modelado de la información de la construcción (BIM) queda determinado por su competencia general y sus competencias profesionales, personales y sociales.</p>
+        <h5 class="articulo">Artículo 4. Competencia general.</h5>
+        <p class="parrafo">La competencia general de este curso de especialización consiste en desarrollar y modelar la información gráfica y no gráfica de proyectos de Arquitectura, Ingeniería y Construcción bajo la metodología BIM en sus diferentes dimensiones, así como colaborar en los procesos de los proyectos, respetando los requisitos del cliente (EIR, <em>Employer´s Information Requeriments)</em> y las prescripciones establecidas en el Plan de Ejecución BIM (BEP, <em>Building Execution Plan),</em> entre otras.</p>
+        <h5 class="articulo">Artículo 5. Competencias profesionales, personales y sociales.</h5>
+        <p class="parrafo">Las competencias profesionales, personales y sociales de este curso de especialización son las que se relacionan a continuación:</p>
+        <p class="parrafo_2">a) Elaborar la documentación técnica del proyecto bajo la metodología BIM, sus dimensiones, nivel de detalle y de definición, los flujos de trabajo, los usos BIM, procesos de colaboración, entre otros.</p>
+        <p class="parrafo">b) Determinar y representar los procesos de trabajo entre las diferentes especialidades del proyecto según los requisitos establecidos.</p>
+        <p class="parrafo">c) Desarrollar objetos BIM de diferentes especialidades introduciendo los parámetros necesarios.</p>
+        <p class="parrafo">d) Identificar los procesos de modelado de información gráfica y no gráfica para obtener información y datos del modelo virtual.</p>
+        <p class="parrafo">e) Desarrollar modelos virtuales con información gráfica y no gráfica de las diferentes especialidades presentes en el proyecto.</p>
+        <p class="parrafo">f) Informar de los resultados y medidas a adoptar tras someter al modelo federado a una detección de colisiones <em>(clash detection).</em></p>
+        <p class="parrafo">g) Configurar plantillas de vistas y planos personalizadas del modelo para la automatización de la generación de documentación.</p>
+        <p class="parrafo">h) Supervisar y controlar el modelo a partir de la asociación de diagramas de planificación de obra.</p>
+        <p class="parrafo">i) Asociar bases de datos de precios al modelo posibilitando la automatización de la generación del presupuesto.</p>
+        <p class="parrafo">j) Obtener magnitudes e indicadores de sostenibilidad y eficiencia energética de los modelos BIM.</p>
+        <p class="parrafo">k) Obtener modelos tridimensionales de nubes de puntos y otras tecnologías a partir del levantamiento del estado actual con tecnología de escáner 3D y el tratamiento de la información.</p>
+        <p class="parrafo">l) Aplicar técnicas de realidad aumentada, mixta y virtual a los modelos BIM para la obtención de gemelos digitales.</p>
+        <p class="parrafo">m) Gestionar y administrar la información de los modelos virtuales susceptibles de ser requeridas en los procesos de gestión del mantenimiento de activos y contribuyendo a las necesidades de economía circular.</p>
+        <p class="parrafo">n) Desarrollar manuales de información para los destinatarios, utilizando las herramientas ofimáticas y de diseño asistido por ordenador para elaborar la documentación técnica y administrativa.</p>
+        <p class="parrafo">ñ) Colaborar en el desarrollo de modelos BIM con otros profesionales geográficamente descentralizados para alcanzar los objetivos de la empresa.</p>
+        <p class="parrafo">o) Identificar los procesos susceptibles de ser automatizados, para dar respuesta a los objetivos de proyecto y a los requisitos del cliente.</p>
+        <p class="parrafo">p) Elaborar documentación técnica y administrativa de acuerdo con la legislación vigente y con los requisitos del cliente.</p>
+        <p class="parrafo">q) Adaptarse a las nuevas situaciones laborales, manteniendo actualizados los conocimientos científicos, técnicos y tecnológicos relativos a su entorno profesional, gestionando su formación y los recursos existentes en el aprendizaje a lo largo de la vida y utilizando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">r) Resolver situaciones, problemas o contingencias con iniciativa y autonomía en el ámbito de su competencia, con creatividad, innovación y espíritu de mejora en el trabajo personal y en el de los miembros del equipo.</p>
+        <p class="parrafo">s) Generar entornos seguros en el desarrollo de su trabajo y el de su equipo, supervisando y aplicando los procedimientos de prevención de riesgos laborales y ambientales, de acuerdo con lo establecido por la normativa y los objetivos de la empresa.</p>
+        <p class="parrafo">t) Supervisar y aplicar procedimientos de gestión de calidad, de accesibilidad universal y de «diseño para todas las personas», en las actividades profesionales incluidas en los procesos de producción o prestación de servicios.</p>
+        <h5 class="articulo">Artículo 6. Entorno profesional.</h5>
+        <p class="parrafo">Las personas que hayan obtenido el certificado que acredita la superación de este curso de especialización podrán ejercer su actividad en empresas, públicas y privadas, del sector de arquitectura, ingeniería y construcción que desarrollen proyectos bajo la metodología BIM, cuyas actividades tengan una clara tendencia a la digitalización de los procesos de desarrollo de modelos de información de proyectos y de activos.</p>
+        <p class="parrafo">Las ocupaciones y puestos de trabajo más relevantes son los siguientes:</p>
+        <p class="parrafo_2">a) Modelador BIM.</p>
+        <p class="parrafo">b) Coordinador de modelos BIM.</p>
+        <h5 class="articulo">Artículo 7. Prospectiva del curso de especialización en el sector o sectores.</h5>
+        <p class="parrafo">Las administraciones educativas tendrán en cuenta, para la implantación de la oferta, la valoración de las siguientes consideraciones en su territorio:</p>
+        <p class="parrafo_2">a) Las crecientes exigencias de competitividad y productividad a las que están sometidos los procesos de arquitectura, ingeniería y construcción, junto con la rápida evolución tecnológica de los sistemas de diseño y construcción de edificios e infraestructuras bajo entornos colaborativos a nivel mundial, hacen necesario que estos técnicos tengan una visión global estos aspectos, tendentes a integrarse en un grado cada vez mayor en los diferentes procesos de estos sectores.</p>
+        <p class="parrafo">b) Las tendencias tecnológicas hacia la integración global de la cadena de valor demandan profesionales con competencias en las tecnologías de diseño, construcción y gestión de activos más avanzadas, que den respuesta a la implantación de las mismas en los procesos de diseño, construcción y explotación de edificios e infraestructuras.</p>
+        <p class="parrafo">c) Desde las primeras etapas de concepción de proyectos de edificación e infraestructuras es esencial la evolución que están experimentando los procesos de contratación por medio de documentación, especificaciones y requisitos específicos de la metodología BIM. Esto proporciona a todos los actores del proyecto la información necesaria para acometer el mismo en el nivel de definición y alcance establecidos.</p>
+        <p class="parrafo">d) Los procesos de contratación de obra pública tienden a exigirse y desarrollarse bajo la metodología BIM al proporcionar esta una mayor eficiencia, fiabilidad y transparencia.</p>
+        <p class="parrafo">e) Cobrarán gran interés los modelos virtuales de edificios e infraestructuras para mejorar la eficiencia en la gestión patrimonial y de activos.</p>
+        <p class="parrafo">f) Los procesos de construcción serán más rápidos y eficientes al disponer de maquetas virtuales auditadas.</p>
+        <p class="parrafo">g) Cobrará cada vez más importancia el refuerzo de las competencias de carácter transversal, como el trabajo colaborativo y en equipo, la capacidad de liderazgo, el conocimiento de las tecnologías de la información y comunicación, la visión global, planificación y organización, entre otros.</p>
+        <p class="parrafo">h) La búsqueda de la máxima eficiencia energética, tanto en los procesos de trabajo como en el diseño de soluciones constructivas así como a lo largo de toda la cadena de valor, hace que se deban potenciar, asimismo, los requisitos que impone la economía circular, que afectan a la totalidad del ciclo de vida del proyecto y a la integridad de los sistemas de producción y gestión de la empresa.</p>
+        <p class="parrafo">i) La implantación de técnicas de escáner 3D, realidad virtual, realidad aumentada o realidad mixta, entre otras, tiende a reducir los costes derivados del estudio y análisis de soluciones o visitas.</p>
+        <p class="parrafo">j) La demanda de profesionales cualificados en las técnicas más novedosas en metodología BIM, modelado de información gráfica y no gráfica, introducción de las diferentes dimensiones del proyecto y habilidades en el dominio de software BIM y de los procesos de esta metodología, es considerable y crecerá rápidamente.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Enseñanzas del curso de especialización y parámetros básicos de contexto</h5>
+        <h5 class="articulo">Artículo 8. Objetivos generales.</h5>
+        <p class="parrafo">Los objetivos generales de este curso de especialización son los siguientes:</p>
+        <p class="parrafo_2">a) Analizar documentación de proyecto bajo la metodología BIM, sus dimensiones, nivel de detalle y de definición, los flujos de trabajo, los usos BIM, procesos de colaboración para conocer el alcance de los trabajos.</p>
+        <p class="parrafo">b) Establecer los flujos de trabajo entre las diferentes especialidades del proyecto para utilizar las herramientas informáticas necesarias en función de los requisitos del cliente.</p>
+        <p class="parrafo">c) Modelar objetos BIM de diferentes especialidades introduciendo los parámetros necesarios para disponer de la información gráfica y no gráfica necesaria.</p>
+        <p class="parrafo">d) Manejar las herramientas informáticas necesarias para obtener la información y datos necesarios del modelo virtual.</p>
+        <p class="parrafo">e) Modelar edificios e infraestructuras de diferentes disciplinas y especialidades para disponer de modelos de información del proyecto y del activo.</p>
+        <p class="parrafo">f) Someter a los modelos virtuales a procesos de detección de colisiones <em>(clash detection)</em> para comunicar y resolver las incidencias mejorando la eficiencia del proyecto.</p>
+        <p class="parrafo">g) Diseñar y configurar plantillas de vistas y planos personalizadas del modelo virtual para la automatización de la generación de documentación.</p>
+        <p class="parrafo">h) Asociar modelos BIM a diagramas de planificación de obra para supervisar y controlar las diferentes fases de ejecución.</p>
+        <p class="parrafo">i) Gestionar y mantener bases de datos de costes de construcción para asociarlas a modelos BIM y obtener presupuestos precisos, incluyendo bases de datos de información ambiental y huella de carbono de productos de la construcción y herramientas de cálculo de análisis de ciclo de vida.</p>
+        <p class="parrafo">j) Modelar objetos BIM y configurar los parámetros necesarios para la obtención de las magnitudes e indicadores de sostenibilidad y eficiencia energética de los modelos.</p>
+        <p class="parrafo">k) Operar equipos de mapeo 3D para obtener modelos de nubes de puntos.</p>
+        <p class="parrafo">l) Desarrollar manuales de información para los destinatarios, utilizando las herramientas ofimáticas y de diseño asistido por ordenador para elaborar la documentación técnica y administrativa.</p>
+        <p class="parrafo">m) Analizar y utilizar los recursos y oportunidades de aprendizaje relacionados con la evolución científica, tecnológica y organizativa del sector y las tecnologías de la información y la comunicación, para mantener el espíritu de actualización y adaptarse a nuevas situaciones laborales y personales.</p>
+        <p class="parrafo">n) Desarrollar la creatividad y el espíritu de innovación para responder a los retos que se presentan en los procesos y en la organización del trabajo y de la vida personal.</p>
+        <p class="parrafo">ñ) Evaluar situaciones de prevención de riesgos laborales y de protección ambiental, proponiendo y aplicando medidas de prevención personales y colectivas, de acuerdo con la normativa aplicable en los procesos de trabajo, para garantizar entornos seguros.</p>
+        <p class="parrafo">o) Identificar y proponer las acciones profesionales necesarias, para dar respuesta a la accesibilidad universal y al «diseño para todas las personas».</p>
+        <p class="parrafo">p) Identificar y aplicar parámetros de calidad en los trabajos y actividades realizados en el proceso de aprendizaje, para valorar la cultura de la evaluación y de la calidad y ser capaces de supervisar y mejorar procedimientos de gestión de calidad.</p>
+        <h5 class="articulo">Artículo 9. Módulos profesionales.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este curso de especialización:</p>
+        <p class="parrafo_2">Quedan desarrollados en el anexo I de este real decreto, cumpliendo lo previsto en el artículo 10.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Son los que a continuación se relacionan:</p>
+        <p class="parrafo_2">5055 Metodología BIM.</p>
+        <p class="parrafo">5056 Modelos de arquitectura y estructuras.</p>
+        <p class="parrafo">5057 Modelos de instalaciones mecánicas y sostenibilidad.</p>
+        <p class="parrafo">5058 Modelos de instalaciones eléctricas y comunicaciones.</p>
+        <p class="parrafo">5059 Control, gestión y presupuestos.</p>
+        <p class="parrafo_2">2. Las administraciones educativas podrán implantar de manera íntegra el curso de especialización objeto de este real decreto en cuanto a diseño curricular y duración. En caso de optar por complementar el currículo básico en el marco de sus competencias se regirán por lo dispuesto en el artículo 6.3 y 6.4 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Espacios y equipamientos.</h5>
+        <p class="parrafo">1. Los espacios necesarios para el desarrollo de las enseñanzas de este curso de especialización son los establecidos en el anexo II de este real decreto.</p>
+        <p class="parrafo">2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza/aprendizaje con la ergonomía y la movilidad requeridas dentro del mismo.</p>
+        <p class="parrafo">b) Deberán cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo.</p>
+        <p class="parrafo">c) Deberán respetar los espacios o superficies de seguridad que exijan las máquinas y equipos en funcionamiento.</p>
+        <p class="parrafo">d) Respetarán la normativa sobre prevención de riesgos laborales, la normativa sobre seguridad y salud en el puesto de trabajo y cuantas otras normas sean de aplicación.</p>
+        <p class="parrafo_2">3. Los espacios formativos establecidos podrán ser ocupados por diferentes grupos que cursen el mismo u otros cursos de especialización, o etapas educativas.</p>
+        <p class="parrafo">4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.</p>
+        <p class="parrafo">5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar al alumnado la adquisición de los resultados de aprendizaje y la calidad de la enseñanza. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) El equipamiento (equipos, máquinas, entre otros) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y de prevención de riesgos y con cuantas otras sean de aplicación.</p>
+        <p class="parrafo">b) La cantidad y características del equipamiento deberán estar en función del número de personas matriculadas y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.</p>
+        <p class="parrafo_2">6. Las administraciones competentes velarán para que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.</p>
+        <h5 class="articulo">Artículo 11. Profesorado.</h5>
+        <p class="parrafo">1. La docencia de los módulos profesionales que constituyen las enseñanzas de este curso de especialización corresponde al profesorado del Cuerpo de Catedráticos de Enseñanza Secundaria, del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">2. Las titulaciones requeridas para acceder a los cuerpos docentes citados son, con carácter general, las establecidas en el artículo 13 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">3. El profesorado especialista tendrá atribuida la competencia docente de los módulos profesionales especificados en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">4. El profesorado especialista deberá cumplir los requisitos generales exigidos para el ingreso en la función pública docente establecidos en el artículo 12 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">5. Además, con el fin de garantizar que se da respuesta a las necesidades de los procesos involucrados en el módulo profesional, es necesario que el profesorado especialista acredite al inicio de cada nombramiento una experiencia profesional reconocida en el campo laboral correspondiente, debidamente actualizada, de al menos dos años de ejercicio profesional en los cuatro años inmediatamente anteriores al nombramiento.</p>
+        <p class="parrafo">6. Para el profesorado de los centros de titularidad privada, de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios para la impartición de los módulos profesionales que conforman el curso de especialización son las incluidas en el anexo III C) de este real decreto. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los objetivos de los módulos profesionales expresados en resultados de aprendizaje y, si dichos elementos citados no estuvieran incluidos, además de la titulación deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas con los resultados de aprendizaje.</p>
+        <p class="parrafo">7. Las administraciones competentes velarán para que el profesorado que imparta los módulos profesionales cumpla con los requisitos especificados y garantizar así la calidad de estas enseñanzas.</p>
+        <p class="parrafo">8. Dada la naturaleza de estos cursos de especialización, el profesorado de centros públicos y privados, deberá demostrar que posee los conocimientos suficientes sobre los contenidos de los módulos profesionales a impartir en dicho curso.</p>
+        <h5 class="articulo">Artículo 12. Requisitos de los centros que impartan los cursos de especialización.</h5>
+        <p class="parrafo">Los centros docentes que oferten estos cursos de especialización deberán cumplir, además de los establecidos en este real decreto, el requisito de impartir alguno de los títulos que dan acceso a los cursos y que figuran en el artículo 13 de este real decreto.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Acceso y vinculación a otros estudios</h5>
+        <h5 class="articulo">Artículo 13. Requisitos de acceso al curso de especialización.</h5>
+        <p class="parrafo">Para acceder al curso de especialización en Modelado de la información de la construcción (BIM) es necesario estar en posesión de alguno de los siguientes títulos:</p>
+        <p class="parrafo_2">a) Título de Técnico Superior en Construcciones Metálicas, establecido por Real Decreto 174/2008, de 8 de febrero, por el que se establece el título de Técnico Superior en Construcciones Metálicas y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">b) Título de Técnico Superior en Desarrollo de Proyectos de Instalaciones Térmicas y de Fluidos, establecido por Real Decreto 219/2008, de 15 de febrero, por el que se establece el título de Técnico Superior en Desarrollo de Proyectos de Instalaciones Térmicas y de Fluidos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">c) Título de Técnico Superior en Mantenimiento de Instalaciones Térmicas y de Fluidos, establecido por Real Decreto 220/2008, de 15 de febrero, por el que se establece el título de Técnico Superior en Mantenimiento de Instalaciones Térmicas y de Fluidos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">d) Título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica, establecido por Real Decreto 1177/2008, de 11 de julio, por el que se establece el título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">e) Título de Técnico Superior en Proyectos de Edificación, establecido por Real Decreto 690/2010, de 20 de mayo, por el que se establece el título de Técnico Superior en Proyectos de Edificación y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">f) Título de Técnico Superior en Sistemas Electrotécnicos y Automatizados, establecido por Real Decreto 1127/2010, de 10 de septiembre, por el que se establece el título de Técnico Superior en Sistemas Electrotécnicos y Automatizados y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">g) Título de Técnico Superior en Centrales Eléctricas, establecido por Real Decreto 258/2011, de 28 de febrero, por el que se establece el título de Técnico Superior en Centrales Eléctricas y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">h) Título de Técnico Superior en Energías Renovables, establecido por Real Decreto 385/2011, de 18 de marzo, por el que se establece el título de Técnico Superior en Energías Renovables y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">i) Técnico Superior en Proyectos de Obra Civil, establecido por Real Decreto 386/2011, de 18 de marzo, por el que se establece el título de Técnico Superior en Proyectos de Obra Civil y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">j) Título de Técnico Superior en Sistemas de Telecomunicaciones e Informáticos, establecido por Real Decreto 883/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Sistemas de Telecomunicaciones e Informáticos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">k) Título de Técnico Superior en Técnico Superior en Mecatrónica Industrial, establecido por Real Decreto 1576/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Mecatrónica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">l) Título de Técnico Superior en Automatización y Robótica Industrial, establecido por Real Decreto 1581/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Automatización y Robótica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">m) Título de Técnico Superior en Organización y Control de Obras de Construcción, establecido por Real Decreto 636/2015, de 10 de julio, por el que se establece el título de Técnico Superior en Organización y Control de Obras de Construcción y se fijan los aspectos básicos del currículo.</p>
+        <p class="parrafo">n) Título de Técnico Superior en gestión del agua, establecido por Real Decreto 113/2017, de 17 de febrero, por el que se establece el título de Técnico Superior en gestión del agua y se fijan los aspectos básicos del currículo.</p>
+        <h5 class="articulo">Artículo 14. Vinculación a otros estudios.</h5>
+        <p class="parrafo">A efectos de facilitar el régimen de convalidaciones, en este real decreto se han asignado 36 créditos ECTS entre todos los módulos profesionales de este curso de especialización.</p>
+        <h5 class="articulo">Disposición adicional primera. Regulación del ejercicio de la profesión.</h5>
+        <p class="parrafo">El curso de especialización establecido en este real decreto no constituye una regulación del ejercicio de profesión regulada alguna.</p>
+        <h5 class="articulo">Disposición adicional segunda. Oferta a distancia de este curso de especialización.</h5>
+        <p class="parrafo">Los módulos profesionales que forman las enseñanzas de este curso de especialización podrán ofertarse a distancia, siempre que se garantice que el alumnado pueda conseguir los resultados de aprendizaje de estos, de acuerdo con lo dispuesto en este real decreto. Para ello, las administraciones educativas, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias y dictarán las instrucciones precisas.</p>
+        <h5 class="articulo">Disposición adicional tercera. Accesibilidad universal en las enseñanzas de este curso de especialización.</h5>
+        <p class="parrafo">1. Las administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este curso de especialización los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en «diseño para todas las personas».</p>
+        <p class="parrafo">2. Asimismo, dichas administraciones adoptarán las medidas necesarias para que este alumnado pueda acceder y cursar dicho curso de especialización en las condiciones establecidas en la disposición final segunda del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Titulaciones habilitantes a efectos de docencia.</h5>
+        <p class="parrafo">1. A los efectos del artículo 11.2 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.2 de la Ley Orgánica, 2/2006, de 3 de mayo, de Educación, y en la disposición adicional decimoquinta de la Ley Orgánica 4/2007, de 12 de abril, por la que se modifica la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, habilitarán excepcionalmente a efectos de docencia en centros de titularidad pública las titulaciones recogidas en el anexo III B) de este real decreto para las distintas especialidades del profesorado.</p>
+        <p class="parrafo">2. A los efectos del artículo 11.6 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.2 de la Ley Orgánica 2/2006, de 3 de mayo, y en la disposición adicional decimoquinta de la Ley Orgánica 4/2007, de 12 de abril, excepcionalmente habilitarán a efectos de docencia para impartir módulos profesionales en centros de titularidad privada, de otras administraciones distintas a la educativa las titulaciones recogidas en el anexo III D) de este real decreto.</p>
+        <h5 class="articulo">Disposición final primera. Título competencial.</h5>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <h5 class="articulo">Disposición final segunda. Implantación del nuevo currículo.</h5>
+        <p class="parrafo">Las administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2022-2023. No obstante, podrán anticipar al año académico 2021-2022 la implantación de este curso de especialización.</p>
+        <h5 class="articulo">Disposición final tercera. Entrada en vigor.</h5>
+        <p class="parrafo">Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 13 de abril de 2021.</p>
+        <p class="firma_rey">FELIPE R.</p>
+        <p class="firma_ministro">La Ministra de Educación y Formación Profesional,</p>
+        <p class="firma_ministro">MARÍA ISABEL CELAÁ DIÉGUEZ</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Metodología BIM.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 6.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5055.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Establece el contenido del plan de ejecución BIM determinando el alcance y los procesos del proyecto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han establecido los objetivos del plan de ejecución BIM.</p>
+        <p class="parrafo">b)	Se han definido las dimensiones del proyecto BIM según los requisitos establecidos.</p>
+        <p class="parrafo">c)	Se ha identificado la matriz del nivel de definición (LOD) del proyecto para la información gráfica y no gráfica.</p>
+        <p class="parrafo">d)	Se han definido los usos BIM para cada fase del proyecto.</p>
+        <p class="parrafo">e)	Se ha establecido el software interoperable a utilizar bajo la metodología BIM.</p>
+        <p class="parrafo">2.	Caracteriza procesos de trabajo con aplicaciones interoperables bajo la metodología BIM determinando los flujos de trabajo que den cumplimiento a los requisitos establecidos en el plan de ejecución BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado los procedimientos de modelado de información gráfica y no gráfica.</p>
+        <p class="parrafo">b)	Se han caracterizado y modelado los procesos de trabajo del proyecto.</p>
+        <p class="parrafo">c)	Se han representado los flujos de trabajo entre diferentes plataformas de software BIM.</p>
+        <p class="parrafo">d)	Se han respetado las guías y estándares internacionales en la caracterización de los procesos de trabajo.</p>
+        <p class="parrafo">e)	Se han asociado los procesos de trabajo a los usos BIM para cada fase del proyecto.</p>
+        <p class="parrafo">3.	Opera archivos nativos BIM e IFC utilizando diferentes plataformas de software para alcanzar los objetivos del proyecto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha analizado la interoperabilidad de diferentes plataformas de software BIM.</p>
+        <p class="parrafo">b)	Se ha analizado el concepto y características del estándar IFC (Industry Foundation Classes) en sus diferentes versiones.</p>
+        <p class="parrafo">c)	Se ha operado con archivos nativos procedentes de diferentes plataformas BIM para traducirlos a IFC.</p>
+        <p class="parrafo">d)	Se han revisado archivos procedentes de diferentes plataformas BIM con visores IFC y se ha analizado la pérdida de información.</p>
+        <p class="parrafo">e)	Se ha trabajado de manera colaborativa entre diferentes especialidades del proyecto.</p>
+        <p class="parrafo">4.	Gestiona entregables y comunicaciones del proyecto empleando plataformas en la nube dejando registrada la trazabilidad del intercambio de información.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado las principales vías de comunicación para la gestión de proyectos bajo la metodología BIM.</p>
+        <p class="parrafo">b)	Se han identificado los principales sistemas de gestión de archivos y documentación para el trabajo colaborativo bajo la metodología BIM.</p>
+        <p class="parrafo">c)	Se han utilizado herramientas simplificadas de gestión de proyectos para el intercambio de archivos.</p>
+        <p class="parrafo">d)	Se han utilizado herramientas avanzadas de gestión de proyectos para el intercambio de archivos.</p>
+        <p class="parrafo">e)	Se han utilizado las herramientas de comunicación para asegurar la trazabilidad de las comunicaciones.</p>
+        <p class="parrafo">5.	Revisa y analiza proyectos BIM detectando posibles colisiones, realizando mediciones, entre las diferentes especialidades y las informa proponiendo soluciones.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han federado modelos de diferentes especialidades para analizarlos conjuntamente.</p>
+        <p class="parrafo">b)	Se ha sometido a modelos federados a procesos de detección de colisiones.</p>
+        <p class="parrafo">c)	Se han documentado y comunicado las colisiones detectadas.</p>
+        <p class="parrafo">d)	Se han propuesto medidas correctoras orientadas a minimizar el coste del proyecto.</p>
+        <p class="parrafo">e)	Se han utilizado herramientas informáticas de gestión de proyectos, detección de colisiones, BCF (BIM Collaboration Format), entre otras.</p>
+        <p class="parrafo">f)	Se han obtenido tablas de mediciones del proyecto.</p>
+        <p class="parrafo">6.	Modela el estado actual de emplazamientos aplicando técnicas de digitalización y escaneado 3D del entorno e introduciéndolas en el modelo BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han utilizado sistemas de digitalización y escaneado del estado actual de un entorno.</p>
+        <p class="parrafo">b)	Se han reconocido las herramientas a utilizar para tratar los datos obtenidos por el proceso de escáner 3D.</p>
+        <p class="parrafo">c)	Se ha modelado el estado actual del proyecto a partir de los datos obtenidos con las herramientas de digitalización.</p>
+        <p class="parrafo">d)	Se han depurado los errores procedentes del proceso de digitalización.</p>
+        <p class="parrafo">e)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">
+          <strong>Duración: 55 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Redacción de planes de ejecución BIM determinando el alcance y los procesos de diferentes proyectos:</p>
+        <p class="parrafo">-	Planes de Ejecución BIM.</p>
+        <p class="parrafo">-	Contenido de los planes.</p>
+        <p class="parrafo">-	Dimensiones BIM.</p>
+        <p class="parrafo">-	LOD. Nivel de Definición:</p>
+        <p class="parrafo">•	Nivel de Detalle.</p>
+        <p class="parrafo">•	Nivel de Desarrollo.</p>
+        <p class="parrafo">-	Usos BIM.</p>
+        <p class="parrafo">Caracterización de procesos de trabajo con aplicaciones interoperables bajo la metodología BIM:</p>
+        <p class="parrafo">-	Guías BIM nacionales e internacionales.</p>
+        <p class="parrafo">-	Análisis y diseño de flujos de trabajo.</p>
+        <p class="parrafo">Operación con archivos nativos BIM e IFC utilizando diferentes plataformas de software para alcanzar los objetivos del proyecto:</p>
+        <p class="parrafo">-	Formatos IFC.</p>
+        <p class="parrafo">-	Traducción desde plataformas BIM nativas.</p>
+        <p class="parrafo">-	Trabajo colaborativo.</p>
+        <p class="parrafo">-	Revisión de entregables.</p>
+        <p class="parrafo">Comunicación y entrega de documentación del proyecto BIM:</p>
+        <p class="parrafo">-	Plataformas de gestión de archivos avanzadas.</p>
+        <p class="parrafo">-	Plataformas de gestión de archivos simplificadas.</p>
+        <p class="parrafo">-	Sistemas de comunicación para la organización, gestión y registro de las comunicaciones.</p>
+        <p class="parrafo">Revisión y análisis de proyectos BIM detectando posibles colisiones, realizando mediciones, entre las diferentes:</p>
+        <p class="parrafo">-	Software de revisión y control de calidad.</p>
+        <p class="parrafo">-	Detección de colisiones (Clash detection) e interferencias entre diferentes especialidades.</p>
+        <p class="parrafo">-	Mediciones.</p>
+        <p class="parrafo">-	Compartición de datos.</p>
+        <p class="parrafo">-	Visualizaciones.</p>
+        <p class="parrafo">Digitalización y escaneado 3D:</p>
+        <p class="parrafo">-	Herramientas de digitalización 3D.</p>
+        <p class="parrafo">-	Software de tratamiento de datos procedentes de la digitalización 3D.</p>
+        <p class="parrafo">-	Tratamiento y modelado de datos.</p>
+        <p class="parrafo">-	Programación en BIM.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de gestión de proyectos y la participación en su coordinación según los principios de trabajo de la metodología BIM.</p>
+        <p class="parrafo">La función de adaptación y participación en la coordinación de proyectos bajo la metodología BIM incluye aspectos como:</p>
+        <p class="parrafo">-	Elaboración de planes de ejecución BIM según los requisitos del cliente y las normas internacionales.</p>
+        <p class="parrafo">-	Definición de procesos de trabajo entre las diferentes especialidades.</p>
+        <p class="parrafo">-	Integración de las aplicaciones informáticas de plataformas BIM y otras aplicaciones interoperables.</p>
+        <p class="parrafo">-	Definición y gestión de comunicaciones para el trabajo en entornos colaborativos.</p>
+        <p class="parrafo">-	Revisión y detección de incidencias.</p>
+        <p class="parrafo">-	Utilización de herramientas de digitalización 3D y modelado del entorno.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a esta función se aplican en:</p>
+        <p class="parrafo">-	La modificación y adaptación de los procesos productivos a la metodología BIM.</p>
+        <p class="parrafo">-	La caracterización de parámetros y características de los proyectos bajo la metodología BIM.</p>
+        <p class="parrafo">-	La integración de los procesos de trabajo con los requisitos de la metodología.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), d), e), f), k), l), m), n), ñ), o) y p), y las competencias a), b), d), f), k), l), m), n), ñ), o), p), q), r), s) y t), del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">-	La interpretación del contenido de los planes de ejecución BIM.</p>
+        <p class="parrafo">-	La elaboración de la documentación contractual relacionada con planes de ejecución BIM.</p>
+        <p class="parrafo">-	La selección de las herramientas informáticas más adecuadas para cada proyecto.</p>
+        <p class="parrafo">-	El establecimiento y modelado de los procesos de trabajo entre diferentes especialidades y aplicaciones interoperables.</p>
+        <p class="parrafo">-	La comunicación digital registrada de los procesos de intercambio de información entre los diferentes participantes en los proyectos.</p>
+        <p class="parrafo">-	La detección y comunicación de conflictos de diferente naturaleza en los modelos BIM federados.</p>
+        <p class="parrafo">-	El modelado de estados actuales de entornos con tecnologías de digitalización 3D.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Modelos de arquitectura y estructuras.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 9.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5056.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Desarrolla plantillas para el modelado de información en arquitectura y estructuras estableciendo los formatos, familias y elementos necesarios para alcanzar los objetivos establecidos en el plan de ejecución BIM de diferentes proyectos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han reconocido las diferentes plataformas para el modelado de información gráfica y no gráfica en entornos de arquitectura.</p>
+        <p class="parrafo">b)	Se han reconocido las diferentes plataformas de modelado y cálculo de estructuras bajo la metodología BIM.</p>
+        <p class="parrafo">c)	Se han analizado las características del interfaz de usuario de plataformas para el modelado BIM de arquitectura y estructuras.</p>
+        <p class="parrafo">d)	Se han reconocido las herramientas necesarias para el modelado de proyectos de arquitectura y estructuras de plataformas BIM.</p>
+        <p class="parrafo">e)	Se han configurado plantillas con vistas de trabajo y de presentación.</p>
+        <p class="parrafo">f)	Se han editado objetos BIM para adaptarlos a los diferentes proyectos.</p>
+        <p class="parrafo">g)	Se han modelado objetos BIM paramétricos para arquitectura y estructuras.</p>
+        <p class="parrafo">h)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">2.	Modela proyectos y objetos de arquitectura introduciendo la información gráfica y no gráfica del proyecto según las especificaciones establecidas en el plan de ejecución BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha modelado la información gráfica y no gráfica de tabiques y muros según las características indicadas.</p>
+        <p class="parrafo">b)	Se han modelado suelos según las especificaciones.</p>
+        <p class="parrafo">c)	Se han modelado diferentes tipologías de cubiertas para resolver diferentes situaciones constructivas.</p>
+        <p class="parrafo">d)	Se han importado diferentes objetos BIM procedentes de librerías para enriquecer los modelos.</p>
+        <p class="parrafo">e)	Se han creado objetos BIM nuevos creando diferentes tipos en función de sus dimensiones, materiales o características.</p>
+        <p class="parrafo">f)	Se han modelado escaleras y rampas, introduciendo todos los parámetros necesarios para su desarrollo.</p>
+        <p class="parrafo">g)	Se han modelado muros cortina a partir de las características de sus montantes y paneles.</p>
+        <p class="parrafo">h)	Se han modelado recintos arquitectónicos con toda su información gráfica y no gráfica.</p>
+        <p class="parrafo">i)	Se han utilizado las herramientas de programación BIM para el modelado de objetos.</p>
+        <p class="parrafo">3.	Modela proyectos y objetos estructurales introduciendo la información gráfica y no gráfica del proyecto según las especificaciones establecidas en el plan de ejecución BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha modelado la información de pilares, muros y zapatas.</p>
+        <p class="parrafo">b)	Se han modelado muros de contención con todas las características especificadas.</p>
+        <p class="parrafo">c)	Se han modelado losas y forjados.</p>
+        <p class="parrafo">d)	Se han modelado escaleras, rampas y barandillas con las dimensiones y características de todos sus componentes.</p>
+        <p class="parrafo">e)	Se han importado diferentes objetos BIM procedentes de librerías para enriquecer los modelos.</p>
+        <p class="parrafo">f)	Se han creado objetos BIM nuevos creando diferentes tipos en función de sus dimensiones, materiales o características.</p>
+        <p class="parrafo">g)	Se han modelado estructuras en celosía con toda la información necesaria para su fabricación y montaje.</p>
+        <p class="parrafo">h)	Se han utilizado las herramientas de programación BIM para el modelado de objetos.</p>
+        <p class="parrafo">4.	Documenta toda la información del modelo generando tablas y planos a partir de los modelos BIM del Proyecto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han generado tablas de vistas del proyecto para identificar sus características.</p>
+        <p class="parrafo">b)	Se han producido tablas de medición de los diferentes objetos presentes en el proyecto.</p>
+        <p class="parrafo">c)	Se han configurado los diferentes formatos de planos del proyecto.</p>
+        <p class="parrafo">d)	Se han configurado los diferentes planos del proyecto en función de las características del mismo.</p>
+        <p class="parrafo">e)	Se ha imprimido en aplicaciones digitales avanzadas el proyecto.</p>
+        <p class="parrafo">f)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">
+          <strong>Duración: 85 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Desarrollo de plantillas de arquitectura y estructuras:</p>
+        <p class="parrafo">-	Plataformas BIM para modelos de arquitectura.</p>
+        <p class="parrafo">-	Plataformas BIM para modelos de estructuras:</p>
+        <p class="parrafo">•	Interfaz de usuario.</p>
+        <p class="parrafo">•	Menú y cintas de opciones.</p>
+        <p class="parrafo">•	Navegador.</p>
+        <p class="parrafo">•	Propiedades.</p>
+        <p class="parrafo">•	Parámetros y características.</p>
+        <p class="parrafo">•	Niveles.</p>
+        <p class="parrafo">•	Herramientas de modelado.</p>
+        <p class="parrafo">-	Control de visibilidad.</p>
+        <p class="parrafo">-	Vistas 2D y 3D.</p>
+        <p class="parrafo">-	Formatos, fuentes, etiquetas, leyendas, entre otros.</p>
+        <p class="parrafo">-	Librerías.</p>
+        <p class="parrafo">-	Acotación.</p>
+        <p class="parrafo">Modelado de elementos de arquitectura introduciendo los parámetros establecidos por el plan de ejecución BIM:</p>
+        <p class="parrafo">-	Modelado de muros, suelos, techos, cubiertas, entre otros.</p>
+        <p class="parrafo">-	Modelado de objetos BIM de arquitectura:</p>
+        <p class="parrafo">•	Puertas.</p>
+        <p class="parrafo">•	Ventanas y lucernarios.</p>
+        <p class="parrafo">•	Mobiliario.</p>
+        <p class="parrafo">•	Otros.</p>
+        <p class="parrafo">-	Modelado de escaleras, rampas y barandillas.</p>
+        <p class="parrafo">-	Modelado de muros cortina.</p>
+        <p class="parrafo">-	Recintos arquitectónicos.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Modelado de estructuras:</p>
+        <p class="parrafo">-	Modelado de pilares, muros y zapatas.</p>
+        <p class="parrafo">-	Muros de contención.</p>
+        <p class="parrafo">-	Losas de cimentación.</p>
+        <p class="parrafo">-	Losas y forjados.</p>
+        <p class="parrafo">-	Cimentaciones.</p>
+        <p class="parrafo">-	Riostras.</p>
+        <p class="parrafo">-	Vigas y viguetas.</p>
+        <p class="parrafo">-	Escaleras y rampas.</p>
+        <p class="parrafo">-	Estructuras en celosía.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Documentación del modelo:</p>
+        <p class="parrafo">-	Tablas de información.</p>
+        <p class="parrafo">-	Configuración de planos.</p>
+        <p class="parrafo">-	Impresión.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de modelado de la información gráfica y no gráfica de proyectos de construcción y estructuras incluyendo objetos BIM.</p>
+        <p class="parrafo">La función de modelado de información gráfica y no gráfica incluye aspectos como:</p>
+        <p class="parrafo">-	Representación gráfica de los proyectos.</p>
+        <p class="parrafo">-	Introducción de información no gráfica.</p>
+        <p class="parrafo">-	Introducción y generación de parámetros.</p>
+        <p class="parrafo">-	Generación de objetos BIM de arquitectura y estructuras.</p>
+        <p class="parrafo">-	Programación BIM</p>
+        <p class="parrafo">La función de documentación de información incluye aspectos como:</p>
+        <p class="parrafo">-	Generación de vistas.</p>
+        <p class="parrafo">-	Creación de visualizaciones y animaciones.</p>
+        <p class="parrafo">-	Generación y maquetación de planos y documentación.</p>
+        <p class="parrafo">-	Generación de tablas.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a estas funciones se aplican en:</p>
+        <p class="parrafo">-	La determinación de los requisitos establecidos en la documentación previa para alcanzar el nivel de definición del modelo BIM.</p>
+        <p class="parrafo">-	La utilización de plataformas BIM para el modelado de proyectos de arquitectura y estructuras.</p>
+        <p class="parrafo">-	La selección, edición y creación de objetos BIM para su utilización en proyectos de arquitectura y estructuras.</p>
+        <p class="parrafo">-	La generación de vistas, visualizaciones dinámicas del modelo BIM.</p>
+        <p class="parrafo">-	La generación de planos y documentación técnica del modelo.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), c), d), e), g), j), l), m), n), ñ), o) y p), y las competencias c), d), e), g), l), m), n), ñ), o), p), q), r), s) y t) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">-	La caracterización de los requisitos establecidos por el plan de ejecución BIM y los requisitos del peticionario.</p>
+        <p class="parrafo">-	El modelado de proyectos de arquitectura, infraestructuras y estructuras con plataformas BIM.</p>
+        <p class="parrafo">-	La obtención, edición y creación de objetos BIM de arquitectura, infraestructuras y estructuras.</p>
+        <p class="parrafo">-	La generación de vistas estáticas y visualizaciones dinámicas.</p>
+        <p class="parrafo">-	La generación de los planos del proyecto.</p>
+        <p class="parrafo">-	La generación de tablas con la información del proyecto.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Modelos de instalaciones mecánicas y sostenibilidad.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 9.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5057.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Desarrolla plantillas para el modelado de información de instalaciones mecánicas estableciendo los formatos, familias y elementos necesarios para alcanzar los objetivos establecidos en el plan de ejecución BIM del proyecto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han reconocido las diferentes plataformas para el modelado de información gráfica y no gráfica en entornos de fontanería y climatización, entre otros.</p>
+        <p class="parrafo">b)	Se reconocido diferentes plataformas BIM y aplicaciones para el análisis de la sostenibilidad del proyecto (6D).</p>
+        <p class="parrafo">c)	Se han analizado las características del interfaz de usuario de plataformas para el modelado BIM de instalaciones mecánicas.</p>
+        <p class="parrafo">d)	Se han reconocido las herramientas necesarias para el modelado de especialidades de instalaciones mecánicas con plataformas BIM.</p>
+        <p class="parrafo">e)	Se han configurado plantillas con vistas de trabajo y de presentación.</p>
+        <p class="parrafo">f)	Se han editado objetos BIM para adaptarlos a los diferentes proyectos.</p>
+        <p class="parrafo">g)	Se han modelado familias de la disciplina mecánica con todos los conectores necesarios.</p>
+        <p class="parrafo">h)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">2.	Modela información gráfica y no gráfica de instalaciones de suministro y evacuación de aguas introduciendo los parámetros necesarios para el adecuado funcionamiento de la maqueta virtual así como el cumplimiento de los requisitos del plan de ejecución BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han modelado tuberías, bajantes, colectores, uniones y accesorios de fontanería, así como los elementos necesarios para el adecuado funcionamiento de la instalación.</p>
+        <p class="parrafo">b)	Se han modelado conexiones de tubería en pendiente y se ha comprobado que el sistema se encuentra conectado.</p>
+        <p class="parrafo">c)	Se han conectado objetos BIM de aparatos sanitarios a los sistemas de tuberías correspondientes.</p>
+        <p class="parrafo">d)	Se han introducido nuevas tuberías y todos sus accesorios a partir de fichas técnicas de proveedores.</p>
+        <p class="parrafo">e)	Se han comprobado las condiciones de funcionamiento de la instalación en relación a la reglamentación vigente: caudales, velocidades, entre otros.</p>
+        <p class="parrafo">f)	 Se han comprobado colisiones con otros sistemas.</p>
+        <p class="parrafo">g)	Se han utilizado las herramientas de programación BIM para el modelado de objetos.</p>
+        <p class="parrafo">3.	Modela instalaciones de HVAC (Heating, ventilation and air conditioning) introduciendo la información gráfica y no gráfica con los parámetros necesarios para el adecuado funcionamiento del modelo, así como el cumplimiento de los requisitos del plan de ejecución BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han modelado sistemas de instalaciones mecánicas para ventilación y climatización, extinción, entre otras.</p>
+        <p class="parrafo">b)	Se han modelado diferentes tipos de sistemas de conductos y sus piezas de unión y se ha comprobado que el sistema se encuentra conectado.</p>
+        <p class="parrafo">c)	Se han conectado objetos BIM de equipos de HVAC a los sistemas de tuberías y conductos correspondientes.</p>
+        <p class="parrafo">d)	Se han introducido nuevos tipos de conductos y todos sus accesorios a partir de fichas técnicas de proveedores.</p>
+        <p class="parrafo">e)	Se han comprobado las condiciones de funcionamiento de los diferentes sistemas (aire, gas, agua) instalación en relación a la reglamentación vigente: caudales, velocidades, entre otros.</p>
+        <p class="parrafo">f)	 Se han comprobado colisiones con otros sistemas.</p>
+        <p class="parrafo">g)	Se han utilizado las herramientas de programación BIM para el modelado de objetos.</p>
+        <p class="parrafo">4.	Analiza las condiciones de sostenibilidad y eficiencia energética de proyectos (6D) bajo la metodología BIM simulando energéticamente los modelos de información.</p>
+        <p class="parrafo">a)	Se han introducido las condiciones de contorno del proyecto, situación, sombreamiento, usos, entre otras.</p>
+        <p class="parrafo">b)	Se han clasificado los diferentes recintos arquitectónicos en espacios o zonas en función de su uso.</p>
+        <p class="parrafo">c)	Se han configurado las condiciones de carga interna de los diferentes espacios.</p>
+        <p class="parrafo">d)	Se han calculado las cargas térmicas de calefacción y refrigeración.</p>
+        <p class="parrafo">e)	Se ha realizado la simulación energética del edificio.</p>
+        <p class="parrafo">f)	Se han seleccionado los parámetros necesarios para obtener una puntuación alta en certificados de sostenibilidad o de certificación energética reconocidos.</p>
+        <p class="parrafo">g)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">5.	Documenta toda la información del modelo generando tablas y planos a partir de los modelos BIM del proyecto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han generado tablas de vistas del proyecto para identificar sus características.</p>
+        <p class="parrafo">b)	Se han producido tablas de medición de los diferentes objetos presentes en el proyecto.</p>
+        <p class="parrafo">c)	Se han generado tablas con magnitudes más significativas de las distintas instalaciones del modelo. Tablas de velocidades, caudales, presiones, entre otras.</p>
+        <p class="parrafo">d)	Se ha generado un informe de simulación energética del edificio.</p>
+        <p class="parrafo">e)	Se han configurado los diferentes formatos de planos del proyecto.</p>
+        <p class="parrafo">f)	Se han configurado los diferentes planos del proyecto en función de las características del mismo.</p>
+        <p class="parrafo">g)	Se ha imprimido en aplicaciones digitales avanzadas el proyecto.</p>
+        <p class="parrafo">h)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">
+          <strong>Duración: 80 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Desarrollo de plantillas de instalaciones mecánicas:</p>
+        <p class="parrafo">-	Plataformas BIM para modelos de instalaciones mecánicas:</p>
+        <p class="parrafo">•	Interfaz de usuario.</p>
+        <p class="parrafo">•	Menú y cintas de opciones.</p>
+        <p class="parrafo">•	Navegador.</p>
+        <p class="parrafo">•	Propiedades.</p>
+        <p class="parrafo">•	Parámetros y características.</p>
+        <p class="parrafo">•	Niveles.</p>
+        <p class="parrafo">•	Herramientas de modelado.</p>
+        <p class="parrafo">-	Control de visibilidad.</p>
+        <p class="parrafo">-	Vistas 2D y 3D.</p>
+        <p class="parrafo">-	Formatos, fuentes, etiquetas, leyendas de conductos y tuberías, entre otros.</p>
+        <p class="parrafo">-	Librerías.</p>
+        <p class="parrafo">-	Acotación.</p>
+        <p class="parrafo">-	Objetos BIM en instalaciones mecánicas.</p>
+        <p class="parrafo">Modelado de elementos de fontanería introduciendo los parámetros necesarios para el adecuado funcionamiento del modelo, así como el cumplimiento de los r del plan de ejecución BIM:</p>
+        <p class="parrafo">-	Modelado de tuberías, uniones y accesorios:</p>
+        <p class="parrafo">•	Sistemas de fontanería.</p>
+        <p class="parrafo">•	Conexiones.</p>
+        <p class="parrafo">•	Pendientes.</p>
+        <p class="parrafo">•	Tipos de tuberías.</p>
+        <p class="parrafo">•	Uniones y accesorios.</p>
+        <p class="parrafo">•	Objetos BIM de fontanería. Conectores.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Modelado de instalaciones de HVAC (Heating, ventilation and air conditioning) introduciendo los parámetros necesarios para el adecuado funcionamiento del modelo, así como el cumplimiento de los requerimientos del plan de ejecución BIM:</p>
+        <p class="parrafo">-	Modelado de sistemas mecánicos:</p>
+        <p class="parrafo">•	Sistemas de instalaciones mecánicas.</p>
+        <p class="parrafo">•	Modelado de redes de conductos.</p>
+        <p class="parrafo">•	Modelado de redes de tuberías.</p>
+        <p class="parrafo">•	Modelado de objetos BIM de HVAC. Conectores.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Estudio de las condiciones de sostenibilidad (6D) de proyectos de construcción simulando energéticamente los modelos de información:</p>
+        <p class="parrafo">-	Condiciones de cálculo de la demanda de energía del modelo.</p>
+        <p class="parrafo">-	Cálculo de cargas térmicas.</p>
+        <p class="parrafo">-	Simulación energética.</p>
+        <p class="parrafo">-	Condiciones para la obtención de certificados de sostenibilidad.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Documentación del modelo:</p>
+        <p class="parrafo">-	Tablas de información.</p>
+        <p class="parrafo">-	Configuración de planos.</p>
+        <p class="parrafo">-	Impresión.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Orientaciones pedagógicas.</p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de modelado de la información gráfica y no gráfica de proyectos de instalaciones mecánicas (climatización, sistemas de rociadores, aire comprimido, entre otras) incluyendo objetos BIM.</p>
+        <p class="parrafo">La función de modelado de información gráfica y no gráfica incluye aspectos como:</p>
+        <p class="parrafo">-	Configuración del espacio de trabajo.</p>
+        <p class="parrafo">-	Representación gráfica de proyectos.</p>
+        <p class="parrafo">-	Introducción de información no gráfica.</p>
+        <p class="parrafo">-	Introducción y generación de parámetros.</p>
+        <p class="parrafo">-	Generación de objetos BIM de climatización, ventilación, fontanería, conductos, tuberías, entre otras.</p>
+        <p class="parrafo">-	Generación de cálculos y tablas con parámetros de instalaciones térmicas y de fluidos.</p>
+        <p class="parrafo">-	Cálculo de cargas térmicas. Simulación energética. Certificados de sostenibilidad.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">La función de documentación de información incluye aspectos como:</p>
+        <p class="parrafo">-	Generación de vistas.</p>
+        <p class="parrafo">-	Creación de visualizaciones y animaciones.</p>
+        <p class="parrafo">-	Generación y maquetación de planos y documentación.</p>
+        <p class="parrafo">-	Generación de tablas.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a estas funciones se aplican en:</p>
+        <p class="parrafo">-	La determinación de los requisitos establecidos en la documentación previa para alcanzar el nivel de definición del modelo BIM.</p>
+        <p class="parrafo">-	La utilización de plataformas BIM para el modelado de proyectos de instalaciones mecánicas.</p>
+        <p class="parrafo">-	La selección, edición y creación de objetos BIM para su utilización en proyectos de instalaciones mecánicas.</p>
+        <p class="parrafo">-	La determinación de las cargas térmicas y la simulación energética del proyecto.</p>
+        <p class="parrafo">-	La generación de vistas, visualizaciones dinámicas del modelo BIM.</p>
+        <p class="parrafo">-	La generación de planos y documentación técnica del modelo.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), c), d), e), g), j), l), m), n), ñ), o) y p), y las competencias c), d), e), g), j), l), m), n), ñ), o), p), q), r), s) y t) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">-	La caracterización de los requisitos establecidos por el plan de ejecución BIM y los requisitos del peticionario.</p>
+        <p class="parrafo">-	El modelado de proyectos de instalaciones mecánicas con plataformas BIM. Redes de climatización y ventilación, redes de rociadores, de suministro y evacuación de aguas, de aire comprimido, entre otras.</p>
+        <p class="parrafo">-	La obtención, edición y creación de objetos BIM de instalaciones mecánicas de las diferentes especialidades.</p>
+        <p class="parrafo">-	La generación de vistas estáticas y visualizaciones dinámicas.</p>
+        <p class="parrafo">-	La generación de los planos del proyecto.</p>
+        <p class="parrafo">-	La generación de tablas con la información del proyecto.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Modelos de instalaciones eléctricas y comunicaciones.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 7</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5058.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Desarrolla plantillas para el modelado información de instalaciones eléctricas, de iluminación y comunicaciones estableciendo los formatos, familias y elementos necesarios para alcanzar los objetivos establecidos en el plan de ejecución BIM del proyecto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han reconocido las diferentes plataformas para el modelado de información gráfica y no gráfica en entornos de electricidad, protección contra incendios (detección y alarma), datos, circuito cerrado de televisión, entre otros.</p>
+        <p class="parrafo">b)	Se han analizado las características del interfaz de usuario de plataformas para el modelado BIM de instalaciones de electricidad y comunicaciones.</p>
+        <p class="parrafo">c)	Se han reconocido las herramientas necesarias para el modelado de especialidades de instalaciones eléctricas y comunicaciones con plataformas BIM.</p>
+        <p class="parrafo">d)	Se han configurado plantillas con vistas de trabajo y de presentación.</p>
+        <p class="parrafo">e)	Se han editado objetos BIM para adaptarlos a los diferentes proyectos.</p>
+        <p class="parrafo">f)	Se han modelado familias de la disciplina de electricidad con todos los conectores necesarios.</p>
+        <p class="parrafo">g)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">2.	Modela instalaciones eléctricas determinando los parámetros necesarios e introduciendo la información gráfica y no gráfica según lo establecido en el plan de ejecución BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han configurado los parámetros característicos de las instalaciones eléctricas.</p>
+        <p class="parrafo">b)	Se han modelado objetos BIM de las instalaciones eléctricas con todos los parámetros necesarios.</p>
+        <p class="parrafo">c)	Se han modelado las bandejas, tubos y soportes necesarios.</p>
+        <p class="parrafo">d)	Se han modelado los centros de mando y protección necesarios.</p>
+        <p class="parrafo">e)	Se ha utilizado la documentación técnica de proveedores de equipos eléctricos.</p>
+        <p class="parrafo">f)	Se han desarrollado los esquemas necesarios en la plataforma BIM.</p>
+        <p class="parrafo">g)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">3.	Modela instalaciones de iluminación dimensionando los equipos a partir de las condiciones del entorno y de las características técnicas de los proveedores.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han obtenido las condiciones del entorno.</p>
+        <p class="parrafo">b)	Se han introducido archivos fotométricos de luminarias de proveedores.</p>
+        <p class="parrafo">c)	Se ha determinado el flujo de trabajo para realizar todos los cálculos.</p>
+        <p class="parrafo">d)	Se ha utilizado el software BIM necesario para dimensionar la instalación.</p>
+        <p class="parrafo">e)	Se han modelado objetos BIM de iluminación.</p>
+        <p class="parrafo">f)	Se han modelado instalaciones de alumbrado exterior.</p>
+        <p class="parrafo">g)	Se han modelado instalaciones de alumbrado interior.</p>
+        <p class="parrafo">h)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">4.	Modela instalaciones de comunicaciones, CCTV, y sistemas de detección y alarma de incendio, introduciendo la información gráfica y no gráfica necesaria.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han configurado los parámetros característicos de las instalaciones de comunicaciones.</p>
+        <p class="parrafo">b)	Se han modelado objetos BIM de las instalaciones de comunicaciones con todos los parámetros necesarios.</p>
+        <p class="parrafo">c)	Se ha utilizado la documentación técnica de proveedores de equipos de comunicación e información.</p>
+        <p class="parrafo">d)	Se han desarrollado los esquemas necesarios en la plataforma BIM.</p>
+        <p class="parrafo">e)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">5.	Documenta toda la información del modelo generando tablas y planos a partir de los modelos BIM del proyecto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han generado tablas de vistas del proyecto para identificar sus características.</p>
+        <p class="parrafo">b)	Se han producido tablas de medición de los diferentes objetos presentes en el proyecto.</p>
+        <p class="parrafo">c)	Se han generado tablas con magnitudes más significativas de las distintas instalaciones del modelo. Tablas de cargas, potencias, intensidades, entre otras.</p>
+        <p class="parrafo">d)	Se ha generado un informe de estudio de iluminación.</p>
+        <p class="parrafo">e)	Se han configurado los diferentes formatos de planos del proyecto.</p>
+        <p class="parrafo">f)	Se han configurado los diferentes planos del proyecto en función de las características del mismo.</p>
+        <p class="parrafo">g)	Se ha imprimido en aplicaciones digitales avanzadas el proyecto.</p>
+        <p class="parrafo">h)	Se han utilizado las herramientas de programación BIM.</p>
+        <p class="parrafo">
+          <strong>Duración: 65 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Desarrollo de plantillas de instalaciones eléctricas y comunicaciones:</p>
+        <p class="parrafo">-	Plataformas BIM para modelos de instalaciones eléctricas, iluminación y comunicaciones:</p>
+        <p class="parrafo">•	Interfaz de usuario.</p>
+        <p class="parrafo">•	Menú y cintas de opciones.</p>
+        <p class="parrafo">•	Navegador.</p>
+        <p class="parrafo">•	Propiedades.</p>
+        <p class="parrafo">•	Parámetros y características.</p>
+        <p class="parrafo">•	Niveles.</p>
+        <p class="parrafo">•	Herramientas de modelado.</p>
+        <p class="parrafo">-	Control de visibilidad.</p>
+        <p class="parrafo">-	Vistas 2D y 3D.</p>
+        <p class="parrafo">-	Formatos, fuentes, etiquetas, leyendas de bandejas, equipos de iluminación, mecanismos, centros de mando, tubos y conductores, entre otros.</p>
+        <p class="parrafo">-	Librerías.</p>
+        <p class="parrafo">-	Acotación.</p>
+        <p class="parrafo">-	Objetos BIM en instalaciones eléctricas.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Modelado de las instalaciones eléctricas:</p>
+        <p class="parrafo">-	Configuración de los parámetros de las instalaciones eléctricas.</p>
+        <p class="parrafo">-	Modelado objetos BIM de instalaciones eléctricas:</p>
+        <p class="parrafo">•	Sistemas de electricidad.</p>
+        <p class="parrafo">•	Circuitos.</p>
+        <p class="parrafo">•	Tomas y receptores.</p>
+        <p class="parrafo">•	Bandejas, tubos y cables.</p>
+        <p class="parrafo">•	Centros de mando y protección.</p>
+        <p class="parrafo">•	Esquemas.</p>
+        <p class="parrafo">•	Objetos BIM de electricidad. Parámetros y conectores.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Estudio de las condiciones de iluminación:</p>
+        <p class="parrafo">-	Configuración de condiciones fotométricas:</p>
+        <p class="parrafo">•	Archivos fotométricos.</p>
+        <p class="parrafo">•	Condiciones de entorno y programa de necesidades.</p>
+        <p class="parrafo">•	Flujo de trabajo en cálculos de iluminación.</p>
+        <p class="parrafo">•	Software BIM para cálculos lumínicos.</p>
+        <p class="parrafo">•	Iluminación interior.</p>
+        <p class="parrafo">•	Iluminación exterior.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Modelado de instalaciones de comunicaciones:</p>
+        <p class="parrafo">-	Redes de comunicación e información.</p>
+        <p class="parrafo">-	Circuito cerrado de televisión.</p>
+        <p class="parrafo">-	Sistemas de seguridad en caso de incendio detección y alarma.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">Documentación del modelo:</p>
+        <p class="parrafo">-	Tablas de información.</p>
+        <p class="parrafo">-	Configuración de planos y esquemas.</p>
+        <p class="parrafo">-	Impresión.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de modelado de la información gráfica y no gráfica de proyectos de instalaciones de electricidad y comunicaciones (electricidad, iluminación, datos, entre otras) incluyendo objetos BIM.</p>
+        <p class="parrafo">La función de modelado de información gráfica y no gráfica incluye aspectos como:</p>
+        <p class="parrafo">-	Configuración del espacio de trabajo.</p>
+        <p class="parrafo">-	Representación gráfica de proyectos.</p>
+        <p class="parrafo">-	Introducción de información no gráfica.</p>
+        <p class="parrafo">-	Introducción y generación de parámetros.</p>
+        <p class="parrafo">-	Generación de objetos BIM de instalaciones eléctricas, iluminación y comunicaciones, entre otras.</p>
+        <p class="parrafo">-	Generación de cálculos y tablas con parámetros de instalaciones eléctricas y de comunicaciones.</p>
+        <p class="parrafo">-	Cálculo de cargas. Cálculos luminotécnicos.</p>
+        <p class="parrafo">-	Programación BIM.</p>
+        <p class="parrafo">La función de documentación de información incluye aspectos como:</p>
+        <p class="parrafo">-	Generación de vistas.</p>
+        <p class="parrafo">-	Creación de visualizaciones y animaciones.</p>
+        <p class="parrafo">-	Generación y maquetación de planos y documentación.</p>
+        <p class="parrafo">-	Generación de tablas.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a estas funciones se aplican en:</p>
+        <p class="parrafo">-	La determinación de los requisitos establecidos en la documentación previa para alcanzar el nivel de definición del modelo BIM.</p>
+        <p class="parrafo">-	La utilización de plataformas BIM para el modelado de proyectos de instalaciones eléctricas, de iluminación y de comunicaciones.</p>
+        <p class="parrafo">-	La selección, edición y creación de objetos BIM para su utilización en proyectos de instalaciones eléctricas, de iluminación y de comunicaciones.</p>
+        <p class="parrafo">-	La determinación de las cargas eléctricas y la simulación de las instalaciones de iluminación.</p>
+        <p class="parrafo">-	La generación de vistas, visualizaciones dinámicas del modelo BIM.</p>
+        <p class="parrafo">-	La generación de planos y documentación técnica del modelo.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), c), d), e), g), j), l), m), n), ñ), o) y p), y las competencias c), d), e), g), j), l), m), n), ñ), o), p), q), r), s) y t) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">-	La caracterización de los requisitos establecidos por el plan de ejecución BIM y los requisitos del peticionario.</p>
+        <p class="parrafo">-	El modelado de proyectos de instalaciones eléctricas, de iluminación y comunicaciones con plataformas BIM. Tendido de redes eléctricas y de comunicaciones. Estudios luminotécnicos, entre otras.</p>
+        <p class="parrafo">-	La obtención, edición y creación de objetos BIM de instalaciones eléctricas y de comunicaciones.</p>
+        <p class="parrafo">-	La generación de vistas estáticas y visualizaciones dinámicas.</p>
+        <p class="parrafo">-	La generación de los planos del proyecto.</p>
+        <p class="parrafo">-	La generación de tablas con la información del proyecto.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Control, gestión y presupuestos.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 5.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5059.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Organiza el espacio de trabajo para el control y gestión de proyectos (4D) y su presupuesto (5D) estableciendo el calendario de las diferentes fases así como los precios relacionados con el modelo BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado las diferentes herramientas para la planificación y control de proyectos bajo la metodología BIM.</p>
+        <p class="parrafo">b)	Se han organizado espacios de trabajo con herramientas de planificación y control de obras asociadas al proyecto.</p>
+        <p class="parrafo">c)	Se han identificado diferentes herramientas informáticas para la vinculación de presupuestos y bases de datos a los modelos BIM.</p>
+        <p class="parrafo">d)	Se han reconocido los diferentes archivos necesarios para el modelado 4D y 5D.</p>
+        <p class="parrafo">e)	Se han modelado los procesos de trabajo para el control y gestión de obra.</p>
+        <p class="parrafo">f)	Se han modelado los procesos de trabajo para el presupuesto del proyecto.</p>
+        <p class="parrafo">2.	Modela los procesos de planificación y control de proyectos relacionando las aplicaciones necesarias con el modelo BIM.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han interpretado los procesos de software para el modelado 4D del proyecto.</p>
+        <p class="parrafo">b)	Se han obtenido las diferentes fases del proyecto a partir del modelo 3D.</p>
+        <p class="parrafo">c)	Se han configurado los calendarios asociados a las diferentes fases del proyecto con la herramienta informática correspondiente.</p>
+        <p class="parrafo">d)	Se ha establecido el camino crítico y la línea base del proyecto.</p>
+        <p class="parrafo">e)	Se han intercambiado archivos con información gráfica y no gráfica entre el software 4D y la plataforma BIM.</p>
+        <p class="parrafo">f)	Se ha generado la animación temporal del modelo.</p>
+        <p class="parrafo">g)	Se han realizado las operaciones de control del modelo establecidas en el plan de ejecución BIM.</p>
+        <p class="parrafo">3.	Presupuesta proyectos de construcción e instalaciones relacionando el modelo BIM con aplicaciones informáticas 5D y bases de datos de precios.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han interpretado los procesos de software para el modelado 5D del proyecto.</p>
+        <p class="parrafo">b)	Se ha identificado la estructura de trabajo de las aplicaciones de mediciones y presupuestos.</p>
+        <p class="parrafo">c)	Se han codificado los elementos BIM del modelo para relacionarlos con bases de datos de precios.</p>
+        <p class="parrafo">d)	Se ha configurado la metodología de medición del modelo.</p>
+        <p class="parrafo">e)	Se han obtenido mediciones para los diferentes estados del presupuesto.</p>
+        <p class="parrafo">f)	Se han sincronizado los modelos 3D y 5D para la actualización de la información.</p>
+        <p class="parrafo">4.	Documenta la información del modelo BIM generando informes y visualizaciones relacionando la maqueta virtual con el software correspondiente.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha generado los diagramas de planificación del proyecto.</p>
+        <p class="parrafo">b)	Se han generado informes de control del proyecto.</p>
+        <p class="parrafo">c)	Se han asociado los objetos BIM a las diferentes fases del proyecto.</p>
+        <p class="parrafo">d)	Se ha generado la visualización del modelo 3D asociado las diferentes fases de planificación del proyecto.</p>
+        <p class="parrafo">e)	Se han configurado los informes de medición y presupuestos.</p>
+        <p class="parrafo">f)	Se han obtenido los informes de planificación y control.</p>
+        <p class="parrafo">
+          <strong>Duración: 45 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Organización del espacio de trabajo para el control y gestión de proyectos (4D) y su presupuesto (5D):</p>
+        <p class="parrafo">-	Software BIM para las dimensiones 4D y 5D:</p>
+        <p class="parrafo">•	Interfaz de usuario.</p>
+        <p class="parrafo">•	Menús y cintas de opciones.</p>
+        <p class="parrafo">-	Modelado de procesos a partir de 3D para las dimensiones 4D y 5D.</p>
+        <p class="parrafo">Control y planificación de obra en BIM:</p>
+        <p class="parrafo">-	Software BIM 4D.</p>
+        <p class="parrafo">-	Desarrollo de proyectos 4D y gestión de calendarios.</p>
+        <p class="parrafo">-	Camino crítico y líneas base.</p>
+        <p class="parrafo">-	Intercambio de datos gráficos y no gráficos.</p>
+        <p class="parrafo">-	Subdivisión de objetos.</p>
+        <p class="parrafo">-	Animación del proyecto.</p>
+        <p class="parrafo">Generación de presupuestos:</p>
+        <p class="parrafo">-	Software de BIM 5D:</p>
+        <p class="parrafo">•	Mediciones y presupuestos.</p>
+        <p class="parrafo">•	Bases de datos de precios.</p>
+        <p class="parrafo">-	Mediciones del modelo BIM.</p>
+        <p class="parrafo">-	Obtención de parámetros de medición.</p>
+        <p class="parrafo">-	Flujos de trabajo desde plataformas BIM a software de presupuestos.</p>
+        <p class="parrafo">-	Visualización de estados de presupuesto en el modelo BIM.</p>
+        <p class="parrafo">•	Recuento.</p>
+        <p class="parrafo">•	Fases de planificación.</p>
+        <p class="parrafo">•	Certificaciones.</p>
+        <p class="parrafo">•	Otras.</p>
+        <p class="parrafo">-	Sincronización modelo BIM-Presupuesto.</p>
+        <p class="parrafo">Documentación del modelo:</p>
+        <p class="parrafo">-	Tablas de información.</p>
+        <p class="parrafo">-	Configuración de informes.</p>
+        <p class="parrafo">-	Visualización en el modelo BIM.</p>
+        <p class="parrafo">-	Impresión.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de modelado de la información necesaria para la planificación, gestión y presupuesto de proyectos de construcción, arquitectura e instalaciones desarrollados bajo la metodología BIM.</p>
+        <p class="parrafo">La función de organización del espacio de trabajo incluye aspectos como:</p>
+        <p class="parrafo">-	El manejo de aplicaciones de planificación, gestión de obras y presupuestos.</p>
+        <p class="parrafo">-	La configuración del espacio de trabajo de las diferentes aplicaciones.</p>
+        <p class="parrafo">-	El manejo de las herramientas informáticas.</p>
+        <p class="parrafo">-	El modelado de procesos a partir de 3D para las dimensiones 4D y 5D.</p>
+        <p class="parrafo">La función de modelado de procesos de planificación y control de proyectos con la metodología BIM incluye aspectos como:</p>
+        <p class="parrafo">-	El desarrollo de proyectos 4D y la configuración de calendarios, camino crítico, línea base, entre otros aspectos de la planificación.</p>
+        <p class="parrafo">-	La conexión del modelo 3D en archivos nativos BIM con los archivos de software 4D.</p>
+        <p class="parrafo">-	La subdivisión de objetos asociados a las diferentes fases del proyecto.</p>
+        <p class="parrafo">-	La animación de la planificación del proyecto.</p>
+        <p class="parrafo">La función de generación de presupuestos de modelos BIM incluye aspectos como:</p>
+        <p class="parrafo">-	La utilización de herramientas para la realización de presupuestos asociados a modelos BIM.</p>
+        <p class="parrafo">-	La medición y presupuesto de modelos BIM.</p>
+        <p class="parrafo">-	La gestión de bases de datos de precios.</p>
+        <p class="parrafo">-	La obtención de parámetros de medición.</p>
+        <p class="parrafo">-	Los flujos de trabajo desde plataformas BIM a software de presupuestos.</p>
+        <p class="parrafo">-	La visualización de estados de presupuesto en el modelo BIM.</p>
+        <p class="parrafo">-	La sincronización modelo BIM-Presupuesto.</p>
+        <p class="parrafo">La función de elaboración de la documentación de modelos BIM incluye aspectos como:</p>
+        <p class="parrafo">-	La generación de tablas de información del modelo BIM asociado al presupuesto.</p>
+        <p class="parrafo">-	La configuración de informes de salida.</p>
+        <p class="parrafo">-	La visualización del presupuesto-modelo BIM.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a estas funciones se aplican en:</p>
+        <p class="parrafo">-	La asociación del modelo 3D a diagramas de planificación y control de obras.</p>
+        <p class="parrafo">-	La asociación de modelos BIM con bases de datos de precios.</p>
+        <p class="parrafo">-	La obtención de presupuestos de modelos BIM.</p>
+        <p class="parrafo">-	La generación de los informes y la documentación técnica de planificación, gestión y presupuesto de proyectos.</p>
+        <p class="parrafo">-	La generación de planos y documentación técnica del modelo.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), d), f), h), i), l), m), n), ñ), o) y p), y las competencias a), c), d), e), g), h), i), m), n), ñ), o), p), q), r), s) y t) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">-	La caracterización de los requisitos establecidos por el plan de ejecución BIM y los requisitos del peticionario.</p>
+        <p class="parrafo">-	El modelado de procesos de planificación de obras e instalaciones con software 4D.</p>
+        <p class="parrafo">-	El desarrollo de presupuestos de modelos BIM utilizando software 5D y bases de datos de precios.</p>
+        <p class="parrafo">-	La generación de visualizaciones dinámicas de la planificación de los proyectos.</p>
+        <p class="parrafo">-	La generación de presupuestos con comunicación bidireccional entre el modelo BIM y el software 5D.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla">Superficie m<sup>2</sup></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">30 alumnos</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">20 alumnos</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula informática aplicada a BIM</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">120</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">80</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">Equipamientos:</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Equipamiento</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula informática aplicada a BIM</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Sistema de proyección.</p>
+            <p class="cuerpo_tabla_izq">Ordenadores en red y con acceso a internet.</p>
+            <p class="cuerpo_tabla_izq">Escáner.</p>
+            <p class="cuerpo_tabla_izq">Plotter.</p>
+            <p class="cuerpo_tabla_izq">Impresora 3D.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq"><em>Software</em> interoperable de plataformas BIM.</p>
+            <p class="cuerpo_tabla_izq">Programas interoperables de gestión de proyectos.</p>
+            <p class="cuerpo_tabla_izq">Programas interoperables de presupuestos.</p>
+            <p class="cuerpo_tabla_izq">Equipos audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Equipos de digitalización 3D. Escáner 3D, fotogrametría y otros.</p>
+            <p class="cuerpo_tabla_izq"><em>Software</em> de tratamiento de datos.</p>
+            <p class="cuerpo_tabla_izq">Aplicaciones ofimáticas.</p>
+            <p class="cuerpo_tabla_izq">Servidor BIM.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III A)</h5>
+        <h5 class="anexo_tit">Especialidades del profesorado con atribución docente en los módulos profesionales del curso de especialización en Modelado de la información de la construcción (BIM)</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulo Profesional</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Especialidad del profesorado</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Cuerpo</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="3">
+            <p class="cuerpo_tabla_izq">5055. Metodología BIM.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Construcciones Civiles y Edificación.</p>
+          </td>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Sistemas Energéticos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="4">
+            <p class="cuerpo_tabla_izq">5056. Modelos de arquitectura y estructuras.</p>
+            <p class="cuerpo_tabla_izq">5057. Modelos de instalaciones mecánicas y sostenibilidad.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Construcciones Civiles y Edificación</p>
+          </td>
+          <td rowspan="3">
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Fabricación Mecánica</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Sistemas Energéticos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="4">
+            <p class="cuerpo_tabla_izq">5058. Modelos de instalaciones eléctricas y comunicaciones. 5059. Control, gestión y presupuestos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Construcciones Civiles y Edificación.</p>
+          </td>
+          <td rowspan="3">
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Sistemas Energéticos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III B)</h5>
+        <h5 class="anexo_tit">Titulaciones habilitantes a efectos de docencia</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Cuerpos</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Especialidades</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="4">
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Construcciones Civiles y Edificación.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Arquitecto Técnico.</p>
+            <p class="cuerpo_tabla_izq">•  Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Topografía.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronaves, especialidad en Equipos y Materiales Aeroespaciales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola: especialidad en Explotaciones Agropecuarias, especialidad en Industrias Agrarias Alimentarias, especialidad en Mecanización y Construcciones Rurales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Obras Públicas, especialidad en Construcciones Civiles.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Sistemas Energéticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronavegación.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, especialidad en Electricidad, especialidad en Electrónica Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III C)</h5>
+        <h5 class="anexo_tit">Titulaciones requeridas para impartir módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5055. Metodología BIM.</p>
+            <p class="cuerpo_tabla_izq">5056. Modelos de arquitectura y estructuras.</p>
+            <p class="cuerpo_tabla_izq">5057. Modelos de instalaciones mecánicas y sostenibilidad.</p>
+            <p class="cuerpo_tabla_izq">5058. Modelos de instalaciones eléctricas y comunicaciones.</p>
+            <p class="cuerpo_tabla_izq">5059. Control, gestión y presupuestos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Doctor, Licenciado, Ingeniero, Arquitecto o el título de Grado correspondiente u otros títulos equivalentes a efectos de docencia.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III D)</h5>
+        <h5 class="anexo_tit">Titulaciones habilitantes a efectos de docencia para impartir módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5055. Metodología BIM.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Arquitecto Técnico.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Topografía.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5056. Modelos de arquitectura y estructuras.</p>
+            <p class="cuerpo_tabla_izq">5057. Modelos de instalaciones mecánicas y sostenibilidad.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Arquitecto Técnico.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Topografía.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5058. Modelos de instalaciones eléctricas y comunicaciones.</p>
+            <p class="cuerpo_tabla_izq">5059. Control, gestión y presupuestos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Arquitecto Técnico.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Topografía.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 13/04/2021</li>
+  <li>Fecha de publicación: 07/05/2021</li>
+  <li>Fecha de entrada en vigor: 08/05/2021</li>
+  <li>Aplicable en la forma indicada en la disposición final 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 2, 9, 11, el anexo III, las referencias indicadas; SE AÑADE el art. 5 bis y el anexo IV.A y B y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 2, 9, 11, el anexo III, las referencias indicadas; SE AÑADE el art. 5 bis y el anexo IV.A y B y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>el Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+      <li>el art. 39.6 de la Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>el art. 10.3 de la Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Construcciones</li>
+  <li>Currículo</li>
+  <li>Documentos</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

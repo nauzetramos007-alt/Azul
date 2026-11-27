@@ -1,0 +1,2285 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2015-8481 Orden ECD/1546/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Radioterapia y Dosimetría." />
+    <title>BOE-A-2015-8481 Orden ECD/1546/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Radioterapia y Dosimetría.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-8481"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2015-8481" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#date_document" content="2015-07-21" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#number" content="ecd1546" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4912"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5820"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5828"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2015-8481" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2015-07-21" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#number" content="ecd1546" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4912"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5820"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5828"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden ECD/1546/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Radioterapia y Dosimetría." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2015-07-29" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1546/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2015-8481" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2015-8481" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2015-8481" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2015-8481" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2015-8481" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2015-8481" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2015-8481" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2015-8481</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2015-8480"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2015-8482"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2015-8481</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden ECD/1546/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Radioterapia y Dosimetría.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 180, de 29 de julio de 2015, páginas 65011 a 65054 (44 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Cultura y Deporte</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2015-8481</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2015/07/21/ecd1546" title="Permalink ELI">https://www.boe.es/eli/es/o/2015/07/21/ecd1546</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2015/07/29/pdfs/BOE-A-2015-8481.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2015-8481" href="/diario_boe/epub.php?id=BOE-A-2015-8481">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2015-8481">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 772/2014, de 12 de septiembre, por el que se establece el título de Técnico Superior en Radioterapia y Dosimetría y se fijan sus enseñanzas mínimas, actúa de conformidad con el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, que define en el artículo 9 la estructura de los títulos de formación profesional y de los cursos de especialización, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social e implanta el mencionado título de Técnico Superior en Radioterapia y Dosimetría.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece que las Administraciones educativas desarrollarán el currículo de los títulos de formación profesional, a partir del currículo básico y en las condiciones establecidas en su artículo 6 bis 4. Los centros docentes desarrollarán y completarán, en su caso y según lo establecido por las Administraciones educativas, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley Orgánica.</p>
+        <p class="parrafo">El Real Decreto 772/2014, de 12 de septiembre, en su Disposición derogatoria única, deroga el Real Decreto 556/1995, de 7 de abril, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Radioterapia, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 772/2014, de 12 de septiembre, ha fijado el perfil profesional del título de Técnico Superior en Radioterapia y Dosimetría, los aspectos básicos del currículo, que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, Cultura y Deporte, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en este título, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros, incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en lengua inglesa, dando respuesta a lo dispuesto en el Real Decreto 1147/2011, de 29 de julio.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico superior en Radioterapia y Dosimetría.</p>
+        <p class="parrafo">En el proceso de elaboración de esta orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta orden tiene por objeto determinar, a partir del currículo básico establecido en el Real Decreto 772/2014, de 12 de septiembre, por el que se establece el título de Técnico Superior en Radioterapia y Dosimetría y se fijan sus enseñanzas mínimas, el currículo del ciclo formativo de grado superior correspondiente al citado título.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Radioterapia y Dosimetría, establecido en el Real Decreto 772/2014, de 12 de septiembre, queda determinado en los términos fijados en esta orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Radioterapia y Dosimetría, referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Radioterapia y Dosimetría, referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta orden.</p>
+        <h5 class="articulo">Artículo 4. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el «diseño para todas las personas» y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 5. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación, Cultura y Deporte desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="articulo">Artículo 6. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 48.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 7. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Radioterapia y Dosimetría.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el profesorado que ejerce la tutoría de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el último periodo del ciclo formativo, compaginando la tutoría individual y la colectiva, de forma que, al menos, el 50% de la duración total se lleve a cabo de forma presencial y se complete con la tutoría a distancia en la que se emplearán las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">4. En todo caso y antes del inicio del módulo profesional de Formación en centros de trabajo, el profesorado responsable deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo del módulo profesional de proyecto.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de Formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 8. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada al menos en dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada, se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas, en su horario individual, al menos tres horas semanales para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria hasta el año 2020, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales, compartirá un total de tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso con un profesor o una profesora de la especialidad de inglés. En este supuesto, la programación de dichos módulos incluirán, al menos, una unidad de trabajo o didáctica que se desarrollará exclusivamente en lengua inglesa y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos o de alumnas con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Profesorado, espacios y equipamientos</h5>
+        <h5 class="articulo">Artículo 9. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los anexos III A y III B del Real Decreto 772/2014, de 12 de septiembre.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.6 del Real Decreto 772/2014, de 12 de septiembre, para la impartición de los módulos profesionales que lo conforman, en centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 772/2014, de 12 de septiembre. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que sea necesario justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="articulo">Artículo 10. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional, para permitir el desarrollo de las actividades de enseñanza, son los establecidos en el anexo IV de esta orden y deberán cumplir lo establecido en el artículo 11 del Real Decreto 772/2014, de 12 de septiembre, así como la normativa sobre igualdad de oportunidades, «diseño para todas las personas» y accesibilidad universal, prevención de riesgos laborales y seguridad y salud en el puesto de trabajo.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo I del título IV del Real Decreto 1147/2011, de 29 de julio. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas para cumplir lo dispuesto en el artículo 41 del Real Decreto 1147/2011, de 29 de julio y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación, Cultura y Deporte podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación, Cultura y Deporte llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional tercera. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos y actividades de formación en lengua inglesa destinados a todo el profesorado de formación profesional que vaya a impartir docencia en módulos profesionales susceptibles de ser impartidos en lengua inglesa, quienes tendrán la obligación de asistir a los mismos hasta que consigan la habilitación requerida. Estas medidas serán aplicables, al menos, hasta el año 2020.</p>
+        <p class="parrafo">La formación que se oferte será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el periodo de realización del módulo profesional de Formación en centros de trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, que a ser posible incluirán visitas culturales y a instituciones y asistencia a conferencias, y que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2014-2015, cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico Superior en Radioterapia, establecido por el Real Decreto 544/1995, de 7 de abril, al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2017-2018, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 772/2014, de 12 de septiembre, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2014-2015, no cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico Superior en Radioterapia, establecido por el Real Decreto 544/1995, de 7 de abril, al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 772/2014, de 12 de septiembre, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2015-2016, no cumpla las condiciones requeridas para obtener el título de Técnico Superior en Radioterapia, establecido por el Real Decreto 544/1995, de 7 de abril, al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de Formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 772/2014, de 12 de septiembre, regulado por la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta orden.</p>
+        <h5 class="articulo">Disposición final segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2015-2016 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Real Decreto 544/1995, de 7 de abril, por el que se establece el título de Técnico Superior en Radioterapia.</p>
+        <p class="parrafo">2. En el curso 2016-2017 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Real Decreto 544/1995, de 7 de abril, por el que se establece el título de Técnico Superior en Radioterapia.</p>
+        <h5 class="articulo">Disposición final tercera. Entrada en vigor.</h5>
+        <p class="parrafo">Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 21 de julio de 2015.–El Ministro de Educación, Cultura y Deporte, Íñigo Méndez de Vigo y Montojo.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo_2">1. Módulo Profesional: Atención al paciente.</p>
+        <p class="parrafo">Código: 1345.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación del ámbito de trabajo:</p>
+        <p class="parrafo_2">Estructura del sistema sanitario público y privado en España.</p>
+        <p class="parrafo">Salud pública y comunitaria.</p>
+        <p class="parrafo">Indicadores de salud.</p>
+        <p class="parrafo">Unidades de radiodiagnóstico, medicina nuclear y radioterapia en el sistema sanitario.</p>
+        <p class="parrafo">Gestión del almacén sanitario:</p>
+        <p class="sangrado_2">Inventarios.</p>
+        <p class="sangrado">Conservación de materiales.</p>
+        <p class="parrafo_2">Productos sanitarios.</p>
+        <p class="parrafo">Funciones del profesional en la unidad.</p>
+        <p class="parrafo">Economía sanitaria.</p>
+        <p class="parrafo">Calidad en la prestación de los servicios de radiodiagnóstico, medicina nuclear y radioterapia.</p>
+        <p class="parrafo">Legislación vigente aplicada al ámbito de actividad.</p>
+        <p class="parrafo_2">b) Aplicación de protocolos de acogida del paciente:</p>
+        <p class="parrafo_2">Protocolos de citación, registro e identificación de pacientes:</p>
+        <p class="sangrado_2">Criterios de prioridad de atención.</p>
+        <p class="parrafo_2">Documentos clínicos:</p>
+        <p class="sangrado_2">Tipos de documentos, utilidades, aplicaciones y criterios de cumplimentación.</p>
+        <p class="parrafo_2">Documentos no clínicos:</p>
+        <p class="sangrado_2">Libros y documentos administrativos.</p>
+        <p class="parrafo_2">Documentación informativa sobre exploraciones y tratamientos:</p>
+        <p class="sangrado_2">Protocolos de preparación.</p>
+        <p class="parrafo_2">Normas deontológicas.</p>
+        <p class="parrafo">Ley de Protección de Datos de Carácter Personal:</p>
+        <p class="sangrado_2">Responsabilidad social y principios éticos.</p>
+        <p class="parrafo_2">c) Aplicación de técnicas de comunicación y apoyo psicológico:</p>
+        <p class="parrafo_2">Elementos de la comunicación:</p>
+        <p class="sangrado_2">Tipos de comunicación. Comunicación verbal y escrita.</p>
+        <p class="sangrado">Dificultades de la comunicación. Barreras, interferencias y distorsiones.</p>
+        <p class="sangrado">Habilidades personales y sociales que mejoran la comunicación interpersonal.</p>
+        <p class="parrafo_2">Técnicas de comunicación.</p>
+        <p class="parrafo">Características de la información.</p>
+        <p class="parrafo">Fases de asistencia a la persona usuaria.</p>
+        <p class="parrafo">Mediación cultural en el entorno sanitario.</p>
+        <p class="parrafo">Desarrollo de la personalidad:</p>
+        <p class="sangrado_2">Etapas evolutivas en psicología.</p>
+        <p class="parrafo_2">Cambios psicológicos y adaptación a la enfermedad:</p>
+        <p class="sangrado_2">Psicología del enfermo crónico.</p>
+        <p class="sangrado">Psicología del enfermo oncológico.</p>
+        <p class="sangrado">Psicología del enfermo geriátrico.</p>
+        <p class="sangrado">Psicología del enfermo terminal.</p>
+        <p class="sangrado">Psicología del niño y adolescente con enfermedad.</p>
+        <p class="parrafo_2">Mecanismos de defensa ante la enfermedad:</p>
+        <p class="sangrado_2">Estrés y ansiedad.</p>
+        <p class="parrafo_2">Relación de ayuda:</p>
+        <p class="sangrado_2">Mecanismos y técnicas de apoyo psicológico.</p>
+        <p class="parrafo_2">Género. Salud y enfermedad.</p>
+        <p class="parrafo_2">d) Observación, según protocolos de la unidad, de parámetros físico-clínicos:</p>
+        <p class="parrafo_2">Plan de emergencia.</p>
+        <p class="parrafo">Actuaciones específicas</p>
+        <p class="parrafo">Valoración del nivel de consciencia.</p>
+        <p class="parrafo">Toma de constantes vitales:</p>
+        <p class="sangrado_2">Pulso, temperatura, tensión arterial y respiración.</p>
+        <p class="sangrado">Valores normales y alteraciones.</p>
+        <p class="parrafo_2">Protocolos de exploración:</p>
+        <p class="sangrado_2">Higiene y confort.</p>
+        <p class="sangrado">Dolor.</p>
+        <p class="parrafo_2">Asistencia a pacientes con necesidades especiales:</p>
+        <p class="sangrado_2">Pediátricos, geriátricos, inconscientes e inestables.</p>
+        <p class="parrafo_2">e) Procedimientos de preparación del paciente:</p>
+        <p class="parrafo_2">El ser humano y sus necesidades:</p>
+        <p class="sangrado_2">Necesidades biofísicas, psíquicas y sociales.</p>
+        <p class="sangrado">El proceso salud-enfermedad.</p>
+        <p class="parrafo_2">Factores determinantes de la salud:</p>
+        <p class="sangrado_2">Dependencia y discapacidad.</p>
+        <p class="parrafo_2">Higiene y confort en la unidad de diagnóstico o tratamiento:</p>
+        <p class="sangrado_2">Confort del paciente encamado.</p>
+        <p class="parrafo_2">Técnicas de movilización y traslado:</p>
+        <p class="sangrado_2">Criterios de seguridad y mecánica corporal.</p>
+        <p class="sangrado">Ergonomía.</p>
+        <p class="parrafo_2">f) Resolución de contingencias, según protocolos de la unidad, de los equipos y dispositivos:</p>
+        <p class="parrafo_2">Actuaciones del técnico.</p>
+        <p class="parrafo">Características técnicas de equipamientos sanitarios:</p>
+        <p class="sangrado_2">Funcionalidad de equipos.</p>
+        <p class="sangrado">Equipos electromédicos. Reconocimiento y uso.</p>
+        <p class="parrafo_2">Material desechable y material reutilizable:</p>
+        <p class="sangrado_2">Criterios de manipulación y control.</p>
+        <p class="sangrado">Criterios de verificación y acondicionamiento.</p>
+        <p class="parrafo_2">Equipos de oxigenoterapia:</p>
+        <p class="sangrado_2">Criterios de manipulación y control.</p>
+        <p class="sangrado">Criterios de verificación y acondicionamiento.</p>
+        <p class="parrafo_2">Aspiradores:</p>
+        <p class="sangrado_2">Criterios de manipulación y control.</p>
+        <p class="sangrado">Criterios de verificación y acondicionamiento.</p>
+        <p class="parrafo_2">Equipos de monitorización y perfusión:</p>
+        <p class="sangrado_2">Criterios de manipulación y control.</p>
+        <p class="sangrado">Criterios de verificación y acondicionamiento.</p>
+        <p class="parrafo_2">Sondas, drenajes y ostomías:</p>
+        <p class="sangrado_2">Criterios de manipulación y control.</p>
+        <p class="sangrado">Criterios de verificación y acondicionamiento.</p>
+        <p class="parrafo_2">g) Protocolo de aplicación para la administración de contrastes y radiofármacos:</p>
+        <p class="parrafo_2">Bases de farmacología.</p>
+        <p class="parrafo">Principios de farmacocinética:</p>
+        <p class="sangrado_2">Absorción, distribución, metabolismo y eliminación.</p>
+        <p class="sangrado">Grupos de fármacos.</p>
+        <p class="parrafo_2">Productos de contraste:</p>
+        <p class="sangrado_2">Tipos.</p>
+        <p class="sangrado">Indicaciones.</p>
+        <p class="sangrado">Contraindicaciones y efectos secundarios.</p>
+        <p class="parrafo_2">Técnicas de administración y material:</p>
+        <p class="sangrado_2">Sondajes.</p>
+        <p class="sangrado">Enemas.</p>
+        <p class="sangrado">Cateterismos.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo_2">Actuaciones en caso de reacciones anafilácticas:</p>
+        <p class="sangrado_2">Parada cardiorrespiratoria.</p>
+        <p class="sangrado">Resucitación cardiopulmonar.</p>
+        <p class="parrafo_2">Técnicas de soporte vital básico.</p>
+        <p class="parrafo_2">h) Prevención y protección de enfermedades infecciosas:</p>
+        <p class="parrafo_2">Infección y cadena epidemiológica.</p>
+        <p class="parrafo">Enfermedades transmisibles.</p>
+        <p class="parrafo">Infecciones nosocomiales:</p>
+        <p class="sangrado_2">Concepto.</p>
+        <p class="sangrado">Vías de transmisión.</p>
+        <p class="sangrado">Situaciones de riesgo.</p>
+        <p class="sangrado">Medidas preventivas.</p>
+        <p class="parrafo_2">Aislamiento personal y del paciente.</p>
+        <p class="parrafo">Lavado de manos.</p>
+        <p class="parrafo">Limpieza y desinfección del material.</p>
+        <p class="parrafo">Eliminación de residuos.</p>
+        <p class="parrafo_2">2. Módulo Profesional: Fundamentos físicos y equipos.</p>
+        <p class="parrafo">Código: 1346.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de las radiaciones y las ondas:</p>
+        <p class="parrafo_2">Radiación ionizante y no ionizante.</p>
+        <p class="parrafo">Radiación electromagnética y de partículas.</p>
+        <p class="parrafo">Ondas materiales y ultrasonidos.</p>
+        <p class="parrafo">Magnetismo y aplicaciones en la obtención de imágenes diagnósticas:</p>
+        <p class="sangrado_2">Campos y fuerzas magnéticas.</p>
+        <p class="sangrado">Clasificación de los materiales magnéticos.</p>
+        <p class="sangrado">Dipolos magnéticos atómicos.</p>
+        <p class="parrafo_2">Aplicaciones de las radiaciones ionizantes en radioterapia e imagen para el diagnóstico:</p>
+        <p class="sangrado_2">Radiaciones ionizantes de origen nuclear y no nuclear.</p>
+        <p class="sangrado">Origen de la radiación X.</p>
+        <p class="sangrado">Radionúclidos y desintegración nuclear.</p>
+        <p class="parrafo_2">Aplicación de las radiaciones no ionizantes y las ondas materiales en radioterapia e imagen para el diagnóstico:</p>
+        <p class="sangrado_2">Origen de radiofrecuencias y su uso en la obtención de imágenes diagnósticas.</p>
+        <p class="sangrado">Origen de los ultrasonidos y uso en imagen para el diagnóstico.</p>
+        <p class="parrafo_2">Unidades y magnitudes de uso en radioterapia e imagen para el diagnóstico.</p>
+        <p class="parrafo_2">b) Caracterización de los equipos de radiología convencional:</p>
+        <p class="parrafo_2">Radiación X:</p>
+        <p class="sangrado_2">Radiación característica y radiación de frenado.</p>
+        <p class="sangrado">Cantidad y energía de la emisión de radiación X.</p>
+        <p class="sangrado">Curvas de emisión de radiación X.</p>
+        <p class="parrafo_2">Interacciones de los rayos X con la materia:</p>
+        <p class="sangrado_2">Efectos compton y fotoeléctrico.</p>
+        <p class="sangrado">Dispersión clásica, formación de pares y fotodesintegración.</p>
+        <p class="sangrado">Atenuación de los rayos X por la materia.</p>
+        <p class="sangrado">Densidades radiográficas.</p>
+        <p class="parrafo_2">Componentes y funcionamiento del tubo de rayos X:</p>
+        <p class="sangrado_2">Tubo de rayos y elementos accesorios.</p>
+        <p class="sangrado">Tipos de ánodos y cátodos.</p>
+        <p class="sangrado">Corazas protectoras.</p>
+        <p class="sangrado">Dispositivos de sujeción y movimientos del tubo.</p>
+        <p class="sangrado">Angulación y centrado del haz.</p>
+        <p class="parrafo_2">Características técnicas del haz de radiación:</p>
+        <p class="sangrado_2">Factores técnicos: kVp y mAs.</p>
+        <p class="sangrado">Contraste de radiación.</p>
+        <p class="sangrado">Cantidad de radiación.</p>
+        <p class="parrafo_2">Radiación dispersa. Rejillas antidifusoras.</p>
+        <p class="parrafo">Dispositivos restrictores del haz de radiación:</p>
+        <p class="sangrado_2">Colimadores y tipos.</p>
+        <p class="sangrado">Otros dispositivos restrictores.</p>
+        <p class="parrafo_2">Mesas y dispositivos murales. Diseños, componentes y aplicaciones:</p>
+        <p class="sangrado_2">Tipos de mesas radiográficas. Movimientos de la mesa.</p>
+        <p class="sangrado">Dispositivos de inmovilización y sujeción.</p>
+        <p class="sangrado">Telemandos.</p>
+        <p class="sangrado">Dispositivos murales. Movimientos y dispositivos de posicionamiento y sujeción.</p>
+        <p class="parrafo_2">Receptores de imagen.</p>
+        <p class="parrafo">Consola de mandos:</p>
+        <p class="sangrado_2">Componentes básicos.</p>
+        <p class="sangrado">Parámetros técnicos y ayudas: programación de estudios.</p>
+        <p class="sangrado">Características del paciente.</p>
+        <p class="parrafo_2">Exposimetría automática.</p>
+        <p class="parrafo">Uso eficiente de los recursos.</p>
+        <p class="parrafo_2">c) Procesado y tratamiento de la imagen en radiología convencional:</p>
+        <p class="parrafo_2">Estructura y tipos de películas:</p>
+        <p class="sangrado_2">Revelado de la imagen latente.</p>
+        <p class="sangrado">Procesadoras automáticas.</p>
+        <p class="parrafo_2">Pantallas de refuerzo:</p>
+        <p class="sangrado_2">Pantallas estándar y de tierras raras.</p>
+        <p class="parrafo_2">Chasis radiográficos.</p>
+        <p class="parrafo">Identificación y marcado de la imagen.</p>
+        <p class="parrafo">Registro de la imagen en radiografía digital:</p>
+        <p class="sangrado_2">Radiografía digital indirecta.</p>
+        <p class="sangrado">Radiografía digital directa.</p>
+        <p class="parrafo_2">Registro de la imagen en radioscopia:</p>
+        <p class="sangrado_2">El intensificador de imagen.</p>
+        <p class="sangrado">Digitalización de la imagen radioscópica.</p>
+        <p class="parrafo_2">Factores que condicionan la calidad de la imagen radiográfica:</p>
+        <p class="sangrado_2">Densidades radiográficas de la imagen, contraste, ruido nitidez y resolución.</p>
+        <p class="sangrado">Influencia de los parámetros técnicos en las características de la imagen.</p>
+        <p class="sangrado">Geometría de la imagen.</p>
+        <p class="sangrado">Artefactos en radiología.</p>
+        <p class="parrafo_2">d) Caracterización de equipos de tomografía computarizada (TC):</p>
+        <p class="parrafo_2">Evolución de las técnicas tomográficas.</p>
+        <p class="parrafo">Generaciones de equipos tomográficos.</p>
+        <p class="parrafo">Tomografía computarizada convencional y espiral.</p>
+        <p class="parrafo">Tomografía computarizada multicorte.</p>
+        <p class="parrafo">Tomografía computarizada de haz electrónico.</p>
+        <p class="parrafo">Componentes de un equipo de tomografía computarizada:</p>
+        <p class="sangrado_2">Tubo y detectores. Gantry.</p>
+        <p class="sangrado">Colimación y filtración.</p>
+        <p class="sangrado">Consola de control.</p>
+        <p class="parrafo_2">Usos diagnósticos y terapéuticos de la tomografía computarizada.</p>
+        <p class="parrafo">Seguridad en las exploraciones de tomografía computarizada.</p>
+        <p class="parrafo">Representación de la imagen en tomografía computarizada:</p>
+        <p class="sangrado_2">Densidad y escala de grises. Unidades Hounsfield.</p>
+        <p class="sangrado">Anchura y nivel de ventana.</p>
+        <p class="sangrado">Reconstrucción multiplanar 2D.</p>
+        <p class="sangrado">Reconstrucción 3D.</p>
+        <p class="parrafo_2">Calidad de la imagen: resolución espacial, temporal, de contraste, ruido, linealidad y uniformidad espacial.</p>
+        <p class="parrafo">Artefactos en tomografía computarizada.</p>
+        <p class="parrafo">Uso eficiente de los recursos.</p>
+        <p class="parrafo_2">e) Caracterización de equipos de resonancia magnética (RM):</p>
+        <p class="parrafo_2">Comportamiento del spin nuclear en un campo magnético:</p>
+        <p class="sangrado_2">Vector de magnetización.</p>
+        <p class="sangrado">Componentes longitudinal y transversal.</p>
+        <p class="sangrado">Precesión. Ecuación de Larmor.</p>
+        <p class="parrafo_2">Generación de la señal de resonancia:</p>
+        <p class="sangrado_2">Excitación: pulsos de RF.</p>
+        <p class="sangrado">Densidad protónica.</p>
+        <p class="sangrado">Relajación longitudinal: T1.</p>
+        <p class="sangrado">Relajación transversal: T2.</p>
+        <p class="sangrado">Relajación T2.</p>
+        <p class="parrafo_2">La sala de exploración de resonancia magnética.</p>
+        <p class="parrafo">Equipos de resonancia abiertos y cerrados.</p>
+        <p class="parrafo">Imanes. Tipos y clasificación.</p>
+        <p class="parrafo">Emisores-receptores de resonancia magnética:</p>
+        <p class="sangrado_2">Bobinas de recepción, emisión y mixtas.</p>
+        <p class="sangrado">Bobinas de gradiente: selección del plano y grosor de corte tomográfico.</p>
+        <p class="sangrado">Bobinas corporales y de superficie.</p>
+        <p class="parrafo_2">Consola de mandos y planificación de la exploración.</p>
+        <p class="parrafo">Usos diagnósticos y terapéuticos de la resonancia magnética.</p>
+        <p class="parrafo">Seguridad en las exploraciones de resonancia magnética.</p>
+        <p class="parrafo">Captura de la señal. Transformada de Fourier. Espacio k. Matriz de datos.</p>
+        <p class="parrafo">Tiempos de repetición, de eco, de adquisición y de inversión:</p>
+        <p class="sangrado_2">Saturación-recuperación.</p>
+        <p class="sangrado">Inversión-recuperación.</p>
+        <p class="sangrado">Secuencias de pulsos Spin-Eco.</p>
+        <p class="sangrado">Secuencias de pulsos Gradiente-Eco.</p>
+        <p class="sangrado">Otras secuencias.</p>
+        <p class="parrafo_2">Reconstrucción en 2D y 3D.</p>
+        <p class="parrafo">Artefactos en resonancia magnética.</p>
+        <p class="parrafo">Técnicas emergentes: resonancia magnética funcional, resonancia magnética intervencionista, resonancia magnética en simulación radioterápica. Espectroscopia por resonancia magnética.</p>
+        <p class="parrafo">Uso eficiente de los recursos.</p>
+        <p class="parrafo_2">f) Caracterización de los equipos de ultrasonidos:</p>
+        <p class="parrafo_2">Ondas mecánicas. Características. Rangos sonoros.</p>
+        <p class="parrafo">Producción y recepción de ultrasonidos: efecto piezoeléctrico.</p>
+        <p class="parrafo">Interacciones de los ultrasonidos con el medio. Propagación de ultrasonidos en medios homogéneos y no homogéneos:</p>
+        <p class="sangrado_2">Velocidad de propagación-impedancia acústica.</p>
+        <p class="sangrado">Intensidad, frecuencia, longitud de onda y divergencia.</p>
+        <p class="sangrado">Reflexión y reflectancia.</p>
+        <p class="sangrado">Refracción y difracción.</p>
+        <p class="sangrado">Absorción y atenuación.</p>
+        <p class="parrafo_2">Transductores. Componentes y tipos:</p>
+        <p class="sangrado_2">Lineales.</p>
+        <p class="sangrado">Sectoriales.</p>
+        <p class="sangrado">Convexos.</p>
+        <p class="sangrado">Intracavitarios.</p>
+        <p class="parrafo_2">Consola o mesa de control.</p>
+        <p class="parrafo">Dispositivos de salida: monitores e impresoras.</p>
+        <p class="parrafo">Usos diagnósticos y terapéuticos de las imágenes de US.</p>
+        <p class="parrafo">Modos de operación de la ecografía:</p>
+        <p class="sangrado_2">Imagen estática: modo amplitud y modo brillo.</p>
+        <p class="sangrado">Imagen dinámica: modo movimiento.</p>
+        <p class="sangrado">Localización: efecto doppler y tipos.</p>
+        <p class="parrafo_2">Imagen digitalizada estática y en movimiento. Ultrasonidos 2D, 3D y 4D.</p>
+        <p class="parrafo">Artefactos en ultrasonografía.</p>
+        <p class="parrafo">Uso eficiente de los recursos.</p>
+        <p class="parrafo_2">g) Gestión de la imagen diagnóstica:</p>
+        <p class="parrafo_2">Redes de comunicación y bases de datos:</p>
+        <p class="sangrado_2">LAN y WAN en los usos médicos.</p>
+        <p class="sangrado">Estándares de comunicación y de bases de datos sanitarias.</p>
+        <p class="parrafo_2">Telemedicina:</p>
+        <p class="sangrado_2">Telediagnosis.</p>
+        <p class="sangrado">Teleconsulta.</p>
+        <p class="sangrado">Aplicaciones emergentes en telemedicina.</p>
+        <p class="parrafo_2">Estandarización de la gestión y planificación de los servicios:</p>
+        <p class="sangrado_2">Estructura del standard HL7 para el intercambio electrónico de información clínica.</p>
+        <p class="parrafo_2">Estandarización de la imagen médica. DICOM y principales características del estándar:</p>
+        <p class="sangrado_2">Formatos y servicios.</p>
+        <p class="parrafo_2">HIS, gestión y planificación de la actividad hospitalaria:</p>
+        <p class="sangrado_2">Registro, almacenamiento y transmisión de información.</p>
+        <p class="parrafo_2">RIS, gestión del sistema de la imagen médica:</p>
+        <p class="sangrado_2">Listas de trabajo, datos del paciente, historial radiológico y registro de peticiones.</p>
+        <p class="parrafo_2">PACS y modalidades de adquisición:</p>
+        <p class="sangrado_2">Sistemas de captura y gestión de imagen.</p>
+        <p class="sangrado">Sistemas de almacenamiento.</p>
+        <p class="sangrado">Estaciones de visualización.</p>
+        <p class="parrafo_2">Integración HIS-RIS-PACS.</p>
+        <p class="parrafo">Software de gestión HIS y RIS.</p>
+        <p class="parrafo">Software de manejo de la imagen médica.</p>
+        <p class="parrafo">Requerimientos de la protección de datos.</p>
+        <p class="parrafo_2">3. Módulo Profesional: Anatomía por la imagen.</p>
+        <p class="parrafo">Código: 1347.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Localización de estructuras anatómicas:</p>
+        <p class="parrafo_2">Posición anatómica, ejes y planos de referencia.</p>
+        <p class="parrafo">Términos de posición, dirección y movimiento.</p>
+        <p class="parrafo">Regiones corporales.</p>
+        <p class="parrafo">Cavidades corporales:</p>
+        <p class="sangrado_2">Cavidad craneal.</p>
+        <p class="sangrado">Cavidad torácica: paredes y vísceras torácicas.</p>
+        <p class="sangrado">Cavidad abdominal: paredes, cavidad peritoneal y vísceras abdominales.</p>
+        <p class="sangrado">Cavidad pélvica: paredes y vísceras pelvianas. Periné.</p>
+        <p class="parrafo_2">Contenido de las cavidades corporales y relaciones anatómicas.</p>
+        <p class="parrafo">Referencias anatómicas superficiales y marcas externas.</p>
+        <p class="parrafo">Proyección en superficie de los órganos internos.</p>
+        <p class="parrafo_2">b) Análisis de imágenes diagnósticas y reconocimiento de la técnica empleada:</p>
+        <p class="parrafo_2">Técnicas de imagen para el diagnóstico y características generales de la imagen generada.</p>
+        <p class="parrafo">Aportaciones y limitaciones de las técnicas:</p>
+        <p class="sangrado_2">Imágenes analógicas y digitales.</p>
+        <p class="sangrado">Imágenes de tomografía computarizada.</p>
+        <p class="sangrado">Imágenes de resonancia magnética.</p>
+        <p class="sangrado">Imágenes ecográficas.</p>
+        <p class="parrafo_2">Posiciones del paciente en el estudio por técnicas de imagen: proyecciones.</p>
+        <p class="parrafo">Normas de lectura de imágenes diagnósticas:</p>
+        <p class="sangrado_2">Normas de lectura de imágenes convencionales.</p>
+        <p class="sangrado">Normas de lectura de imágenes tomográficas.</p>
+        <p class="parrafo_2">Reconocimiento de órganos a partir de imágenes médicas:</p>
+        <p class="sangrado_2">Cavidad craneal.</p>
+        <p class="sangrado">Órganos torácicos.</p>
+        <p class="sangrado">Órganos abdominales y pélvicos.</p>
+        <p class="parrafo_2">Diferencias gráficas entre imágenes de los órganos según la técnica empleada.</p>
+        <p class="parrafo">Diferencias gráficas entre imágenes normales y patológicas.</p>
+        <p class="parrafo">Métodos de ajuste de la imagen para optimización de la visualización: contraste y resolución, saturación y brillo.</p>
+        <p class="parrafo_2">c) Reconocimiento de las estructuras anatómicas del aparato locomotor:</p>
+        <p class="parrafo_2">Estructura y funciones de los huesos.</p>
+        <p class="parrafo">Osificación:</p>
+        <p class="sangrado_2">Intramembranosa.</p>
+        <p class="sangrado">Endocondral.</p>
+        <p class="sangrado">Centros de osificación.</p>
+        <p class="parrafo_2">Clasificación de los huesos.</p>
+        <p class="parrafo">Vascularización e inervación de los huesos.</p>
+        <p class="parrafo">Marcas óseas: relieves y depresiones.</p>
+        <p class="parrafo">Huesos del cráneo y de la cara:</p>
+        <p class="sangrado_2">Cráneo del recién nacido.</p>
+        <p class="sangrado">Articulación témporo-mandibular.</p>
+        <p class="sangrado">Músculos del aparato estomatognático.</p>
+        <p class="parrafo_2">Columna vertebral:</p>
+        <p class="sangrado_2">Curvaturas vertebrales normales y patológicas.</p>
+        <p class="sangrado">Estructura de la vértebra tipo.</p>
+        <p class="sangrado">Peculiaridades de los distintos segmentos vertebrales.</p>
+        <p class="parrafo_2">Huesos de la extremidad superior y cintura escapular.</p>
+        <p class="parrafo">Huesos de la extremidad inferior y cintura pélvica.</p>
+        <p class="parrafo">Las articulaciones. Clasificación:</p>
+        <p class="sangrado_2">Inmóviles.</p>
+        <p class="sangrado">Semimóviles.</p>
+        <p class="sangrado">Móviles.</p>
+        <p class="parrafo_2">Elementos articulares:</p>
+        <p class="sangrado_2">Superficies articulares.</p>
+        <p class="sangrado">Cartílago articular.</p>
+        <p class="sangrado">Cápsula articular.</p>
+        <p class="sangrado">Otros elementos: ligamentos, discos y rodetes.</p>
+        <p class="parrafo_2">Vascularización e inervación de las articulaciones.</p>
+        <p class="parrafo">Identificación de elementos articulares en imágenes médicas.</p>
+        <p class="parrafo">Músculos. Estructura y función.</p>
+        <p class="parrafo">Clasificación y ubicación de los músculos.</p>
+        <p class="parrafo">Enfermedades del aparato locomotor. Clasificación.</p>
+        <p class="parrafo">Diferencias gráficas entre imágenes normales y patológicas del aparato locomotor.</p>
+        <p class="parrafo_2">d) Identificación de la anatomía, la fisiología y la patología del sistema nervioso y de los órganos de los sentidos:</p>
+        <p class="parrafo_2">El tejido nervioso.</p>
+        <p class="parrafo">Neuronas y neuroglía. Sustancia gris y sustancia blanca. La sinapsis.</p>
+        <p class="parrafo">Anatomía topográfica del sistema nervioso:</p>
+        <p class="sangrado_2">Sistema nervioso central y periférico.</p>
+        <p class="sangrado">Encéfalo: división y organización funcional.</p>
+        <p class="sangrado">Médula espinal.</p>
+        <p class="parrafo_2">Meninges. Ventrículos. Cisternas subaracnoideas:</p>
+        <p class="sangrado_2">Producción y flujo del líquido cefalorraquídeo (LCR).</p>
+        <p class="parrafo_2">Anatomía radiológica y tomográfica de la cabeza:</p>
+        <p class="sangrado_2">Lectura comentada de exploraciones por tomografía computarizada y resonancia magnética del sistema nervioso central.</p>
+        <p class="parrafo_2">Procesos patológicos del sistema nervioso central. Clasificación:</p>
+        <p class="sangrado_2">Procesos tumorales del sistema nervioso central.</p>
+        <p class="sangrado">Alteraciones en la circulación del líquido cefalorraquídeo.</p>
+        <p class="parrafo_2">Hemorragias del sistema nervioso central: clasificación e identificación en imágenes tomográficas.</p>
+        <p class="parrafo">Imágenes normales y patológicas del sistema nervioso central.</p>
+        <p class="parrafo">Órgano de la visión.</p>
+        <p class="parrafo">Anatomía y fisiología.</p>
+        <p class="parrafo">Identificación del contenido orbitario en imágenes médicas.</p>
+        <p class="parrafo">Órgano de la audición y el equilibrio.</p>
+        <p class="parrafo">Anatomía y fisiología.</p>
+        <p class="parrafo">Análisis de las estructuras del oído medio e interno en imágenes tomográficas.</p>
+        <p class="parrafo">Estudio de vías lagrimales, senos paranasales y fosas nasales en imágenes médicas.</p>
+        <p class="parrafo_2">e) Reconocimiento de la anatomía, la fisiología y la patología de los aparatos cardiocirculatorio y respiratorio:</p>
+        <p class="parrafo_2">Estructura y contenido de la caja torácica.</p>
+        <p class="parrafo">Anatomía y fisiología del aparato cardiocirculatorio.</p>
+        <p class="parrafo">Cavidades y válvulas cardíacas.</p>
+        <p class="parrafo">Estudio del corazón en imagen para el diagnóstico:</p>
+        <p class="sangrado_2">Sistema de conducción cardíaco.</p>
+        <p class="sangrado">Alteraciones en la conducción del impulso cardiaco.</p>
+        <p class="parrafo_2">Mediastino: límites, contenido y relaciones.</p>
+        <p class="parrafo">Distribución anatómica de los principales vasos sanguíneos y linfáticos.</p>
+        <p class="parrafo">Vasos sanguíneos e imágenes angiográficas:</p>
+        <p class="sangrado_2">Circulación sanguínea.</p>
+        <p class="sangrado">Peculiaridades de la circulación pulmonar, hepática y cerebral.</p>
+        <p class="parrafo_2">Circulación linfática: vasos y ganglios linfáticos. Órganos linfáticos.</p>
+        <p class="parrafo">Estudio de las principales patologías cardíacas y vasculares.</p>
+        <p class="parrafo">Estudio de la sangre.</p>
+        <p class="parrafo">Clasificación de los trastornos sanguíneos.</p>
+        <p class="parrafo">Anatomía y fisiología del aparato respiratorio.</p>
+        <p class="parrafo">Clasificación de las enfermedades respiratorias.</p>
+        <p class="parrafo">Anatomía radiológica del aparato respiratorio.</p>
+        <p class="parrafo">Análisis comparativo entre imágenes normales y patológicas.</p>
+        <p class="parrafo_2">f) Identificación de la anatomía, la fisiología y la patología del aparato digestivo y del sistema urinario:</p>
+        <p class="parrafo_2">Cavidad abdominal y pelviana: estructura y contenido. Peritoneo.</p>
+        <p class="parrafo">Cavidad oral y glándulas salivales:</p>
+        <p class="sangrado_2">Dentición temporal, mixta y permanente. Morfología dental.</p>
+        <p class="sangrado">Anatomía radiológica de la cavidad oral.</p>
+        <p class="parrafo_2">Tubo digestivo.</p>
+        <p class="parrafo">Patología del tubo digestivo.</p>
+        <p class="parrafo">Hígado y vías biliares. Fisiología y patología hepática.</p>
+        <p class="parrafo">Páncreas. Fisiología pancreática. Patología pancreática.</p>
+        <p class="parrafo">Fisiología de la digestión.</p>
+        <p class="parrafo">Imágenes médicas del abdomen y de la pelvis.</p>
+        <p class="parrafo">Anatomofisiología renal y de las vías urinarias:</p>
+        <p class="sangrado_2">Proceso de formación de la orina.</p>
+        <p class="parrafo_2">Anatomía radiológica renal y de las vías urinarias.</p>
+        <p class="parrafo">Patologías de riñones y vías urinarias.</p>
+        <p class="parrafo">Anatomía radiológica del riñón y de las vías urinarias.</p>
+        <p class="parrafo">Imágenes de radiología convencional con y sin contraste.</p>
+        <p class="parrafo">Estructuras del aparato digestivo en imágenes tomográficas.</p>
+        <p class="parrafo">Estructuras urinarias en imágenes tomográficas.</p>
+        <p class="parrafo_2">g) Reconocimiento de la anatomía, la fisiología y la patología del sistema endocrino y del aparato genital:</p>
+        <p class="parrafo_2">Sistema endocrino.</p>
+        <p class="parrafo">Regulación hormonal del organismo.</p>
+        <p class="parrafo">Patología del sistema endocrino.</p>
+        <p class="parrafo">Aparatos genitales masculino y femenino.</p>
+        <p class="parrafo">Enfermedades del aparato genital femenino.</p>
+        <p class="parrafo">Estudios radiológicos y ecográficos.</p>
+        <p class="parrafo">Análisis comparativo entre imágenes normales e imágenes con alteraciones patológicas.</p>
+        <p class="parrafo">Bases anatomofisiológicas de la mama.</p>
+        <p class="parrafo">Enfermedades mamarias.</p>
+        <p class="parrafo">Imágenes mamográficas normales y patológicas.</p>
+        <p class="parrafo">Enfermedades del aparato genital masculino.</p>
+        <p class="parrafo">Patología prostática.</p>
+        <p class="parrafo">Anatomía radiológica de la cavidad pélvica.</p>
+        <p class="parrafo_2">4. Módulo Profesional: Protección radiológica.</p>
+        <p class="parrafo">Código: 1348.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Aplicación de procedimientos de detección de la radiación:</p>
+        <p class="parrafo_2">Magnitudes y unidades radiológicas:</p>
+        <p class="sangrado_2">Dosimetría.</p>
+        <p class="sangrado">Exposición (X).</p>
+        <p class="sangrado">Kerma.</p>
+        <p class="sangrado">Dosis absorbida (D).</p>
+        <p class="sangrado">Relación entre exposición y dosis absorbida en un material.</p>
+        <p class="sangrado">Transferencia lineal de energía (LET).</p>
+        <p class="sangrado">Relación entre actividad y kerma en aire o exposición.</p>
+        <p class="sangrado">Radioprotección.</p>
+        <p class="sangrado">Dosis equivalente (H).</p>
+        <p class="sangrado">Magnitudes limitadoras.</p>
+        <p class="sangrado">Magnitudes operacionales.</p>
+        <p class="parrafo_2">Detección y medida de la radiación:</p>
+        <p class="sangrado_2">Fundamentos físicos de la detección.</p>
+        <p class="sangrado">Detectores de ionización gaseosa.</p>
+        <p class="sangrado">Cámara de ionización.</p>
+        <p class="sangrado">Contador proporcional.</p>
+        <p class="sangrado">Contador geiger.</p>
+        <p class="sangrado">Detectores de semiconductores.</p>
+        <p class="sangrado">Detectores de centelleo.</p>
+        <p class="sangrado">Cristales luminiscentes.</p>
+        <p class="sangrado">Fotomultiplicador.</p>
+        <p class="sangrado">Centelleo en fase líquida.</p>
+        <p class="parrafo_2">Dosimetría de la radiación:</p>
+        <p class="sangrado_2">Dosimetría ambiental y personal.</p>
+        <p class="sangrado">Monitores y dosímetros de radiación.</p>
+        <p class="sangrado">Dosímetros personales.</p>
+        <p class="sangrado">Dosímetros operacionales.</p>
+        <p class="sangrado">Monitores de tasa de exposición o de dosis.</p>
+        <p class="sangrado">Monitores de contaminación.</p>
+        <p class="sangrado">Detectores de neutrones.</p>
+        <p class="sangrado">Interpretación de lecturas dosimétricas.</p>
+        <p class="parrafo_2">b) Interacción de las radiaciones ionizantes con el medio biológico:</p>
+        <p class="parrafo_2">Mecanismo de acción de las radiaciones ionizantes:</p>
+        <p class="sangrado_2">Acción directa.</p>
+        <p class="sangrado">Acción indirecta.</p>
+        <p class="parrafo_2">Interacción de la radiación a nivel molecular y celular:</p>
+        <p class="sangrado_2">Sobre los ácidos nucleicos.</p>
+        <p class="sangrado">Sobre otros elementos celulares.</p>
+        <p class="parrafo_2">Lesiones a nivel celular:</p>
+        <p class="sangrado_2">Radiosensibilidad.</p>
+        <p class="sangrado">Factores que influyen en la respuesta celular.</p>
+        <p class="parrafo_2">Efectos biológicos radioinducidos:</p>
+        <p class="sangrado_2">Efectos deterministas.</p>
+        <p class="sangrado">Efectos estocásticos: somáticos y hereditarios.</p>
+        <p class="parrafo_2">Respuesta celular, sistémica y orgánica total:</p>
+        <p class="sangrado_2">Respuesta del organismo a la radiación: etapas (prodrómica, latente y manifiesta).</p>
+        <p class="parrafo_2">c) Aplicación de los protocolos de protección radiológica operacional:</p>
+        <p class="parrafo_2">Protección radiológica general:</p>
+        <p class="sangrado_2">Concepto de protección radiológica.</p>
+        <p class="sangrado">Sistema de protección radiológica.</p>
+        <p class="sangrado">Prácticas e intervenciones.</p>
+        <p class="parrafo_2">Tipos de exposición:</p>
+        <p class="sangrado_2">Ocupacional, médica y público.</p>
+        <p class="parrafo_2">Principios generales de protección radiológica: justificación, optimización y limitación.</p>
+        <p class="parrafo">Medidas de protección radiológica: distancia, tiempo y blindaje.</p>
+        <p class="parrafo">Organismos nacionales e internacionales relacionados con la protección radiológica.</p>
+        <p class="parrafo">Descripción de la protección radiológica operacional:</p>
+        <p class="sangrado_2">Objetivo de la protección radiológica.</p>
+        <p class="sangrado">Clasificación de las personas en función de los riesgos a las radiaciones ionizantes.</p>
+        <p class="sangrado">Límites establecidos para cada grupo.</p>
+        <p class="sangrado">Medidas que hay que tomar en la protección operacional.</p>
+        <p class="sangrado">Prevención de la exposición.</p>
+        <p class="sangrado">Fuentes de radiación y riesgos.</p>
+        <p class="sangrado">Contaminación e irradiación.</p>
+        <p class="sangrado">Clasificación y señalización de zonas.</p>
+        <p class="sangrado">Clasificación de los trabajadores expuestos.</p>
+        <p class="sangrado">Evaluación de la exposición.</p>
+        <p class="sangrado">Vigilancia del ambiente de trabajo.</p>
+        <p class="sangrado">Vigilancia individual.</p>
+        <p class="parrafo_2">Vigilancia sanitaria de los trabajadores expuestos.</p>
+        <p class="parrafo_2">d) Caracterización de las instalaciones radiactivas:</p>
+        <p class="parrafo_2">Reglamentación sobre instalaciones radiactivas:</p>
+        <p class="sangrado_2">Fuentes radiactivas encapsuladas y no encapsuladas.</p>
+        <p class="sangrado">Clasificación de las instalaciones radiactivas y autorizaciones.</p>
+        <p class="sangrado">Inspección de las instalaciones.</p>
+        <p class="sangrado">Personal de las instalaciones y obligaciones.</p>
+        <p class="sangrado">Diario de operación.</p>
+        <p class="parrafo_2">Análisis de los riesgos radiológicos asociados al uso de fuentes no encapsuladas:</p>
+        <p class="sangrado_2">Principales fuentes de riesgo de irradiación o contaminación.</p>
+        <p class="sangrado">Vías de incorporación de radionucleidos al organismo.</p>
+        <p class="sangrado">Principales fuentes de riesgos radiológicos en un servicio de medicina nuclear.</p>
+        <p class="sangrado">La dispersión del material radiactivo.</p>
+        <p class="parrafo_2">Diseño de la instalación en medicina nuclear y radiofarmacia:</p>
+        <p class="sangrado_2">Consideraciones generales de diseño de las instalaciones de medicina nuclear.</p>
+        <p class="sangrado">Distribución de zonas y accesos.</p>
+        <p class="sangrado">Materiales y superficies.</p>
+        <p class="sangrado">Instalaciones de ventilación y climatización.</p>
+        <p class="sangrado">Instalación eléctrica.</p>
+        <p class="sangrado">Sistema de protección contra incendios.</p>
+        <p class="sangrado">Recintos de trabajo y almacenamiento de fuentes, equipos y sistemas de protección radiológica.</p>
+        <p class="sangrado">Almacén de residuos radiactivos y sistema de evacuación de efluentes líquidos.</p>
+        <p class="parrafo_2">Riesgos radiológicos en las instalaciones de teleterapia y braquiterapia:</p>
+        <p class="sangrado_2">Riesgos radiológicos por el uso de fuentes encapsuladas.</p>
+        <p class="parrafo_2">Diseño de las instalaciones de teleterapia y braquiterapia:</p>
+        <p class="sangrado_2">Aspectos generales del diseño de instalaciones con aceleradores lineales de electrones y unidades de cobalto.</p>
+        <p class="sangrado">Aspectos generales del diseño de las instalaciones de braquiterapia.</p>
+        <p class="sangrado">Tipos de radiación presentes y elementos de la instalación.</p>
+        <p class="sangrado">Cálculo de blindajes.</p>
+        <p class="sangrado">Sistemas de seguridad para protección contra la radiación.</p>
+        <p class="sangrado">Sistemas auxiliares.</p>
+        <p class="parrafo_2">Características técnicas de las instalaciones de radiodiagnóstico:</p>
+        <p class="sangrado_2">Requisitos particulares de protección radiológica en instalaciones de radiología intervencionista, traumatología, radiología pediátrica, equipos móviles y mamografía, entre otros.</p>
+        <p class="parrafo_2">Normativa y legislación aplicable a las instalaciones radiactivas sanitarias.</p>
+        <p class="parrafo_2">e) Gestión del material radiactivo:</p>
+        <p class="parrafo_2">Gestión de residuos radiactivos:</p>
+        <p class="sangrado_2">Definición de residuo radiactivo.</p>
+        <p class="sangrado">Clasificación de los residuos.</p>
+        <p class="sangrado">Opciones en la gestión de los residuos.</p>
+        <p class="sangrado">Fases de la gestión de residuos.</p>
+        <p class="sangrado">Gestión y almacenamiento de los residuos de baja y media actividad en España.</p>
+        <p class="parrafo_2">Transporte de material radiactivo:</p>
+        <p class="sangrado_2">Reglamento para el transporte seguro de material radiactivo.</p>
+        <p class="sangrado">Terminología.</p>
+        <p class="sangrado">Clasificación de los materiales radiactivos.</p>
+        <p class="sangrado">Tipos de embalajes y bultos.</p>
+        <p class="sangrado">Categorías de los bultos y etiquetado.</p>
+        <p class="sangrado">Documentación de transporte.</p>
+        <p class="parrafo_2">Gestión de los residuos generados en un servicio de medicina nuclear y radiofarmacia.</p>
+        <p class="parrafo">Gestión de los residuos generados en un servicio de radioterapia.</p>
+        <p class="parrafo_2">f) Aplicación del plan de garantía de calidad en medicina nuclear, radioterapia y radiodiagnóstico:</p>
+        <p class="parrafo_2">Garantía de calidad en medicina nuclear:</p>
+        <p class="sangrado_2">Descripción de la garantía y control de calidad en medicina nuclear.</p>
+        <p class="sangrado">Programa de garantía de calidad.</p>
+        <p class="sangrado">Valores de referencia para radiodiagnóstico (NRD), CE-PR-109.</p>
+        <p class="sangrado">Mantenimiento y calibración de los distintos tipos de detectores.</p>
+        <p class="sangrado">Atención e información a los pacientes, familiares y personal asistencial.</p>
+        <p class="parrafo_2">Garantía de calidad en radioterapia:</p>
+        <p class="sangrado_2">Descripción de la garantía y control de calidad en radioterapia.</p>
+        <p class="sangrado">Comisión de garantía de calidad y control en radioterapia.</p>
+        <p class="sangrado">Programa de garantía de calidad en instalaciones de cobaltoterapia, aceleradores lineales y equipos de braquiterapia.</p>
+        <p class="sangrado">Mantenimiento y calibración de los distintos tipos de detectores.</p>
+        <p class="sangrado">Atención e información a los pacientes, familiares y personal asistencial.</p>
+        <p class="parrafo_2">Garantía de calidad en radiodiagnóstico:</p>
+        <p class="sangrado_2">Descripción de la garantía y control de calidad en radiodiagnóstico.</p>
+        <p class="sangrado">Programa de garantía de calidad en instalaciones de radiodiagnóstico.</p>
+        <p class="sangrado">Control de calidad de la imagen radiográfica y relación con la dosis.</p>
+        <p class="sangrado">Mantenimiento y calibración de los distintos tipos de detectores.</p>
+        <p class="sangrado">Atención e información a los pacientes, familiares y personal asistencial.</p>
+        <p class="parrafo_2">Normativa vigente sobre calidad:</p>
+        <p class="sangrado_2">Medicina nuclear.</p>
+        <p class="sangrado">Radioterapia.</p>
+        <p class="sangrado">Radiodiagnóstico.</p>
+        <p class="parrafo_2">g) Aplicación de planes de emergencia en instalaciones radiactivas:</p>
+        <p class="parrafo_2">Accidentes y planes de emergencias en medicina nuclear:</p>
+        <p class="sangrado_2">Prevención de incidentes y accidentes.</p>
+        <p class="sangrado">Actuación en incidentes.</p>
+        <p class="sangrado">Normas de descontaminación.</p>
+        <p class="sangrado">Plan de emergencia.</p>
+        <p class="sangrado">Simulacros de emergencia.</p>
+        <p class="sangrado">Evaluación del plan de emergencia.</p>
+        <p class="parrafo_2">Accidentes y planes de emergencia en radioterapia:</p>
+        <p class="sangrado_2">Incidentes y accidentes en la unidad de cobalto y aceleradores lineales.</p>
+        <p class="sangrado">Incidentes y accidentes en braquiterapia.</p>
+        <p class="sangrado">Plan de emergencia en teleterapia.</p>
+        <p class="sangrado">Plan de emergencia en braquiterapia.</p>
+        <p class="sangrado">Simulacro de emergencia.</p>
+        <p class="sangrado">Evaluación del plan de emergencia.</p>
+        <p class="parrafo_2">5. Módulo Profesional: Simulación del tratamiento.</p>
+        <p class="parrafo">Código: 1359.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Elaboración de moldes y complementos:</p>
+        <p class="parrafo_2">Descripción del laboratorio o taller de moldes y complementos.</p>
+        <p class="parrafo">Área de teleterapia:</p>
+        <p class="sangrado_2">Equipos.</p>
+        <p class="sangrado">Herramientas y materiales.</p>
+        <p class="sangrado">Material de seguridad.</p>
+        <p class="parrafo_2">Área de braquiterapia:</p>
+        <p class="sangrado_2">Equipos, herramientas y materiales.</p>
+        <p class="parrafo_2">Área de elaboración de complementos individualizados:</p>
+        <p class="sangrado_2">Equipos y materiales.</p>
+        <p class="parrafo_2">Características y elaboración de los bloques conformados utilizados en los tratamientos de teleterapia:</p>
+        <p class="sangrado_2">Bloques individualizados para fotones.</p>
+        <p class="sangrado">Bloques individualizados para electrones.</p>
+        <p class="parrafo_2">Características y elaboración de los moldes (aplicadores) utilizados en los tratamientos de braquiterapia:</p>
+        <p class="sangrado_2">Braquiterapia intersticial: placas para colocación de agujas y vectores.</p>
+        <p class="sangrado">Braquiterapia intracavitaria estándar: colpostatos.</p>
+        <p class="sangrado">Braquiterapia intracavitaria individualizada: moldes en resina.</p>
+        <p class="parrafo_2">Características y elaboración de complementos individualizados para la inmovilización:</p>
+        <p class="sangrado_2">Bases de posicionamiento y mascarillas termoplásticas de cabeza, cuello, tórax, abdomen y extremidades.</p>
+        <p class="sangrado">Colchones individualizados de polímeros (cunas alfa).</p>
+        <p class="sangrado">Colchones individualizados de vacío.</p>
+        <p class="sangrado">Inmovilizadores individuales hidroformados.</p>
+        <p class="parrafo_2">b) Aplicación de procedimientos de simulación en teleterapia de cabeza y cuello:</p>
+        <p class="parrafo_2">Selección y preparación de los equipos de adquisición de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en teleterapia para los tumores del SNC:</p>
+        <p class="sangrado_2">Holocráneo.</p>
+        <p class="sangrado">Cráneo-focal.</p>
+        <p class="sangrado">Cráneo-espinal.</p>
+        <p class="sangrado">Neuroeje.</p>
+        <p class="sangrado">Radiocirugía.</p>
+        <p class="sangrado">Radioterapia estereotáxica fraccionada.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo_2">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Apoya-cabezas, malla termoplástica, dispositivos orales, cuna alfa y extensores de brazos.</p>
+        <p class="sangrado">Marcajes en el inmovilizador.</p>
+        <p class="parrafo_2">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo">Selección y preparación de los equipos de adquisición de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en teleterapia en ORL.</p>
+        <p class="parrafo">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Apoya-cabezas, malla termoplástica, dispositivos orales, cuna alfa y extensores de brazos.</p>
+        <p class="sangrado">Marcajes en el inmovilizador.</p>
+        <p class="parrafo_2">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo_2">c) Aplicación de procedimientos de simulación en teleterapia para los tumores de la región torácica, el abdomen y la pelvis:</p>
+        <p class="parrafo_2">Selección y preparación de los equipos de adquisición de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en teleterapia para los tumores de tórax:</p>
+        <p class="sangrado_2">Mama.</p>
+        <p class="sangrado">Pulmón.</p>
+        <p class="sangrado">Mediastino.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo_2">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Apoya-cabezas, malla termoplástica, dispositivos orales, cuna alfa y extensores de brazos.</p>
+        <p class="sangrado">Marcajes en el inmovilizador.</p>
+        <p class="parrafo_2">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en teleterapia para los tumores de abdomen y pelvis:</p>
+        <p class="sangrado_2">Aparato digestivo.</p>
+        <p class="sangrado">Aparato genital femenino.</p>
+        <p class="sangrado">Aparato genital masculino. Próstata.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo_2">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Apoya-cabezas, malla termoplástica, dispositivos orales, cuna alfa y extensores de brazos.</p>
+        <p class="sangrado">Marcajes en el inmovilizador.</p>
+        <p class="parrafo_2">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo_2">d) Aplicación de procedimientos de simulación en teleterapia para linfomas, sarcomas y tumores pediátricos:</p>
+        <p class="parrafo_2">Selección y preparación de los equipos de adquisición de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en teleterapia para linfomas:</p>
+        <p class="sangrado_2">Campos extendidos.</p>
+        <p class="sangrado">Campos afectos.</p>
+        <p class="parrafo_2">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Apoya-cabezas, malla termoplástica, dispositivos orales, cuna alfa y extensores de brazos.</p>
+        <p class="sangrado">Marcajes en el inmovilizador.</p>
+        <p class="parrafo_2">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en teleterapia para sarcomas:</p>
+        <p class="sangrado_2">Sarcomas de partes duras.</p>
+        <p class="sangrado">Sarcomas de partes blandas.</p>
+        <p class="parrafo_2">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Apoya cabezas, malla termoplástica, dispositivos orales, cuna alfa y extensores de brazos.</p>
+        <p class="sangrado">Marcajes en el inmovilizador.</p>
+        <p class="parrafo_2">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en teleterapia para tumores pediátricos.</p>
+        <p class="parrafo">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Apoya cabezas, malla termoplástica, dispositivos orales, cuna alfa y extensores de brazos.</p>
+        <p class="sangrado">Marcajes en el inmovilizador.</p>
+        <p class="parrafo_2">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Optimización de dosis. Criterio ALARA. Protectores.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo_2">e) Aplicación de procedimientos de simulación en radioterapia intraoperatoria (RIO) y urgencias radioterápicas:</p>
+        <p class="parrafo_2">Selección y preparación de los equipos de adquisición de imágenes:</p>
+        <p class="sangrado_2">Obtención del estudio según localización.</p>
+        <p class="sangrado">Pieza resecada.</p>
+        <p class="parrafo_2">Procedimiento de simulación en radioterapia intraoperatoria.</p>
+        <p class="parrafo">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Transferencia del paciente del quirófano al simulador.</p>
+        <p class="parrafo">Posicionamiento y medios de inmovilización.</p>
+        <p class="parrafo">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo">Procedimiento de simulación en urgencias radioterápicas:</p>
+        <p class="sangrado_2">Síndrome de vena cava superior.</p>
+        <p class="sangrado">Compresión medular.</p>
+        <p class="sangrado">Tratamiento antiálgicos y hemostáticos.</p>
+        <p class="parrafo_2">Delimitación geométrica de referencias en el paciente:</p>
+        <p class="sangrado_2">Referencias cutáneas.</p>
+        <p class="sangrado">Marcajes plomados.</p>
+        <p class="parrafo_2">Posicionamiento y medios de inmovilización.</p>
+        <p class="parrafo">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo_2">f) Aplicación de procedimientos de simulación en braquiterapia endocavitaria, endoluminal y superficial:</p>
+        <p class="parrafo_2">Simulación en braquiterapia para los tumores endocavitarios:</p>
+        <p class="sangrado_2">Ginecológicos.</p>
+        <p class="sangrado">Endoluminal bronquial y esofágicos.</p>
+        <p class="parrafo_2">Simulación en braquiterapia superficial.</p>
+        <p class="parrafo">Posicionamiento y medios de inmovilización:</p>
+        <p class="sangrado_2">Sondas y contrastes.</p>
+        <p class="parrafo_2">Colocación colpostatos o moldes individualizados ginecológicos en quirófano:</p>
+        <p class="sangrado_2">Introducción de fuentes ficticias para la simulación.</p>
+        <p class="parrafo_2">Colocación del paciente en la mesa del simulador:</p>
+        <p class="sangrado_2">Colocación de la caja de referencias.</p>
+        <p class="parrafo_2">Identificación de planos y referencias para la obtención de la imagen médica.</p>
+        <p class="parrafo">Protocolos de adquisición de imagen.</p>
+        <p class="parrafo">Registro, importación y procesado de imágenes.</p>
+        <p class="parrafo_2">g) Descripción de los procedimientos de prevención de riesgos laborales y de protección ambiental:</p>
+        <p class="parrafo_2">Plan de prevención adaptado al servicio de radioterapia.</p>
+        <p class="parrafo">Fuentes de irradiación en radioterapia.</p>
+        <p class="parrafo">Identificación de los riesgos asociados a la prevención de riesgos laborales en radioterapia:</p>
+        <p class="sangrado_2">Irradiación, pinchazos y lesiones.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención de riesgos laborales en radioterapia:</p>
+        <p class="sangrado_2">Puertas blindadas.</p>
+        <p class="sangrado">Cristal blindado.</p>
+        <p class="sangrado">Mandiles y protectores.</p>
+        <p class="parrafo_2">Prevención de riesgos laborales en los procedimientos de trabajo en radioterapia:</p>
+        <p class="sangrado_2">Ergonomía.</p>
+        <p class="sangrado">Protección individual.</p>
+        <p class="sangrado">Sistemas de trasvase de pacientes de la cama a la silla de ruedas y a la mesa del simulador (patslide).</p>
+        <p class="parrafo_2">Prevención y protección colectiva:</p>
+        <p class="sangrado_2">Dosimetría de área.</p>
+        <p class="sangrado">Puertas blindadas cerradas.</p>
+        <p class="parrafo_2">Equipos de protección individual:</p>
+        <p class="sangrado_2">Mandiles y protectores plomados en uso para pacientes y personal expuesto.</p>
+        <p class="sangrado">Dosímetros personales de solapa, anillo y pulsera.</p>
+        <p class="sangrado">Guantes de uso hospitalario.</p>
+        <p class="sangrado">Gafas protectoras.</p>
+        <p class="sangrado">Gorros de uso hospitalario.</p>
+        <p class="sangrado">Agujas de tatuaje con sistemas antipinchazo.</p>
+        <p class="parrafo_2">Gestión de la protección ambiental:</p>
+        <p class="sangrado_2">Protección radiológica operacional.</p>
+        <p class="parrafo_2">Normativa de prevención de riesgos laborales y de protección ambiental:</p>
+        <p class="sangrado_2">Real Decreto 1566/1998, de 17 de julio, por el que establecen los criterios calidad en radioterapia.</p>
+        <p class="parrafo_2">Métodos y normas de orden y limpieza.</p>
+        <p class="parrafo_2">6. Módulo Profesional: Dosimetría física y clínica.</p>
+        <p class="parrafo">Código: 1360.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Definición del equipamiento necesario para realizar la dosimetría física:</p>
+        <p class="parrafo_2">Equipos de medida de la radiación:</p>
+        <p class="sangrado_2">Descripción y funcionamiento.</p>
+        <p class="sangrado">Tipos.</p>
+        <p class="sangrado">Cámara de ionización-electrómetro.</p>
+        <p class="sangrado">Detectores de semiconductores.</p>
+        <p class="sangrado">Detectores de termoluminiscencia.</p>
+        <p class="sangrado">Placas radiográficas.</p>
+        <p class="sangrado">Programa informático.</p>
+        <p class="parrafo_2">Pruebas de calibración de los equipos de medida.</p>
+        <p class="parrafo">Maniquíes o fantomas:</p>
+        <p class="sangrado_2">Homogéneos: cuba de agua y otros.</p>
+        <p class="sangrado">Heterogéneos.</p>
+        <p class="parrafo_2">b) Definición del procedimiento para realizar la dosimetría física en radioterapia:</p>
+        <p class="parrafo_2">Dosimetría de los haces de radiación en radioterapia externa:</p>
+        <p class="sangrado_2">Control de calidad de los equipos emisores de radiación.</p>
+        <p class="sangrado">Pruebas de verificación (o de referencia) y pruebas de constancia.</p>
+        <p class="sangrado">Verificaciones dosimétricas y geométricas. Periodicidad.</p>
+        <p class="sangrado">Pruebas para verificar el estado de las seguridades y condiciones de funcionamiento de la unidad de tratamiento.</p>
+        <p class="sangrado">Pruebas para verificar las características geométricas del haz.</p>
+        <p class="sangrado">Pruebas para verificar las características mecánicas de la unidad de tratamiento.</p>
+        <p class="sangrado">Pruebas para verificar la coincidencia entre las características funcionales y sus indicadores.</p>
+        <p class="sangrado">Pruebas para verificar las características dosimétricas del haz de tratamiento.</p>
+        <p class="sangrado">Curvas de rendimiento en profundidad (PDD).</p>
+        <p class="sangrado">Curvas de isodosis para fotones y electrones.</p>
+        <p class="sangrado">Perfiles para fotones y electrones: perfiles con cuñas y perfiles sin cuñas.</p>
+        <p class="sangrado">Modificadores del haz de radiación.</p>
+        <p class="parrafo_2">Control de calidad de las fuentes de braquiterapia:</p>
+        <p class="sangrado_2">Calibración de fuentes radiactivas.</p>
+        <p class="sangrado">Control de la hermeticidad de las fuentes.</p>
+        <p class="parrafo_2">c) Aplicación de los principios de la radiobiología a la radioterapia:</p>
+        <p class="parrafo_2">Efectos de la radiación a nivel celular, tisular y orgánico.</p>
+        <p class="parrafo">Respuesta celular a la irradiación:</p>
+        <p class="sangrado_2">Daños producidos por la radiación y reparación del daño celular inducido por la radiación.</p>
+        <p class="parrafo_2">Respuesta de los tejidos normales y tumorales a la radiación:</p>
+        <p class="sangrado_2">Curvas de supervivencia celular.</p>
+        <p class="parrafo_2">Fraccionamiento de la dosis y tipos de fraccionamiento.</p>
+        <p class="parrafo">Efectos del fraccionamiento de la irradiación y supervivencia celular.</p>
+        <p class="parrafo">Modificación de la sensibilidad celular:</p>
+        <p class="sangrado_2">Efecto oxígeno.</p>
+        <p class="sangrado">Reoxigenación.</p>
+        <p class="sangrado">Radiosensibilizadores.</p>
+        <p class="sangrado">Radioprotectores.</p>
+        <p class="sangrado">Radiación e hipertermia.</p>
+        <p class="sangrado">Radioquimioterapia</p>
+        <p class="parrafo_2">Diferencias entre radioterapia y quimioterapia.</p>
+        <p class="parrafo">Interacciones radio y quimioterapia.</p>
+        <p class="parrafo">Ventajas e inconvenientes.</p>
+        <p class="parrafo_2">d) Realización de las dosimetrías clínicas para los tratamientos de teleterapia:</p>
+        <p class="parrafo_2">Descripción del sistema de planificación y cálculo en 3D:</p>
+        <p class="sangrado_2">Estación de trabajo.</p>
+        <p class="sangrado">Redes integradas entre el planificador, el equipo de adquisición de imágenes y la unidad de tratamiento.</p>
+        <p class="sangrado">Descripción de las diferentes herramientas del planificador.</p>
+        <p class="sangrado">Caracterización de las unidades de tratamiento empleadas.</p>
+        <p class="sangrado">Captura de imágenes de alta resolución a partir de los estudios de tomografía computarizada y resonancia magnética, entre otros.</p>
+        <p class="sangrado">Definición de volúmenes y localización de las marcas de referencia.</p>
+        <p class="sangrado">Establecimiento del isocentro y puntos de interés.</p>
+        <p class="sangrado">Disposición de los haces: geometría y elementos modificadores.</p>
+        <p class="sangrado">Cálculo de dosis.</p>
+        <p class="sangrado">Isodosis de referencia.</p>
+        <p class="sangrado">Evaluación del plan dosimétrico.</p>
+        <p class="sangrado">Curvas de isodosis (visualización BEV).</p>
+        <p class="sangrado">Histogramas dosis volumen (HDV).</p>
+        <p class="sangrado">Verificación del plan mediante imágenes digitales reconstruidas (RDR).</p>
+        <p class="sangrado">Obtención de registros gráficos e informes.</p>
+        <p class="parrafo_2">Planificación dosimétrica en diferentes tumores y localizaciones:</p>
+        <p class="sangrado_2">Planificación dosimétrica en los tumores del sistema nervioso central.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores de cabeza y cuello.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores de mama.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores de pulmón.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores de esófago, estómago y páncreas.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores ginecológicos.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores colo-rectales y de vejiga.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores de próstata.</p>
+        <p class="sangrado">Planificación dosimétrica en los tumores hematológicos, óseos, de partes blandas y linfomas.</p>
+        <p class="sangrado">Planificación dosimétrica en el síndrome de la vena cava superior y en el síndrome de compresión medular.</p>
+        <p class="parrafo_2">Comprobación de la dosis mediante dosimetría in vivo.</p>
+        <p class="parrafo">Obtención de registros.</p>
+        <p class="parrafo_2">e) Realización de las dosimetrías clínicas para los tratamientos de braquiterapia:</p>
+        <p class="parrafo_2">Descripción del sistema de planificación y cálculo en 3D:</p>
+        <p class="sangrado_2">Estación de trabajo.</p>
+        <p class="sangrado">Redes integradas entre el planificador, el equipo de adquisición de imágenes y la unidad de tratamiento.</p>
+        <p class="parrafo_2">Descripción de las diferentes herramientas del planificador.</p>
+        <p class="parrafo">Sistema de París.</p>
+        <p class="parrafo">Sistema de Manchester.</p>
+        <p class="parrafo">Localización de fuentes radiactivas utilizando fuentes ficticias:</p>
+        <p class="sangrado_2">Radiografías ortogonales.</p>
+        <p class="sangrado">TAC.</p>
+        <p class="sangrado">RM.</p>
+        <p class="sangrado">ECO.</p>
+        <p class="parrafo_2">Cálculo de la distribución de dosis absorbida en el tejido por el sistema informático de planificación:</p>
+        <p class="sangrado_2">Algoritmos de cálculo.</p>
+        <p class="sangrado">Planos de cálculo.</p>
+        <p class="sangrado">Planificación dosimétrica en diferentes tumores y localizaciones.</p>
+        <p class="sangrado">Planificación dosimétrica en tumores ginecológicos.</p>
+        <p class="sangrado">Vagina, cérvix y endometrio.</p>
+        <p class="sangrado">Planificación dosimétrica en tumores quísticos recurrentes intracraneales.</p>
+        <p class="sangrado">Planificación dosimétrica en tumores de pulmón, esofágicos y endovasculares.</p>
+        <p class="sangrado">Planificación dosimétrica en tumores de próstata y mama.</p>
+        <p class="sangrado">Planificación dosimétrica en tumores de la esfera de ORL.</p>
+        <p class="sangrado">Planificación dosimétrica en tumores de ano, recto y pene</p>
+        <p class="sangrado">Planificación dosimétrica en tumores oculares y cutáneos.</p>
+        <p class="parrafo_2">7. Módulo Profesional: Tratamientos con teleterapia.</p>
+        <p class="parrafo">Código: 1361.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de los equipos empleados en radioterapia externa:</p>
+        <p class="parrafo_2">Características y funcionamiento de los aceleradores lineales:</p>
+        <p class="sangrado_2">Fundamento.</p>
+        <p class="sangrado">Tipos de radiación emitida.</p>
+        <p class="sangrado">Partes del equipo.</p>
+        <p class="sangrado">Partes móviles: gantry, colimador y mesa.</p>
+        <p class="sangrado">Tipos de colimadores: mandíbulas, multiláminas, micromultiláminas y circulares.</p>
+        <p class="sangrado">Accesorios.</p>
+        <p class="sangrado">Sistemas de verificación del volumen de irradiación y posicionamiento del paciente: dispositivos electrónicos de imagen portal (EPIDs), cone beam, radiografías, portales y sistemas basados en ultrasonidos (US), entre otros.</p>
+        <p class="sangrado">Consola de control.</p>
+        <p class="sangrado">Funcionamiento del acelerador.</p>
+        <p class="sangrado">Sistemas de seguridad.</p>
+        <p class="sangrado">Sistemas de registro y comunicación.</p>
+        <p class="parrafo_2">Características y funcionamiento del equipo de cobaltoterapia:</p>
+        <p class="sangrado_2">La fuente radiactiva.</p>
+        <p class="sangrado">Partes del equipo.</p>
+        <p class="sangrado">Partes móviles: gantry, colimador y mesa.</p>
+        <p class="sangrado">Accesorios.</p>
+        <p class="sangrado">Sistema de verificación del volumen de irradiación.</p>
+        <p class="sangrado">Consola de control.</p>
+        <p class="sangrado">Funcionamiento del equipo.</p>
+        <p class="sangrado">Sistemas de seguridad.</p>
+        <p class="parrafo_2">Descripción de los protocolos de mantenimiento y control de calidad en función de los equipos.</p>
+        <p class="parrafo">Controles diarios en los equipos de tratamiento.</p>
+        <p class="parrafo">Sistemas informáticos de verificación y control del tratamiento.</p>
+        <p class="parrafo">Avances tecnológicos en los equipos de tratamiento:</p>
+        <p class="sangrado_2">Aceleradores portátiles.</p>
+        <p class="sangrado">Aceleradores lineales adaptados con nuevas tecnologías. Tomoterapia, y ciberknife.</p>
+        <p class="sangrado">Cobaltoterapia múltiple: gammaknife.</p>
+        <p class="sangrado">Aceleradores de protones: ciclotrones y sincrotrones.</p>
+        <p class="parrafo_2">b) Caracterización de las instalaciones de radioterapia externa:</p>
+        <p class="parrafo_2">Aspectos generales del diseño de las instalaciones con aceleradores lineales de electrones y unidades de cobalto:</p>
+        <p class="sangrado_2">Tipos de radiaciones presentes en una instalación de radioterapia externa.</p>
+        <p class="sangrado">Elementos de la instalación.</p>
+        <p class="sangrado">Blindajes.</p>
+        <p class="parrafo_2">Sistemas de seguridad para la protección frente a la radiación.</p>
+        <p class="parrafo">Procedimientos operativos especiales para las unidades de cobalto:</p>
+        <p class="sangrado_2">Recepción del material radiactivo.</p>
+        <p class="sangrado">Pruebas de hermeticidad de la fuente radiactiva.</p>
+        <p class="sangrado">Almacenamiento y retirada de la fuente radiactiva.</p>
+        <p class="parrafo_2">Sistemas auxiliares.</p>
+        <p class="parrafo">Equipos de protección radiológica:</p>
+        <p class="sangrado_2">Equipos necesarios.</p>
+        <p class="sangrado">Normas de utilización y mantenimiento.</p>
+        <p class="sangrado">Calibración y verificación.</p>
+        <p class="parrafo_2">Emergencias en radioterapia externa.</p>
+        <p class="parrafo_2">c) Identificación y descripción de las técnicas de tratamiento en radioterapia externa:</p>
+        <p class="parrafo_2">Radioterapia conformada en 3D con campos fijos:</p>
+        <p class="sangrado_2">Técnicas en función de la distancia de tratamiento: isocéntricas e isométricas.</p>
+        <p class="sangrado">Técnicas en función del número de campos.</p>
+        <p class="parrafo_2">Radioterapia conformada en 3D con campos móviles:</p>
+        <p class="sangrado_2">Arcoterapia.</p>
+        <p class="parrafo_2">Radioterapia guiada por imagen (IGRT).</p>
+        <p class="parrafo">Radiocirugía.</p>
+        <p class="parrafo">Radioterapia estereotáxica fraccionada: intracraneal y extracraneal.</p>
+        <p class="parrafo">Radioterapia de intensidad modulada (IMRT):</p>
+        <p class="sangrado_2">IMRT estática.</p>
+        <p class="sangrado">IMRT dinámica (IMAT) y arcoterapia volumétrica modulada (VMAT).</p>
+        <p class="parrafo_2">Radioterapia 4D.</p>
+        <p class="parrafo">Radioterapia sincronizada con los movimientos respiratorios.</p>
+        <p class="parrafo">Hadronterapia.</p>
+        <p class="parrafo">Radioterapia intraoperatoria.</p>
+        <p class="parrafo">Irradiación corporal total.</p>
+        <p class="parrafo">Incorporación de nuevas técnicas.</p>
+        <p class="parrafo_2">d) Aplicación de tratamientos con radioterapia externa de los tumores del sistema nervioso central (SNC):</p>
+        <p class="parrafo_2">Tumores del sistema nervioso central sensibles a la radioterapia:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico de los tumores del sistema nervioso.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="parrafo_2">Radioterapia conformada en 3D en los tumores del SNC:</p>
+        <p class="sangrado_2">Irradiación holocraneal.</p>
+        <p class="sangrado">Irradiación craneal focal.</p>
+        <p class="sangrado">Irradiación cráneo-espinal: unión de campos.</p>
+        <p class="parrafo_2">Radiocirugía y radioterapia estereotáxica fraccionada:</p>
+        <p class="sangrado_2">Características diferenciales de las técnicas.</p>
+        <p class="sangrado">Indicaciones de las técnicas.</p>
+        <p class="sangrado">Medios de inmovilización y métodos de fijación.</p>
+        <p class="sangrado">Marco de estereotáxia.</p>
+        <p class="sangrado">Sistemas de colimación empleados.</p>
+        <p class="parrafo_2">Radioterapia de intensidad modulada (IMRT) en los tumores del sistema nervioso central.</p>
+        <p class="parrafo">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">e) Aplicación de tratamientos con radioterapia externa de los tumores situados en la región torácica:</p>
+        <p class="parrafo_2">Radioterapia en el cáncer de mama:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento e inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Radioterapia de intensidad modulada (IMRT).</p>
+        <p class="sangrado">Radioterapia guiada por imagen (IGRT).</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="sangrado">Otras técnicas.</p>
+        <p class="parrafo_2">Radioterapia en el cáncer de pulmón:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Radioterapia de intensidad modulada en el cáncer de pulmón.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Radioterapia en el cáncer de esófago:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado_2">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Tratamiento radioterápico urgente en el síndrome de compresión de la vena cava superior.</p>
+        <p class="parrafo_2">f) Aplicación de tratamientos con radioterapia externa en los tumores situados en abdomen y pelvis:</p>
+        <p class="parrafo_2">Radioterapia en el cáncer de estómago y páncreas:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Radioterapia en los tumores ginecológicos: cérvix, endometrio, vagina y vulva:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Radioterapia en el cáncer de colo-rectal y de vejiga:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Tratamiento en el cáncer de próstata con radioterapia externa:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">g) Aplicación de tratamientos con radioterapia externa de los tumores de cabeza y cuello:</p>
+        <p class="parrafo_2">Radioterapia en los tumores de cavidad oral.</p>
+        <p class="parrafo">Radioterapia en los tumores de nasofaringe, orofaringe e hipofaringe.</p>
+        <p class="parrafo">Radioterapia en los tumores de laringe.</p>
+        <p class="parrafo">Radioterapia en los tumores de cavidad nasal y senos paranasales:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="parrafo_2">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="parrafo">Tratamiento de las cadenas ganglionares.</p>
+        <p class="parrafo">Reducción de campos.</p>
+        <p class="parrafo">Otras técnicas de tratamiento.</p>
+        <p class="parrafo">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">h) Aplicación de tratamientos con radioterapia externa en los tumores hematológicos, linfoides, sarcomas óseos y de partes blandas:</p>
+        <p class="parrafo_2">Radioterapia en los linfomas:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Campos afectos y campos extendidos.</p>
+        <p class="sangrado">Baño de electrones en los linfomas cutáneos.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Irradiación corporal total con fotones (ICT):</p>
+        <p class="sangrado_2">ICT en el acondicionamiento previo al trasplante de médula ósea en los tumores hematológicos.</p>
+        <p class="parrafo_2">Radioterapia en los sarcomas de hueso y partes blandas:</p>
+        <p class="sangrado_2">Epidemiología, clínica y diagnóstico.</p>
+        <p class="sangrado">Tratamientos combinados.</p>
+        <p class="sangrado">Posicionamiento y medios de inmovilización.</p>
+        <p class="sangrado">Técnica de tratamiento habitual con radioterapia conformada en 3D.</p>
+        <p class="sangrado">Otras técnicas de tratamiento.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Tratamiento urgente en el síndrome de compresión de la médula espinal.</p>
+        <p class="parrafo_2">8. Módulo Profesional: Tratamientos con braquiterapia.</p>
+        <p class="parrafo">Código: 1362.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de los tipos de braquiterapia:</p>
+        <p class="parrafo_2">Braquiterapia según los lugares de inserción de las fuentes radiactivas:</p>
+        <p class="sangrado_2">Braquiterapia intersticial.</p>
+        <p class="sangrado">Braquiterapia intracavitaria e intraluminal.</p>
+        <p class="sangrado">Braquiterapia superficial.</p>
+        <p class="parrafo_2">Braquiterapia en función de la forma de insertar las fuentes radiactivas:</p>
+        <p class="sangrado_2">Braquiterapia de inserción directa.</p>
+        <p class="sangrado">Braquiterapia de inserción diferida: manual y automática.</p>
+        <p class="parrafo_2">Braquiterapia según la tasa de dosis administrada:</p>
+        <p class="sangrado_2">Braquiterapia de baja tasa de dosis (LDR).</p>
+        <p class="sangrado">Braquiterapia de media tasa de dosis (MDR).</p>
+        <p class="sangrado">Braquiterapia de alta tasa de dosis (HDR).</p>
+        <p class="sangrado">Braquiterapia pulsada.</p>
+        <p class="parrafo_2">Braquiterapia según la duración del implante radiactivo:</p>
+        <p class="sangrado_2">Implantes temporales.</p>
+        <p class="sangrado">Implantes permanentes.</p>
+        <p class="parrafo_2">Formas de presentación de las fuentes radiactivas.</p>
+        <p class="parrafo">Aplicadores.</p>
+        <p class="parrafo">Equipos de carga automática:</p>
+        <p class="sangrado_2">Descripción.</p>
+        <p class="sangrado">Funcionamiento.</p>
+        <p class="sangrado">Controles previos al uso de los equipos.</p>
+        <p class="sangrado">Mantenimiento de los equipos.</p>
+        <p class="parrafo_2">b) Caracterización de las instalaciones de braquiterapia:</p>
+        <p class="parrafo_2">Aspectos generales del diseño de la instalación.</p>
+        <p class="parrafo">Instalaciones de braquiterapia de baja tasa de dosis:</p>
+        <p class="sangrado_2">Características y riesgos radiológicos.</p>
+        <p class="sangrado">Blindajes.</p>
+        <p class="sangrado">Dispositivos de seguridad.</p>
+        <p class="parrafo_2">Instalaciones de braquiterapia de alta tasa de dosis:</p>
+        <p class="sangrado_2">Características y riesgos radiológicos.</p>
+        <p class="sangrado">Blindajes.</p>
+        <p class="sangrado">Dispositivos de seguridad.</p>
+        <p class="parrafo_2">Instalaciones de braquiterapia metabólica:</p>
+        <p class="sangrado_2">Características y riesgos radiológicos.</p>
+        <p class="sangrado">Blindajes.</p>
+        <p class="sangrado">Dispositivos de seguridad.</p>
+        <p class="parrafo_2">Sistemas auxiliares.</p>
+        <p class="parrafo">Equipos de protección radiológica.</p>
+        <p class="parrafo">Detectores de radiación empleados en la dosimetría de área y personal.</p>
+        <p class="parrafo_2">c) Aplicación de procedimientos de manipulación de las fuentes radiactivas:</p>
+        <p class="parrafo_2">Características de las fuentes radiactivas empleadas en braquiterapia.</p>
+        <p class="parrafo">Adquisición, recepción y almacenamiento de las fuentes radiactivas.</p>
+        <p class="parrafo">Registros y control de las fuentes radiactivas.</p>
+        <p class="parrafo">Libros de registro de gammateca.</p>
+        <p class="parrafo">Procedimientos operativos en la manipulación de las fuentes radiactivas.</p>
+        <p class="parrafo">Traslado de fuentes radiactivas en la instalación.</p>
+        <p class="parrafo">Medidas de protección radiológica en la manipulación de fuentes radiactivas.</p>
+        <p class="parrafo">Vigilancia de la radiación:</p>
+        <p class="sangrado_2">Control de hermeticidad.</p>
+        <p class="sangrado">Controles dosimétricos.</p>
+        <p class="parrafo_2">Gestión de los residuos radiactivos.</p>
+        <p class="parrafo_2">d) Aplicación de tratamientos de braquiterapia intracavitaria y endoluminal:</p>
+        <p class="parrafo_2">Instrumentación y equipos.</p>
+        <p class="parrafo">Tratamientos combinados con teleterapia y quimioterapia.</p>
+        <p class="parrafo">Braquiterapia intracavitaria en tumores ginecológicos: vagina, cérvix y endometrio:</p>
+        <p class="sangrado_2">Descripción de las técnicas de implante.</p>
+        <p class="sangrado">Aplicadores rígidos y flexibles (colpostatos).</p>
+        <p class="sangrado">Moldes individuales y cilindros vaginales.</p>
+        <p class="sangrado">Manipulación quirúrgica e instrumental de quirófano.</p>
+        <p class="sangrado">Sistemas de localización de las fuentes.</p>
+        <p class="sangrado">Alta y baja tasa de dosis.</p>
+        <p class="sangrado">Retirada de las fuentes del implante.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">Braquiterapia en tumores quísticos recurrentes intracraneales con fósforo-32.</p>
+        <p class="parrafo">Braquiterapia endobronquial, esofágica y endovascular:</p>
+        <p class="sangrado_2">Descripción de las técnicas.</p>
+        <p class="sangrado">Sondas de inserción y control radiológico.</p>
+        <p class="sangrado">Alta tasa de dosis.</p>
+        <p class="sangrado">Efectos secundarios del tratamiento.</p>
+        <p class="parrafo_2">e) Aplicación de tratamientos de braquiterapia intersticial y superficial:</p>
+        <p class="parrafo_2">Instrumentación y equipos.</p>
+        <p class="parrafo">Enfoque multidisciplinar del tratamiento.</p>
+        <p class="parrafo">Braquiterapia de tumores ginecológicos de vulva y vagina:</p>
+        <p class="sangrado_2">Agujas de implantación.</p>
+        <p class="sangrado">Técnicas de implantación.</p>
+        <p class="sangrado">Procedimientos quirúrgicos.</p>
+        <p class="sangrado">Efectos secundarios.</p>
+        <p class="parrafo_2">Braquiterapia prostática:</p>
+        <p class="sangrado_2">Características de las fuentes de yodo-125 y paladio-103.</p>
+        <p class="sangrado">Procedimientos de quirófano.</p>
+        <p class="sangrado">Braquiterapia con implantes temporales.</p>
+        <p class="sangrado">Braquiterapia con implantes permanentes.</p>
+        <p class="sangrado">Inserción de las semillas: rejilla de implante y ecografía transrectal.</p>
+        <p class="sangrado">Braquiterapia guiada por imagen.</p>
+        <p class="sangrado">Complicaciones del tratamiento.</p>
+        <p class="parrafo_2">Braquiterapia de mama:</p>
+        <p class="sangrado_2">Técnica de implantación.</p>
+        <p class="sangrado">Aplicadores: agujas, tubos de plástico y plantilla perforada de metacrilato.</p>
+        <p class="sangrado">Procedimientos de quirófano y material complementario.</p>
+        <p class="sangrado">Verificación del implante.</p>
+        <p class="sangrado">Técnica del balón intraoperatorio (mammosite).</p>
+        <p class="sangrado">Braquiterapia apoyada en imágenes mamográficas (accuboost).</p>
+        <p class="sangrado">Alta y baja tasa de dosis.</p>
+        <p class="sangrado">Efectos secundarios.</p>
+        <p class="parrafo_2">Braquiterapia en la esfera de ORL: lengua, paladar, amígdalas y mejillas.</p>
+        <p class="parrafo">Braquiterapia de ano y recto.</p>
+        <p class="parrafo">Braquiterapia de pene.</p>
+        <p class="parrafo">Braquiterapia superficial en tumores oculares y cutáneos:</p>
+        <p class="sangrado_2">Procedimientos de implante.</p>
+        <p class="sangrado">Aplicadores.</p>
+        <p class="sangrado">Alta tasa de dosis.</p>
+        <p class="parrafo_2">Braquiterapia intraoperatoria</p>
+        <p class="parrafo_2">f) Caracterización de los tratamientos con braquiterapia metabólica:</p>
+        <p class="parrafo_2">Características de la braquiterapia metabólica:</p>
+        <p class="sangrado_2">Análisis comparativo con otras técnicas de braquiterapia.</p>
+        <p class="sangrado">Radiofármacos.</p>
+        <p class="parrafo_2">Aplicaciones clínicas de la terapia metabólica:</p>
+        <p class="sangrado_2">Cáncer de tiroides.</p>
+        <p class="sangrado">Metástasis óseas.</p>
+        <p class="sangrado">Otras aplicaciones.</p>
+        <p class="parrafo_2">Procedimientos operativos durante la terapia metabólica.</p>
+        <p class="parrafo">Procedimientos operativos posteriores a la terapia metabólica:</p>
+        <p class="sangrado_2">Normas que tiene que seguir el personal asistencial.</p>
+        <p class="sangrado">Descontaminación y manejo de residuos específicos.</p>
+        <p class="parrafo_2">Prestación asistencial al paciente hospitalizado en la unidad de terapia metabólica.</p>
+        <p class="parrafo">Urgencias en terapia metabólica.</p>
+        <p class="parrafo_2">9. Módulo Profesional: Proyecto de radioterapia y dosimetría.</p>
+        <p class="parrafo">Código: 1363.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guion de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad del proyecto.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="parrafo_2">10. Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo">Código: 1364.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Radioterapia y Dosimetría.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de los itinerarios formativos relacionados con el técnico superior en Radioterapia y Dosimetría.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico Superior en Radioterapia y Dosimetría.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="sangrado_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="sangrado">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la radioterapia y dosimetría, según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en Radioterapia y Dosimetría.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">11. Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo">Código: 1365.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de radioterapia y dosimetría. (materiales, tecnología y organización de la producción, entre otras).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la radioterapia y la dosimetría.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la radioterapia y la dosimetría.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de la radioterapia y la dosimetría en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la radioterapia y la dosimetría.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Relaciones de una empresa de radioterapia y dosimetría con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de radioterapia y dosimetría con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la radioterapia y la dosimetría.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la radioterapia y la dosimetría.</p>
+        <p class="parrafo_2">12. Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo">Código: 1366.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la radioterapia y la dosimetría.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Funcionamiento y organización de la unidad de radioterapia:</p>
+        <p class="parrafo_2">La unidad de radioterapia dentro del ámbito sanitario.</p>
+        <p class="parrafo">Competencias del personal facultativo, de enfermería, auxiliar y técnico.</p>
+        <p class="parrafo">Áreas funcionales del servicio de radioterapia o de protección radiológica.</p>
+        <p class="parrafo">La programación diaria de una unidad de radioterapia.</p>
+        <p class="parrafo">Gestión del almacén.</p>
+        <p class="parrafo">Detección de necesidades de adquisición y reposición de productos.</p>
+        <p class="parrafo">Control de existencias de productos y materiales.</p>
+        <p class="parrafo">El inventario.</p>
+        <p class="parrafo_2">d) Prestación de asistencia técnico sanitaria al paciente:</p>
+        <p class="parrafo_2">Identificación y preparación del paciente.</p>
+        <p class="parrafo">Tramitación de la documentación sanitaria y administrativa.</p>
+        <p class="parrafo">Selección y manejo del material y de los productos sanitarios.</p>
+        <p class="parrafo">Valoración del estado general del paciente. Signos y síntomas de alerta.</p>
+        <p class="parrafo">Protocolos de actuación en la administración de contrastes.</p>
+        <p class="parrafo">Técnicas de comunicación y apoyo psicológico al paciente.</p>
+        <p class="parrafo_2">e) Participación en la obtención de imágenes mediante equipos de simulación:</p>
+        <p class="parrafo_2">Preparación de la sala, del equipo y del material necesario para la simulación. Controles diarios de la unidad.</p>
+        <p class="parrafo">Información y posicionamiento del paciente en la unidad simulador.</p>
+        <p class="parrafo">Colocación de medios de inmovilización y marcado al paciente.</p>
+        <p class="parrafo">Selección de los parámetros de simulación.</p>
+        <p class="parrafo">Verificación de la simulación y cumplimentación de la hoja del técnico.</p>
+        <p class="parrafo">Acondicionamiento del equipo y de la sala para una nueva simulación.</p>
+        <p class="parrafo">Delimitación y contorneado de los volúmenes del paciente según las recomendaciones ICRU.</p>
+        <p class="parrafo_2">f) Elaboración de moldes y complementos empleados en radioterapia:</p>
+        <p class="parrafo_2">Preparación del laboratorio de complementos.</p>
+        <p class="parrafo">Selección de los materiales para la elaboración de moldes y complementos.</p>
+        <p class="parrafo">Aplicación de técnicas de elaboración para teleterapia, braquiterapia e inmovilizadores individualizados.</p>
+        <p class="parrafo">Criterios de calidad y de concordancia del material elaborado.</p>
+        <p class="parrafo_2">g) Realización de planes dosimétricos clínicos para tratamientos de teleterapia o braquiterapia:</p>
+        <p class="parrafo_2">Verificación del correcto funcionamiento del sistema planificador.</p>
+        <p class="parrafo">Utilización de las diferentes herramientas del planificador.</p>
+        <p class="parrafo">Definición de los volúmenes de tratamiento y los órganos críticos.</p>
+        <p class="parrafo">Determinación de los campos de tratamiento, la incidencia de los haces, la dosis de radiación y la distribución.</p>
+        <p class="parrafo">Aplicación de procedimientos de cálculo para determinar la dosimetría de los órganos que se han de irradiar.</p>
+        <p class="parrafo">Registro de los datos en la ficha de tratamiento.</p>
+        <p class="parrafo">Evaluación del plan dosimétrico.</p>
+        <p class="parrafo_2">h) Comprobación de de las dosis de radiación mediante la realización de dosimetrías físicas.</p>
+        <p class="parrafo_2">Manejo de equipos empleados para realizar medidas de la radiación.</p>
+        <p class="parrafo">Aplicación de protocolos de medición y de realización de la calibración de los equipos de medida.</p>
+        <p class="parrafo">Selección de maniquíes y valores de referencia.</p>
+        <p class="parrafo">Interpretación del programa de garantía de calidad.</p>
+        <p class="parrafo_2">i) Aplicación de tratamientos de teleterapia:</p>
+        <p class="parrafo_2">Preparación de la sala, el equipo y el material necesario para el tratamiento, en función de la prescripción facultativa.</p>
+        <p class="parrafo">Realización de los controles diarios de la unidad de tratamiento.</p>
+        <p class="parrafo">Información y posicionamiento del paciente.</p>
+        <p class="parrafo">Realización de los desplazamientos para la localización del isocentro.</p>
+        <p class="parrafo">Selección de los parámetros de tratamiento.</p>
+        <p class="parrafo">Verificación del tratamiento y cumplimentación de la hoja de tratamiento.</p>
+        <p class="parrafo_2">j) Aplicación de tratamientos de braquiterapia:</p>
+        <p class="parrafo_2">Preparación de la sala, el equipo y el material necesario para el tratamiento, en función de la prescripción facultativa.</p>
+        <p class="parrafo">Realización de los controles diarios de la unidad de tratamiento.</p>
+        <p class="parrafo">Información y posicionamiento del paciente.</p>
+        <p class="parrafo">Material de implantación.</p>
+        <p class="parrafo">Manejo de fuentes radiactivas más usadas en la implantación y retirada.</p>
+        <p class="parrafo">Verificación de la posición de la fuente.</p>
+        <p class="parrafo">Controles disimétricos de las fuentes.</p>
+        <p class="parrafo">Cumplimentación de la hoja de tratamiento.</p>
+        <p class="parrafo_2">k) Aplicación de procedimientos de protección radiológica:</p>
+        <p class="parrafo_2">Manejo de equipos de medida y detección de la radiación empleados para la dosimetría ambiental y personal.</p>
+        <p class="parrafo">Identificación de los riesgos radiológicos inherentes a la instalación radiactiva.</p>
+        <p class="parrafo">Colaboración en los procesos de vigilancia y control de la radiación.</p>
+        <p class="parrafo">Determinación experimental de la variación de la dosis absorbida, debida a una fuente puntual, en función de la distancia, el tiempo y el blindaje.</p>
+        <p class="parrafo">Identificación de los procedimientos de control de calidad establecidos en el Plan de garantía de calidad.</p>
+        <p class="parrafo">Plan de actuación en emergencias.</p>
+        <p class="parrafo">Procedimientos de gestión del material radiactivo.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Superior: Radioterapia y Dosimetría</p>
+        <table class="tabla_ancha">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1345. Atención técnico-sanitaria al paciente<sup> (1)	</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1346. Fundamentos físicos y equipos<sup> (1)	</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1347. Anatomía por la imagen<sup> (2)	</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1348. Protección radiológica<sup>(1)	</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1364. Formación y orientación laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1365. Empresa e iniciativa emprendedora</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1359. Simulación del tratamiento</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1360. Dosimetría física y clínica</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1361. Tratamientos con teleterapia</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1362. Tratamientos con braquiterapia</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1366. Formación en centros de trabajo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1363. Proyecto de radioterapia y dosimetría</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita"><sup>(1)</sup> Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa</h5>
+        <p class="parrafo_2">1346. Fundamentos físicos y equipos.</p>
+        <p class="parrafo">1347. Anatomía por la imagen.</p>
+        <p class="parrafo">1348. Protección radiológica.</p>
+        <p class="parrafo">1359. Simulación del tratamiento.</p>
+        <p class="parrafo">1360. Dosimetría física y clínica.</p>
+        <p class="parrafo">1361. Tratamientos con teleterapia.</p>
+        <p class="parrafo">1362. Tratamientos con braquiterapia.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de radioterapia</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">90</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de planificación dosimétrica</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores instalados en red, sistema de proyección e internet.</p>
+          <p class="cuerpo_tabla_izq">Medios audiovisuales.</p>
+          <p class="cuerpo_tabla_izq">Programas informáticos de aplicación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de radioterapia.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Acelerador lineal sin fuente de radiación.</p>
+          <p class="cuerpo_tabla_izq">Simulador convencional para teleterapia sin fuente de radiación.</p>
+          <p class="cuerpo_tabla_izq">Medios de inmovilización: plano inclinado, colchón de vacío, bely-board, nuqueras y cuñas.</p>
+          <p class="cuerpo_tabla_izq">Equipo simulador de braquiterapia.</p>
+          <p class="cuerpo_tabla_izq">Taller de moldes y complementos:</p>
+          <p class="cuerpo_tabla_izq">Cortador de moldes automático.</p>
+          <p class="cuerpo_tabla_izq">Cortador de moldes manual.</p>
+          <p class="cuerpo_tabla_izq">Crisol de fundición.</p>
+          <p class="cuerpo_tabla_izq">Banco de trabajo con herramientas: martillo, lima, cuchillo, destornilladores y alicates, entre otros.</p>
+          <p class="cuerpo_tabla_izq">Bandejas de montaje de plomos.</p>
+          <p class="cuerpo_tabla_izq">Aleación de bajo punto de fusión.</p>
+          <p class="cuerpo_tabla_izq">Material de seguridad: extractor, gafas de protección y guantes (vinilo, látex y anti-corte).</p>
+          <p class="cuerpo_tabla_izq">Pulidora.</p>
+          <p class="cuerpo_tabla_izq">Pieza de mano o micromotor con todos sus complementos.</p>
+          <p class="cuerpo_tabla_izq">Baño térmico.</p>
+          <p class="cuerpo_tabla_izq">Negatoscopios.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de planificación dosimétrica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PCs instalados en red con el sistema informático de planificación en 3D.</p>
+          <p class="cuerpo_tabla_izq">Monitores de PCs de alta resolución.</p>
+          <p class="cuerpo_tabla_izq">Cañón de proyección.</p>
+          <p class="cuerpo_tabla_izq">Impresora.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 21/07/2015</li>
+  <li>Fecha de publicación: 29/07/2015</li>
+  <li>Fecha de entrada en vigor: 30/07/2015</li>
+  <li>Aplicable en la forma indicada en la disposición final 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>Real Decreto 772/2014, de 12 de septiembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2014-10069">BOE-A-2014-10069</a>).</li>
+      <li>Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+    </ul>
+  </li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Medicina Nuclear</li>
+  <li>Radiodiagnóstico</li>
+  <li>Radioterapia</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

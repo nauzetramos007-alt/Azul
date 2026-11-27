@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2024-21707 Real Decreto 1091/2024, de 22 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral y se fijan los aspectos básicos del currículo." />
+    <title>BOE-A-2024-21707 Real Decreto 1091/2024, de 22 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral y se fijan los aspectos básicos del currículo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21707"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2024-21707" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#date_document" content="2024-10-22" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#number" content="1091" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3727"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3728"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2024-21707" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2024-10-22" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#number" content="1091" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3727"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3728"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 1091/2024, de 22 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral y se fijan los aspectos básicos del currículo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2024-10-23" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/10/22/1091/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2024-21707" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2024-21707" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2024-21707" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2024-21707" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2024-21707" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2024-21707" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2024-21707" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2024-21707</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2024-21706"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2024-21708"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2024-21707</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 1091/2024, de 22 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral y se fijan los aspectos básicos del currículo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 256, de 23 de octubre de 2024, páginas 135523 a 135541 (19 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Formación Profesional y Deportes</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2024-21707</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2024/10/22/1091" title="Permalink ELI">https://www.boe.es/eli/es/rd/2024/10/22/1091</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2024/10/23/pdfs/BOE-A-2024-21707.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2024-21707" href="/diario_boe/epub.php?id=BOE-A-2024-21707">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2024-21707">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en su artículo 39.3 que los cursos de especialización tendrán una oferta modular, de duración variable, que integre los contenidos teórico-prácticos adecuados a los diversos campos profesionales. En su artículo 39.6, establece que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">Por otro lado, el artículo 42.2 dispone que los cursos de especialización complementarán o profundizarán en las competencias de quienes ya dispongan de un título de formación profesional o cumplan las condiciones de acceso que para cada uno se determine.</p>
+        <p class="parrafo">A efectos de la Clasificación Internacional Normalizada de la Educación (CINE-11), los cursos de especialización se considerarán un programa secuencial de los títulos de referencia que dan acceso a los mismos.</p>
+        <p class="parrafo">Por su parte, la Ley Orgánica 2/2006, de 3 de mayo, en sus artículos 6.3 y 6.4 establece, en relación con la formación profesional, que el Gobierno fijará los objetivos, competencias, contenidos, resultados de aprendizaje y criterios de evaluación del currículo básico. Las enseñanzas mínimas requerirán el 50 por ciento de los horarios para las comunidades autónomas que tengan lengua cooficial y el 60 por ciento para aquellas que no la tengan.</p>
+        <p class="parrafo">Además, esta misma ley, en su artículo 6.5, establece que las administraciones educativas podrán, si así lo consideran, exceptuar los cursos de especialización de las enseñanzas de Formación Profesional de los porcentajes requeridos en enseñanzas mínimas, pudiendo establecer su oferta con una duración a partir del número de horas previsto en el currículo básico de cada uno de ellos.</p>
+        <p class="parrafo">Asimismo, el artículo 41.7 establece que podrán acceder a un curso de especialización de formación profesional quienes estén en posesión de un título de Técnico o de Técnico Superior asociados al mismo o cumplan los requisitos que para cada curso de especialización se determinen.</p>
+        <p class="parrafo">La Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional, dispone en sus artículos 5.1 y 5.3 a) y b) que el Sistema de Formación Profesional está compuesto por el conjunto articulado de actuaciones dirigidas a identificar las competencias profesionales del mercado laboral, asegurar las ofertas de formación idóneas, posibilitar la adquisición de la correspondiente formación o, en su caso, el reconocimiento de las competencias profesionales, y poner a disposición de las personas un servicio de orientación y acompañamiento profesional que permita el diseño de itinerarios formativos individuales y colectivos y cumplirá conforme a un modelo de formación profesional, de reconocimiento y acreditación de competencias y de orientación profesional basado en itinerarios formativos facilitadores de la progresión en la formación y estructurado en una doble escala en cinco grados ascendentes (A, B, C, D y E) descriptivos de las ofertas formativas organizadas en unidades diseñadas según el Catálogo Nacional de Estándares de Competencia profesionales y en tres niveles de competencia profesional (1, 2 y 3), de acuerdo con lo dispuesto en el Catálogo Nacional de Estándares de Competencia profesionales, según los criterios establecidos de conocimientos, iniciativa, autonomía y complejidad de las tareas, en cada una de las ofertas de formación profesional.</p>
+        <p class="parrafo">Asimismo, esta ley establece en su artículo 28 la tipología de las ofertas de formación profesional, enmarcando a los cursos de especialización en el Grado E del Sistema de Formación Profesional. Además, en el artículo 51.1 dispone que los cursos de especialización tienen como objeto complementar y profundizar en las competencias de quienes ya disponen de un título de formación profesional o cumplan las condiciones de acceso que para cada uno de los cursos se determinen. En su artículo 52.1 establece una duración básica de entre 300 y 900 horas, y en su caso podrán desarrollarse con carácter dual.</p>
+        <p class="parrafo">Por otra parte, en el artículo 54.1 se determina que quienes superen un curso de especialización de Formación Profesional de grado medio obtendrán el título de Especialista.</p>
+        <p class="parrafo">El Real Decreto 659/2023, de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, regula en su artículo 116 los aspectos básicos del currículo de los cursos de especialización de formación profesional e indica el contenido que deberán tener las disposiciones estatales que lo establezcan, siendo estas la identificación, el perfil profesional, el diseño curricular básico, el entorno profesional, los parámetros básicos de contexto formativo, la correspondencia de los módulos profesionales con los estándares de competencia y la información sobre los requisitos necesarios según la legislación vigente para el ejercicio profesional.</p>
+        <p class="parrafo">En cada curso de especialización se deben especificar los títulos de formación profesional que dan acceso al mismo.</p>
+        <p class="parrafo">Las administraciones educativas podrán incorporar especificaciones puntuales según lo establecido en el artículo 7.5 del citado real decreto, relativo a los Grados D y E, atendiendo a la realidad socioeconómica del territorio y a las necesidades de su tejido empresarial.</p>
+        <p class="parrafo">Asimismo, en su artículo 28 indica que los Grados C, D y E podrán tener oferta modular, a partir de un módulo profesional, para su adaptación a las necesidades y circunstancias personales y laborales, así como al ritmo personal de aprendizaje.</p>
+        <p class="parrafo">Además, según lo dispuesto en el artículo 119.b) del Real Decreto 659/2023, de 18 de julio, se podrá incorporar en el currículo básico, cuando se considere necesario, un periodo de formación en empresa u organismo equiparado.</p>
+        <p class="parrafo">Así, este real decreto, conforme a lo previsto en el Real Decreto 659/2023, de 18 de julio, establece y regula, en los aspectos y elementos básicos antes indicados, el curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral.</p>
+        <p class="parrafo">En relación con el contenido de carácter básico de este real decreto, se ha recurrido a una norma reglamentaria para establecer bases estatales conforme con la jurisprudencia del Tribunal Constitucional, que admite «excepcionalmente», que las bases puedan establecerse mediante normas reglamentarias en determinados supuestos cuando, como ocurre en este caso, «resulta complemento indispensable para asegurar el mínimo común denominador establecido en las normas legales básicas» (así, entre otras, en las Sentencias del Tribunal Constitucional 25/1983, de 7 de abril, 32/1983, de 28 de abril, 48/1988, de 22 de marzo, y 49/1988, de 22 de marzo).</p>
+        <p class="parrafo">Asimismo, cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. Cumple el principio de necesidad en tanto que persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de Formación Profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y formativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas. Cumple con los principios de eficacia, eficiencia, proporcionalidad y seguridad jurídica porque, no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, cumple con el principio de transparencia porque durante el procedimiento de elaboración de la norma se ha permitido la participación activa de las potenciales personas destinatarias a través de los trámites de consulta pública y de audiencia e información pública, y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">Este real decreto se enmarca en el componente 20 (Plan Estratégico de Impulso de la Formación Profesional), como parte de la reforma 01: Plan de Modernización de la Formación Profesional. Proyecto 01. Renovación del Catálogo de Títulos en Sectores Estratégicos, perteneciente al Plan de Recuperación, Transformación y Resiliencia (PRTR). El presente real decreto contribuye a dar cumplimiento al hito auxiliar de definición C20.R1, establecido en 42 nuevas titulaciones en el Q4 de 2024 así como el número de titulaciones establecido en el texto del componente 20 del PRTR, que asciende a 60 nuevas titulaciones.</p>
+        <p class="parrafo">En la tramitación de este real decreto se han cumplido los trámites establecidos en la Ley 50/1997, de 27 de noviembre, del Gobierno, y en la Ley 39/2015, de 1 de octubre. Han sido consultadas las comunidades autónomas, ha emitido dictamen el Consejo Escolar del Estado y han informado el Consejo General de la Formación Profesional y el Ministerio de Política Territorial y Memoria Democrática.</p>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución Española, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación, Formación Profesional y Deportes, y previa deliberación del Consejo de Ministros en su reunión del día 22 de octubre de 2024,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Este real decreto tiene por objeto el establecimiento del Curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral con carácter oficial y validez en todo el territorio nacional, así como de los aspectos básicos de su currículo.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Identificación del curso de especialización, perfil profesional y entorno profesional del curso de especialización en el sector o sectores</h5>
+        <h5 class="articulo">Artículo 2. Identificación.</h5>
+        <p class="parrafo">El curso de especialización en Floristería y arte floral queda identificado para todo el territorio nacional por los siguientes elementos:</p>
+        <p class="parrafo_2">a) Denominación: Floristería y arte floral.</p>
+        <p class="parrafo">b) Nivel: Formación Profesional de Grado Medio.</p>
+        <p class="parrafo">c) Duración: 600 horas.</p>
+        <p class="parrafo">d) Familia Profesional: Agraria (Únicamente a efectos de clasificación de las enseñanzas de formación profesional).</p>
+        <p class="parrafo">e) Referente en la Clasificación Internacional Normalizada de la Educación: P-4.5.4.</p>
+        <p class="parrafo">f) Referencia del Marco Español de Cualificaciones para el aprendizaje permanente: 4 C.</p>
+        <h5 class="articulo">Artículo 3. Perfil profesional del curso de especialización.</h5>
+        <p class="parrafo">El perfil profesional del Curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral queda determinado por su competencia general y sus competencias profesionales y para la empleabilidad.</p>
+        <h5 class="articulo">Artículo 4. Competencia general.</h5>
+        <p class="parrafo">La competencia general de este curso de especialización consiste en elaborar/confeccionar, presentar y comercializar todo tipo de composiciones elaboradas con flores y plantas naturales y/o artificiales, secas y/o preservadas, respetando los requerimientos de la elaboración artesana y aplicando técnicas adecuadas con creatividad e innovación, cumpliendo la normativa de prevención de riesgos laborales y de protección medioambiental.</p>
+        <h5 class="articulo">Artículo 5. Competencias profesionales y para la empleabilidad.</h5>
+        <p class="parrafo">Las competencias profesionales y para la empleabilidad de este curso de especialización son las que se relacionan a continuación:</p>
+        <p class="parrafo_2">a) Identificar los materiales florales y no florales en el centro de trabajo, relacionándolos con las tareas que se tienen que realizar.</p>
+        <p class="parrafo">b) Planificar, gestionar y realizar las compras de materiales de flores, plantas, complementos y herramientas, ubicándolos en los espacios adecuados.</p>
+        <p class="parrafo">c) Diseñar, dibujar y modificar fichas técnicas de todo tipo de composiciones florales y de plantas, naturales y artificiales de acuerdo con la demanda del mercado.</p>
+        <p class="parrafo">d) Controlar el estado sanitario de las plantas y la calidad y estado de las flores, utilizando las medidas necesarias para evitar su deterioro.</p>
+        <p class="parrafo">e) Realizar todo tipo de composiciones florales desarrollando su actividad en interiores, exteriores y, en general, en cualquier espacio público o privado susceptible de ser objeto de ornamentación con flores.</p>
+        <p class="parrafo">f) Realizar todo tipo de composiciones con plantas, naturales y artificiales, desarrollando su actividad en interiores, exteriores y, en general, en cualquier espacio público o privado susceptible de ser objeto de ornamentación con plantas.</p>
+        <p class="parrafo">g) Realizar ambientaciones con flores y plantas, naturales y artificiales de acuerdo con la demanda del mercado, desarrollando su actividad en interiores, exteriores y, en general, en cualquier espacio público o privado susceptible de ser objeto de ornamentación con flores y/o plantas.</p>
+        <p class="parrafo">h) Diseñar, dibujar y ejecutar proyectos de escaparates con flores, plantas y complementos, considerando la durabilidad de los elementos empleados.</p>
+        <p class="parrafo">i) Embalar, empaquetar y envolver el producto, teniendo en cuenta el destino, las necesidades y el transporte.</p>
+        <p class="parrafo">j) Promocionar, publicitar y vender productos y servicios utilizando formatos tradicionales y digitales.</p>
+        <p class="parrafo">k) Aplicar los protocolos y las medidas preventivas de riesgos laborales y protección ambiental durante el proceso productivo para evitar daños en las personas y en el entorno laboral y ambiental.</p>
+        <p class="parrafo">l) Actuar con responsabilidad y autonomía en el ámbito de su competencia, organizando y desarrollando el trabajo asignado cooperando o trabajando en equipo con otros/as profesionales en el entorno de trabajo.</p>
+        <p class="parrafo">m) Adaptarse a las nuevas situaciones laborales originadas por cambios tecnológicos y organizativos en su actividad laboral.</p>
+        <p class="parrafo">n) Cumplir las tareas propias de su nivel con autonomía y responsabilidad, efectuándolas de forma individual o como miembro de un equipo de trabajo.</p>
+        <p class="parrafo">ñ) Comunicarse eficazmente, respetando la autonomía y competencia de las personas que intervienen en su ámbito de trabajo.</p>
+        <p class="parrafo">o) Cumplir las normas de calidad, de accesibilidad universal y diseño para todos que afectan a su actividad profesional.</p>
+        <p class="parrafo">p) Actuar con espíritu emprendedor e iniciativa personal en la elección o aplicación de los procedimientos de su actividad profesional.</p>
+        <p class="parrafo">q) Ejercer sus derechos y cumplir con las obligaciones derivadas de su actividad profesional, de acuerdo con lo establecido en la legislación vigente, participando activamente en la vida económica, social y cultural.</p>
+        <h5 class="articulo">Artículo 6. Entorno profesional.</h5>
+        <p class="parrafo">1. Las personas que hayan obtenido el título de Especialista o la certificación académica de realización con aprovechamiento que acredita la superación de este curso de especialización pueden ejercer su actividad en empresas públicas y privadas del sector de la floristería, en talleres de arte floral y en secciones de floristería de viveros y grandes superficies.</p>
+        <p class="parrafo">2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:</p>
+        <p class="parrafo_2">a) Floristas por cuenta propia o ajena.</p>
+        <p class="parrafo">b) Floristas sin establecimiento físico.</p>
+        <p class="parrafo">c) Comerciales de floristería.</p>
+        <p class="parrafo">d) Técnicos/as de floristería.</p>
+        <p class="parrafo">e) Oficiales/as de floristería.</p>
+        <p class="parrafo">f) Vendedores/as de floristería.</p>
+        <p class="parrafo">g) Maestros/as de floristería.</p>
+        <p class="parrafo">h) Encargados/as de floristería y centros de jardinería.</p>
+        <p class="parrafo">i) Gestores/as de proyectos de arte floral.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Enseñanzas del curso de especialización y parámetros básicos de contexto formativo</h5>
+        <h5 class="articulo">Artículo 7. Módulos profesionales.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este curso de especialización quedan desarrollados en el anexo I de este real decreto, cumpliendo lo previsto en el artículo 12 del Real Decreto 659/2023, de 18 de julio, por el que se establece la ordenación general del Sistema de Formación Profesional. Dichos módulos son los que a continuación se relacionan:</p>
+        <p class="parrafo_2">a) 5139. Fundamentos del arte floral.</p>
+        <p class="parrafo">b) 5140. Composiciones con flores.</p>
+        <p class="parrafo">c) 5141. Composiciones con plantas naturales.</p>
+        <p class="parrafo">d) 5142. Composiciones para eventos sociales y conmemorativos.</p>
+        <p class="parrafo">e) 5143. Ornamentación de grandes espacios con flores y plantas.</p>
+        <p class="parrafo_2">Este curso de especialización incorpora un periodo de formación en empresa según se indica en el artículo 159.2 y 159.4 del Real Decreto 659/2023, de 18 de julio.</p>
+        <p class="parrafo">2. Las administraciones competentes podrán implantar de manera íntegra el curso de especialización objeto de este real decreto de acuerdo con los elementos básicos del currículo y duración. En caso de optar por complementar el currículo básico en el marco de sus competencias se regirán por lo dispuesto en los artículos 6.3, 6.4 y 6.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 8. Espacios y equipamientos.</h5>
+        <p class="parrafo">1. Los espacios necesarios para el desarrollo de las enseñanzas de este curso de especialización son los establecidos en el anexo II.</p>
+        <p class="parrafo">2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza aprendizaje con la ergonomía y la movilidad requeridas dentro del mismo.</p>
+        <p class="parrafo">b) Deberán cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo.</p>
+        <p class="parrafo">c) Deberán respetar los espacios o superficies de seguridad que exijan las máquinas y equipos en funcionamiento.</p>
+        <p class="parrafo">d) Respetarán la normativa sobre prevención de riesgos laborales, la normativa sobre seguridad y salud en el puesto de trabajo y cuantas otras normas sean de aplicación.</p>
+        <p class="parrafo_2">3. Los espacios formativos establecidos podrán ser ocupados por diferentes grupos que cursen el mismo u otros cursos de especialización, o etapas educativas.</p>
+        <p class="parrafo">4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.</p>
+        <p class="parrafo">5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar al alumnado la adquisición de los resultados de aprendizaje y la calidad de la enseñanza. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) El equipamiento (equipos, máquinas, etc.) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y de prevención de riesgos y con cuantas otras sean de aplicación.</p>
+        <p class="parrafo">b) La cantidad y características del equipamiento deberán estar en función del número de personas matriculadas y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.</p>
+        <p class="parrafo_2">6. Las administraciones competentes velarán por que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.</p>
+        <h5 class="articulo">Artículo 9. Profesorado.</h5>
+        <p class="parrafo">1. La docencia de los módulos profesionales que constituyen las enseñanzas de este curso de especialización corresponde al profesorado de las especialidades establecidas en el anexo III pertenecientes a los cuerpos indicados en dicho anexo, sin perjuicio de lo establecido en la disposición transitoria sexta del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">2. Las condiciones de acceso a los cuerpos a que se refiere el apartado anterior serán las recogidas en el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">3. Para la impartición de módulos profesionales en centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios para el profesorado serán los mismos que los exigidos para el acceso a las especialidades de los cuerpos docentes a que se refiere el apartado anterior, según la atribución docente que se establece para cada módulo en el anexo III. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los resultados de aprendizaje de los módulos profesionales y, si dichos elementos citados no estuvieran incluidos, además de la titulación, deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.</p>
+        <p class="parrafo">4. En caso de contar con otros perfiles colaboradores, estos deberán cumplir los requisitos indicados en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Acceso, exenciones, titulación y accesibilidad</h5>
+        <h5 class="articulo">Artículo 10. Requisitos de acceso al curso de especialización.</h5>
+        <p class="parrafo">Para acceder al curso de especialización de Formación Profesional de Grado Medio en Floristería y arte floral es necesario estar en posesión del siguiente título o cumplir los requisitos que puedan disponer las administraciones competentes en aplicación de lo previsto en el artículo 120.3 del Real Decreto 659/2023, de 18 de julio:</p>
+        <p class="parrafo_2">Técnico en Jardinería y floristería, establecido por el Real Decreto 1129/2010, de 10 de septiembre, por el que se establece el título de Técnico en Jardinería y Floristería y se fijan sus enseñanzas mínimas.</p>
+        <h5 class="articulo">Artículo 11. Exención del periodo de formación en empresa u organismo equiparado.</h5>
+        <p class="parrafo">La exención del periodo de formación en empresa u organismo equiparado se ajustará a lo establecido en el artículo 131 del Real Decreto 659/2023, de 18 de julio.</p>
+        <h5 class="articulo">Artículo 12.  Titulación.</h5>
+        <p class="parrafo">1. Las personas que accedan al curso de especialización de formación profesional de grado medio según lo requerido en el artículo 120.1, 120.3.a) y 120.3.b) del Real Decreto 659/2023, de 18 de julio, y que superen la totalidad de los módulos profesionales que lo componen, obtendrán el Título de Especialista en Floristería y arte floral.</p>
+        <p class="parrafo">2. Las personas que accedan al curso de especialización de formación profesional de grado medio según lo requerido en el artículo 120.3.c) del Real Decreto 659/2023, de 18 de julio, y que superen la totalidad de los módulos profesionales que lo componen, obtendrán una certificación académica de realización con aprovechamiento en sustitución del título de Especialista, que solo podrá otorgarse a quienes cuenten con un título de Técnico de Formación Profesional.</p>
+        <h5 class="articulo">Artículo 13. Accesibilidad universal en las enseñanzas de este curso de especialización.</h5>
+        <p class="parrafo">1. Las administraciones competentes incluirán en el currículo de este curso de especialización los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en «diseño para todas las personas».</p>
+        <p class="parrafo">2. Asimismo, dichas administraciones adoptarán las medidas necesarias para que este alumnado pueda acceder y cursar dicho curso de especialización en las condiciones establecidas en el artículo 16 y en la disposición final segunda del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, y en el artículo 21 del Real Decreto 193/2023, de 21 de marzo, por el que se regulan las condiciones básicas de accesibilidad y no discriminación de las personas con discapacidad para el acceso y utilización de los bienes y servicios a disposición del público.</p>
+        <h5 class="articulo">Disposición adicional primera. Regulación del ejercicio de la profesión.</h5>
+        <p class="parrafo">El curso de especialización establecido en este real decreto no constituye una regulación del ejercicio de profesión regulada alguna.</p>
+        <h5 class="articulo">Disposición adicional segunda. Formación presencial, semipresencial y virtual.</h5>
+        <p class="parrafo">La oferta formativa de este curso de especialización podrá ofertarse en modalidad presencial, semipresencial y virtual, siempre que se garantice que el alumnado pueda conseguir los resultados de aprendizaje de este, de acuerdo con lo dispuesto en este real decreto conforme a los principios de diseño para todas las personas y accesibilidad universal. Para ello, las administraciones competentes adoptarán las medidas necesarias y dictarán las instrucciones precisas en los términos establecidos en la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional y en el Real Decreto 659/2023, de 18 de julio.</p>
+        <h5 class="articulo">Disposición final primera. Título competencial.</h5>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución Española, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 22 de octubre de 2024.</p>
+        <p class="firma_rey">FELIPE R.</p>
+        <p class="firma_ministro">La Ministra de Educación, Formación Profesional y Deportes,</p>
+        <p class="firma_ministro">MARÍA DEL PILAR ALEGRÍA CONTINENTE</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos profesionales</h5>
+        <table class="tabla">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Código Módulo</th>
+          <th>Módulo profesional</th>
+          <th>Horas</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_centro">5139</td>
+          <td class="cuerpo_tabla_izq">Fundamentos del arte floral.</td>
+          <td class="cuerpo_tabla_centro">55</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_centro">5140</td>
+          <td class="cuerpo_tabla_izq">Composiciones con flores.</td>
+          <td class="cuerpo_tabla_centro">70</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_centro">5141</td>
+          <td class="cuerpo_tabla_izq">Composiciones con plantas naturales.</td>
+          <td class="cuerpo_tabla_centro">40</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_centro">5142</td>
+          <td class="cuerpo_tabla_izq">Composiciones para eventos sociales y conmemorativos.</td>
+          <td class="cuerpo_tabla_centro">70</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_centro">5143</td>
+          <td class="cuerpo_tabla_izq">Ornamentación de grandes espacios con flores y plantas.</td>
+          <td class="cuerpo_tabla_centro">65</td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="centro_negrita">Módulo Profesional: Fundamentos del arte floral</p>
+        <p class="parrafo_2">Duración: 55 horas.</p>
+        <p class="parrafo">Código: 5139.</p>
+        <p class="centro_cursiva">Resultados de aprendizaje y criterios de evaluación</p>
+        <p class="parrafo_2">1. Reconoce los trabajos que provienen de la simbología y decoraciones del oficio de florista de la antigüedad analizando las etapas de desarrollo del arte floral.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han descrito las ornamentaciones florales del antiguo Egipto, su significado y decoración como elemento cultural.</p>
+        <p class="parrafo">b) Se han descrito las ornamentaciones florales de la antigua Grecia, su significado y decoración como elemento cultural.</p>
+        <p class="parrafo">c) Se han identificado las ornamentaciones florales de la antigua Roma, su significado y decoración como elemento cultural.</p>
+        <p class="parrafo">d) Se han descrito los materiales florales empleados en cada época.</p>
+        <p class="parrafo">e) Se han reconocido las técnicas de construcción de cada época para su valoración en relación con las tendencias actuales.</p>
+        <p class="parrafo">f) Se han identificado los trabajos compositivos de estilo clásico.</p>
+        <p class="parrafo">g) Se ha reconocido la utilización y finalidad de las composiciones florales en la antigüedad.</p>
+        <p class="parrafo">h) Se ha identificado la simbología de los trabajos florales de cada época para la comprensión de los trabajos contemporáneos.</p>
+        <p class="parrafo_2">2. Reconoce los principales estilos y técnicas de arte floral surgidos desde el siglo XX analizando sus características.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han especificado los diferentes estilos de arte floral desde el siglo XX.</p>
+        <p class="parrafo">b) Se han detallado los materiales técnicos y decorativos usados en las composiciones florales y/o con plantas naturales y/o artificiales teniendo en cuenta su diseño.</p>
+        <p class="parrafo">c) Se han descrito los criterios de composición basándose en los parámetros del arte floral.</p>
+        <p class="parrafo">d) Se han especificado las técnicas constructivas para la elaboración de las composiciones florales y/o con plantas.</p>
+        <p class="parrafo">e) Se han desarrollado las proporciones a realizar para cada composición.</p>
+        <p class="parrafo">f) Se ha justificado la importancia en la elección de los colores, aplicando armonía y/o contraste para una óptima comprensión del trabajo.</p>
+        <p class="parrafo">g) Se han descrito las composiciones florales y/o con plantas considerando el tipo de clientela.</p>
+        <p class="parrafo_2">3. Desarrolla los principios de la teoría del color considerando su importancia en el arte floral.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado los principios básicos de la teoría del color.</p>
+        <p class="parrafo">b) Se han definido cuáles son los colores primarios y sus combinaciones.</p>
+        <p class="parrafo">c) Se ha descrito el origen de los colores secundarios.</p>
+        <p class="parrafo">d) Se ha valorado la importancia de los colores terciarios para la combinación de colores.</p>
+        <p class="parrafo">e) Se han aplicado las armonías complementarias, análogas y monocromáticas posibles en la combinación de colores.</p>
+        <p class="parrafo">f) Se ha justificado la aplicación de colores cálidos y fríos.</p>
+        <p class="parrafo">g) Se han desarrollado ejercicios con pinturas analizando la relevancia del color en las composiciones florales y/o plantas naturales y/o artificiales.</p>
+        <p class="parrafo">h) Se han aplicado diferentes técnicas para la obtención de los colores del círculo cromático.</p>
+        <p class="parrafo_2">4. Aplica los principios de la representación gráfica de planos a las composiciones florales siguiendo procedimientos que aseguren la correcta visualización del trabajo.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han descrito y practicado las diferentes escalas del dibujo para la lectura de los planos.</p>
+        <p class="parrafo">b) Se han descrito la visión y lectura de alzado en un plano de una composición floral.</p>
+        <p class="parrafo">c) Se han realizado prácticas de bocetos, dibujos y planos anteriores al proceso de creación, a mano y/o con aplicación de nuevas tecnologías.</p>
+        <p class="parrafo">d) Se han analizado diferentes posibilidades de ejecución con la decoración de flores y/o plantas naturales y/o artificiales.</p>
+        <p class="parrafo">e) Se ha valorado la importancia de la lectura de los planos en interior y en exterior para las composiciones florales.</p>
+        <p class="parrafo_2">5. Determina las principales proporciones para el desarrollo de composiciones florales, y/o con plantas naturales y/o artificiales, considerando los cánones del arte floral.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han aplicado las diferentes proporciones siguiendo los cánones del arte floral (contorno, forma, equilibrio, armonía, escala, textura, color, movimiento y ritmo).</p>
+        <p class="parrafo">b) Se han realizado ejercicios para la comprensión de la proporción áurea.</p>
+        <p class="parrafo">c) Se han analizado las posibles proporciones en la ejecución de composiciones florales y/o plantas naturales y/o artificiales.</p>
+        <p class="parrafo">d) Se ha desarrollado la teoría de la serie Fibonacci para una correcta ejecución de los trabajos y emplazamiento de estos.</p>
+        <p class="parrafo">e) Se ha desarrollado la teoría de las proporciones en trabajos simétricos y asimétricos.</p>
+        <p class="centro_negrita">Módulo Profesional: Composiciones con flores</p>
+        <p class="parrafo_2">Duración: 70 horas.</p>
+        <p class="parrafo">Código: 5140.</p>
+        <p class="centro_cursiva">Resultados de aprendizaje y criterios de evaluación</p>
+        <p class="parrafo_2">1. Realiza diseños de composiciones florales de distinta tipología considerando los diferentes estilos compositivos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han descrito las flores naturales, preservadas, secas o artificiales según sus características específicas.</p>
+        <p class="parrafo">b) Se ha determinado el tipo de flor para cada tipo de composición.</p>
+        <p class="parrafo">c) Se han definido los elementos técnicos y/o decorativos para cada tipo de composición.</p>
+        <p class="parrafo">d) Se han especificado las técnicas compositivas adecuadas para cada tipo de composición.</p>
+        <p class="parrafo">e) Se han detallado las diferentes técnicas constructivas de composiciones de flores y complementos.</p>
+        <p class="parrafo">f) Se ha realizado el boceto de la composición con flores atendiendo a la disponibilidad de materias primas y a las características específicas de la composición que se va a realizar.</p>
+        <p class="parrafo">g) Se ha identificado los criterios de manipulación y conservación de flores naturales, preservadas, secas o artificiales.</p>
+        <p class="parrafo">h) Se ha aplicado la normativa de prevención de riesgos laborales y medioambientales, en función de la técnica constructiva aplicada y de la composición que se va a realizar.</p>
+        <p class="parrafo_2">2. Realiza composiciones florales con técnica de atado reconociendo los distintos estilos y técnicas existentes.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han seleccionado las flores naturales, preservadas, secas y/o artificiales adecuadas a la composición que se va a realizar.</p>
+        <p class="parrafo">b) Se han definido los elementos técnicos, compositivos y/o decorativos apropiados para composiciones con técnica de atado.</p>
+        <p class="parrafo">c) Se han diferenciado las características de los distintos tipos y materiales de atado.</p>
+        <p class="parrafo">d) Se han seleccionado las herramientas apropiadas para la composición que se va a realizar.</p>
+        <p class="parrafo">e) Se han realizado las composiciones con técnica de atado con flores aplicando los diferentes estilos.</p>
+        <p class="parrafo">f) Se han seleccionado materiales, técnicas de envoltorios y/o formas de presentación de composiciones con técnica de atado.</p>
+        <p class="parrafo">g) Se ha aplicado la normativa de prevención de riesgos laborales y medioambientales, en función de la técnica constructiva aplicada y de la composición que se va a realizar.</p>
+        <p class="parrafo_2">3. Realiza composiciones florales con técnica de insertado reconociendo los distintos estilos y técnicas existentes.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han seleccionado las flores naturales, preservadas, secas y/o artificiales adecuadas a la composición que se va a realizar.</p>
+        <p class="parrafo">b) Se han definido los elementos técnicos, compositivos y/o decorativos apropiados para composiciones en recipientes con técnica de insertado para la fijación de las flores.</p>
+        <p class="parrafo">c) Se han diferenciado las características de los distintos tipos de recipientes y materiales.</p>
+        <p class="parrafo">d) Se han seleccionado las herramientas apropiadas para la composición que se va a realizar.</p>
+        <p class="parrafo">e) Se han realizado las composiciones con técnica de insertado aplicando los diferentes estilos.</p>
+        <p class="parrafo">f) Se han empleado materiales, técnicas y formas de presentación de composiciones con técnica de insertado.</p>
+        <p class="parrafo">g) Se ha aplicado la normativa de prevención de riesgos laborales y medioambientales, en función de la técnica constructiva aplicada y de la composición que se va a realizar.</p>
+        <p class="parrafo_2">4. Realiza composiciones florales con técnica de pegado y alambrado considerando los distintos estilos y técnicas existentes.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han seleccionado las flores naturales, preservadas, secas y/o artificiales adecuadas a la composición que se va a realizar.</p>
+        <p class="parrafo">b) Se han definido los elementos técnicos, compositivos y/o decorativos apropiados para composiciones con técnica de pegado y/o alambrado.</p>
+        <p class="parrafo">c) Se han diferenciado las características de los distintos tipos y materiales necesarios para la realización de composiciones con técnica de pegado y/o alambrado.</p>
+        <p class="parrafo">d) Se han seleccionado las herramientas adecuadas a la composición a realizar.</p>
+        <p class="parrafo">e) Se han realizado composiciones con técnica de pegado y/o alambrado aplicando los diferentes estilos.</p>
+        <p class="parrafo">f) Se ha aplicado la normativa de prevención de riesgos laborales y medioambientales, en función de la técnica constructiva aplicada y de la composición que se va a realizar.</p>
+        <p class="centro_negrita">Módulo Profesional: Composiciones con plantas naturales</p>
+        <p class="parrafo_2">Duración: 40 horas.</p>
+        <p class="parrafo">Código: 5141.</p>
+        <p class="centro_cursiva"> Resultados de aprendizaje y criterios de evaluación</p>
+        <p class="parrafo_2"> 1. Caracteriza las composiciones con plantas de interior y exterior, utilizando técnicas artísticas con criterio estético, económico y comercial.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las características más importantes de cada planta.</p>
+        <p class="parrafo">b) Se han caracterizado los fundamentos de la teoría del color, la luz, la forma y la textura relacionados con las composiciones con plantas.</p>
+        <p class="parrafo">c) Se han identificado los estilos compositivos, proporciones, texturas, colores, formas y tamaños aplicables a composiciones con plantas.</p>
+        <p class="parrafo">d) Se han definido las principales formas de creación y de composición, según el hábitat de la planta.</p>
+        <p class="parrafo">e) Se han seleccionado las técnicas de creación de bocetos y dibujos a mano alzada en composición de plantas de interior y exterior.</p>
+        <p class="parrafo">f) Se ha valorado la capacidad artístico-creativa en las composiciones con plantas de interior y exterior.</p>
+        <p class="parrafo">g) Se ha identificado la normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">2. Realiza composiciones con plantas naturales de interior relacionando las técnicas de estética con el diseño preestablecido.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha definido la tipología y la morfología de las principales plantas de interior.</p>
+        <p class="parrafo">b) Se han identificado las características de las composiciones efímeras y las de las composiciones de larga duración para su ubicación en interiores.</p>
+        <p class="parrafo">c) Se han clasificado las plantas de interior por familia, género, especie, cultivar, origen y disponibilidad en el mercado.</p>
+        <p class="parrafo">d) Se han comprobado los estándares y criterios de calidad de las plantas de interior.</p>
+        <p class="parrafo">e) Se han identificado las plagas y enfermedades más comunes de las plantas de interior.</p>
+        <p class="parrafo">f) Se han seleccionado los sustratos, recipientes, estructuras, sistemas de drenaje, herramientas, equipos y máquinas en función de la composición a elaborar y de las plantas naturales a utilizar.</p>
+        <p class="parrafo">g) Se han identificado las técnicas y/o productos adecuados para la presentación de la planta o composición con viabilidad comercial.</p>
+        <p class="parrafo">h) Se han reconocido las necesidades fisiológicas de las principales plantas de interior.</p>
+        <p class="parrafo">i) Se han seleccionado las herramientas, equipos o máquinas adecuadas para la composición con plantas de interior que se va a realizar.</p>
+        <p class="parrafo">j) Se ha realizado la composición con plantas naturales de interior de acuerdo al diseño preestablecido.</p>
+        <p class="parrafo">k) Se ha aplicado la normativa de protección ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">3. Realiza composiciones con plantas naturales de exterior relacionando las técnicas de estética con el diseño preestablecido.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido la tipología y la morfología de las principales plantas de exterior.</p>
+        <p class="parrafo">b) Se han identificado las características de las composiciones efímeras y las de las composiciones de larga duración para su ubicación en exteriores.</p>
+        <p class="parrafo">c) Se han clasificado las plantas de exterior por familia, género, especie, cultivar, origen y disponibilidad en el mercado.</p>
+        <p class="parrafo">d) Se han comprobado los estándares y criterios de calidad para las plantas de exterior.</p>
+        <p class="parrafo">e) Se han seleccionado los materiales orgánicos y/o inorgánicos que integran las composiciones de exterior basándose en criterios artísticos y técnicos.</p>
+        <p class="parrafo">f) Se ha seleccionado el estilo compositivo, proporciones, texturas, colores, formas y tamaños en función de la composición y la ubicación de esta.</p>
+        <p class="parrafo">g) Se han identificado las necesidades fisiológicas las plantas de exterior.</p>
+        <p class="parrafo">h) Se han seleccionado los sustratos, contenedores, sistemas de drenaje, herramientas, equipos o máquinas adecuadas para los trabajos a realizar.</p>
+        <p class="parrafo">i) Se han realizado composiciones con plantas naturales de exterior de acuerdo al diseño preestablecido.</p>
+        <p class="parrafo">j) Se ha aplicado la normativa de protección ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">4. Desarrolla la ornamentación de grandes espacios con plantas de interior y/o exterior, describiendo las distintas fases de ejecución del proyecto decorativo.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha interpretado el proyecto decorativo en todas sus fases.</p>
+        <p class="parrafo">b) Se han definido las características espaciales y ambientales del espacio a decorar estudiando sus dimensiones, estilo arquitectónico y condiciones ambientales.</p>
+        <p class="parrafo">c) Se han identificado las características de los recipientes y jardineras para realizar las composiciones en interiores y/o exteriores.</p>
+        <p class="parrafo">d) Se han identificado los materiales vegetales, técnicos y decorativos para la realización de murales verticales en interior y/o exterior.</p>
+        <p class="parrafo">e) Se han utilizado las herramientas, equipos y máquinas adecuadas al trabajo a realizar.</p>
+        <p class="parrafo">f) Se han distribuido y ubicado los elementos vegetales y decorativos según el diseño o proyecto.</p>
+        <p class="parrafo">g) Se han realizado composiciones de plantas para grandes espacios con las técnicas de instalación específicas para montajes de grandes proporciones.</p>
+        <p class="parrafo">h) Se han aplicado las técnicas y/o productos para la optimización final y conservación del espacio decorado con plantas.</p>
+        <p class="parrafo">i) Se han caracterizado las necesidades de mantenimiento y conservación de las composiciones.</p>
+        <p class="parrafo">j) Se ha identificado la normativa de protección ambiental y de prevención de riesgos laborales en la elaboración de proyectos de decoración, valorando la reutilización y gestión de los residuos generados.</p>
+        <p class="centro_negrita">Módulo Profesional: Composiciones para eventos sociales y conmemorativos</p>
+        <p class="parrafo_2">Duración: 70 horas.</p>
+        <p class="parrafo">Código: 5142.</p>
+        <p class="centro_cursiva">Resultados de aprendizaje y criterios de evaluación</p>
+        <p class="parrafo_2"> 1. Realiza diseños de composiciones funerarias reconociendo los diferentes estilos compositivos, formas de creación artística, técnicas y materiales.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado y descrito los principales estilos artísticos de las composiciones funerarias.</p>
+        <p class="parrafo">b) Se han definido las principales materias primas, técnicas y estilos compositivos utilizados en las composiciones funerarias naturales y artificiales.</p>
+        <p class="parrafo">c) Se han realizado los bocetos necesarios de la composición funeraria.</p>
+        <p class="parrafo">d) Se han identificado las técnicas de construcción.</p>
+        <p class="parrafo">e) Se han caracterizado y aplicado los cánones artísticos: color, proporción, elección de materiales y tiempo de ejecución de la composición funeraria, entre otros criterios.</p>
+        <p class="parrafo">f) Se ha aplicado la normativa de prevención de riesgos laborales, gestión de residuos y protección ambiental, relativa a empresas de floristería.</p>
+        <p class="parrafo_2">2. Elabora diseños de ramos y composiciones nupciales reconociendo los diferentes estilos compositivos, formas de creación artística, técnicas y materiales.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado y descrito los principales estilos artísticos de los ramos nupciales a lo largo de la historia.</p>
+        <p class="parrafo">b) Se han descrito los estilos compositivos utilizados en las composiciones nupciales.</p>
+        <p class="parrafo">c) Se han identificado las técnicas de construcción.</p>
+        <p class="parrafo">d) Se han realizado, a mano o en formato digital, los bocetos necesarios de las composiciones nupciales.</p>
+        <p class="parrafo">e) Se han identificado las principales materias primas y accesorios.</p>
+        <p class="parrafo">f) Se han analizado las nuevas tendencias para composiciones nupciales.</p>
+        <p class="parrafo">g) Se han identificado y aplicado los cánones artísticos de las composiciones nupciales.</p>
+        <p class="parrafo">h) Se ha aplicado la normativa de prevención de riesgos laborales y gestión de residuos relativa a empresas de floristería.</p>
+        <p class="parrafo_2">3. Elabora composiciones nupciales complementarias aplicando las técnicas y los conceptos establecidos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han descrito los estilos compositivos utilizados en las composiciones de complementos nupciales.</p>
+        <p class="parrafo">b) Se han identificado las técnicas de construcción.</p>
+        <p class="parrafo">c) Se han realizado a mano y/o en formato digital los bocetos necesarios para composiciones nupciales complementarias.</p>
+        <p class="parrafo">d) Se han identificado las principales materias primas y accesorios.</p>
+        <p class="parrafo">e) Se han analizado las nuevas tendencias utilizadas en complementos nupciales.</p>
+        <p class="parrafo">f) Se han identificado y aplicado los cánones artísticos de las composiciones nupciales complementarias.</p>
+        <p class="parrafo">g) Se ha aplicado la normativa de prevención de riesgos laborales y gestión de residuos relativa a empresas de floristería.</p>
+        <p class="parrafo_2">4. Realiza diseños y elabora composiciones florales para eventos sociales y conmemorativos, reconociendo los diferentes estilos compositivos, formas de creación artística, técnicas y materiales.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado y descrito los principales eventos sociales y conmemorativos.</p>
+        <p class="parrafo">b) Se han definido las principales materias primas, técnicas y estilos compositivos utilizados en las composiciones para eventos sociales y conmemorativos.</p>
+        <p class="parrafo">c) Se han realizado los bocetos necesarios de las composiciones para eventos sociales y conmemorativos.</p>
+        <p class="parrafo">d) Se han identificado las técnicas de construcción.</p>
+        <p class="parrafo">e) Se han caracterizado y aplicado los cánones artísticos: color, proporción, elección de materiales y tiempo de ejecución de las composiciones.</p>
+        <p class="parrafo">f) Se han definido las normas de protocolo aplicables en cada evento.</p>
+        <p class="parrafo">g) Se han realizado las diferentes composiciones florales en función del evento social o conmemorativo.</p>
+        <p class="parrafo">h) Se ha aplicado la normativa de prevención de riesgos laborales, gestión de residuos y protección ambiental.</p>
+        <p class="centro_negrita">Módulo Profesional: Ornamentación de grandes espacios con flores y plantas</p>
+        <p class="parrafo_2">Duración: 65 horas.</p>
+        <p class="parrafo">Código: 5143.</p>
+        <p class="centro_cursiva">Resultados de aprendizaje y criterios de evaluación</p>
+        <p class="parrafo_2">1. Diseña la ornamentación de grandes espacios con flores y plantas, describiendo e interpretando la documentación del proyecto de decoración.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido los usos y costumbres del empleo de las flores y/o plantas naturales y/o artificiales para ornamentación de grandes espacios de interior y de exterior.</p>
+        <p class="parrafo">b) Se han analizado las dimensiones, el estilo arquitectónico y las características del espacio a decorar para realizar la ornamentación con flores y/o plantas.</p>
+        <p class="parrafo">c) Se ha realizado el boceto de ornamentación del espacio atendiendo a la disponibilidad de materias primas y a las características específicas del tipo de evento.</p>
+        <p class="parrafo">d) Se han identificado las partes de un proyecto de decoración de grandes espacios.</p>
+        <p class="parrafo">e) Se han descrito las flores y/o plantas, complementos, bases, estructuras y/o recipientes, así como los elementos técnicos y externos apropiados para cada tipo de espacio y evento.</p>
+        <p class="parrafo">f) Se han descrito los diferentes estilos de composiciones florales para decoración y técnicas de instalación en grandes espacios.</p>
+        <p class="parrafo">g) Se han descrito las técnicas específicas para las ornamentaciones de grandes espacios en eventos tradicionales y/o culturales.</p>
+        <p class="parrafo">h) Se han aplicado las medidas de prevención de riesgos laborales y medioambientales.</p>
+        <p class="parrafo_2">2. Elabora presupuestos de decoración floral verificando la información que contienen.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las fases de un presupuesto, introducción, descripción, metodología, ejecución, forma de pago, entre otras.</p>
+        <p class="parrafo">b) Se ha obtenido la información necesaria mediante una entrevista personalizada con la clientela y/o visita al espacio a decorar.</p>
+        <p class="parrafo">c) Se ha definido el trabajo a desarrollar: espacios, horarios, materiales florales y no florales.</p>
+        <p class="parrafo">d) Se han definido y calculado los diferentes costes.</p>
+        <p class="parrafo">e) Se han definido los servicios adicionales necesarios y su contratación.</p>
+        <p class="parrafo">f) Se ha realizado el presupuesto con la forma y presentación adecuada.</p>
+        <p class="parrafo">g) Se han identificado las herramientas manuales y/o digitales necesarias para la presentación de presupuestos.</p>
+        <p class="parrafo">h) Se ha realizado el contrato de prestación de servicios florales con una correcta redacción del documento, aplicando los aspectos legales necesarios.</p>
+        <p class="parrafo_2">3. Realiza e implementa proyectos florales de grandes espacios considerando los materiales requeridos y las características de los mismos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha obtenido la información necesaria para elaborar el proyecto.</p>
+        <p class="parrafo">b) Se han determinado las materias primas y materiales necesarios para la ejecución del proyecto y/o boceto.</p>
+        <p class="parrafo">c) Se ha programado y confeccionado el calendario de compras de materias primas y materiales.</p>
+        <p class="parrafo">d) Se ha realizado el pedido de materias primas y materiales atendiendo a los criterios de programación y condiciones de venta.</p>
+        <p class="parrafo">e) Se han recepcionado y revisado las materias primas y los materiales identificando y resolviendo posibles incidencias.</p>
+        <p class="parrafo">f) Se han confeccionado y realizado las composiciones florales siguiendo el proyecto y/o boceto realizado.</p>
+        <p class="parrafo">g) Se han ubicado las composiciones florales realizadas en el espacio asignado, supervisando el resultado final de la decoración floral.</p>
+        <p class="parrafo">h) Se ha planificado el desmontaje de las decoraciones florales para el caso que sea necesario, con aplicación de criterios de reutilización y/o reciclaje en la medida en que ello sea posible.</p>
+        <p class="parrafo">i) Se han aplicado las medidas de prevención de riesgos laborales y protección ambiental.</p>
+        <p class="parrafo_2">4. Coordina el equipo de trabajo teniendo en cuenta el proyecto floral y las tareas requeridas para el mismo.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha definido el sistema de organización y planificación en función de las composiciones florales que se van a realizar.</p>
+        <p class="parrafo">b) Se ha determinado el personal necesario para la implantación del proyecto y/o boceto.</p>
+        <p class="parrafo">c) Se han identificado las tareas del personal requeridas para cada función.</p>
+        <p class="parrafo">d) Se ha elaborado un cronograma de tareas para la coordinación del personal.</p>
+        <p class="parrafo">e) Se han identificado los servicios externos convenientes.</p>
+        <p class="parrafo">f) Se ha realizado la contratación de los servicios externos necesarios.</p>
+        <p class="parrafo">g) Se han aplicado las medidas de Coordinación de Actividades Empresariales (CAE) en relación con los servicios externos contratados para asegurar la seguridad y la salud de las personas trabajadoras.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <table class="tabla">
+      <caption>
+        <p class="centro_cursiva">Espacios</p>
+      </caption>
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">Espacio formativo</th>
+          <th colspan="2">Superficie m<sup>2</sup></th>
+        </tr>
+        <tr>
+          <th>30 alumnos/as</th>
+          <th>20 alumnos/as</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Aula teórica/informática.</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">40</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Taller de floristería.</td>
+          <td class="cuerpo_tabla_centro">90</td>
+          <td class="cuerpo_tabla_centro">60</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Almacén de floristería.</td>
+          <td class="cuerpo_tabla_centro">30</td>
+          <td class="cuerpo_tabla_centro">20</td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">No debe interpretarse que los diversos espacios formativos identificados deban diferenciarse necesariamente mediante cerramientos. Las instalaciones y equipamientos deberán cumplir con la normativa industrial e higiénico sanitaria correspondiente y responderán a medidas de accesibilidad universal y seguridad de los/las participantes.</p>
+        <p class="parrafo">El número de unidades que se deben disponer de los utensilios, máquinas y herramientas que se especifican en el equipamiento de los espacios formativos, será el suficiente para un mínimo de 20 alumnos/as y deberá incrementarse, en su caso, para atender a número superior. En el caso de que la formación se dirija a personas con discapacidad se realizarán las adaptaciones y los ajustes razonables para asegurar su participación en condiciones de igualdad.</p>
+        <table class="tabla_ancha">
+      <caption>
+        <p class="centro_cursiva">Equipamientos</p>
+      </caption>
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Espacio formativo</th>
+          <th>Equipamiento</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Aula Teórica/Informática.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">Pizarras.</p>
+            <p class="cuerpo_tabla_izq">Equipos audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Equipos informáticos con conexión a Internet.</p>
+            <p class="cuerpo_tabla_izq">Software específico.</p>
+            <p class="cuerpo_tabla_izq">Material de aula.</p>
+            <p class="cuerpo_tabla_izq">Mesa y silla para formador.</p>
+            <p class="cuerpo_tabla_izq">Mesas y sillas para alumnado.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Taller de floristería.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">Pizarras.</p>
+            <p class="cuerpo_tabla_izq">Equipos audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Equipos informáticos con conexión a Internet.</p>
+            <p class="cuerpo_tabla_izq">Conexión eléctrica.</p>
+            <p class="cuerpo_tabla_izq">Material de aula.</p>
+            <p class="cuerpo_tabla_izq">Mesa y silla para la persona formadora.</p>
+            <p class="cuerpo_tabla_izq">Mesas y sillas para el alumnado.</p>
+            <p class="cuerpo_tabla_izq">Mesas de trabajo 90 cm de altura.</p>
+            <p class="cuerpo_tabla_izq">Estanterías.</p>
+            <p class="cuerpo_tabla_izq">Armarios.</p>
+            <p class="cuerpo_tabla_izq">Mostradores.</p>
+            <p class="cuerpo_tabla_izq">Sierra de calar.</p>
+            <p class="cuerpo_tabla_izq">Máquina rotuladora de cintas.</p>
+            <p class="cuerpo_tabla_izq">Trípode para coronas.</p>
+            <p class="cuerpo_tabla_izq">Escalera.</p>
+            <p class="cuerpo_tabla_izq">Contenedor para gestión de residuos.</p>
+            <p class="cuerpo_tabla_izq">Toma de agua.</p>
+            <p class="cuerpo_tabla_izq">Desagüe.</p>
+            <p class="cuerpo_tabla_izq">Botiquín.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Almacén de floristería.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">Cámara frigorífica (15 m<sup>3</sup>).</p>
+            <p class="cuerpo_tabla_izq">Armario cerrado para productos especiales.</p>
+            <p class="cuerpo_tabla_izq">Estanterías.</p>
+            <p class="cuerpo_tabla_izq">Escalera.</p>
+            <p class="cuerpo_tabla_izq">Toma de agua.</p>
+            <p class="cuerpo_tabla_izq">Desagüe.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Especialidades del profesorado con atribución docente en los módulos profesionales del curso de especialización en Floristería y arte floral</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col width="30%"/>
+        <col width="35%"/>
+        <col width="35%"/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Módulo Profesional</th>
+          <th>Especialidad del profesorado</th>
+          <th>Cuerpo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="4">5139. Fundamentos del arte floral.</td>
+          <td class="cuerpo_tabla_izq">– Procesos de Producción Agraria.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">– Operaciones y Equipos de Producción Agraria.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5140. Composiciones con flores.</td>
+          <td class="cuerpo_tabla_izq">– Operaciones y Equipos de Producción Agraria.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5141. Composiciones con plantas naturales.</td>
+          <td class="cuerpo_tabla_izq">– Operaciones y Equipos de Producción Agraria.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5142. Composiciones para eventos sociales y conmemorativos.</td>
+          <td class="cuerpo_tabla_izq">– Operaciones y Equipos de Producción Agraria.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5143. Ornamentación de grandes espacios con flores y plantas.</td>
+          <td class="cuerpo_tabla_izq">– Operaciones y Equipos de Producción Agraria.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 22/10/2024</li>
+  <li>Fecha de publicación: 23/10/2024</li>
+  <li>Fecha de entrada en vigor: 12/11/2024</li>
+</ul>
+<h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>la Ley Orgánica 3/2022, de 31 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2022-5139">BOE-A-2022-5139</a>).</li>
+      <li>la Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Flores</li>
+  <li>Floricultura</li>
+  <li>Formación profesional</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

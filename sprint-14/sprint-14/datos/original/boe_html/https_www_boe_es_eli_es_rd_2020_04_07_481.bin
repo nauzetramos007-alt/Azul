@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2020-4965 Real Decreto 481/2020, de 7 de abril, por el que se establece el Curso de especialización en fabricación inteligente y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 93/2019, de 1 de marzo, y el Real Decreto 94/2019, de 1 de marzo, por los que se establecen dos cursos de especialización y los aspectos básicos del currículo." />
+    <title>BOE-A-2020-4965 Real Decreto 481/2020, de 7 de abril, por el que se establece el Curso de especialización en fabricación inteligente y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 93/2019, de 1 de marzo, y el Real Decreto 94/2019, de 1 de marzo, por los que se establecen dos cursos de especialización y los aspectos básicos del currículo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/buscar/doc.php?id=BOE-A-2020-4965"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2020-4965" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#date_document" content="2020-04-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#number" content="481" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4157"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6851"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2020-4965" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2020-04-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#number" content="481" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4157"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6851"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2020/04/07/481"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 481/2020, de 7 de abril, por el que se establece el Curso de especialización en fabricación inteligente y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 93/2019, de 1 de marzo, y el Real Decreto 94/2019, de 1 de marzo, por los que se establecen dos cursos de especialización y los aspectos básicos del currículo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2020-05-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2020/04/07/481/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="doc.php?lang=es&amp;id=BOE-A-2020-4965" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="doc.php?lang=ca&amp;id=BOE-A-2020-4965" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=gl&amp;id=BOE-A-2020-4965" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="doc.php?lang=eu&amp;id=BOE-A-2020-4965" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="doc.php?lang=va&amp;id=BOE-A-2020-4965" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=en&amp;id=BOE-A-2020-4965" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="doc.php?lang=fr&amp;id=BOE-A-2020-4965" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/buscar/">Buscar</a></li>        <li class="destino">Documento BOE-A-2020-4965</li>
+        </ul>
+        <div id="solapa">
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolBdatos">
+<h2 class="fuera">Documento BOE-A-2020-4965</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 481/2020, de 7 de abril, por el que se establece el Curso de especialización en fabricación inteligente y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 93/2019, de 1 de marzo, y el Real Decreto 94/2019, de 1 de marzo, por los que se establecen dos cursos de especialización y los aspectos básicos del currículo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 134, de 13 de mayo de 2020, páginas 32374 a 32404 (31 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Formación Profesional</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2020-4965</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2020/04/07/481" title="Permalink ELI">https://www.boe.es/eli/es/rd/2020/04/07/481</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/eli/es/rd/2020/04/07/481/dof/spa/pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2020-4965" href="/eli/es/rd/2020/04/07/481/dof/spa/epub">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/eli/es/rd/2020/04/07/481/dof/spa/xml">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en su artículo 39.6 que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">La Ley Orgánica 4/2011, de 11 de marzo, complementaria de la Ley de Economía Sostenible, por la que se modifican las Leyes Orgánicas 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, 2/2006, de 3 de mayo, de Educación, y 6/1985, de 1 de julio, del Poder Judicial, modificó determinados aspectos de la Ley Orgánica 5/2002, de 19 de junio. Entre ellos se encontraba la adición de un nuevo apartado 3 al artículo 10 de la misma, según el cual el Gobierno, previa consulta a las comunidades autónomas y mediante Real Decreto, podía crear cursos de especialización para completar las competencias de quienes dispusieran de un título de formación profesional.</p>
+        <p class="parrafo">Por tanto, y a efectos de la Clasificación Internacional Normalizada de la Educación (CINE-11), los cursos de especialización se considerarán un programa secuencial de los títulos de referencia que dan acceso a los mismos.</p>
+        <p class="parrafo">Por su parte, la Ley Orgánica 2/2006, de 3 de mayo en su artículo 6 bis, apartado 4, establece, en relación con la formación profesional, que el Gobierno fijará los objetivos, competencias, contenidos, resultados de aprendizaje y criterios de evaluación del currículo básico. Los contenidos del currículo básico requerirán el 55 por 100 de los horarios para las comunidades autónomas que tengan lengua cooficial y el 65 por 100 para aquellas que no la tengan.</p>
+        <p class="parrafo">El Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, regula en su artículo 27 los cursos de especialización de formación profesional e indica los requisitos y condiciones a que deben ajustarse dichos cursos de especialización. En el mismo artículo se indica que versarán sobre áreas que impliquen profundización en el campo de conocimiento de los títulos de referencia, o bien una ampliación de las competencias que se incluyen en los mismos. Por tanto, en cada curso de especialización se deben especificar los títulos de formación profesional que dan acceso al mismo.</p>
+        <p class="parrafo">En este sentido los cursos de especialización deben responder de forma rápida a las innovaciones que se produzcan en el sistema productivo, así como a ámbitos emergentes que complementen la formación incluida en los títulos de referencia.</p>
+        <p class="parrafo">Asimismo, el artículo 9 del citado real decreto, establece la estructura de los cursos de especialización y se indica en el artículo 27, que, dada la naturaleza de los mismos, se requiere la especificación completa de la formación; no obstante, las administraciones educativas podrán incorporar especificaciones puntuales en razón de las características del sector productivo de su territorio.</p>
+        <p class="parrafo">A estos efectos, procede determinar para cada curso de especialización de formación profesional su identificación, el perfil profesional, el entorno profesional, la prospectiva en el sector o sectores, las enseñanzas del curso de especialización y los parámetros básicos de contexto formativo.</p>
+        <p class="parrafo">Con el fin de facilitar el reconocimiento de créditos entre el curso de especialización y las enseñanzas conducentes a títulos universitarios y viceversa, y de acuerdo con el artículo 10 apartado 3.g) del Real Decreto 1147/2011, de 29 de julio, se establecerá la equivalencia de cada módulo profesional con créditos europeos ECTS para todo el Estado.</p>
+        <p class="parrafo">Así, este real decreto, conforme a lo previsto en el Real Decreto 1147/2011, de 29 de julio, establece y regula, en los aspectos y elementos básicos antes indicados, el Curso de Especialización de Formación Profesional del sistema educativo en Fabricación inteligente.</p>
+        <p class="parrafo">Se ha recurrido a una norma reglamentaria para establecer bases estatales conforme con el Tribunal Constitucional, que admite que «excepcionalmente» las bases puedan establecerse mediante normas reglamentarias en determinados supuestos, como ocurre en el presente caso, cuando «resulta complemento indispensable para asegurar el mínimo común denominador establecido en las normas legales básicas» (STC 25/1983, de 7 de abril, 32/1983, de 28 de abril, y 42/1988, de 22 de marzo).</p>
+        <p class="parrafo">Asimismo, cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, entre ellos los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En la tramitación de este real decreto se han cumplido los trámites establecidos en la Ley 50/1997, de 27 de noviembre, del Gobierno, en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.</p>
+        <p class="parrafo">En el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas, ha emitido dictamen el Consejo Escolar del Estado y han informado el Consejo General de la Formación Profesional y el Ministerio de Política Territorial y Función Pública.</p>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación y Formación Profesional, y previa deliberación del Consejo de Ministros en su reunión del día 7 de abril de 2020,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Este real decreto tiene por objeto el establecimiento del Curso de Especialización de Formación Profesional en Fabricación inteligente con carácter oficial y validez en todo el territorio nacional, así como de los aspectos básicos de su currículo.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Identificación del curso de especialización, títulos de referencia, perfil profesional, entorno profesional y prospectiva del curso de especialización en el sector o sectores</h5>
+        <h5 class="articulo">Artículo 2. Identificación.</h5>
+        <p class="parrafo">El Curso de Especialización en Fabricación inteligente queda identificado para todo el territorio nacional por los siguientes elementos:</p>
+        <p class="parrafo_2">Denominación: Fabricación inteligente.</p>
+        <p class="parrafo">Nivel: Formación Profesional de Grado Superior.</p>
+        <p class="parrafo">Duración: 600 horas.</p>
+        <p class="parrafo">Familia Profesional: Instalación y Mantenimiento (únicamente a efectos de clasificación de las enseñanzas de formación profesional).</p>
+        <p class="parrafo">Rama de conocimiento: Ingeniería y Arquitectura.</p>
+        <p class="parrafo">Créditos ECTS: 36.</p>
+        <p class="parrafo">Referente en la Clasificación Internacional Normalizada de la Educación: P-5.5.4.</p>
+        <h5 class="articulo">Artículo 3. Perfil profesional del curso de especialización.</h5>
+        <p class="parrafo">El perfil profesional del Curso de Especialización en Fabricación inteligente queda determinado por su competencia general y sus competencias profesionales, personales y sociales.</p>
+        <h5 class="articulo">Artículo 4. Competencia general.</h5>
+        <p class="parrafo">La competencia general de este curso de especialización consiste en desarrollar y gestionar proyectos de adaptación de procesos productivos, identificando los objetivos de producción, teniendo en cuenta los indicadores clave de rendimiento (KPIs), y aplicando tecnologías avanzadas de control de la producción y los requerimientos de calidad y seguridad.</p>
+        <h5 class="articulo">Artículo 5. Competencias profesionales, personales y sociales.</h5>
+        <p class="parrafo">Las competencias profesionales, personales y sociales de este curso de especialización son las que se relacionan a continuación:</p>
+        <p class="parrafo_2">a) Identificar las etapas del proceso productivo susceptibles de ser digitalizadas, para dar respuesta a los objetivos de producción.</p>
+        <p class="parrafo">b) Caracterizar los procesos productivos existentes mediante la definición y medición de los indicadores clave de rendimiento (KPIs), adecuados.</p>
+        <p class="parrafo">c) Obtener los valores de los KPIs, analizando las posibilidades de mejora del proceso productivo y seleccionando las tecnologías avanzadas pertinentes.</p>
+        <p class="parrafo">d) Adaptar los procesos y/o máquinas mediante la aplicación de las tecnologías avanzadas seleccionadas, atendiendo a criterios de seguridad, eficiencia y sostenibilidad.</p>
+        <p class="parrafo">e) Evaluar la mejora del rendimiento mediante el seguimiento de la evolución de los KPIs identificados.</p>
+        <p class="parrafo">f) Reprogramar y/o ajustar parámetros de fabricación y/o readaptar el sistema frente a nuevos requisitos de producción, en el entorno de la fabricación inteligente.</p>
+        <p class="parrafo">g) Integrar el sistema de control de la producción con los sistemas digitales de gestión de la empresa, atendiendo a requisitos de confiabilidad y seguridad.</p>
+        <p class="parrafo">h) Supervisar el funcionamiento del sistema frente a posibles desviaciones, identificando las causas.</p>
+        <p class="parrafo">i) Elaborar documentación técnica y administrativa de acuerdo con la legislación vigente y con los requerimientos del cliente.</p>
+        <p class="parrafo">j) Adaptarse a las nuevas situaciones laborales, manteniendo actualizados los conocimientos científicos, técnicos y tecnológicos relativos a su entorno profesional, gestionando su formación y los recursos existentes en el aprendizaje a lo largo de la vida y utilizando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">k) Resolver situaciones, problemas o contingencias con iniciativa y autonomía en el ámbito de su competencia, con creatividad, innovación y espíritu de mejora en el trabajo personal y en el de los miembros del equipo.</p>
+        <p class="parrafo">l) Generar entornos seguros en el desarrollo de su trabajo y el de su equipo, supervisando y aplicando los procedimientos de prevención de riesgos laborales y ambientales, de acuerdo con lo establecido por la normativa y los objetivos de la empresa.</p>
+        <p class="parrafo">m) Supervisar y aplicar procedimientos de gestión de calidad, de accesibilidad universal y de «diseño para todas las personas», en las actividades profesionales incluidas en los procesos de producción o prestación de servicios.</p>
+        <h5 class="articulo">Artículo 6. Entorno profesional.</h5>
+        <p class="parrafo">1. Las personas que hayan obtenido el certificado que acredita la superación de este curso de especialización podrán ejercer su actividad en empresas, públicas y privadas, del sector de producción industrial y con un importante componente de automatización, cuyas actividades tengan una clara tendencia a la integración de todos sus sistemas digitales de operación y gestión.</p>
+        <p class="parrafo">2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:</p>
+        <p class="parrafo_2">Experto en sistemas de fabricación inteligente.</p>
+        <h5 class="articulo">Artículo 7. Prospectiva del curso de especialización en el sector o sectores.</h5>
+        <p class="parrafo">Las administraciones educativas tendrán en cuenta, para la implantación de la oferta, la valoración de las siguientes consideraciones en su territorio:</p>
+        <p class="parrafo_2">a) Las crecientes exigencias de competitividad y productividad a las que están sometidos los sistemas productivos, junto con la rápida evolución tecnológica de los sistemas de automatización industrial y de los sistemas digitales de gestión a nivel de compañía, hacen necesario que estos técnicos tengan una visión global de ambos aspectos, tendentes a integrarse en un grado cada vez mayor.</p>
+        <p class="parrafo">b) Las tendencias tecnológicas hacia la integración global de la cadena de valor demandan profesionales con competencias en las tecnologías más avanzadas, que den respuesta a la implantación de las mismas en los procesos productivos existentes y con atención a los aspectos de seguridad.</p>
+        <p class="parrafo">c) En las primeras etapas de las cadenas de producción es esencial la evolución que están experimentando los diferentes tipos de sensores, que vienen incorporando gradualmente mayores capacidades de procesamiento. Esto confiere a las máquinas la capacidad de ver, detectar y comunicar de forma inteligente, así como contribuir a la capacidad de clasificar e interpretar la información.</p>
+        <p class="parrafo">d) Es fundamental también la capacidad de los sensores de autoajustarse y controlarse por sí mismos para dar respuesta a las variables condiciones de una fabricación cada vez más personalizada, respetando siempre las exigentes condiciones de metrología y seguridad que son preceptivas.</p>
+        <p class="parrafo">e) Cobrará cada vez más importancia el refuerzo de las competencias de carácter transversal, como el trabajo en equipo, la capacidad de liderazgo, el conocimiento de las tecnologías de la información y comunicación, la visión global, planificación y organización, etc.</p>
+        <p class="parrafo">f) La búsqueda de la máxima eficiencia energética, tanto en la maquinaria como en las líneas automatizadas así como a lo largo de toda la cadena de suministro de los productos, hace que se deban potenciar, asimismo, los requisitos que impone la economía circular, que afectan a la totalidad del ciclo de vida del producto y a la integridad de los sistemas de producción y gestión de la empresa.</p>
+        <p class="parrafo">g) La implantación de las novedosas técnicas de puesta en marcha virtuales, o emulación para validación lógica, tiende a reducir los costes derivados del estudio y valoración de las actualizaciones de los equipos productivos y su tiempo de entrega.</p>
+        <p class="parrafo">h) La demanda de profesionales cualificados en las técnicas más novedosas de fabricación inteligente, su automatización y su integración con los sistemas globales de gestión de la empresa, es considerable y crecerá rápidamente.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Enseñanzas del curso de especialización y parámetros básicos de contexto</h5>
+        <h5 class="articulo">Artículo 8. Objetivos generales.</h5>
+        <p class="parrafo">Los objetivos generales de este curso de especialización son los siguientes:</p>
+        <p class="parrafo_2">a) Interpretar la documentación técnica, analizando los objetivos de producción, para caracterizar el proceso productivo.</p>
+        <p class="parrafo">b) Definir y valorar los indicadores clave de rendimiento, analizando su adecuación a la descripción del proceso, para caracterizar los procesos productivos.</p>
+        <p class="parrafo">c) Valorar las diferentes tecnologías avanzadas disponibles, partiendo de los indicadores clave de rendimiento, para mejorar los procesos productivos.</p>
+        <p class="parrafo">d) Valorar los costes que representan las diferentes soluciones tecnológicas disponibles, utilizando información técnica comercial, para seleccionar las más adecuadas.</p>
+        <p class="parrafo">e) Aplicar las tecnologías avanzadas seleccionadas, utilizando soluciones disponibles en el mercado, para mejorar los valores de los indicadores clave de rendimiento.</p>
+        <p class="parrafo">f) Identificar la evolución de los indicadores clave de rendimiento de la producción, para valorar la mejora del proceso.</p>
+        <p class="parrafo">g) Identificar y valorar las modificaciones que puede demandar el sistema de producción, a partir de nuevos requisitos, materiales o tecnologías, para su rediseño y/o reprogramación.</p>
+        <p class="parrafo">h) Reconocer y aplicar herramientas y programas informáticos de control de la producción y de gestión de la empresa.</p>
+        <p class="parrafo">i) Relacionar y conectar entre sí los programas informáticos de control de la producción con los de gestión de la empresa.</p>
+        <p class="parrafo">j) Identificar las desviaciones que se puedan producir, atendiendo a los objetivos de producción.</p>
+        <p class="parrafo">k) Valorar acciones correctivas a tomar, tras identificar las causas de las desviaciones detectadas.</p>
+        <p class="parrafo">l) Desarrollar manuales de información para los destinatarios, utilizando las herramientas ofimáticas y de diseño asistido por ordenador para elaborar la documentación técnica y administrativa.</p>
+        <p class="parrafo">m) Analizar y utilizar los recursos y oportunidades de aprendizaje relacionados con la evolución científica, tecnológica y organizativa del sector y las tecnologías de la información y la comunicación, para mantener el espíritu de actualización y adaptarse a nuevas situaciones laborales y personales.</p>
+        <p class="parrafo">n) Desarrollar la creatividad y el espíritu de innovación para responder a los retos que se presentan en los procesos y en la organización del trabajo y de la vida personal.</p>
+        <p class="parrafo">ñ) Evaluar situaciones de prevención de riesgos laborales y de protección ambiental, proponiendo y aplicando medidas de prevención personales y colectivas, de acuerdo con la normativa aplicable en los procesos de trabajo, para garantizar entornos seguros.</p>
+        <p class="parrafo">o) Identificar y proponer las acciones profesionales necesarias, para dar respuesta a la accesibilidad universal y al «diseño para todas las personas».</p>
+        <p class="parrafo">p) Identificar y aplicar parámetros de calidad en los trabajos y actividades realizados en el proceso de aprendizaje, para valorar la cultura de la evaluación y de la calidad y ser capaces de supervisar y mejorar procedimientos de gestión de calidad.</p>
+        <h5 class="articulo">Artículo 9. Módulos profesionales.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este curso de especialización:</p>
+        <p class="parrafo_2">a) Quedan desarrollados en el anexo I de este real decreto, cumpliendo lo previsto en el artículo 10 apartado 3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo. Se exceptúa de este desarrollo el módulo profesional de Formación en centros de trabajo, entendiendo que este módulo complementa los resultados de aprendizaje alcanzados en la totalidad de los módulos profesionales que conforman este curso de especialización.</p>
+        <p class="parrafo">b) Son los que a continuación se relacionan:</p>
+        <p class="parrafo_2">5011. Procesos productivos inteligentes.</p>
+        <p class="parrafo">5012. Metrología e instrumentación inteligente.</p>
+        <p class="parrafo">5013. Entornos conectados a red e Internet de las cosas.</p>
+        <p class="parrafo">5014. Virtualización de máquinas y procesos productivos.</p>
+        <p class="parrafo">5015. Formación en centros de trabajo.</p>
+        <p class="parrafo_2">2. Las administraciones educativas podrán implantar de manera íntegra el curso de especialización objeto de este Real Decreto en cuanto a contenidos y duración. En caso de optar por la adaptación del currículo, se regirán por lo dispuesto en el artículo 6 bis, apartado 4, de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Espacios y equipamientos.</h5>
+        <p class="parrafo">1. Los espacios necesarios para el desarrollo de las enseñanzas de este curso de especialización son los establecidos en el anexo II de este real decreto.</p>
+        <p class="parrafo">2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza/aprendizaje con la ergonomía y la movilidad requeridas dentro del mismo.</p>
+        <p class="parrafo">b) Deberán cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo.</p>
+        <p class="parrafo">c) Deberán respetar los espacios o superficies de seguridad que exijan las máquinas y equipos en funcionamiento.</p>
+        <p class="parrafo">d) Respetarán la normativa sobre prevención de riesgos laborales, la normativa sobre seguridad y salud en el puesto de trabajo y cuantas otras normas sean de aplicación.</p>
+        <p class="parrafo_2">3. Los espacios formativos establecidos podrán ser ocupados por diferentes grupos que cursen el mismo u otros cursos de especialización, o etapas educativas.</p>
+        <p class="parrafo">4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.</p>
+        <p class="parrafo">5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar al alumnado la adquisición de los resultados de aprendizaje y la calidad de la enseñanza. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) El equipamiento (equipos, máquinas, etc.) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y de prevención de riesgos y con cuantas otras sean de aplicación.</p>
+        <p class="parrafo">b) La cantidad y características del equipamiento deberán estar en función del número de personas matriculadas y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.</p>
+        <p class="parrafo_2">6. Las administraciones competentes velarán para que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.</p>
+        <h5 class="articulo">Artículo 11. Profesorado.</h5>
+        <p class="parrafo">1. La docencia de los módulos profesionales que constituyen las enseñanzas de este curso de especialización corresponde al profesorado del Cuerpo de Catedráticos de Enseñanza Secundaria, del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">2. Las titulaciones requeridas para acceder a los cuerpos docentes citados son, con carácter general, las establecidas en el artículo 13 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo y por el que se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">3. El profesorado especialista tendrá atribuida la competencia docente de los módulos profesionales especificados en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">4. El profesorado especialista deberá cumplir los requisitos generales exigidos para el ingreso en la función pública docente establecidos en el artículo 12 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo y por el que se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">5. Además, con el fin de garantizar que se da respuesta a las necesidades de los procesos involucrados en el módulo profesional, es necesario que el profesorado especialista acredite al inicio de cada nombramiento una experiencia profesional reconocida en el campo laboral correspondiente, debidamente actualizada, de al menos dos años de ejercicio profesional en los cuatro años inmediatamente anteriores al nombramiento.</p>
+        <p class="parrafo">6. Para el profesorado de los centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios para la impartición de los módulos profesionales que conforman el curso de especialización son las incluidas en el anexo III C) de este real decreto. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los objetivos de los módulos profesionales y, si dichos objetivos no estuvieran incluidos, además de la titulación deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas con los resultados de aprendizaje.</p>
+        <p class="parrafo">7. Las administraciones competentes velarán para que el profesorado que imparta los módulos profesionales cumpla con los requisitos especificados y garantizar así la calidad de estas enseñanzas.</p>
+        <p class="parrafo">8. Dada la naturaleza de estos cursos de especialización, el profesorado de centros públicos y privados, deberá demostrar que posee los conocimientos suficientes sobre los contenidos de los módulos profesionales a impartir en dicho curso.</p>
+        <h5 class="articulo">Artículo 12. Requisitos de los centros que impartan los cursos de especialización.</h5>
+        <p class="parrafo">Los centros docentes que oferten estos cursos de especialización deberán cumplir, además de los establecidos en este real decreto, el requisito de impartir alguno de los títulos que dan acceso a los cursos y que figuran en el artículo 13 de este real decreto.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Acceso, exenciones y vinculación a otros estudios</h5>
+        <h5 class="articulo">Artículo 13. Requisitos de acceso al curso de especialización.</h5>
+        <p class="parrafo">Para acceder al Curso de Especialización en Fabricación inteligente es necesario estar en posesión de alguno de los siguientes títulos:</p>
+        <p class="parrafo_2">a) Título de Técnico Superior en Programación de la Producción en Fabricación Mecánica, establecido por el Real Decreto 1687/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">b) Título de Técnico Superior en Diseño en Fabricación Mecánica, establecido por el Real Decreto 1630/2009, de 30 de octubre, por el que se establece el título de Técnico Superior en Diseño en Fabricación Mecánica y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">c) Título de Técnico Superior en Sistemas Electrotécnicos y Automatizados, establecido por el Real Decreto 1127/2010, de 10 de septiembre, por el que se establece el título de Técnico Superior en Sistemas Electrotécnicos y Automatizados y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">d) Título de Técnico Superior en Mecatrónica Industrial, establecido por el Real Decreto 1576/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Mecatrónica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">e) Título de Técnico Superior en Mantenimiento Electrónico, establecido por el Real Decreto 1578/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Mantenimiento Electrónico y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">f) Título de Técnico Superior en Automatización y Robótica Industrial, establecido por el Real Decreto 1581/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Automatización y Robótica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <h5 class="articulo">Artículo 14. Exención del módulo profesional de formación en centros de trabajo.</h5>
+        <p class="parrafo">De acuerdo con lo establecido en el artículo 39 del Real Decreto 1147/2011, de 29 de julio, podrá determinarse la exención total o parcial del módulo profesional de Formación en centros de trabajo por su correspondencia con la experiencia laboral, siempre que se acredite una experiencia de un año relacionada con este curso de especialización en los términos previstos en dicho artículo.</p>
+        <h5 class="articulo">Artículo 15. Vinculación a otros estudios.</h5>
+        <p class="parrafo">A efectos de facilitar el régimen de convalidaciones, en este real decreto se han asignado 36 créditos ECTS entre todos los módulos profesionales de este curso de especialización.</p>
+        <h5 class="articulo">Disposición adicional primera. Regulación del ejercicio de la profesión.</h5>
+        <p class="parrafo">El curso de especialización establecido en este real decreto no constituye una regulación del ejercicio de profesión regulada alguna.</p>
+        <h5 class="articulo">Disposición adicional segunda. Accesibilidad universal en las enseñanzas de este curso de especialización.</h5>
+        <p class="parrafo">1. Las administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este curso de especialización los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en «diseño para todas las personas».</p>
+        <p class="parrafo">2. Asimismo, dichas administraciones adoptarán las medidas necesarias para que este alumnado pueda acceder y cursar dicho curso de especialización en las condiciones establecidas en la disposición final tercera del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social.</p>
+        <h5 class="articulo">Disposición adicional tercera. Titulaciones habilitantes a efectos de docencia.</h5>
+        <p class="parrafo">1. A los efectos del artículo 11.2 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.1 de la Ley Orgánica, 2/2006, de 3 de mayo, de Educación y en la disposición adicional décimo quinta de la Ley Orgánica 4/2007, de 12 de abril, por la que se modifica la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades habilitarán excepcionalmente a efectos de docencia las titulaciones recogidas en el anexo III B) de este real decreto para las distintas especialidades del profesorado.</p>
+        <p class="parrafo">2. A los efectos del artículo 11.6 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.1 de la Ley Orgánica, 2/2006, de 3 de mayo y en la disposición adicional décimo quinta de la Ley Orgánica 4/2007, de 12 de abril, las titulaciones recogidas en el anexo III D) de este real decreto excepcionalmente habilitarán para impartir módulos profesionales en centros de titularidad privada y de otras administraciones distintas a la educativa.</p>
+        <h5 class="articulo">Disposición final primera. Modificación del Real Decreto 93/2019, 1 de marzo, por el que se establece el Curso de especialización en cultivos celulares y se fijan los aspectos básicos del currículo, y se modifica el Real Decreto 74/2018, de 19 de febrero, por el que se establece el título de Técnico en montaje de estructuras e instalación de sistemas aeronáuticos y se fijan los aspectos básicos del currículo.</h5>
+        <p class="parrafo">El artículo 13 del Real Decreto 93/2019, 1 de marzo, por el que se establece el Curso de especialización en cultivos celulares y se fijan los aspectos básicos del currículo, y se modifica el Real Decreto 74/2018, de 19 de febrero, por el que se establece el título de Técnico en montaje de estructuras e instalación de sistemas aeronáuticos y se fijan los aspectos básicos del currículo, queda redactado de la siguiente manera:</p>
+        <p class="sangrado_articulo">«Artículo 13. Requisitos de los centros que impartan los cursos de especialización.</p>
+        <p class="sangrado">Los centros docentes que oferten estos cursos de especialización deberán cumplir, además de lo establecido en este real decreto, el requisito de impartir alguno de los títulos que dan acceso a los cursos y que figuran en el artículo 3 de este real decreto.»</p>
+        <h5 class="articulo">Disposición final segunda. Modificación del Real Decreto 94/2019, 1 de marzo, por el que se establece el Curso de especialización en Audiodescripción y subtitulación y se fijan los aspectos básicos del currículo.</h5>
+        <p class="parrafo">El artículo 13 del Real Decreto 94/2019, 1 de marzo, por el que se establece el Curso de especialización en Audiodescripción y subtitulación y se fijan los aspectos básicos del currículo, queda redactado de la siguiente manera:</p>
+        <p class="sangrado_articulo">«Artículo 13. Requisitos de los centros que impartan los cursos de especialización.</p>
+        <p class="sangrado">Los centros docentes que oferten estos cursos de especialización deberán cumplir, además de lo establecido en este real decreto, el requisito de impartir alguno de los títulos que dan acceso a los cursos y que figuran en el artículo 3 de este real decreto.»</p>
+        <h5 class="articulo">Disposición final tercera. Título competencial.</h5>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <h5 class="articulo">Disposición final cuarta. Entrada en vigor.</h5>
+        <p class="parrafo">Este real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 7 de abril de 2020.</p>
+        <p class="firma_rey">FELIPE R.</p>
+        <p class="firma_ministro">La Ministra de Educación y Formación Profesional,</p>
+        <p class="firma_ministro">MARÍA ISABEL CELAÁ DIÉGUEZ</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Procesos productivos inteligentes.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 12.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5011.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Caracteriza sistemas de fabricación inteligente determinando los principios de ingeniería de producción y tecnologías avanzadas que optimicen los procesos productivos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han establecido los objetivos de producción del sistema.</p>
+        <p class="parrafo">b) Se han definido las etapas de producción según los objetivos establecidos.</p>
+        <p class="parrafo">c) Se han identificado los indicadores clave de rendimiento (KPIs), para cada etapa de producción.</p>
+        <p class="parrafo">d) Se ha seleccionado la tecnología adecuada para cada etapa analizando las ofertas de los <em>OEMs (Original Equipment Manufacturer</em> – Fabricante Original de Equipamiento), del sector.</p>
+        <p class="parrafo">e) Se han determinado los medidores, captadores y sensores, entre otros, teniendo en cuenta los aspectos metrológicos que aplican a los diferentes procesos y/o tecnologías.</p>
+        <p class="parrafo">f) Se ha considerado la interacción de los parámetros del sistema en su optimización.</p>
+        <p class="parrafo">g) Se ha verificado la incorporación de tecnologías inteligentes que faciliten la consecución de los KPIs del proceso.</p>
+        <p class="parrafo">2. Establece parámetros de seguridad en el diseño del proceso productivo inteligente, aplicando los principios desarrollados en las diferentes normas europeas y normativas nacionales.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha determinado la normativa vigente aplicable, tanto europea como nacional, relativa a la seguridad en los procesos productivos y en las máquinas.</p>
+        <p class="parrafo">b) Se han identificado los principios de seguridad establecidos por la normativa que son de aplicación en el proceso productivo y en las máquinas de la instalación.</p>
+        <p class="parrafo">c) Se ha caracterizado el estado actual de los procesos y de las máquinas de la instalación a la luz de los principios de seguridad identificados.</p>
+        <p class="parrafo">d) Se han realizado los estudios de casos de seguridad <em>(Safety Cases),</em> necesarios para justificar que los sistemas son seguros para las aplicaciones y los entornos operativos específicos.</p>
+        <p class="parrafo">e) Se ha realizado la evaluación de riesgos necesaria para identificar y valorar los riesgos más probables asociados a los procesos y a las máquinas.</p>
+        <p class="parrafo">f) Se han definido los parámetros relativos a la seguridad más importantes a tener en cuenta en el diseño o modificación de los procesos productivos inteligentes. </p>
+        <p class="parrafo">3. Establece parámetros de eficiencia y sostenibilidad en el diseño del proceso productivo inteligente aplicando los principios de la economía circular.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han descrito los aspectos básicos de la economía circular que son de aplicación al proceso productivo.</p>
+        <p class="parrafo">b) Se han definido los parámetros de eficiencia y sostenibilidad en función de las características de cada proceso.</p>
+        <p class="parrafo">c) Se han aplicado criterios de eficiencia energética.</p>
+        <p class="parrafo">d) Se han tenido en cuenta las dimensiones económica, social y medioambiental.</p>
+        <p class="parrafo">e) Se han seleccionado los aspectos de la normativa vigente que son de aplicación.</p>
+        <p class="parrafo">f) Se han aplicado los aspectos seleccionados.</p>
+        <p class="parrafo">g) Se han establecido los parámetros con rigor.</p>
+        <p class="parrafo">4. Caracteriza sistemas de control de la producción y sistemas digitales de gestión de la organización, proponiendo el nivel óptimo de integración de los mismos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han identificado los sistemas digitales de control de la producción.</p>
+        <p class="parrafo">b) Se ha determinado su adecuación a las necesidades de los objetivos de producción.</p>
+        <p class="parrafo">c) Se han propuesto las mejoras de los sistemas digitales de control de la producción para su adaptación a la producción inteligente.</p>
+        <p class="parrafo">d) Se han identificado los sistemas digitales de gestión de la empresa, proponiendo su actualización y/o implantación en caso necesario.</p>
+        <p class="parrafo">e) Se ha propuesto el nivel óptimo de integración según las necesidades.</p>
+        <p class="parrafo">5. Asegura el cumplimiento de las especificaciones de funcionamiento participando en equipos multidisciplinares para la integración del sistema de control digital de la producción con los sistemas de gestión inteligente de la empresa.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han almacenado los datos obtenidos por los sistemas de control de la producción en bases de datos.</p>
+        <p class="parrafo">b) Se han implantado los sistemas digitales de control de la producción.</p>
+        <p class="parrafo">c) Se ha determinado la utilidad de alimentar con estos datos los sistemas <em>MES</em> y ERP.</p>
+        <p class="parrafo">d) Se han alimentado ambos sistemas con estos datos.</p>
+        <p class="parrafo">e) Se ha alimentado con los datos de gestión de la empresa a los sistemas de control de la producción.</p>
+        <p class="parrafo">f) Se han integrado los sistemas de control de la producción de la empresa con los sistemas digitales de gestión.</p>
+        <p class="parrafo">g) Se ha comprobado la respuesta a las especificaciones de funcionamiento de la integración de ambos sistemas.</p>
+        <p class="parrafo">6. Asegura la sostenibilidad del ciclo de vida del producto diseñando programas de gestión del mismo según los principios de la economía circular.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han seleccionado los principios de la economía circular pertinentes.</p>
+        <p class="parrafo">b) Se han definido los parámetros de mercado necesarios para poder realizar el lanzamiento de un producto.</p>
+        <p class="parrafo">c) Se han determinado las necesidades de colaboración con otras empresas para la comercialización del producto.</p>
+        <p class="parrafo">d) Se han definido las necesidades internas que la empresa puede cubrir para la fabricación del producto.</p>
+        <p class="parrafo">e) Se han incorporado los datos recogidos del proceso en la aplicación de gestión de vida del producto.</p>
+        <p class="parrafo">f) Se ha diseñado un diagrama de <em>PLM </em><em>(Product Lifecycle Management </em>- Gestión de ciclo de vida del producto) completo desde la materia prima hasta la estrategia de sostenibilidad del producto.</p>
+        <p class="parrafo">
+          <strong>Duración: 110 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Caracterización de un sistema de fabricación inteligente aplicando conceptos de ingeniería de producción y tecnologías avanzadas:</p>
+        <p class="parrafo">– Fabricación inteligente.</p>
+        <p class="parrafo">– Introducción a tecnologías avanzadas:</p>
+        <p class="parrafo">o Robótica colaborativa.</p>
+        <p class="parrafo">o Redes de comunicación.</p>
+        <p class="parrafo">o Sistemas de control de la fabricación <em>MCS (Manufacturing Control Systems).</em></p>
+        <p class="parrafo">o Sistemas de ayuda al operario o al mantenedor.</p>
+        <p class="parrafo">o Integración de sistemas.</p>
+        <p class="parrafo">o Fabricación aditiva.</p>
+        <p class="parrafo">o <em>Cloud computing</em>, principios aplicables de ciberseguridad e Internet de las cosas.</p>
+        <p class="parrafo">– Indicadores clave de rendimiento <em>KPIs (Key Performance Indicators):</em></p>
+        <p class="parrafo">o Procesos continuos.</p>
+        <p class="parrafo">o Procesos discretos.</p>
+        <p class="parrafo">– Mapeo de procesos.</p>
+        <p class="parrafo">– Principios de la ingeniería de procesos – <em>Lean SixSigma</em> (DMAIC: Definir, Medir, Analizar, Mejorar y Controlar).</p>
+        <p class="parrafo">– Ventajas de la digitalización de procesos.</p>
+        <p class="parrafo">Establecimiento de los parámetros de seguridad:</p>
+        <p class="parrafo">– Directivas europeas y normativas nacionales.</p>
+        <p class="parrafo">– Seguridad en un sistema productivo: PLs (Niveles de Rendimiento de la integración de la seguridad) o SIL (Nivel de Integración de Seguridad).</p>
+        <p class="parrafo">– Casos de seguridad <em>(Safety Cases) </em>y evaluaciones de riesgo <em>(Risk Assessments).</em></p>
+        <p class="parrafo">Establecimiento de los parámetros de eficiencia y sostenibilidad en el diseño del proceso productivo inteligente atendiendo a los principios de la economía circular:</p>
+        <p class="parrafo">– Eficiencia energética. Parámetros de medida y de consumo.</p>
+        <p class="parrafo">– Huella de carbono de un proceso o un producto.</p>
+        <p class="parrafo">– Economía circular. Reducir, reusar y reciclar.</p>
+        <p class="parrafo">– Parámetros de trazabilidad de un sistema.</p>
+        <p class="parrafo">Caracterización de sistemas de control de la producción y sistemas digitales de gestión de la organización proponiendo el nivel óptimo de integración de los mismos:</p>
+        <p class="parrafo">– Selección de tecnologías acordes al proceso.</p>
+        <p class="parrafo">– Planificación de la producción 4.0: <em>Big Data</em>, gestión de la logística, eficiencia de las operaciones, trazabilidad de la vida del producto, entre otras.</p>
+        <p class="parrafo">– Técnicas <em>plug &amp; produce</em>: reducción del tiempo de preparación.</p>
+        <p class="parrafo">– Calidad de un producto. Calidad en la fuente: <em>Digital Poka-Yoke.</em></p>
+        <p class="parrafo">– Digitalización del flujo de información de la producción.</p>
+        <p class="parrafo">– Trazabilidad de los productos. Desde la materia prima hasta el consumidor. Legislación y/o ventaja competitiva.</p>
+        <p class="parrafo">– MES – <em>Manufacturing Execution System</em> – Sistema de Ejecución de la Fabricación. Ámbito de aplicación. Arquitectura. Integración de las tecnologías anteriores.</p>
+        <p class="parrafo">Aseguramiento del cumplimiento de las especificaciones de funcionamiento mediante la participación en equipos multidisciplinares para la integración del sistema de control digital de la producción con los sistemas de gestión inteligente de la empresa:</p>
+        <p class="parrafo">– Parámetros controlados por el ERP (Planificación de Recursos de la Empresa). Modelo de negocio como base del modelo empresarial.</p>
+        <p class="parrafo">– Enlace del ERP con el <em>MRP</em> (<em>Material Requirements Planning</em> – Planificación de los Requerimientos de Material), y el MES de la empresa.</p>
+        <p class="parrafo">– Integración de los indicadores de recursos humanos con los sistemas de producción. Períodos vacacionales, necesidades puntuales de capacidad productiva, horas extraordinarias, formación, entre otros.</p>
+        <p class="parrafo">– Gestión del ciclo de vida del cliente.</p>
+        <p class="parrafo">– Previsión de las ventas.</p>
+        <p class="parrafo">– Previsión de nuevos productos.</p>
+        <p class="parrafo">Aseguramiento de la sostenibilidad del ciclo de vida del producto diseñando programas de gestión del mismo según los principios de la economía circular:</p>
+        <p class="parrafo">– Diseño concurrente de producto y de proceso.</p>
+        <p class="parrafo">– Gestión del ciclo de vida del producto (PLM).</p>
+        <p class="parrafo">– Fabricación de prototipos. Diseño de experimentos.</p>
+        <p class="parrafo">– Realidad virtual en el diseño.</p>
+        <p class="parrafo">– Tiempo a mercado como ventaja competitiva.</p>
+        <p class="parrafo">– Gestión de la calidad interna y del proveedor.</p>
+        <p class="parrafo">– Integración de flujos de ingeniería con <em>partners</em> o proveedores. Ingeniería colaborativa:</p>
+        <p class="parrafo">o Diseño de Producto Asistido por Ordenador (DPAO).</p>
+        <p class="parrafo">o Ingeniería Asistida por Ordenador (CAE).</p>
+        <p class="parrafo">o Ingeniería de Procesos de Fabricación (CAPE).</p>
+        <p class="parrafo">o Desarrollo de Proyectos de Ingeniería de Producto (DPEP).</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de adaptación y gestión de procesos productivos según los principios de la ingeniería de la producción y de las tecnologías avanzadas.</p>
+        <p class="parrafo">La función de adaptación y gestión de procesos productivos incluye aspectos como:</p>
+        <p class="parrafo">– Caracterización de sistemas de fabricación según principios de ingeniería de producción y tecnologías avanzadas.</p>
+        <p class="parrafo">– Definición de los parámetros asociados a los procesos productivos inteligentes aplicando principios de la economía circular.</p>
+        <p class="parrafo">– Integración de los sistemas de control de la producción con los sistemas digitales de control de la empresa.</p>
+        <p class="parrafo">– Definición del programa de gestión del ciclo de vida del producto.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a esta función se aplican en:</p>
+        <p class="parrafo">– La modificación y adaptación de los procesos productivos.</p>
+        <p class="parrafo">– La caracterización de los parámetros de seguridad, eficiencia y sostenibilidad de los procesos productivos.</p>
+        <p class="parrafo">– La integración de los procesos productivos con los sistemas digitales de gestión de la empresa.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), c), d), e), f), g), h), i), j), k), l), m), n), ñ), o), p), y las competencias a), b), c), d), e), f), g), h), i), j), k), l), m) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">– La identificación de procesos productivos y de las etapas que los componen.</p>
+        <p class="parrafo">– La determinación y medida de los indicadores clave asociados a los procesos productivos y a sus etapas.</p>
+        <p class="parrafo">– La determinación de los parámetros de seguridad, eficiencia y sostenibilidad que aplican a los procesos.</p>
+        <p class="parrafo">– La selección de las tecnologías avanzadas más adecuadas según la naturaleza de las operaciones a realizar y los objetivos de mejora para los indicadores clave.</p>
+        <p class="parrafo">– La configuración y programación de los sistemas digitales de control y de gestión de la empresa.</p>
+        <p class="parrafo">– La definición del ciclo de vida del producto atendiendo a los principios de la economía circular.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Metrología e instrumentación inteligente.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 6.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5012.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Determina requisitos de captación y medida en cada etapa del proceso aplicando criterios de optimización y eficiencia.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han especificado los puntos para la sensorización con criterios de optimización de las operaciones a realizar.</p>
+        <p class="parrafo">b) Se han seleccionado las tecnologías de captación.</p>
+        <p class="parrafo">c) Se han seleccionado las tecnologías de medición.</p>
+        <p class="parrafo">d) Se han determinado las especificaciones metrológicas de cada elemento de campo.</p>
+        <p class="parrafo">e) Se han determinado las condiciones de compensación frente a parámetros secundarios que son de aplicación a cada elemento de campo.</p>
+        <p class="parrafo">f) Se han determinado la cadencia de medición y el tiempo de respuesta necesario para elementos de campo a emplear.</p>
+        <p class="parrafo">2. Especifica requisitos de conectividad de los elementos de campo inteligentes analizando las tecnologías de comunicaciones implantadas.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han analizado las necesidades de sensorización en función del grado de automatización e integración óptimo, así como de su relación coste/beneficio.</p>
+        <p class="parrafo">b) Se ha especificado el tipo de conectividad adecuado para los elementos de campo inteligentes.</p>
+        <p class="parrafo">c) Se ha configurado tanto el elemento de campo, como el sistema de control para una comunicación óptima.</p>
+        <p class="parrafo">d) Se ha verificado que la comunicación del elemento de campo con el sistema de control del proceso se produce según los requisitos establecidos.</p>
+        <p class="parrafo">3. Integra elementos de campo con el sistema de control determinando su funcionamiento autónomo.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha determinado la información a intercambiar entre el sistema de control y el elemento de campo.</p>
+        <p class="parrafo">b) Se ha seleccionado el elemento de campo según las tecnologías de comunicaciones existentes.</p>
+        <p class="parrafo">c) Se ha instalado el elemento de campo y se han configurado los diversos parámetros de comunicaciones y funcionamiento autónomo en su caso.</p>
+        <p class="parrafo">d) Se ha verificado el correcto funcionamiento del elemento de campo según los requisitos establecidos.</p>
+        <p class="parrafo">4. Determina la utilidad de los sistemas de visión artificial, láser y luz estructurada integrándolos en el proceso.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han identificado los puntos del sistema en los que serían de aplicación los sistemas de visión artificial.</p>
+        <p class="parrafo">b) Se han valorado los sistemas/aplicaciones de visión artificial, láser y luz estructurada existentes en el mercado.</p>
+        <p class="parrafo">c) Se ha propuesto una solución óptima y eficiente para dar respuesta a las necesidades del sistema en cuanto a la aplicación de sistemas de visión artificial, láser y luz estructurada.</p>
+        <p class="parrafo">d) Se han instalado y configurado los sistemas de visión artificial, láser y luz estructurada seleccionados.</p>
+        <p class="parrafo">e) Se ha verificado el correcto funcionamiento de los sistemas implantados.</p>
+        <p class="parrafo">f) Se ha valorado la mejora en los parámetros de funcionamiento del sistema que suponen los sistemas de visión artificial, láser y luz estructurada aplicados.</p>
+        <p class="parrafo">
+          <strong>Duración: 55 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Determinación de los requisitos de captación y medida en cada parte del proceso con criterios de optimización y eficiencia:</p>
+        <p class="parrafo">– Conceptos de metrología aplicados a captadores y medidores:</p>
+        <p class="parrafo">o Sistema nacional de calidad y seguridad.</p>
+        <p class="parrafo">o Incertidumbre del instrumento. Incertidumbre de la medida.</p>
+        <p class="parrafo">o Calibración y verificación de los equipos de medida. Trazabilidad, tolerancias, intervalos de aceptación.</p>
+        <p class="parrafo">o Adecuación de los equipos de medida a las necesidades derivadas de las especificaciones dimensionales, geométricas, superficiales y de otras magnitudes.</p>
+        <p class="parrafo">o Factores económicos asociados a los equipos de captación y medición. Selección óptima y eficiente de los equipos.</p>
+        <p class="parrafo">o Funciones integradas de calibración y diagnosis.</p>
+        <p class="parrafo">o Mantenimiento de equipos.</p>
+        <p class="parrafo">Especificación de los requisitos de conectividad de los elementos de campo inteligentes:</p>
+        <p class="parrafo">– Tecnologías de captación y medición existentes en el mercado.</p>
+        <p class="parrafo">– Funciones de autodiagnóstico y autocalibración de los sensores.</p>
+        <p class="parrafo">– Conectividad de los sensores:</p>
+        <p class="parrafo">o Redes específicas para sensorización.</p>
+        <p class="parrafo">o Redes de automatización de mayor nivel.</p>
+        <p class="parrafo">o Conectividad inalámbrica.</p>
+        <p class="parrafo">o Sensores con conexión directa a la nube.</p>
+        <p class="parrafo">o Conceptos de ciberseguridad aplicados a redes de sensores.</p>
+        <p class="parrafo">Integración del elemento de campo con el sistema y/o determinación de su funcionamiento autónomo:</p>
+        <p class="parrafo">– Información a intercambiar entre el sistema y el sensor/medidor:</p>
+        <p class="parrafo">o Datos de calibración.</p>
+        <p class="parrafo">o Datos de compensación.</p>
+        <p class="parrafo">o Direccionamiento.</p>
+        <p class="parrafo">o Información propia del sensor.</p>
+        <p class="parrafo">o Datos de la medición.</p>
+        <p class="parrafo">o Información para la programación remota del sensor / medidor.</p>
+        <p class="parrafo">o Información a compartir con otros sensores en un sistema distribuido.</p>
+        <p class="parrafo">o Velocidad de la comunicación.</p>
+        <p class="parrafo">– Capacidades de funcionamiento autónomo y control del proceso de los sensores inteligentes:</p>
+        <p class="parrafo">o Capacidad de procesado.</p>
+        <p class="parrafo">Determinación de la utilidad de los sistemas de visión artificial, láser y luz estructurada integrándolos en el proceso:</p>
+        <p class="parrafo">– Soluciones de visión artificial disponibles en el mercado. Características y utilidad.</p>
+        <p class="parrafo">– Soluciones basadas en láser disponibles en el mercado. Características y utilidad.</p>
+        <p class="parrafo">– Soluciones basadas en luz estructurada disponibles en el mercado. Características y utilidad.</p>
+        <p class="parrafo">– Integración de las diferentes soluciones en el proceso.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de determinación de los requisitos metrológicos de captadores y medidores, y caracterización e instalación de elementos de campo inteligentes.</p>
+        <p class="parrafo">La función de determinación de los requisitos metrológicos de captadores y medidores incluye aspectos como:</p>
+        <p class="parrafo">– Determinación de los puntos y magnitudes a sensorizar.</p>
+        <p class="parrafo">– Selección de las tecnologías de captación y medición.</p>
+        <p class="parrafo">– Determinación de las especificaciones metrológicas.</p>
+        <p class="parrafo">La función de caracterización e instalación de elementos de campo inteligentes incluye aspectos como:</p>
+        <p class="parrafo">– Caracterización de las necesidades de sensorización.</p>
+        <p class="parrafo">– Determinación, instalación y configuración de los elementos de campo inteligentes.</p>
+        <p class="parrafo">– Aplicación de sistemas de visión artificial, láser y luz estructurada para el control del proceso.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a estas funciones se aplican en:</p>
+        <p class="parrafo">– La determinación de los requisitos metrológicos para la sensorización de los procesos productivos y/o de mantenimiento.</p>
+        <p class="parrafo">– La selección de elementos de campo inteligentes para los procesos productivos automatizados y/o de mantenimiento.</p>
+        <p class="parrafo">– La modificación y adaptación de los procesos productivos y/o de mantenimiento.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales b), c), d), e), g), j), k), l), m), n), ñ), o), p) y las competencias b), c), d), f), h), i), j), k), l), m) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">– La caracterización de los requisitos metrológicos existentes en cada parte del sistema.</p>
+        <p class="parrafo">– La identificación de los elementos inteligentes de campo que satisfagan las necesidades de medición y captación.</p>
+        <p class="parrafo">– La configuración de los elementos inteligentes de campo para su integración en el sistema de control de la producción y/o de mantenimiento.</p>
+        <p class="parrafo">– La reprogramación del sistema de control de la producción y/o de mantenimiento para la integración de los elementos de campo inteligentes.</p>
+        <p class="parrafo">– La verificación del funcionamiento.</p>
+        <p class="parrafo">– La localización de averías.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Entornos conectados a red e Internet de las cosas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 6.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5013.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Almacena datos del proceso productivo aplicando los requerimientos de seguridad y accesibilidad establecidos.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han seleccionado los medios de almacenamiento en función de los requerimientos del proceso.</p>
+        <p class="parrafo">b) Se ha seleccionado la tecnología de grabación y acceso a los datos.</p>
+        <p class="parrafo">c) Se han caracterizado las bases de datos disponibles con las tecnologías implementadas de control de la producción.</p>
+        <p class="parrafo">d) Se han almacenado los datos necesarios del proceso.</p>
+        <p class="parrafo">e) Se han identificado fuentes externas de datos.</p>
+        <p class="parrafo">f) Se han almacenado los datos externos en las bases de datos internas.</p>
+        <p class="parrafo">g) Se han utilizado las estructuras de comunicación seguras.</p>
+        <p class="parrafo">2. Implementa soluciones de comunicaciones avanzadas aplicando la encriptación, firma y autentificación de la información.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha discriminado entre las diferentes soluciones hardware, seleccionando aquellas que se adecúen a la realidad industrial de la empresa.</p>
+        <p class="parrafo">b) Se han integrado los diferentes sensores y elementos de telemetría en la red mediante protocolos de comunicación robustos.</p>
+        <p class="parrafo">c) Se ha integrado la red industrial con otras redes empresariales, asegurando la accesibilidad a quienes tengan el nivel de acceso requerido.</p>
+        <p class="parrafo">d) Se han establecido los mecanismos y precauciones necesarios para prevenir el uso no deseado de información mediante la encriptación de la misma dentro de la red empresarial.</p>
+        <p class="parrafo">e) Se han aplicado redes de comunicaciones móviles de última generación para la transferencia de datos.</p>
+        <p class="parrafo">f) Se han integrado los protocolos de comunicación e interacción con un sistema MES o ERP.</p>
+        <p class="parrafo">3. Integra sistemas de almacenamiento de datos en entornos inteligentes aplicándolos a lo largo de la cadena de valor.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha hecho uso de los datos disponibles en las bases de datos y se han mostrado de una manera eficaz y eficiente.</p>
+        <p class="parrafo">b) Se han empleado diferentes formatos de información y se han integrado en un único sistema de gestión de la empresa.</p>
+        <p class="parrafo">c) Se ha ordenado y clasificado la información necesaria y se han generado mecanismos de limpieza de la información no necesaria.</p>
+        <p class="parrafo">d) Se ha empleado un protocolo de comunicación hombre-máquina.</p>
+        <p class="parrafo">4. Genera entornos seguros de trabajo analizando posibles amenazas a nivel de puesto de trabajo, de planta o proceso y de red.</p>
+        <p class="parrafo">a) Se han identificado los puntos de conflicto en la red de la empresa, así como las debilidades.</p>
+        <p class="parrafo">b) Se han determinado e integrado las herramientas hardware necesarias para evitar accesos no deseados y usos indebidos de la información.</p>
+        <p class="parrafo">c) Se han generado entornos monitorizados en tiempo real.</p>
+        <p class="parrafo">d) Se ha programado de forma segura y se han utilizado herramientas de encriptación y certificación de los datos.</p>
+        <p class="parrafo">
+          <strong>Duración: 55 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Almacenamiento de los datos del proceso productivo aplicando los requerimientos de seguridad y accesibilidad establecidos:</p>
+        <p class="parrafo">– Tipos de almacenamiento de datos: niebla y nube.</p>
+        <p class="parrafo">– Streaming y datos en tiempo real.</p>
+        <p class="parrafo">– Escalabilidad de los servicios.</p>
+        <p class="parrafo">– Bases de datos analíticas vs. almacenes de datos.</p>
+        <p class="parrafo">– Datos abiertos y obtención de datos externos.</p>
+        <p class="parrafo">– Consultas y definición de datos en diferentes lenguajes.</p>
+        <p class="parrafo">– Selección correcta de tipo de conectividad y protocolo de comunicación.</p>
+        <p class="parrafo">– Encriptación de datos.</p>
+        <p class="parrafo">Aplicación de soluciones de comunicación avanzadas que permitan la encriptación, firma y autentificación de la información:</p>
+        <p class="parrafo">– Infraestructuras de red “Smart Factory”:</p>
+        <p class="parrafo">o Wifi.</p>
+        <p class="parrafo">o IO–LINK.</p>
+        <p class="parrafo">o OPC UA.</p>
+        <p class="parrafo">o PROFINET.</p>
+        <p class="parrafo">o ETHERNET TCP IP.</p>
+        <p class="parrafo">– Protocolos de redes de sensores y telemetría.</p>
+        <p class="parrafo">– Redes de alcance medio y de bajo consumo.</p>
+        <p class="parrafo">– Protocolos seguros y encriptación de datos.</p>
+        <p class="parrafo">– Tipos de sensores con comunicaciones IoT.</p>
+        <p class="parrafo">– Métodos y técnicas de encriptación.</p>
+        <p class="parrafo">– Itinerancia de datos.</p>
+        <p class="parrafo">– Comunicación con MES y ERP.</p>
+        <p class="parrafo">Integración de los sistemas de almacenamiento de datos en entornos inteligentes a lo largo de la cadena de valor:</p>
+        <p class="parrafo">– Herramientas de visualización de datos.</p>
+        <p class="parrafo">– Accesibilidad remota.</p>
+        <p class="parrafo">– Web services.</p>
+        <p class="parrafo">– Interacción hombre – máquina.</p>
+        <p class="parrafo">– Tratamiento de datos en diferentes formatos y de diferentes fuentes.</p>
+        <p class="parrafo">– Limpieza y preparación de datos.</p>
+        <p class="parrafo">– Entornos de data science.</p>
+        <p class="parrafo">Genera entornos seguros de trabajo analizando posibles amenazas a nivel de puesto de trabajo, de planta o proceso y de red:</p>
+        <p class="parrafo">– Problemática con la IoT industrial y tecnologías relacionadas.</p>
+        <p class="parrafo">– Aspectos básicos de ciberseguridad industrial.</p>
+        <p class="parrafo">– Normativa y buenas prácticas existentes, con diferenciación de entornos OT y entornos IT.</p>
+        <p class="parrafo">– Técnicas de detección y explotación de vulnerabilidades. Herramientas básicas de explotación de vulnerabilidades desde sistemas de automatización y control (Shodan, Kali–Moki, etc.).</p>
+        <p class="parrafo">– Programación segura. Analizar los aspectos básicos de las comunicaciones industriales, los principales protocolos de comunicaciones empleados (ModBUS, BACnet, Profinet, etc.), su funcionamiento y vulnerabilidades.</p>
+        <p class="parrafo">– Monitorización de redes de sensores y dispositivos.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de desarrollo de sistemas de almacenamiento de datos y de comunicaciones en red, basándose en protocolos avanzados y de IoT, con seguridad, e integrándolos en los sistemas digitales de control de la producción y de gestión de la empresa.</p>
+        <p class="parrafo">La función de desarrollo de sistemas de almacenamiento de datos y de comunicaciones en red incluye aspectos como:</p>
+        <p class="parrafo">– Identificar los medios y las tecnologías más adecuadas para el almacenamiento de los datos del proceso con seguridad y accesibilidad.</p>
+        <p class="parrafo">– Montar y conexionar los dispositivos.</p>
+        <p class="parrafo">– Programar y configurar los equipos.</p>
+        <p class="parrafo">– Reprogramar y/o reconfigurar los sistemas de control de la producción y de gestión de la empresa.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a esta función se aplican en:</p>
+        <p class="parrafo">– La selección de equipos y dispositivos para el almacenamiento de datos y para las comunicaciones digitales.</p>
+        <p class="parrafo">– La modificación y adaptación de los sistemas de control y de gestión digital de la empresa.</p>
+        <p class="parrafo">– La verificación del funcionamiento de la implantación de los sistemas de almacenamiento y comunicaciones.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales b), c), d), e), g), h), i), j), k), l), m), n), ñ), o), p) y las competencias b), c), d), f), g), h), i), j), k), l), m) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">– La identificación de los medios y tecnologías más adecuadas para el almacenamiento de los datos.</p>
+        <p class="parrafo">– El uso de diferentes protocolos de comunicación avanzados y de IoT.</p>
+        <p class="parrafo">– La programación y configuración de equipos de diferentes fabricantes.</p>
+        <p class="parrafo">– La verificación del funcionamiento.</p>
+        <p class="parrafo">– La localización de averías.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Virtualización de máquinas y procesos productivos.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 6.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5014.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Determina el modelo virtual de un proceso productivo y/o máquina aplicando la información obtenida de los elementos de campo.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han especificado los procesos productivos y/o máquinas adecuados con criterios de optimización y eficiencia.</p>
+        <p class="parrafo">b) Se han seleccionado las tecnologías de virtualización adecuadas en función de cada requerimiento.</p>
+        <p class="parrafo">c) Se han determinado las especificaciones de la virtualización de cada elemento de campo.</p>
+        <p class="parrafo">d) Se han determinado medidas de mejora a través de la virtualización en los procesos productivos y/o máquina.</p>
+        <p class="parrafo">e) Se han definido las diferentes etapas de virtualización conforme a los objetivos establecidos.</p>
+        <p class="parrafo">2. Especifica los requisitos del modelo virtual de un proceso productivo y/o máquina planificando las diferentes etapas del proceso.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han planificado, definido y analizado las diferentes etapas del proceso productivo y/o máquina a virtualizar.</p>
+        <p class="parrafo">b) Se han descrito de manera exacta los componentes del proceso productivo y/o máquina.</p>
+        <p class="parrafo">c) Se ha descrito el proceso productivo y/o máquina y se han considerado todas las suposiciones posibles.</p>
+        <p class="parrafo">d) Se han identificado y enumerado todas las posibles soluciones alternativas.</p>
+        <p class="parrafo">e) Se ha propuesto el modelo optimizado considerando las restricciones funcionales, técnicas y económicas del proceso productivo y/o máquina.</p>
+        <p class="parrafo">3. Valida modelos virtuales verificando su funcionamiento mediante la ejecución de modelos de simulación.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha ejecutado mediante un modelo de simulación, eventos con velocidad y temporización variable respecto del modelo real.</p>
+        <p class="parrafo">b) Se han analizado tecnologías con una interfaz gráfica que permite modelar y visualizar sistemas virtuales.</p>
+        <p class="parrafo">c) Se han realizado todas las suposiciones de funcionamiento en el proceso productivo y/o máquina.</p>
+        <p class="parrafo">d) Se ha comprendido cómo un proceso productivo y/o máquina existente se desempeña en el caso de modificaciones.</p>
+        <p class="parrafo">e) Se ha optimizado el proceso productivo y/o máquina a través del modelo virtual.</p>
+        <p class="parrafo">f) Se ha validado y verificado el modelo virtual del proceso productivo y/o máquina.</p>
+        <p class="parrafo">4. Comprueba la eficacia de funcionamiento de procesos productivos ejecutando los modelos virtuales de forma previa al lanzamiento de la producción real.</p>
+        <p class="parrafo">Criterios de evaluación.</p>
+        <p class="parrafo">a) Se han conexionado los elementos y variables entre el sistema virtual y el sistema productivo y/o máquina real.</p>
+        <p class="parrafo">b) Se ha validado de forma virtual el rendimiento del proceso productivo y/o máquina real.</p>
+        <p class="parrafo">c) Se ha validado la eficacia de funcionamiento de un proceso productivo previo a ser lanzado a la producción real.</p>
+        <p class="parrafo">d) Se ha creado una metodología productiva para mantener la eficiencia en diferentes escenarios.</p>
+        <p class="parrafo">e) Se han analizado datos de diferentes fuentes del proceso productivo y/o máquina, para evitar tiempos de inactividad y realizar un mantenimiento preventivo.</p>
+        <p class="parrafo">5. Optimiza los procesos de puesta en marcha de la máquina o proceso productivo ejecutando modelos virtuales.</p>
+        <p class="parrafo">a) Se han simulado en tiempo real procesos productivos y/o máquinas para diseñar y evaluar su rendimiento.</p>
+        <p class="parrafo">b) Se han identificado los problemas de puesta en marcha de forma virtual.</p>
+        <p class="parrafo">c) Se han rectificado los problemas testeados de forma virtual y eficiente.</p>
+        <p class="parrafo">d) Se han reducido los tiempos de puesta en servicio, riesgos y errores humanos en puestas en marcha de procesos productivos y/o máquinas.</p>
+        <p class="parrafo">e) Se ha comprobado el funcionamiento previsto de manera virtual para reducir costes de instalación y tiempo de puesta en marcha del proceso productivo y/o máquina.</p>
+        <p class="parrafo">
+          <strong>Duración: 55 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Determinación del modelo virtual de un proceso productivo y/o máquina en base a la información obtenida de los elementos de campo:</p>
+        <p class="parrafo">– Fundamentos de la virtualización de sistemas productivos.</p>
+        <p class="parrafo">– Tecnologías de virtualización industrial existentes en el mercado.</p>
+        <p class="parrafo">– Conceptualización de virtualización que permita:</p>
+        <p class="parrafo">o Anticipación a posibles errores en el proceso productivo y/o máquina.</p>
+        <p class="parrafo">o Prevención y mejora de tiempos de inactividad.</p>
+        <p class="parrafo">o Planificación y desarrollo del futuro mediante simulaciones.</p>
+        <p class="parrafo">o Personalización de la producción y/o funcionamiento de máquina para cada requerimiento.</p>
+        <p class="parrafo">Especificación de los requisitos del modelo virtual de un proceso productivo y/o máquina planificando las diferentes etapas del proceso:</p>
+        <p class="parrafo">– Tecnologías de automatización de un proceso productivo y/o máquina real:</p>
+        <p class="parrafo">o Elementos de campo, de control y visualización.</p>
+        <p class="parrafo">o Redes de automatización.</p>
+        <p class="parrafo">o Conectividad y redes específicas de conexión entre los distintos elementos de campo.</p>
+        <p class="parrafo">o Emuladores de controlador.</p>
+        <p class="parrafo">– Análisis de procesos productivos y/o máquinas reales.</p>
+        <p class="parrafo">– Etapas de la cadena de valor en un proceso productivo y/o máquina.</p>
+        <p class="parrafo">Validación de modelos virtuales verificando su funcionamiento mediante la ejecución de modelos de simulación:</p>
+        <p class="parrafo">– Selección de tecnologías de simulación y virtualización en el mercado actual para poder trabajar con modelos ya creados.</p>
+        <p class="parrafo">– Características del modelo virtual relacionadas con las características del proceso productivo y/o máquina real o de semejanza comparable.</p>
+        <p class="parrafo">– Predicción de los objetivos con exactitud a través de la virtualización.</p>
+        <p class="parrafo">Comprobación de la eficacia de funcionamiento de procesos productivos ejecutando los modelos virtuales de forma previa al lanzamiento de la producción real:</p>
+        <p class="parrafo">– Información relevante que se debe analizar entre el sistema digital y el sistema real.</p>
+        <p class="parrafo">– Diseño y personalización del proceso productivo y/o máquina mediante la integración de los aspectos reales y virtuales.</p>
+        <p class="parrafo">– Comprensión y predicción de las características de rendimiento del proceso productivo y/o máquina real.</p>
+        <p class="parrafo">– Reducción del tiempo de desarrollo, mejora de la calidad del producto o proceso terminado.</p>
+        <p class="parrafo">– Integración en tiempo real del modelo virtual y del proceso productivo y/o máquina real.</p>
+        <p class="parrafo">– Análisis de los datos para tareas de mantenimiento preventivo en máquinas.</p>
+        <p class="parrafo">Optimización de los procesos de puesta en marcha de la máquina o proceso productivo ejecutando modelos virtuales:</p>
+        <p class="parrafo">– Capturar, agregar y analizar datos operativos del proceso productivo y/o máquina.</p>
+        <p class="parrafo">– Obtención de información para mejorar los modelos virtuales.</p>
+        <p class="parrafo">– Mejorar la eficiencia de los productos y el sistema de producción.</p>
+        <p class="parrafo">– Reducción del tiempo de puesta en marcha.</p>
+        <p class="parrafo">– Reducción de riesgos para operarios e instalaciones.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de determinación, implantación e integración de modelos virtuales de máquinas y/o procesos productivos, así como de procesos de puesta en marcha virtual.</p>
+        <p class="parrafo">La función de determinación, implantación e integración de modelos virtuales de máquinas y/o procesos productivos y de procesos de puesta en marcha virtual incluye aspectos como:</p>
+        <p class="parrafo">– Determinar los requisitos del modelo virtual a aplicar.</p>
+        <p class="parrafo">– Especificar e implantar el modelo virtual.</p>
+        <p class="parrafo">– Ejecutar simulaciones del proceso en base al modelo virtual en distintos escenarios y suposiciones.</p>
+        <p class="parrafo">– Integrar los equipos productivos con el modelo virtual.</p>
+        <p class="parrafo">– Ejecutar procesos de puesta en marcha virtual.</p>
+        <p class="parrafo">Las actividades profesionales asociadas a esta función se aplican en:</p>
+        <p class="parrafo">– La caracterización de la máquina/proceso para su virtualización.</p>
+        <p class="parrafo">– La selección del entorno/aplicación/tecnología para realizar la virtualización.</p>
+        <p class="parrafo">– La determinación de mejoras en los procesos a partir de la ejecución de simulaciones en la virtualización.</p>
+        <p class="parrafo">– La integración de la máquina real dentro del sistema digital.</p>
+        <p class="parrafo">– La ejecución de procesos de puesta en marcha virtual de máquinas y/o procesos productivos.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales c), d), e), g), l), m), n), ñ), o), p) y las competencias c), d), f), i), j), k), l), m) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:</p>
+        <p class="parrafo">– La caracterización y selección de las tecnologías de virtualización existentes en el mercado.</p>
+        <p class="parrafo">– La generación de modelos virtuales para máquinas y procesos productivos.</p>
+        <p class="parrafo">– La optimización de los modelos virtuales generados.</p>
+        <p class="parrafo">– La integración de los modelos virtuales generados en el sistema de gestión digital de la empresa.</p>
+        <p class="parrafo">– El diseño y ejecución de procesos de puesta en marcha virtual de máquinas y/o procesos productivos.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Formación en centros de trabajo.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 6.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5015.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Identifica la estructura y organización de la empresa, relacionándolas con la producción y comercialización de los productos que obtiene.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha identificado la estructura organizativa de la empresa y las funciones de cada área de la misma.</p>
+        <p class="parrafo">b) Se ha comparado la estructura de la empresa con las organizaciones empresariales tipo existentes en el sector.</p>
+        <p class="parrafo">c) Se han identificado los elementos que constituyen la red logística de la empresa: proveedores, clientes, sistemas de producción y almacenaje, entre otros.</p>
+        <p class="parrafo">d) Se han identificado los procedimientos de trabajo en el desarrollo de la prestación de servicio.</p>
+        <p class="parrafo">e) Se han valorado las competencias necesarias de los recursos humanos para el desarrollo óptimo de la actividad.</p>
+        <p class="parrafo">f) Se ha valorado la idoneidad de los canales de difusión más frecuentes en esta actividad.</p>
+        <p class="parrafo">2. Aplica hábitos éticos y laborales en el desarrollo de su actividad profesional de acuerdo con las características del puesto de trabajo y con los procedimientos establecidos en la empresa.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han reconocido y justificado:</p>
+        <p class="parrafo">• La disponibilidad personal y temporal necesaria en el puesto de trabajo.</p>
+        <p class="parrafo">• Las actitudes personales (puntualidad, empatía, entre otras), y profesionales (orden, limpieza, responsabilidad, entre otras), necesarias para el puesto de trabajo.</p>
+        <p class="parrafo">• Los requerimientos actitudinales ante la prevención de riesgos en la actividad profesional.</p>
+        <p class="parrafo">• Los requerimientos actitudinales referidos a la calidad en la actividad profesional.</p>
+        <p class="parrafo">• Las actitudes relacionales con el propio equipo de trabajo y con las jerarquías establecidas en la empresa.</p>
+        <p class="parrafo">• Las actitudes relacionadas con la documentación de las actividades realizadas en el ámbito laboral.</p>
+        <p class="parrafo">• Las necesidades formativas para la inserción y reinserción laboral en el ámbito científico y técnico del buen hacer del profesional.</p>
+        <p class="parrafo">b) Se han identificado las normas de prevención de riesgos laborales y los aspectos fundamentales de la Ley de Prevención de Riesgos Laborales de aplicación en la actividad profesional.</p>
+        <p class="parrafo">c) Se han aplicado los equipos de protección individual según los riesgos de la actividad profesional y las normas de la empresa.</p>
+        <p class="parrafo">d) Se ha mantenido una actitud de respeto al medio ambiente en las actividades desarrolladas.</p>
+        <p class="parrafo">e) Se ha mantenido organizado, limpio y libre de obstáculos el puesto de trabajo o el área correspondiente al desarrollo de la actividad.</p>
+        <p class="parrafo">f) Se ha responsabilizado del trabajo asignado, interpretando y cumpliendo las instrucciones recibidas.</p>
+        <p class="parrafo">g) Se ha establecido una comunicación eficaz con la persona responsable en cada situación y con los miembros del equipo.</p>
+        <p class="parrafo">h) Se ha coordinado con el resto del equipo, comunicando las incidencias relevantes que se presenten.</p>
+        <p class="parrafo">i) Se ha valorado la importancia de su actividad y la necesidad de adaptación a los cambios de tareas.</p>
+        <p class="parrafo">j) Se ha responsabilizado de la aplicación de las normas y procedimientos en el desarrollo de su trabajo.</p>
+        <p class="parrafo">3. Identifica necesidades del sector productivo de la empresa, relacionándolas con proyectos tipo que las puedan satisfacer.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han clasificado las empresas del sector por sus características organizativas y el tipo de producto o servicio que ofrecen.</p>
+        <p class="parrafo">b) Se han caracterizado las empresas tipo, indicando la estructura organizativa y las funciones de cada departamento.</p>
+        <p class="parrafo">c) Se han identificado las necesidades más demandadas a las empresas.</p>
+        <p class="parrafo">d) Se han valorado las oportunidades de negocio previsibles en el sector.</p>
+        <p class="parrafo">e) Se ha identificado el tipo de proyecto requerido para dar respuesta a las demandas previstas.</p>
+        <p class="parrafo">f) Se han determinado las características específicas requeridas en el proyecto.</p>
+        <p class="parrafo">g) Se han determinado las obligaciones fiscales, laborales y de prevención de riesgos, y sus condiciones de aplicación.</p>
+        <p class="parrafo">h) Se han identificado posibles ayudas o subvenciones para la incorporación de las nuevas tecnologías de producción o de servicio que se proponen.</p>
+        <p class="parrafo">i) Se ha elaborado el guion de trabajo que se va a seguir para la elaboración del proyecto.</p>
+        <p class="parrafo">4. Diseña proyectos de interés para la empresa en el ámbito de la fabricación inteligente determinando y desarrollando las fases que lo componen.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha recopilado información relativa a los aspectos que van a ser tratados en el proyecto.</p>
+        <p class="parrafo">b) Se ha realizado el estudio de viabilidad técnica del mismo.</p>
+        <p class="parrafo">c) Se han identificado las fases o partes que componen el proyecto y su contenido.</p>
+        <p class="parrafo">d) Se han establecido los objetivos que se pretenden conseguir, identificando su alcance.</p>
+        <p class="parrafo">e) Se han previsto los recursos materiales y personales necesarios para realizarlo.</p>
+        <p class="parrafo">f) Se ha realizado el presupuesto económico correspondiente.</p>
+        <p class="parrafo">g) Se han identificado las necesidades de financiación para la puesta en marcha del mismo.</p>
+        <p class="parrafo">h) Se ha definido y elaborado la documentación necesaria para su diseño.</p>
+        <p class="parrafo">i) Se han identificado los aspectos que se deben controlar para garantizar la calidad del proyecto.</p>
+        <p class="parrafo">5. Planifica la ejecución del proyecto, en coordinación con la empresa, especificando el plan de intervención y la documentación asociada.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se han secuenciado las actividades, ordenándolas en función de las necesidades de desarrollo.</p>
+        <p class="parrafo">b) Se han determinado los recursos y la logística necesaria para cada actividad.</p>
+        <p class="parrafo">c) Se han identificado las necesidades de permisos y autorizaciones para llevar a cabo las actividades.</p>
+        <p class="parrafo">d) Se han determinado los procedimientos de actuación o ejecución de las actividades.</p>
+        <p class="parrafo">e) Se han identificado los riesgos inherentes a la ejecución, definiendo el plan de prevención de riesgos, así como los medios y equipos necesarios.</p>
+        <p class="parrafo">f) Se ha planificado la asignación de recursos materiales y humanos, así como los tiempos de ejecución.</p>
+        <p class="parrafo">g) Se ha hecho la valoración económica que da respuesta a las condiciones de la puesta en práctica.</p>
+        <p class="parrafo">h) Se ha definido y elaborado la documentación necesaria para la ejecución.</p>
+        <p class="parrafo">6. Define los procedimientos para el seguimiento y control en la ejecución del proyecto de acuerdo con las especificaciones suministradas, justificando la selección de variables e instrumentos empleados.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a) Se ha definido el procedimiento de evaluación de las actividades o intervenciones según los criterios de la empresa.</p>
+        <p class="parrafo">b) Se han definido los indicadores de calidad para realizar la evaluación.</p>
+        <p class="parrafo">c) Se ha definido el procedimiento para la evaluación de las incidencias que puedan presentarse durante la realización de las actividades, su posible solución y registro.</p>
+        <p class="parrafo">d) Se ha definido el procedimiento para gestionar los posibles cambios en los recursos y en las actividades, incluyendo el sistema de registro de los mismos.</p>
+        <p class="parrafo">e) Se ha definido y elaborado la documentación necesaria para la evaluación de las actividades y del proyecto.</p>
+        <p class="parrafo">f) Se ha establecido el procedimiento para la participación de los usuarios o clientes en la evaluación y se han elaborado los documentos específicos.</p>
+        <p class="parrafo">g) Se ha establecido un sistema para garantizar el cumplimiento del pliego de condiciones del proyecto cuando este existe.</p>
+        <p class="parrafo">
+          <strong>Duración: 55 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contribuye a completar las competencias de este curso de especialización y los objetivos generales del programa de formación, tanto aquellos que se han alcanzado en el centro educativo, como los que son difíciles de conseguir en el mismo.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="centro_cursiva">Espacios</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla">Superficie m<sup>2</sup></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">30 alumnos/as</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">20 alumnos/as</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula de informática industrial.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">120</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">80</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Laboratorio de sistemas automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">180</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">120</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de sistemas automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">200</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">130</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="centro_cursiva">
+          <em>Equipamientos</em>
+        </p>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Equipamiento</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula de informática industrial.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Sistema de proyección.</p>
+            <p class="cuerpo_tabla_izq">Ordenadores en red y con acceso a internet.</p>
+            <p class="cuerpo_tabla_izq">Escáner.</p>
+            <p class="cuerpo_tabla_izq">Plotter.</p>
+            <p class="cuerpo_tabla_izq">Programas de gestión de proyectos.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq">Equipos audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Software de diseño y simulación de sistemas de automatización y robótica industrial.</p>
+            <p class="cuerpo_tabla_izq">Software de desarrollo de SCADA.</p>
+            <p class="cuerpo_tabla_izq">Software de control digital de la producción: sistemas de ejecución de la fabricación (MES – Manufacturing Execution Systems), planificación de recursos de la empresa (ERP – Enterprise Resource Planning), aplicación de gestión de ciclo de vida del producto (PLM – Product Lifecycle Management), entre otros.</p>
+            <p class="cuerpo_tabla_izq">Software de control digital de la gestión de la empresa.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Laboratorio de sistemas automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Sistema de proyección.</p>
+            <p class="cuerpo_tabla_izq">Ordenadores en red y con acceso a internet.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq">Software de aplicación.</p>
+            <p class="cuerpo_tabla_izq">Generador de funciones.</p>
+            <p class="cuerpo_tabla_izq">Componentes neumáticos, hidráulicos, electro-hidráulicos y electro-neumáticos: válvulas, actuadores, indicadores y otros.</p>
+            <p class="cuerpo_tabla_izq">Elementos de mando y maniobra.</p>
+            <p class="cuerpo_tabla_izq">Bombas, motores y cilindros hidráulicos.</p>
+            <p class="cuerpo_tabla_izq">Acumuladores hidráulicos.</p>
+            <p class="cuerpo_tabla_izq">Elementos de protección.</p>
+            <p class="cuerpo_tabla_izq">Contadores de energía activa y reactiva monofásicos y trifásicos.</p>
+            <p class="cuerpo_tabla_izq">Luxómetro.</p>
+            <p class="cuerpo_tabla_izq">Transformadores.</p>
+            <p class="cuerpo_tabla_izq">Polímetros.</p>
+            <p class="cuerpo_tabla_izq">Fuentes de alimentación.</p>
+            <p class="cuerpo_tabla_izq">Frecuencímetros.</p>
+            <p class="cuerpo_tabla_izq">Entrenadores de neumática, hidráulica, electro-neumática y electro-hidráulica.</p>
+            <p class="cuerpo_tabla_izq">Entrenadores de electrónica de potencia.</p>
+            <p class="cuerpo_tabla_izq">Autómatas programables.</p>
+            <p class="cuerpo_tabla_izq">Osciloscopios.</p>
+            <p class="cuerpo_tabla_izq">Inyector de señales.</p>
+            <p class="cuerpo_tabla_izq">Herramientas y máquinas portátiles de mecanizado para electricidad.</p>
+            <p class="cuerpo_tabla_izq">Bancos de ensayos, control, regulación y acoplamiento de máquinas eléctricas estáticas y rotativas.</p>
+            <p class="cuerpo_tabla_izq">Pinzas amperimétricas.</p>
+            <p class="cuerpo_tabla_izq">Tacómetros.</p>
+            <p class="cuerpo_tabla_izq">Diversos tipos de motores.</p>
+            <p class="cuerpo_tabla_izq">Fuentes de alimentación.</p>
+            <p class="cuerpo_tabla_izq">Transformadores monofásicos.</p>
+            <p class="cuerpo_tabla_izq">Arrancadores progresivos y variadores de velocidad.</p>
+            <p class="cuerpo_tabla_izq">Entrenadores para electrotecnia.</p>
+            <p class="cuerpo_tabla_izq">Equipos para construcción de cuadros eléctricos.</p>
+            <p class="cuerpo_tabla_izq">Paneles para las instalaciones de circuitos de electricidad-electrónica.</p>
+            <p class="cuerpo_tabla_izq">Elementos y entrenadores de comunicaciones industriales.</p>
+            <p class="cuerpo_tabla_izq">Equipamientos y elementos de medición y control.</p>
+            <p class="cuerpo_tabla_izq">Equipamiento para la realización de ensayos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica de sistemas automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Sistema de proyección.</p>
+            <p class="cuerpo_tabla_izq">Ordenadores en red y con acceso a internet.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq">Equipos y herramientas de mecanizado manual.</p>
+            <p class="cuerpo_tabla_izq">Equipamientos y elementos de medición y control</p>
+            <p class="cuerpo_tabla_izq">Equipamiento para la realización de mediciones y verificación de elementos.</p>
+            <p class="cuerpo_tabla_izq">Mecanismos.</p>
+            <p class="cuerpo_tabla_izq">Equipos y accesorios para distintos tipos de soldadura.</p>
+            <p class="cuerpo_tabla_izq">Paneles modulares para el montaje de sistemas.</p>
+            <p class="cuerpo_tabla_izq">Elementos para montaje y simulación de sistemas hidráulicos, neumáticos, electro-hidráulicos y electro-neumáticos.</p>
+            <p class="cuerpo_tabla_izq">Herramientas portátiles para mecanizado.</p>
+            <p class="cuerpo_tabla_izq">Simuladores de estaciones: distribución, verificación, procesamiento, robots y otros.</p>
+            <p class="cuerpo_tabla_izq">Autómatas programables.</p>
+            <p class="cuerpo_tabla_izq">Línea de fabricación inteligente.</p>
+            <p class="cuerpo_tabla_izq">Equipos de verificación y medida.</p>
+            <p class="cuerpo_tabla_izq">Software de aplicación.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III A)</h5>
+        <h5 class="anexo_tit">Especialidades del profesorado con atribución docente en los módulos profesionales del Curso de Especialización en Fabricación inteligente</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulo Profesional</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Especialidad del profesorado</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Cuerpo</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5011. Procesos productivos inteligentes.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Sistemas Energéticos.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5012. Metrología e instrumentación inteligente.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Equipos Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">• Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">• Mecanizado y Mantenimiento de Máquinas.</p>
+            <p class="cuerpo_tabla_izq">• Oficina de Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">• Operaciones de Procesos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5013. Entornos conectados a red e Internet de las cosas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Informática.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5014. Virtualización de máquinas y procesos productivos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">• Mecanizado y Mantenimiento de Máquinas.</p>
+            <p class="cuerpo_tabla_izq">• Oficina de Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">• Operaciones de Procesos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III B)</h5>
+        <h5 class="anexo_tit">Titulaciones habilitantes a efectos de docencia</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Cuerpos</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Especialidad del profesorado</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="4">
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Informática.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Estadística.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Gestión.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, especialidad en Telemática.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronaves, especialidad en equipos y Materiales Aeroespaciales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola: especialidad en Explotaciones Agropecuarias, especialidad en Industrial Agrarias Alimentarias, especialidad en Mecanización y Construcciones Rurales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Obras Públicas, especialidad en Construcciones Civiles. </p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Sistemas Energéticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronavegación.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, especialidad en Electricidad, especialidad en Electrónica industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Profesores Técnicos de Formación Profesional.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Mecanizado y Mantenimiento de Máquinas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Técnico Superior en Producción por Mecanizado u otros títulos equivalentes.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III C)</h5>
+        <h5 class="anexo_tit">Titulaciones requeridas para impartir módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5011. Procesos productivos inteligentes.</p>
+            <p class="cuerpo_tabla_izq">5013. Entornos conectados a red e Internet de las cosas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente u otros títulos equivalentes a efectos de docencia.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5012. Metrología e instrumentación inteligente.</p>
+            <p class="cuerpo_tabla_izq">5014. Virtualización de máquinas y procesos productivos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Doctor, Licenciado, Ingeniero, Arquitecto o título de Grado correspondiente u otros títulos equivalentes a efectos de docencia.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado Universitario, Arquitecto Técnico, Ingeniero Técnico u otros títulos equivalentes a efectos de docencia.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III D)</h5>
+        <h5 class="anexo_tit">Titulaciones habilitantes a efectos de docencia para impartir módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5011. Procesos productivos inteligentes.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5013. Entornos conectados a red e Internet de las cosas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Estadística.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronavegación.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, especialidad en Electricidad, especialidad en Electrónica Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Gestión.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5012. Metrología e instrumentación inteligente.</p>
+            <p class="cuerpo_tabla_izq">5014. Virtualización de máquinas y procesos productivos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Técnico Superior en Producción por Mecanizado u otros títulos equivalentes.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 07/04/2020</li>
+  <li>Fecha de publicación: 13/05/2020</li>
+  <li>Fecha de entrada en vigor: 14/05/2020</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA:
+    <ul class="bullet-boe">
+      <li>los arts. 2, 9, 11, 14,el anexo I y III, las referencias indicadas; SE AÑADE el art. 5 bis y el anexo IV.A y B; y SUPRIME el art. 12, la disposición adicional 3 y lo indicado, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+      <li>el art. 9.2, por Real Decreto 261/2021, de 13 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2021-7555">BOE-A-2021-7555</a>).</li>
+    </ul>
+  </li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA:
+    <ul class="bullet-boe">
+      <li>los arts. 2, 9, 11, 14,el anexo I y III, las referencias indicadas; SE AÑADE el art. 5 bis y el anexo IV.A y B; y SUPRIME el art. 12, la disposición adicional 3 y lo indicado, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+      <li>el art. 9.2, por Real Decreto 261/2021, de 13 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2021-7555">BOE-A-2021-7555</a>).</li>
+    </ul>
+  </li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>MODIFICA:
+    <ul class="bullet-boe">
+      <li>el art. 13 del Real Decreto 94/2019, 1 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2019-4153">BOE-A-2019-4153</a>).</li>
+      <li>el art. 13 del Real Decreto 93/2019, 1 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2019-4152">BOE-A-2019-4152</a>).</li>
+    </ul>
+  </li>
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>los arts. 9 y 27 del Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+      <li>el art. 39.6 de la Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>el art. 10.3 de la Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Industrias</li>
+  <li>Tecnología</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

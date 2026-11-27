@@ -1,0 +1,2151 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2022-9846 Real Decreto 393/2022, de 24 de mayo, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Aeronaves pilotadas de forma remota-Drones y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 1445/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en mantenimiento aeromecánico de aviones con motor de turbina y se fijan los aspectos básicos del currículo, y el Real Decreto 1085/2020, de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo." />
+    <title>BOE-A-2022-9846 Real Decreto 393/2022, de 24 de mayo, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Aeronaves pilotadas de forma remota-Drones y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 1445/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en mantenimiento aeromecánico de aviones con motor de turbina y se fijan los aspectos básicos del currículo, y el Real Decreto 1085/2020, de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/buscar/doc.php?id=BOE-A-2022-9846"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2022-9846" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#date_document" content="2022-05-24" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#number" content="393" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/100"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4021"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5107"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6381"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2022-9846" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2022-05-24" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#number" content="393" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/100"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4021"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5107"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6381"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#corrected_by" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/corrigendum/20220630/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2022/05/24/393"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 393/2022, de 24 de mayo, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Aeronaves pilotadas de forma remota-Drones y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 1445/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en mantenimiento aeromecánico de aviones con motor de turbina y se fijan los aspectos básicos del currículo, y el Real Decreto 1085/2020, de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2022-06-15" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/05/24/393/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="doc.php?lang=es&amp;id=BOE-A-2022-9846" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="doc.php?lang=ca&amp;id=BOE-A-2022-9846" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=gl&amp;id=BOE-A-2022-9846" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="doc.php?lang=eu&amp;id=BOE-A-2022-9846" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="doc.php?lang=va&amp;id=BOE-A-2022-9846" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=en&amp;id=BOE-A-2022-9846" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="doc.php?lang=fr&amp;id=BOE-A-2022-9846" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/buscar/">Buscar</a></li>        <li class="destino">Documento BOE-A-2022-9846</li>
+        </ul>
+        <div id="solapa">
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolBdatos">
+<h2 class="fuera">Documento BOE-A-2022-9846</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 393/2022, de 24 de mayo, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Aeronaves pilotadas de forma remota-Drones y se fijan los aspectos básicos del currículo, y se modifican el Real Decreto 1445/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en mantenimiento aeromecánico de aviones con motor de turbina y se fijan los aspectos básicos del currículo, y el Real Decreto 1085/2020, de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 142, de 15 de junio de 2022, páginas 81910 a 81952 (43 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Formación Profesional</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2022-9846</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2022/05/24/393" title="Permalink ELI">https://www.boe.es/eli/es/rd/2022/05/24/393</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/eli/es/rd/2022/05/24/393/dof/spa/pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2022-9846" href="/eli/es/rd/2022/05/24/393/dof/spa/epub">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/eli/es/rd/2022/05/24/393/dof/spa/xml">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre, dispone en su artículo 39.3 que los cursos de especialización tendrán una oferta modular, de duración variable, que integre los contenidos teórico-prácticos adecuados a los diversos campos profesionales. En su artículo 39.6, establece que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">Por otro lado, el artículo 42.2 dispone que los cursos de especialización complementarán o profundizarán en las competencias de quienes ya dispongan de un título de formación profesional o cumplan las condiciones de acceso que para cada uno se determine.</p>
+        <p class="parrafo">Asimismo, en su artículo 6.3, 6.4 y 6.5 establece, en relación con la formación profesional, que el Gobierno fijará los objetivos, competencias, contenidos, resultados de aprendizaje y criterios de evaluación del currículo básico. Los contenidos del currículo básico requerirán el 50 por 100 de los horarios para las comunidades autónomas que tengan lengua cooficial y el 60 por 100 para aquellas que no la tengan. Las administraciones educativas podrán, si así lo consideran, exceptuar los cursos de especialización de las enseñanzas de Formación Profesional de estos porcentajes, pudiendo establecer su oferta con una duración a partir del número de horas previsto en el currículo básico de cada uno de ellos.</p>
+        <p class="parrafo">Así mismo, el artículo 41.7 establece que podrán acceder a un curso de especialización de formación profesional quienes estén en posesión de un título de Técnico o de Técnico Superior asociados al mismo o cumplan los requisitos que para cada curso de especialización se determinen.</p>
+        <p class="parrafo">La Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional, establece en su artículo 28 como Grado E de la oferta del Sistema de Formación Profesional los cursos de especialización que, posteriormente, ordena en los artículos 51 a 54, determinando que estos cursos tienen como objeto complementar y profundizar en las competencias de quienes ya disponen de un título de formación profesional o cumplan las condiciones de acceso que para cada uno de los cursos se determinen.</p>
+        <p class="parrafo">Además, en el artículo 54.1 se determina que quienes superen un curso de especialización de formación profesional de grado superior obtendrán el título de Master de Formación Profesional.</p>
+        <p class="parrafo">El Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, regula en su artículo 27 los cursos de especialización de formación profesional e indica los requisitos y condiciones a que deben ajustarse dichos cursos de especialización. En el mismo artículo se indica que versarán sobre áreas que impliquen profundización en el campo de conocimiento de los títulos de referencia, o bien una ampliación de las competencias que se incluyen en los mismos. Por tanto, en cada curso de especialización se deben especificar los títulos de formación profesional que dan acceso al mismo.</p>
+        <p class="parrafo">En este sentido los cursos de especialización deben responder de forma rápida a las innovaciones que se produzcan en el sistema productivo, así como a ámbitos emergentes que complementen la formación incluida en los títulos de referencia.</p>
+        <p class="parrafo">Asimismo, el artículo 9 del citado real decreto, establece la estructura de los cursos de especialización y se indica en el artículo 27, que, dada la naturaleza de los mismos, se requiere la especificación completa de la formación; no obstante, las administraciones educativas podrán incorporar especificaciones puntuales en razón de las características del sector productivo de su territorio.</p>
+        <p class="parrafo">A estos efectos, procede determinar para cada curso de especialización de formación profesional su identificación, el perfil profesional, el entorno profesional, la prospectiva en el sector o sectores, las enseñanzas del curso de especialización y los parámetros básicos de contexto formativo.</p>
+        <p class="parrafo">Con el fin de facilitar el reconocimiento de créditos entre el curso de especialización y las enseñanzas conducentes a títulos universitarios y viceversa, y de acuerdo con el artículo 10.3.g) del Real Decreto 1147/2011, de 29 de julio, se establecerá la equivalencia de cada módulo profesional con los créditos del Sistema Europeo de Transferencia y Acumulación de Créditos (ECTS) para todo el Estado.</p>
+        <p class="parrafo">Así, este real decreto, conforme a lo previsto en la Ley Orgánica 3/2022, de 31 de marzo, y en el Real Decreto 1147/2011, de 29 de julio, establece y regula, en los aspectos y elementos básicos antes indicados, el curso de especialización de formación profesional de grado superior del sistema educativo en Aeronaves pilotadas de forma remota-Drones.</p>
+        <p class="parrafo">En relación con el contenido de carácter básico de este real decreto, se ha recurrido a una norma reglamentaria para establecer bases estatales conforme con el Tribunal Constitucional, que admite «excepcionalmente» que las bases puedan establecerse mediante normas reglamentarias en determinados supuestos como ocurre en el presente caso, cuando «resulta complemento indispensable para asegurar el mínimo común denominador establecido en las normas legales básicas» (así, entre otras, en las SSTC 25/1983, de 7 de abril, 32/1983, de 28 de abril, 48/1988, de 22 de marzo, y 49/1988, de 22 de marzo).</p>
+        <p class="parrafo">Asimismo, cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En la tramitación de este real decreto se han cumplido los trámites establecidos en la Ley 50/1997, de 27 de noviembre, del Gobierno, en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.</p>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <p class="parrafo">En el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas, ha emitido dictamen el Consejo Escolar del Estado y han informado el Consejo General de la Formación Profesional y el Ministerio de Política Territorial.</p>
+        <p class="parrafo">Este real decreto se enmarca en el Componente 20 (Plan Estratégico de Impulso de la Formación), como parte de la Reforma 01: Plan de Modernización de la Formación Profesional. Proyecto 02. Renovación del Catálogo de Títulos en Sectores Estratégicos, perteneciente al Plan de Recuperación, Transformación y Resiliencia (PRTR).</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación y Formación Profesional, y previa deliberación del Consejo de Ministros en su reunión del día 24 de mayo de 2022,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Este real decreto tiene por objeto el establecimiento del curso de especialización de formación profesional de grado superior en Aeronaves pilotadas de forma remota-Drones, con carácter oficial y validez en todo el territorio nacional, así como de los aspectos básicos de su currículo.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Identificación del curso de especialización, perfil profesional, entorno profesional y prospectiva del curso de especialización en el sector o sectores</h5>
+        <h5 class="articulo">Artículo 2. Identificación.</h5>
+        <p class="parrafo">El curso de especialización en Aeronaves pilotadas de forma remota-Drones queda identificado para todo el territorio nacional por los siguientes elementos:</p>
+        <p class="parrafo_2">Denominación: Aeronaves pilotadas de forma remota-Drones.</p>
+        <p class="parrafo">Nivel: Formación Profesional de Grado Superior.</p>
+        <p class="parrafo">Duración: 500 horas.</p>
+        <p class="parrafo">Familia Profesional: Transporte y Mantenimiento de Vehículos (Únicamente a efectos de clasificación de las enseñanzas de formación profesional).</p>
+        <p class="parrafo">Ramas de conocimiento: Ciencias. Ingeniería y Arquitectura.</p>
+        <p class="parrafo">Equivalencia en créditos ECTS: 30.</p>
+        <p class="parrafo">Referente en la Clasificación Internacional Normalizada de la Educación: P-5.5.4.</p>
+        <h5 class="articulo">Artículo 3. Perfil profesional del curso de especialización.</h5>
+        <p class="parrafo">El perfil profesional del curso de especialización de formación profesional de grado superior en Aeronaves pilotadas de forma remota-Drones queda determinado por su competencia general y sus competencias profesionales, personales y sociales.</p>
+        <h5 class="articulo">Artículo 4. Competencia general.</h5>
+        <p class="parrafo">La competencia general de este curso de especialización consiste en construir y mantener aeronaves pilotadas de forma remota-Drones o RPAS (Remotely Piloted Aircraft System) configurándolos de acuerdo a las características de diseño y adaptándolos a los sectores donde vayan a prestar servicios, en condiciones de calidad, seguridad y respeto al medioambiente, de acuerdo con la documentación técnica del proyecto y aplicando la normativa vigente.</p>
+        <h5 class="articulo">Artículo 5. Competencias profesionales, personales y sociales.</h5>
+        <p class="parrafo">Las competencias profesionales, personales y sociales de este curso de especialización son las que se relacionan a continuación:</p>
+        <p class="parrafo_2">a) Analizar la normativa vigente en materia de uso personal y profesional de los drones.</p>
+        <p class="parrafo">b) Cumplimentar y tramitar la documentación técnica y administrativa de acuerdo con la reglamentación vigente para garantizar la trazabilidad de las operaciones y prestaciones con sistemas aéreos no tripulados.</p>
+        <p class="parrafo">c) Identificar los riesgos derivados del uso de drones en función de su categoría (abierta, específica o certificada).</p>
+        <p class="parrafo">d) Reconocer los diferentes tipos de drones teniendo en cuenta su arquitectura, configuración, peso y aplicaciones.</p>
+        <p class="parrafo">e) Identificar las partes y elementos que componen cada tipo de dron relacionándolas con su función en el sistema.</p>
+        <p class="parrafo">f) Identificar las características de los elementos y sistemas que componen los drones.</p>
+        <p class="parrafo">g) Identificar los elementos y funciones de los sistemas auxiliares, así como sus características.</p>
+        <p class="parrafo">h) Interpretar planos de montaje de los elementos e instalaciones que configuran las aeronaves.</p>
+        <p class="parrafo">i) Fabricar o construir partes del dron según el servicio u operación a que se vaya a destinar.</p>
+        <p class="parrafo">j) Configurar cada tipo de dron para optimizarlo en función de los ámbitos de aplicación.</p>
+        <p class="parrafo">k) Montar los elementos e instalaciones que comprende cada tipo de dron.</p>
+        <p class="parrafo">l) Ajustar parámetros de fabricación y/o readaptar el sistema frente a nuevos requisitos de producción de los componentes y partes de distintos tipos de drones.</p>
+        <p class="parrafo">m) Conocer el funcionamiento de los sistemas de control y automatización de los drones.</p>
+        <p class="parrafo">n) Realizar revisiones, inspecciones, actualizaciones y calibraciones, entre otras, de los drones y sus componentes.</p>
+        <p class="parrafo">ñ) Verificar la operatividad de sistemas aéreos no tripulados ejecutando pruebas de funcionamiento.</p>
+        <p class="parrafo">o) Realizar el mantenimiento de los elementos electrónicos de los drones, según tipo de plan y protocolo establecido.</p>
+        <p class="parrafo">p) Realizar el mantenimiento de los elementos mecánicos de los drones según tipo de plan y protocolo establecido.</p>
+        <p class="parrafo">q) Conocer y aplicar los contenidos teóricos y prácticos que capacitan a un piloto para el vuelo de drones según categoría (abierta, específica o certificada) en la prestación de operaciones o servicios.</p>
+        <p class="parrafo">r) Adaptarse a las nuevas situaciones laborales, manteniendo actualizados los conocimientos científicos, técnicos y tecnológicos relativos a su entorno profesional, gestionando su formación y los recursos existentes en el aprendizaje a lo largo de la vida y utilizando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">s) Resolver situaciones, problemas o contingencias con iniciativa y autonomía en el ámbito de su competencia, con creatividad, innovación y espíritu de mejora en el trabajo personal y en el de los miembros del equipo.</p>
+        <p class="parrafo">t) Organizar y coordinar equipos de trabajo con responsabilidad, supervisando el desarrollo del mismo, manteniendo relaciones fluidas y asumiendo el liderazgo, así como aportando soluciones a los conflictos grupales que se presenten.</p>
+        <p class="parrafo">u) Comunicarse con sus iguales, superiores, clientela y personas bajo su responsabilidad, utilizando vías eficaces de comunicación, transmitiendo la información o conocimientos adecuados y respetando la autonomía y competencia de las personas que intervienen en el ámbito de su trabajo.</p>
+        <p class="parrafo">v) Generar entornos seguros en el desarrollo de su trabajo y el de su equipo, supervisando y aplicando los procedimientos de prevención de riesgos laborales y ambientales, de acuerdo con lo establecido por la normativa y los objetivos de la empresa.</p>
+        <p class="parrafo">w) Supervisar y aplicar procedimientos de gestión de calidad, de accesibilidad universal y de «diseño para todas las personas», en las actividades profesionales incluidas en los procesos de producción o prestación de servicios.</p>
+        <p class="parrafo">x) Ejercer sus derechos y cumplir con las obligaciones derivadas de su actividad profesional, de acuerdo con lo establecido en la legislación vigente, participando activamente en la vida económica, social y cultural.</p>
+        <h5 class="articulo">Artículo 6. Entorno profesional.</h5>
+        <p class="parrafo">1.<em> </em>Las personas que hayan obtenido el certificado que acredita la superación de este curso de especialización podrán ejercer su actividad en empresas privadas dedicadas a la construcción y mantenimiento de drones o empresas públicas y privadas de cualquier sector que utilicen drones para la prestación de sus servicios y dispongan de personal de mantenimiento, sin perjuicio de la obligación existente de cumplir con los requisitos establecidos por la normativa comunitaria y nacional vigente para ejercer las actividades de mantenedor y piloto de drones.</p>
+        <p class="parrafo">2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:</p>
+        <p class="parrafo_2">a) Comercial de venta y asesoramiento sobre drones.</p>
+        <p class="parrafo">b) Constructor de drones.</p>
+        <p class="parrafo">c) Mantenedor/Reparador de drones.</p>
+        <p class="parrafo">d) Integrador de sistemas en drones.</p>
+        <p class="parrafo">e) Fabricante de accesorios para drones.</p>
+        <p class="parrafo">f) Piloto de drones.</p>
+        <h5 class="articulo">Artículo 7. Prospectiva del curso de especialización en el sector o sectores.</h5>
+        <p class="parrafo">Las administraciones educativas tendrán en cuenta, para la implantación de la oferta, la valoración de las siguientes consideraciones en su territorio:</p>
+        <p class="parrafo_2">a) La aparición de nuevos modelos de drones, el uso ya actual en numerosos ámbitos, requieren cada día más de un técnico formado en el mantenimiento, montaje y reparación de drones. Desde su aparición hace pocos años, el mercado ha crecido tanto, que cada vez tienen más aplicaciones, pero como cualquier herramienta de trabajo, requiere montaje de sistemas, mantenimiento del dron y sus sistemas y reparación de posibles desperfectos, más cuando son herramientas de trabajo que se mueven por el aire, con los accidentes/incidentes que conlleva.</p>
+        <p class="parrafo">b) De acuerdo al Plan Estratégico para el desarrollo de sector civil de los drones, elaborado por el Ministerio de Fomento (2018-2021), la oferta formativa relacionada con el sector se centra principalmente en la formación de pilotos y no está estandarizada. Fortalecer los programas de formación en materia de diseño de componentes, sistemas y su integración en plataformas aéreas facilitará la labor de las empresas tecnológicas españolas en el desarrollo de nuevos productos.</p>
+        <p class="parrafo">c) Se estima que, en Europa, el número de drones de uso profesional va a experimentar en el medio plazo un gran crecimiento. De esta forma, se espera una evolución continuada hasta alcanzar 400.000 aeronaves hacia 2035, para posteriormente crecer a un ritmo mucho más moderado.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Enseñanzas del curso de especialización y parámetros básicos de contexto</h5>
+        <h5 class="articulo">Artículo 8. Objetivos generales.</h5>
+        <p class="parrafo">Los objetivos generales de este curso de especialización son los siguientes:</p>
+        <p class="parrafo_2">a) Definir estructuras, elementos y componentes de sistemas aéreos no tripulados, partiendo de la documentación técnica para su configuración según tipo de dron.</p>
+        <p class="parrafo">b) Caracterizar las competencias profesionales del piloto de vuelo de drones para aplicar y delimitar sus actuaciones en cada categoría y tipo de operación o servicio planificado.</p>
+        <p class="parrafo">c) Reconocer la categoría de vuelo de drones en las operaciones para identificar los riesgos asociados y requisitos para cada tipo.</p>
+        <p class="parrafo">d) Interpretar datos relevantes de la empresa o de la organización para reconocer, desarrollar e implementar sistemas aéreos no tripulados que incrementen la eficiencia operativa.</p>
+        <p class="parrafo">e) Caracterizar interacciones entre negocios, empresas y organizaciones para aplicar sistemas aéreos no tripulados.</p>
+        <p class="parrafo">f) Determinar sistemas aéreos no tripulados según aplicaciones para implantar funcionalidades, procesos, servicios o prestaciones.</p>
+        <p class="parrafo">g) Seleccionar aplicaciones de sistemas aéreos no tripulados para diseñarlos e implementarlos en negocios de las empresas, organizaciones y entidades.</p>
+        <p class="parrafo">h) Seleccionar tipo de dron según el modelo diseñado o programado, para fabricar construir partes y componentes del mismo.</p>
+        <p class="parrafo">i) Determinar partes y componentes de sistemas aéreos no tripulados asociándolos a cada tipo para el montaje y ensamblado de los mismos.</p>
+        <p class="parrafo">j) Configurar sistemas aéreos no tripulados según operaciones o prestaciones para cumplimentar y tramitar la documentación técnica, administrativa y cumplir con las prescripciones reglamentarias.</p>
+        <p class="parrafo">k) Utilizar programas informáticos específicos de sistemas aéreos no tripulados según operaciones o prestaciones para realizar e interpretar planos, esquemas de trazado general y de sistemas eléctricos y electrónicos.</p>
+        <p class="parrafo">l) Determinar parámetros de sistemas aéreos no tripulados, realizando cálculos o medidas en circuitos eléctricos y electrónicos, para ajustarlos y readaptarlos al sistema.</p>
+        <p class="parrafo">m) Determinar procedimientos de sistemas aéreos no tripulados, interpretando la documentación técnica, de, proyecto y reglamentación para la planificación de la puesta en servicio de los mismos.</p>
+        <p class="parrafo">n) Identifica planes de mantenimiento de sistemas aéreos no tripulados para realizar el mantenimiento de elementos electrónicos y mecánicos según programación y sistemas de control establecidos.</p>
+        <p class="parrafo">ñ) Analizar la funcionalidad de sistemas aéreos no tripulados realizando pruebas para verificar su operatividad.</p>
+        <p class="parrafo">o) Aplicar procedimientos de inspección, comprobación, ajuste y sustitución en conjuntos, elementos, piezas y sistemas para realizar el mantenimiento programado y correctivo de los mismos, de la plataforma aérea no tripulada, de los elementos accesorios, de la estación en tierra y accesorios como la carga de pago, entre otros.</p>
+        <p class="parrafo">p) Seleccionar los procedimientos establecidos en los manuales o documentación técnica del mantenimiento para realizar el almacenamiento de elementos, piezas y sistemas, y fuentes de energía, entre otras.</p>
+        <p class="parrafo">q) Aplicar los procedimientos establecidos en los manuales o documentación técnica de mantenimiento para realizar operaciones de pesado y cálculo de la carga de pago de las aeronaves.</p>
+        <p class="parrafo">r) Analizar y utilizar los recursos y oportunidades de aprendizaje relacionados con la evolución científica, tecnológica y organizativa del sector y las tecnologías de la información y la comunicación, para mantener el espíritu de actualización y adaptarse a nuevas situaciones laborales y personales.</p>
+        <p class="parrafo">s) Desarrollar la creatividad y el espíritu de innovación para responder a los retos que se presentan en los procesos y en la organización del trabajo y de la vida personal.</p>
+        <p class="parrafo">t) Evaluar situaciones de prevención de riesgos laborales y de protección ambiental, proponiendo y aplicando medidas de prevención, personales y colectivas, de acuerdo con la normativa aplicable en los procesos de trabajo, para garantizar entornos seguros.</p>
+        <p class="parrafo">u) Identificar y proponer las acciones profesionales necesarias, para dar respuesta a la accesibilidad universal y al «diseño para todas las personas».</p>
+        <p class="parrafo">v) Identificar y aplicar parámetros de calidad en los trabajos y actividades realizados en el proceso de aprendizaje, para valorar la cultura de la evaluación y de la calidad y ser capaces de supervisar y mejorar procedimientos de gestión de calidad.</p>
+        <h5 class="articulo">Artículo 9. Módulos profesionales.</h5>
+        <p class="parrafo">1.<em> </em>Los módulos profesionales de este curso de especialización:</p>
+        <p class="parrafo_2">a. Quedan desarrollados en el anexo I de este real decreto, cumpliendo lo previsto en el artículo 10 apartado 3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">b. Son los que a continuación se relacionan:</p>
+        <p class="parrafo_2">5091. Sistemas aéreos no tripulados.</p>
+        <p class="parrafo">5092. Partes y componentes.</p>
+        <p class="parrafo">5093. Electrónica y sistemas.</p>
+        <p class="parrafo">5094. Configuración y control.</p>
+        <p class="parrafo">5095. Mantenimiento y pruebas.</p>
+        <p class="parrafo">5096. Aplicaciones profesionales.</p>
+        <p class="parrafo">5097. Legislación y procedimientos de aplicación.</p>
+        <p class="parrafo_2">2. Las administraciones educativas podrán implantar de manera íntegra el curso de especialización objeto de este real decreto en cuanto a diseño curricular y duración. En caso de optar por complementar el currículo básico en el marco de sus competencias se regirán por lo dispuesto en el artículo 6.3, 6.4 y 6.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Espacios y equipamientos.</h5>
+        <p class="parrafo">1.<em> </em>Los espacios necesarios para el desarrollo de las enseñanzas de este curso de especialización son los establecidos en el anexo II de este real decreto.</p>
+        <p class="parrafo">2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza aprendizaje con la ergonomía y la movilidad requeridas dentro del mismo.</p>
+        <p class="parrafo">b) Deberán cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo.</p>
+        <p class="parrafo">c) Deberán respetar los espacios o superficies de seguridad que exijan las máquinas y equipos en funcionamiento.</p>
+        <p class="parrafo">d) Respetarán la normativa sobre prevención de riesgos laborales, la normativa sobre seguridad y salud en el puesto de trabajo y cuantas otras normas sean de aplicación.</p>
+        <p class="parrafo_2">3. Los espacios formativos establecidos podrán ser ocupados por diferentes grupos que cursen el mismo u otros cursos de especialización, o etapas educativas.</p>
+        <p class="parrafo">4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.</p>
+        <p class="parrafo">5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar al alumnado la adquisición de los resultados de aprendizaje y la calidad de la enseñanza. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) El equipamiento (equipos, máquinas, entre otros) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y de prevención de riesgos y con cuantas otras sean de aplicación.</p>
+        <p class="parrafo">b) La cantidad y características del equipamiento deberán estar en función del número de personas matriculadas y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.</p>
+        <p class="parrafo_2">6. Las administraciones competentes velarán para que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.</p>
+        <h5 class="articulo">Artículo 11. Profesorado.</h5>
+        <p class="parrafo">1.<em> </em>La docencia de los módulos profesionales que constituyen las enseñanzas de este curso de especialización corresponde al profesorado del Cuerpo de Catedráticos de Enseñanza Secundaria, del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">2. Las titulaciones requeridas para acceder a los cuerpos docentes citados son, con carácter general, las establecidas en el artículo 13 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007 de 23 de febrero.</p>
+        <p class="parrafo">3. El profesorado especialista tendrá atribuida la competencia docente de los módulos profesionales especificados en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">4. El profesorado especialista deberá cumplir los requisitos generales exigidos para el ingreso en la función pública docente establecidos en el artículo 12 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">5. Además, con el fin de garantizar que se da respuesta a las necesidades de los procesos involucrados en el módulo profesional, es necesario que el profesorado especialista acredite al inicio de cada nombramiento una experiencia profesional reconocida en el campo laboral correspondiente, debidamente actualizada, de al menos dos años de ejercicio profesional en los cuatro años inmediatamente anteriores al nombramiento.</p>
+        <p class="parrafo">6. Para el profesorado de los centros de titularidad privada, de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios para la impartición de los módulos profesionales que conforman el curso de especialización son las incluidas en el anexo III C) de este real decreto. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los objetivos de los módulos profesionales expresados en resultados de aprendizaje y, si dichos elementos citados no estuvieran incluidos, además de la titulación deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.</p>
+        <p class="parrafo">7. Las administraciones competentes velarán para que el profesorado que imparta los módulos profesionales cumpla con los requisitos especificados y garantizar así la calidad de estas enseñanzas.</p>
+        <p class="parrafo">8. Dada la naturaleza de estos cursos de especialización, el profesorado de centros públicos y privados deberá demostrar que posee los conocimientos suficientes sobre los contenidos de los módulos profesionales a impartir en dicho curso.</p>
+        <h5 class="articulo">Artículo. 12. Requisitos de los centros que impartan los cursos de especialización.</h5>
+        <p class="parrafo">Los centros docentes que oferten estos cursos de especialización deberán cumplir, además de lo establecido en este real decreto, el requisito de impartir alguno de los títulos que dan acceso a los mismos y que figuran en el artículo 13 de este real decreto</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Acceso y vinculación a otros estudios</h5>
+        <h5 class="articulo">Artículo 13. Requisitos de acceso al curso de especialización.</h5>
+        <p class="parrafo">Para acceder al curso de especialización en Aeronaves pilotadas de forma remota-Drones es necesario estar en posesión de alguno de los siguientes títulos:</p>
+        <p class="parrafo_2">a) Técnico Superior en Programación de la Producción en Fabricación Mecánica, establecido por el Real Decreto 1687/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">b) Técnico Superior en Desarrollo de Proyectos de Instalaciones Térmicas y de Fluidos, establecido por el Real Decreto 219/2008, de 15 de febrero, por el que se establece el título de Técnico Superior en Desarrollo de Proyectos de Instalaciones Térmicas y de Fluidos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">c) Técnico Superior en Mantenimiento de Instalaciones Térmicas y de Fluidos, establecido por el Real Decreto 220/ 2008, de 15 de febrero, por el que se establece el título de Técnico Superior en Mantenimiento de Instalaciones Térmicas y de Fluidos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">d) Técnico Superior en Automoción, establecido por el Real Decreto 1796/2008, de 3 de noviembre, por el que se establece el Título de Técnico Superior en Automoción y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">e) Técnico Superior en Administración de Sistemas Informáticos en Red, establecido en el Real Decreto 1629/2009, de 30 de octubre, por el que se establece el título de Técnico Superior en Administración de Sistemas Informáticos en Red y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">f) Técnico Superior en Diseño en Fabricación Mecánica, establecido por el Real Decreto 1630/2009, de 30 de octubre, por el que se establece el título de Técnico Superior en Diseño en Fabricación Mecánica y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">g) Técnico Superior en Sistemas Electrotécnicos y Automatizados, establecido por el Real Decreto 1127/2010, de 10 de septiembre, por el que se establece el título de Técnico Superior en Sistemas Electrotécnicos y Automatizados y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">h) Técnico Superior en Centrales Eléctricas, establecido por el Real Decreto 258/2011, de 28 de febrero, por el que se establece el título de Técnico Superior en Centrales Eléctricas y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">i) Técnico Superior en Energías Renovables, establecido por el Real Decreto 385/2011, de 18 de marzo, por el que se establece el título de Técnico Superior en Energías Renovables y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">j) Técnico Superior en Sistemas de Telecomunicaciones e Informáticos, establecido por el Real Decreto 883/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Sistemas de Telecomunicaciones e Informáticos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">k) Técnico Superior en Mecatrónica Industrial, establecido por el Real Decreto 1576/2011, de 4 de noviembre, por el que se establece el título de Técnico Superior en Mecatrónica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">l) Técnico Superior en Mantenimiento Electrónico, establecido por el Real Decreto 1578/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Mantenimiento Electrónico y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">m) Técnico Superior en Automatización y Robótica Industrial, establecido por el Real Decreto 1581/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Automatización y Robótica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">n) Técnico Superior en Iluminación, Captación y Tratamiento de Imagen, establecido por el Real Decreto 1686/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Iluminación, Captación y Tratamiento de Imagen y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">ñ) Técnico Superior en Organización del Mantenimiento de Maquinaria de Buques y Embarcaciones, establecido por el Real Decreto 1075/2012, de 13 de julio, por el que se establece el título de Técnico Superior en Organización del Mantenimiento de Maquinaria de Buques y Embarcaciones y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">o) Técnico Superior en Electromedicina Clínica, establecido por el Real Decreto 838/2015, de 21 de septiembre, por el que se establece el título de Técnico Superior en Electromedicina Clínica y se fijan los aspectos básicos del currículo.</p>
+        <p class="parrafo">p) Técnico Superior en Mantenimiento aeromecánico de aviones con motor de pistón, establecido por el Real Decreto 1444/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en Mantenimiento aeromecánico de aviones con motor de pistón y se fijan los aspectos básicos del currículo.</p>
+        <p class="parrafo">q) Técnico Superior en Mantenimiento aeromecánico de aviones con motor de turbina, establecido por el Real Decreto 1445/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en Mantenimiento aeromecánico de aviones con motor de turbina y se fijan los aspectos básicos del currículo.</p>
+        <p class="parrafo">r) Técnico Superior en Mantenimiento aeromecánico de helicópteros con motor de pistón, establecido por el Real Decreto 1446/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en Mantenimiento aeromecánico de helicópteros con motor de pistón y se fijan los aspectos básicos del currículo.</p>
+        <p class="parrafo">s) Técnico Superior en Mantenimiento aeromecánico de helicópteros con motor de turbina establecido por el Real Decreto 1447/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en Mantenimiento aeromecánico de helicópteros con motor de turbina y se fijan los aspectos básicos del currículo.</p>
+        <p class="parrafo">t) Técnico Superior en Mantenimiento de Sistemas Electrónicos y Aviónicos en Aeronaves, establecido por el Real Decreto 1448/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en Mantenimiento de Sistemas Electrónicos y Aviónicos en Aeronaves y se fijan los aspectos básicos del currículo.</p>
+        <h5 class="articulo">Artículo 14. Vinculación a otros estudios.</h5>
+        <p class="parrafo">A efectos de facilitar el régimen de convalidaciones, en este real decreto se han asignado 30 créditos ECTS entre todos los módulos profesionales de este curso de especialización.</p>
+        <h5 class="articulo">Artículo 15. Titulación.</h5>
+        <p class="parrafo">Las personas que superen la totalidad de los módulos profesionales que componen dicho curso de especialización de formación profesional de grado superior obtendrán el Título de Master de Formación Profesional en Aeronaves pilotadas de forma remota-Drones.</p>
+        <h5 class="articulo">Disposición adicional primera. Regulación del ejercicio de la profesión.</h5>
+        <p class="parrafo">El curso de especialización establecido en este real decreto no constituye una regulación del ejercicio de profesión regulada alguna.</p>
+        <h5 class="articulo">Disposición adicional segunda. Oferta a distancia de este curso de especialización.</h5>
+        <p class="parrafo">Los módulos profesionales que forman las enseñanzas de este curso de especialización podrán ofertarse a distancia, siempre que se garantice que el alumnado pueda conseguir los resultados de aprendizaje de estos, de acuerdo con lo dispuesto en este real decreto. Para ello, las administraciones educativas, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias y dictarán las instrucciones precisas.</p>
+        <h5 class="articulo">Disposición adicional tercera. Accesibilidad universal en las enseñanzas de este curso de especialización.</h5>
+        <p class="parrafo">1.<em> </em>Las administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este curso de especialización los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en «diseño para todas las personas».</p>
+        <p class="parrafo">2. Asimismo, dichas administraciones adoptarán las medidas necesarias para que este alumnado pueda acceder y cursar dicho curso de especialización en las condiciones establecidas en la disposición final segunda del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Titulaciones habilitantes a efectos de docencia.</h5>
+        <p class="parrafo">1. A los efectos del artículo 11.2 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.1 de la Ley Orgánica, 2/2006, de 3 de mayo, de Educación, y en la disposición adicional decimoquinta de la Ley Orgánica 4/2007, de 12 de abril, por la que se modifica la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, excepcionalmente habilitarán a efectos de docencia en centros de titularidad pública las titulaciones recogidas en el anexo III B) de este real decreto para las distintas especialidades del profesorado.</p>
+        <p class="parrafo">2. A los efectos del artículo 11.6 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.1 de la Ley Orgánica, 2/2006, de 3 de mayo y en la disposición adicional decimoquinta de la Ley Orgánica 4/2007, de 12 de abril, excepcionalmente habilitarán a efectos de docencia para impartir módulos profesionales en centros de titularidad privada, de otras administraciones distintas a la educativa las titulaciones recogidas en el anexo III D) de este real decreto.</p>
+        <h5 class="articulo">Disposición final primera. Modificación del Real Decreto 1445/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en Mantenimiento aeromecánico de aviones con motor de turbina y se fijan los aspectos básicos del currículo.</h5>
+        <p class="parrafo">Se modifica el Real Decreto 1445/2018, de 14 de diciembre, por el que se establece el título de Técnico Superior en Mantenimiento aeromecánico de aviones con motor de turbina y se fijan los aspectos básicos del currículo, en los siguientes términos:</p>
+        <p class="parrafo_2">En la página 3888, en el anexo IV, apartado b) Convalidaciones entre módulos profesionales establecidos en el título de Técnico Superior en Mantenimiento aeromecánico de aviones con motor de turbina y los de otros títulos establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo (LOE), debe añadirse el siguiente texto:</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">«Formación aportada</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Formación a convalidar</p>
+          </th>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_centro">Módulos profesionales</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">Módulos profesionales a convalidar</p>
+            <p class="cuerpo_tabla_centro">(Ciclo Formativo al que pertenecen)</p>
+          </td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1<strong>438. Aerodinámica, estructuras y sistemas eléctricos y de aviónica de aviones con motor de turbina. *</strong></p>
+            <p class="cuerpo_tabla_izq"><strong>1439. Aerodinámica, estructuras y sistemas de mandos de vuelo de aviones con motor de turbina. *</strong></p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq"><strong>1442. Aerodinámica, estructuras y sistemas eléctricos y de aviónica de aviones con motor de pistón. *</strong></p>
+            <p class="cuerpo_tabla_izq"><strong>1443. Aerodinámica, estructuras y sistemas de mandos de vuelo de aviones con motor de pistón. *</strong></p>
+            <p class="cuerpo_tabla_izq">– Ciclo formativo de grado superior de Mantenimiento aeromecánico de aviones con motor de pistón.»</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="articulo">Disposición final segunda. Modificación del Real Decreto 1085/2020, de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</h5>
+        <p class="parrafo">Se modifica el Real Decreto 1085/2020, de 9 de diciembre, por el que se establecen convalidaciones de módulos profesionales de los títulos de Formación Profesional del sistema educativo español y las medidas para su aplicación, y se modifica el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, en los siguientes términos:</p>
+        <p class="parrafo_2">En la página 124724, en el anexo III, Convalidaciones de módulos profesionales incluidos en los títulos de Formación Profesional aprobados de conformidad con la Ley Orgánica 2/2006, de 3 de mayo, de Educación, debe añadirse el siguiente texto:</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th colspan="2">
+            <p class="cabeza_tabla">«Para todos los ciclos con empresa e iniciativa emprendedora</p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Formación aportada</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Formación a convalidar</p>
+          </th>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_centro">Módulos profesionales de diferentes títulos regulados por Ley Orgánica 2/2006</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">Módulos profesionales de diferentes títulos regulados por Ley Orgánica 2/2006</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_centro">Técnico en Actividades Comerciales</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">Para cualquier ciclo formativo</p>
+          </td>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq"><strong>1227. Gestión de un pequeño comercio.</strong></p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Empresa e iniciativa emprendedora»</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="articulo">Disposición final tercera. Título competencial.</h5>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <h5 class="articulo">Disposición final cuarta. Implantación del nuevo currículo.</h5>
+        <p class="parrafo">Las administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2023-2024. No obstante, podrán anticipar al año académico 2022-2023 la implantación de este curso de especialización.</p>
+        <h5 class="articulo">Disposición final quinta. Entrada en vigor.</h5>
+        <p class="parrafo">Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 24 de mayo de 2022.</p>
+        <p class="firma_rey">FELIPE R.</p>
+        <p class="firma_ministro">La Ministra de Educación y Formación Profesional,</p>
+        <p class="firma_ministro">MARÍA DEL PILAR ALEGRÍA CONTINENTE</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Sistemas aéreos no tripulados.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 5.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5091.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1.<strong> </strong>Caracteriza sistemas aéreos no tripulados relacionándolos con las necesidades operativas en función de su potencial y limitaciones.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han clasificado los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se han identificado los principios fundamentales de funcionamiento de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">c) Se han relacionado los sistemas aéreos no tripulados según el entorno de trabajo.</p>
+        <p class="parrafo">d) Se han identificado nuevas formas de trabajo con sistemas aéreos no tripulados.</p>
+        <p class="parrafo">e) Se han identificado formas de trabajo que mejoren la eficiencia operativa.</p>
+        <p class="parrafo">f) Se ha determinado el potencial y limitaciones de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">g) Se ha considerado en qué casos es factible utilizar un tipo u otro de sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">2. Analiza los elementos de diseño de sistemas aéreos no tripulados teniendo en cuenta las tareas a realizar y el entorno de trabajo.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha descrito la dinámica y las estructuras elementales de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se han identificado los elementos de las diferentes estructuras.</p>
+        <p class="parrafo">c) Se ha tenido en cuenta la utilización del sistema en el diseño de los mismos.</p>
+        <p class="parrafo">d) Se han tenido en cuenta los objetivos del sistema en la selección de elementos.</p>
+        <p class="parrafo">e) Se han tenido en cuenta las necesidades de trabajo en la selección de los elementos.</p>
+        <p class="parrafo">f) Se han aplicado las especificaciones relativas al entorno de trabajo.</p>
+        <p class="parrafo">g) Se han desarrollado estrategias de selección de sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">3. Evalúa opciones de diseño e implementación analizando las características de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han analizado los problemas de diseño planteados en los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se han buscado soluciones a los problemas de diseño en los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">c) Se han valorado las características diferenciadoras de los distintos tipos de sistemas.</p>
+        <p class="parrafo">d) Se han evaluado diferentes opciones en el diseño,</p>
+        <p class="parrafo">e) Se han valorado las diferentes opciones de implementación.</p>
+        <p class="parrafo_2">4. Analiza conceptos aerodinámicos, interpretando ecuaciones y sus aplicaciones en el diseño.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha definido el concepto de «aerodinámica».</p>
+        <p class="parrafo">b) Se han realizado operaciones de conversión entre las diferentes unidades de medida utilizadas en la aerodinámica.</p>
+        <p class="parrafo">c) Se han identificado los valores de los parámetros fijados por la Organización de Aviación Civil Internacional (O.A.C.I.), relacionados con la «atmósfera tipo Internacional».</p>
+        <p class="parrafo">d) Se ha definido la «ecuación de continuidad», aplicando el teorema de Bernouilli y el «efecto Venturi».</p>
+        <p class="parrafo">e) Se ha definido la forma de medir las distintas velocidades a tener en cuenta en el vuelo.</p>
+        <p class="parrafo">f) Se ha definido la terminología de los «perfiles alares».</p>
+        <p class="parrafo">g) Se han desarrollado los principios de la sustentación, la entrada en pérdida y las resistencias aerodinámicas.</p>
+        <p class="parrafo_2">5. Aplica las regulaciones vigentes a los sistemas aéreos no tripulados de acuerdo a configuración y la operación de los mismos.</p>
+        <p class="parrafo_2">a) Se han identificado y clasificado las regulaciones de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se han evaluado las regulaciones aplicables a los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">c) Se han determinado los requisitos básicos a implementar en un sistema aéreo no tripulado según el tipo y aplicación.</p>
+        <p class="parrafo">d) Se ha valorado la adecuación de los sistemas aéreos no tripulados a las regulaciones existentes.</p>
+        <p class="parrafo">e) Se han tenido en cuenta los medios aceptables de cumplimiento (AMC) y material guía (GM).</p>
+        <p class="parrafo_2">
+          <strong>Duración: 40 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo_2">Caracterización de sistemas aéreos no tripulados y necesidades operativas:</p>
+        <p class="parrafo_2">‒ Diseño e implementación:</p>
+        <p class="parrafo_2">o Tipos de sistemas. Características diferenciadoras:</p>
+        <p class="parrafo_2">• Drones civiles y militares.</p>
+        <p class="parrafo">• Drones de ala móvil:</p>
+        <p class="parrafo_2">‒ Tricópteros. </p>
+        <p class="parrafo">‒ Cuadricópteros.</p>
+        <p class="parrafo">‒ Hexacópteros.</p>
+        <p class="parrafo">‒ Octacópteros.</p>
+        <p class="parrafo">‒ Otros. </p>
+        <p class="parrafo_2">• Drones de ala fija.</p>
+        <p class="parrafo_2">o Sistemas de control:</p>
+        <p class="parrafo_2">• Autónomos.</p>
+        <p class="parrafo">• Con control remoto.</p>
+        <p class="parrafo">• Monitorizados.</p>
+        <p class="parrafo_2">o Clasificación según la Agencia Estatal de Seguridad Aérea (EASA.) Tipos y características. Identificación:</p>
+        <p class="parrafo_2">• Drones de clase C0.</p>
+        <p class="parrafo">• Drones de clase C1.</p>
+        <p class="parrafo">• Drones de clase C2.</p>
+        <p class="parrafo">• Drones de clase C3.</p>
+        <p class="parrafo">• Drones de clase C4.</p>
+        <p class="parrafo">• Drones de clase C5.</p>
+        <p class="parrafo">• Drones de clase C6.</p>
+        <p class="parrafo_2">o Sistemas de Implementación de sistemas no tripulados.</p>
+        <p class="parrafo_2">Análisis de los elementos de los sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Dinámica y estructura de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Elementos de las estructuras según los tipos de drones y su aplicación.</p>
+        <p class="parrafo">‒ Relación entre los elementos del sistema y su aplicación.</p>
+        <p class="parrafo">‒ Características específicas según los entornos de trabajo.</p>
+        <p class="parrafo">‒ Estrategias de selección de sistemas.</p>
+        <p class="parrafo">‒ Autonomía y tamaño.</p>
+        <p class="parrafo_2">Evaluación de opciones de diseño e implementación de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Opciones en el diseño e implementación de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Elección de alternativas en el diseño y en la implementación de sistemas aéreos no tripulados. </p>
+        <p class="parrafo">‒ Aplicación de técnicas de evaluación </p>
+        <p class="parrafo">‒ Sistemas de valoración de implementación de sistemas </p>
+        <p class="parrafo">‒ Propuestas de soluciones a los problemas planteados según tipo de diseño. </p>
+        <p class="parrafo">‒ Análisis de conceptos aerodinámicos y aplicaciones en el diseño.</p>
+        <p class="parrafo_2">Aerodinámica:</p>
+        <p class="parrafo_2">‒ Física de la atmósfera: </p>
+        <p class="parrafo_2">o Atmósfera internacional estándar (ISA), aplicación a la aerodinámica:</p>
+        <p class="parrafo_2">• Unidades de medida. Conversión de unidades.</p>
+        <p class="parrafo">• Parámetros definidos por la O.A.C.I.</p>
+        <p class="parrafo_2">o Aerodinámica: </p>
+        <p class="parrafo_2">• Flujo del aire alrededor de un cuerpo. Capa límite, flujo laminar y turbulento.</p>
+        <p class="parrafo">• Ecuación de continuidad:</p>
+        <p class="parrafo_2">‒ Teorema de Bernouilli.</p>
+        <p class="parrafo">‒ Efecto Venturi.</p>
+        <p class="parrafo_2">• Terminología: </p>
+        <p class="parrafo_2">‒ Curvatura.</p>
+        <p class="parrafo">‒ Cuerda.</p>
+        <p class="parrafo">‒ Cuerda media aerodinámica.</p>
+        <p class="parrafo">‒ Resistencia (parásita) del perfil.</p>
+        <p class="parrafo">‒ Resistencia inducida.</p>
+        <p class="parrafo">‒ Centro de presión.</p>
+        <p class="parrafo">‒ Ángulo de ataque.</p>
+        <p class="parrafo">‒ Forma del ala.</p>
+        <p class="parrafo">‒ Alargamiento.</p>
+        <p class="parrafo_2">• Fuerzas que actúan en el vuelo: </p>
+        <p class="parrafo_2">‒ Empuje.</p>
+        <p class="parrafo">‒ Peso.</p>
+        <p class="parrafo">‒ Sustentación.</p>
+        <p class="parrafo">‒ Resistencia.</p>
+        <p class="parrafo_2">• Parámetros que influyen en la sustentación:</p>
+        <p class="parrafo_2">‒ Ángulo de ataque.</p>
+        <p class="parrafo">‒ Coeficiente de sustentación.</p>
+        <p class="parrafo">‒ Coeficiente de resistencia.</p>
+        <p class="parrafo">‒ Entrada en pérdida. </p>
+        <p class="parrafo_2">• Teoría del vuelo:</p>
+        <p class="parrafo_2">‒ Relación entre sustentación, peso, empuje y resistencia.</p>
+        <p class="parrafo">‒ Relación de planeo. </p>
+        <p class="parrafo">‒ Teoría de la rotación. </p>
+        <p class="parrafo">‒ Influencia del factor de carga: entrada en pérdida, envolvente de vuelo y limitaciones estructurales. </p>
+        <p class="parrafo">‒ Aumento de la sustentación. </p>
+        <p class="parrafo_2">• Medición de las velocidades de vuelo. Procedimientos de medida.</p>
+        <p class="parrafo">• Perfiles alares:</p>
+        <p class="parrafo_2">‒ Tipos y denominación.</p>
+        <p class="parrafo">‒ Comparación y selección.</p>
+        <p class="parrafo_2">Aplicación de normativa y reglamentación:</p>
+        <p class="parrafo_2">‒ Normativa y Reglamentación:</p>
+        <p class="parrafo_2">o Agencia de la Unión Europea para la Seguridad aérea.</p>
+        <p class="parrafo">o Normas comunes en el ámbito de la aviación civil.</p>
+        <p class="parrafo_2">‒ Reglamentos de Ejecución:</p>
+        <p class="parrafo_2">o Reglas y procedimientos para la operación de UAS (Drones).</p>
+        <p class="parrafo">o Escenarios estándar.</p>
+        <p class="parrafo_2">‒ Reglamentos delegados:</p>
+        <p class="parrafo_2">o Requisitos técnicos de diseño y fabricación. </p>
+        <p class="parrafo">o Reglas para fabricar UAS y ID electrónica.</p>
+        <p class="parrafo">o Reglas para operadores de terceros países.</p>
+        <p class="parrafo">o Nuevas clases de UAS.</p>
+        <p class="parrafo_2">‒ Otras normas europeas:</p>
+        <p class="parrafo_2">o Protección de datos y privacidad.</p>
+        <p class="parrafo">o Uso del espectro radioeléctrico.</p>
+        <p class="parrafo">o Compatibilidad electromagnética.</p>
+        <p class="parrafo">o Medio ambiente.</p>
+        <p class="parrafo">o Juguetes.</p>
+        <p class="parrafo_2">‒ Reglamentación relativa a: medios aceptables de cumplimiento (AMC). Material guía (GM).</p>
+        <p class="parrafo_2">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo_2">Esté módulo profesional contiene la formación necesaria para desempeñar las funciones de analizar y relacionar los sistemas aéreos no tripulados con tecnologías actuales y sus usos, para que se puedan implementar en trabajos actuales del sector. Desarrolla además los principios aerodinámicos para comprender las características de vuelo de los diferentes sistemas aéreos no tripulados.</p>
+        <p class="parrafo">Las funciones antes citadas incluyen aspectos como:</p>
+        <p class="parrafo_2">‒ Caracterizar sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Relacionar mejoras en la operativa de una empresa con la implantación de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Conocer los fundamentos aerodinámicos que rigen el vuelo de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Conocer la normativa y reglamentación aplicable a sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales a), d), e), r), s), t), u), y v) así como las competencias profesionales y sociales a), c), f), q) r), s), t), u), v), w) y, x) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo_2">‒ La identificación de características de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ El diseño e implementación de sistemas aéreos no tripulados y sus componentes.</p>
+        <p class="parrafo">‒ La aplicación de esos sistemas aéreos no tripulados en las organizaciones y empresas para la mejora de la eficiencia operativa.</p>
+        <p class="parrafo">‒ Los distintos teoremas y principios que afectan al vuelo de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Cálculos matemáticos y resolución de problemas de dinámica de fluidos con sus diferentes unidades de medida.</p>
+        <p class="parrafo">‒ La estabilización de la aeronave, en relación al movimiento tridimensional de la misma.</p>
+        <p class="parrafo">‒ La normativa y reglamentación aplicable a sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Partes y componentes.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 3.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5092.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1.<strong> </strong>Caracteriza estructuras de sistemas aéreos no tripulados relacionándolos con la mejora de la eficiencia operativa según el entorno de trabajo.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado los tipos fundamentales de estructuras de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se ha relacionado los tipos de estructura con las tareas a realizar.</p>
+        <p class="parrafo">c) Se han aplicado las técnicas básicas de fabricación de estructuras.</p>
+        <p class="parrafo">d) Se han aplicado técnicas básicas de ensamblaje de estructuras.</p>
+        <p class="parrafo">e) Se ha relacionado la eficiencia de los sistemas con su estructura.</p>
+        <p class="parrafo">f) Se han comparado las estructuras según tipo de sistema.</p>
+        <p class="parrafo_2">2. Analiza motores de sistemas aéreos no tripulados, asociándolos a las funciones a realizar y al entorno de operación.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado los parámetros básicos de los motores.</p>
+        <p class="parrafo">b) Se ha relacionado el rendimiento del motor con los demás elementos de la aeronave.</p>
+        <p class="parrafo">c) Se han clasificado modelos de motores.</p>
+        <p class="parrafo">d) Se han relacionado los tipos de motores con las estructuras.</p>
+        <p class="parrafo">e) Se han seleccionado los modelos de motor a utilizar.</p>
+        <p class="parrafo">f) Sed han comparado las prestaciones de los motores.</p>
+        <p class="parrafo">g) Se ha valorado la adecuación de los motores a la implementación en el sistema aéreo no tripulado.</p>
+        <p class="parrafo">h) Se ha determinado el potencial de los motores y sus limitaciones.</p>
+        <p class="parrafo">i) Se han identificado los tipos de disfunciones más habituales.</p>
+        <p class="parrafo_2">3. Caracteriza las hélices de sistemas aéreos no tripulados teniendo en cuenta las funciones a realizar y su aplicación práctica.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han determinado los parámetros de comportamiento de las hélices.</p>
+        <p class="parrafo">b) Se han relacionado los modelos de hélice con el entorno de trabajo.</p>
+        <p class="parrafo">c) Se ha valorado la adecuación de las hélices a su montaje en la estructura.</p>
+        <p class="parrafo">d) Se ha justificado el uso de protectores de hélices.</p>
+        <p class="parrafo">e) Se ha determinado el potencial de las hélices.</p>
+        <p class="parrafo">f) Se han determinado las limitaciones de los tipos de hélices.</p>
+        <p class="parrafo">g) Se ha tenido en cuenta la adecuación del tipo de hélice a las funciones del sistema y al entorno de trabajo.</p>
+        <p class="parrafo_2">4. Caracteriza las baterías de sistemas aéreos no tripulados de acuerdo a su aplicación y tiempo estimado de trabajo.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado los parámetros básicos de las baterías.</p>
+        <p class="parrafo">b) Se han determinado los márgenes de funcionamiento aceptables en función de la carga.</p>
+        <p class="parrafo">c) Se ha determinado los modelos de baterías a utilizar según el entorno de trabajo.</p>
+        <p class="parrafo">d) Se ha tenido en cuenta la estructura del sistema en la selección de las baterías.</p>
+        <p class="parrafo">e) Se han determinado las limitaciones de las baterías.</p>
+        <p class="parrafo">f) Se han seleccionado las baterías óptimas en función de la aplicación.</p>
+        <p class="parrafo">g) Se han instalado baterías.</p>
+        <p class="parrafo">h) Se han tenido en cuenta las especificaciones del fabricante en la carga y descarga de las baterías.</p>
+        <p class="parrafo">i) Se han adoptado medidas de seguridad en la manipulación de baterías.</p>
+        <p class="parrafo_2">5. Identifica y describe elementos auxiliares (partes y componentes) de los sistemas aéreos no tripulados teniendo en cuenta su configuración y la legislación vigente.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han clasificado los elementos auxiliares atendiendo a su función.</p>
+        <p class="parrafo">b) Se han relacionado los elementos auxiliares con los diferentes diseños del sistema.</p>
+        <p class="parrafo">c) Se ha descrito la utilidad de la bancada en el sistema.</p>
+        <p class="parrafo">d) Se han identificado los tipos de tren de aterrizaje.</p>
+        <p class="parrafo">e) Se han descrito las tapas y registros en función de la estructura del sistema.</p>
+        <p class="parrafo">f) Se han definido los elementos de seguridad del sistema.</p>
+        <p class="parrafo">g) Se han instalado elementos auxiliares.</p>
+        <p class="parrafo">h) Se ha tenido en cuenta la legislación vigente en relación a los elementos auxiliares.</p>
+        <p class="parrafo_2">
+          <strong>Duración: 25 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo_2">Caracterización de las estructuras «frames» de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Estructuras: </p>
+        <p class="parrafo_2">o Tipos de estructuras:</p>
+        <p class="parrafo_2">• Eficiencia operativa.</p>
+        <p class="parrafo">• Materiales de construcción.</p>
+        <p class="parrafo">• Procesos de construcción.</p>
+        <p class="parrafo">• Ensamblaje de componentes estructurales.</p>
+        <p class="parrafo_2">‒ Relación entre el tipo de estructura y la tarea a realizar.</p>
+        <p class="parrafo">‒ Fabricación de estructuras. Técnicas de fabricación.</p>
+        <p class="parrafo">‒ Ensamblaje de estructuras. Técnicas de ensamblaje.</p>
+        <p class="parrafo">‒ Eficiencia de la estructura. Comparativa entre las diferentes estructuras.</p>
+        <p class="parrafo_2">Caracterización de motores de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Tipos de motores. Funcionamiento. Empuje, cargas y otros factores:</p>
+        <p class="parrafo_2">o Parámetros básicos de los motores.</p>
+        <p class="parrafo">o Rendimiento del motor. Elementos que intervienen en el rendimiento. </p>
+        <p class="parrafo">o Adecuación del motor a la tarea a realizar.</p>
+        <p class="parrafo">o Potencial de los motores.</p>
+        <p class="parrafo">o Limitaciones.</p>
+        <p class="parrafo_2">‒ Selección de motores:</p>
+        <p class="parrafo_2">o Peso de la aeronave. Relación entre empuje y peso.</p>
+        <p class="parrafo">o Eficiencia.</p>
+        <p class="parrafo">o Torque.</p>
+        <p class="parrafo">o Número de polos.</p>
+        <p class="parrafo">o Otros.</p>
+        <p class="parrafo_2">‒ Montaje de motores en las estructuras. Técnicas de aplicación.</p>
+        <p class="parrafo">‒ Acoplamiento motor-hélice. Procedimientos.</p>
+        <p class="parrafo">‒ Identificación de anomalías en el funcionamiento de los motores.</p>
+        <p class="parrafo_2">Caracterización de las hélices de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Parámetros básicos de las hélices:</p>
+        <p class="parrafo_2">o Longitud de las hélices.</p>
+        <p class="parrafo">o Paso de la hélice. Pasos máximo y mínimo.</p>
+        <p class="parrafo">o Otros.</p>
+        <p class="parrafo_2">‒ Tipos de hélices, funcionamiento y conceptos.</p>
+        <p class="parrafo">‒ Protectores de hélices.</p>
+        <p class="parrafo">‒ Montaje de hélices. Procedimientos de montaje.</p>
+        <p class="parrafo_2">Caracterización de las baterías de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Parámetros de las baterías:</p>
+        <p class="parrafo_2">o Voltaje nominal y voltaje máximo.</p>
+        <p class="parrafo">o Capacidad de carga y descarga.</p>
+        <p class="parrafo">o Número de celdas.</p>
+        <p class="parrafo">o Otros.</p>
+        <p class="parrafo_2">‒ Tipos de baterías, funcionamiento y aplicaciones:</p>
+        <p class="parrafo_2">o Ni-Cd (baterías de níquel-cadmio).</p>
+        <p class="parrafo">o Ni-MH (baterías de níquel-metal-hidruro).</p>
+        <p class="parrafo">o Ion-Litio (baterías de iones de litio).</p>
+        <p class="parrafo">o Li-Po (baterías de polímero de litio).</p>
+        <p class="parrafo">o Baterías inteligentes.</p>
+        <p class="parrafo">o Otras.</p>
+        <p class="parrafo_2">‒ Cargadores de baterías. Procedimientos de carga. Seguridad:</p>
+        <p class="parrafo_2">o Instalación de baterías. Técnicas de montaje.</p>
+        <p class="parrafo">o Disfunciones típicas en las baterías.</p>
+        <p class="parrafo">o Cuidado de las baterías.</p>
+        <p class="parrafo_2">Identificación de elementos auxiliares de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Elementos auxiliares. Composición y función:</p>
+        <p class="parrafo_2">o Bancadas:</p>
+        <p class="parrafo_2">• Tipos y aplicaciones. </p>
+        <p class="parrafo">• Técnicas de montaje. </p>
+        <p class="parrafo">• Bancadas vectoriales.</p>
+        <p class="parrafo_2">o Tren de aterrizaje:</p>
+        <p class="parrafo_2">• Tipos y aplicaciones.</p>
+        <p class="parrafo">• Técnicas de montaje.</p>
+        <p class="parrafo_2">o Tapas y registros.</p>
+        <p class="parrafo">o Sistemas de seguridad.</p>
+        <p class="parrafo">o Otros.</p>
+        <p class="parrafo_2">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo_2">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de identificar, seleccionar y relacionar las distintas partes y componentes de sistemas aéreos no tripulados con tecnologías adecuadas en el diseño e implementación de drones, utilizando la documentación técnica y aplicando la normativa vigente para cada entorno especifico.</p>
+        <p class="parrafo">Las funciones antes citadas incluyen aspectos como:</p>
+        <p class="parrafo_2">‒ La caracterización de las estructuras, motores, hélices, baterías y elementos auxiliares de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La fabricación estructuras y partes de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La selección de partes y componentes de cada tipo, aplicación y entorno.</p>
+        <p class="parrafo">‒ La configuración de sistemas aéreos no tripulados. </p>
+        <p class="parrafo">‒ La elaboración de la documentación técnica del sistema.</p>
+        <p class="parrafo">‒ La aplicación de la normativa vigente. </p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales a), f), g), h) i), k), m), n), o), p) q), r), s), t), u), y v), así como las competencias profesionales y sociales a), b), d), e), f), g), h) i), j), k), l), n), ñ), r), s), t), u), v), w) y, x) del curso de especialización. Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos generales del módulo están relacionadas con:</p>
+        <p class="parrafo_2">‒ La caracterización de los distintas partes y componentes de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La fabricación de la estructura y partes de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La aplicación de esos sistemas en las organizaciones para la mejora de la productividad en el sector aplicado.</p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Electrónica y sistemas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS:5.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5093.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1.<strong> </strong>Mide parámetros básicos de distintos tipos de circuitos eléctricos, analizando su funcionamiento y su aplicación en los circuitos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han reconocido los diferentes símbolos de circuitos eléctricos.</p>
+        <p class="parrafo">b) Se han relacionado las principales características de componentes de circuitos eléctricos y su utilización.</p>
+        <p class="parrafo">c) Se han medido parámetros básicos de los diferentes tipos de componentes de circuitos eléctricos.</p>
+        <p class="parrafo">d) Se han realizado montajes de circuitos eléctricos.</p>
+        <p class="parrafo">e) Se han aplicado las normas básicas de seguridad en el manejo de circuitos eléctricos.</p>
+        <p class="parrafo_2">2. Relaciona las aplicaciones del magnetismo con sus aplicaciones en componentes de sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado los conceptos y leyes fundamentales el magnetismo.</p>
+        <p class="parrafo">b) Se ha identificado el movimiento de cargas eléctricas en un campo magnético.</p>
+        <p class="parrafo">c) Se han identificado las aplicaciones del magnetismo.</p>
+        <p class="parrafo">d) Se han caracterizado los motores de corriente alterna y corriente continua identificando sus elementos y las funciones de los mismos.</p>
+        <p class="parrafo">e) Se han caracterizado los generadores describiendo su comportamiento.</p>
+        <p class="parrafo_2">3. Monta circuitos electrónicos, describiendo su funcionamiento y seleccionando los componentes adecuado.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las características y parámetros básicos de los circuitos electrónicos.</p>
+        <p class="parrafo">b) Se han calculado parámetros básicos de circuitos electrónicos.</p>
+        <p class="parrafo">c) Se han identificado los materiales más habituales utilizados en la fabricación de placas de circuitos impresos.</p>
+        <p class="parrafo">d) Se han definido diferentes sistemas de conexionados de placas de circuito impreso en equipos electrónicos.</p>
+        <p class="parrafo">e) Se han montado prototipos en diferentes soportes.</p>
+        <p class="parrafo">f) Se han identificado las averías más habituales de las placas de circuito impreso.</p>
+        <p class="parrafo">g) Se han definido los principios de funcionamiento y características de servomecanismos.</p>
+        <p class="parrafo_2">4. Caracteriza componentes electrónicos del sistema aéreo no tripulado describiendo su funcionamiento.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han reconocido los componentes electrónicos.</p>
+        <p class="parrafo">b) Se han definido los componentes electrónicos.</p>
+        <p class="parrafo">c) Se han definido las aplicaciones más habituales según sus características.</p>
+        <p class="parrafo">d) Se ha identificado la ubicación de los componentes electrónicos.</p>
+        <p class="parrafo">e) Se han configurado los componentes electrónicos.</p>
+        <p class="parrafo_2">5. Analiza el funcionamiento de los sistemas de comunicaciones, describiendo los principios de funcionamiento de los componentes que lo constituyen y su aportación al conjunto.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido los componentes del sistema de comunicaciones.</p>
+        <p class="parrafo">b) Se han identificado los parámetros principales de un sistema de comunicaciones.</p>
+        <p class="parrafo">c) Se han relacionado diferentes usos de sistemas de comunicaciones.</p>
+        <p class="parrafo">d) Se ha realizado el montaje de antenas y otros componentes.</p>
+        <p class="parrafo">e) Se han identificado problemas de alcance y calidad en sistemas de comunicaciones.</p>
+        <p class="parrafo_2">6. Define el funcionamiento de distintos sensores describiendo sus características y usos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido los sensores «payload» que pueden instalarse en un sistema aéreo no tripulado.</p>
+        <p class="parrafo">b) Se han relacionado diferentes usos de sensores.</p>
+        <p class="parrafo">c) Se ha especificado el funcionamiento de cada tipo de sensor.</p>
+        <p class="parrafo">d) Se ha realizado el montaje de sensores y otros componentes relacionados.</p>
+        <p class="parrafo">e) Se han identificado problemas de uso y configuración de sensores instalados.</p>
+        <p class="parrafo_2">
+          <strong>Duración: 45 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo_2">Fundamentos de circuitos eléctricos:</p>
+        <p class="parrafo_2">‒ Terminología eléctrica: Los siguientes términos, sus unidades y los factores que los afectan: </p>
+        <p class="parrafo_2">o Diferencia de potencial.</p>
+        <p class="parrafo">o Fuerza electromotriz.</p>
+        <p class="parrafo">o Tensión.</p>
+        <p class="parrafo">o Intensidad de la corriente.</p>
+        <p class="parrafo">o Resistencia.</p>
+        <p class="parrafo">o Conductancia.</p>
+        <p class="parrafo">o Carga.</p>
+        <p class="parrafo">o Flujo de corriente convencional.</p>
+        <p class="parrafo">o Flujo de electrones. </p>
+        <p class="parrafo_2">‒ Circuitos de corriente continua:</p>
+        <p class="parrafo_2">o Ley de Ohm, Leyes de Kirchoff sobre tensión e intensidad.</p>
+        <p class="parrafo">o Cálculos realizados usando las leyes anteriores para hallar la resistencia, la tensión y la intensidad.</p>
+        <p class="parrafo">o Resistencia interna de una fuente de alimentación.</p>
+        <p class="parrafo_2">‒ Resistencia y resistores:</p>
+        <p class="parrafo_2">o Resistencia y factores que la afectan: Resistencia específica, código de colores de resistores, valores y tolerancias, valores nominales preferidos, especificaciones de potencia, resistores en serie y en paralelo, cálculo de la resistencia total usando resistores en serie, en paralelo y combinaciones en serie y en paralelo, funcionamiento y utilización de potenciómetros y reóstatos, funcionamiento del puente de Wheatstone.</p>
+        <p class="parrafo_2">‒ Potencia: Potencia, trabajo y energía (cinética y potencial), disipación de potencia por un resistor, fórmula de la potencia, cálculos con potencia, trabajo y energía.</p>
+        <p class="parrafo_2">Magnetismo en componentes de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Campo magnético.</p>
+        <p class="parrafo">‒ Movimiento de cargas eléctricas en un campo magnético.</p>
+        <p class="parrafo">‒ Electromagnetismo: </p>
+        <p class="parrafo_2">o Inducción.</p>
+        <p class="parrafo">o Aplicaciones.</p>
+        <p class="parrafo_2">‒ Leyes fundamentales.</p>
+        <p class="parrafo">‒ Fuentes de campos magnéticos.</p>
+        <p class="parrafo">‒ Motores eléctricos AC y DC.</p>
+        <p class="parrafo">‒ Generadores.</p>
+        <p class="parrafo_2">Fundamentos de circuitos electrónicos:</p>
+        <p class="parrafo_2">‒ Descripción y funcionamiento de circuitos integrados. </p>
+        <p class="parrafo">‒ Descripción y funcionamiento de circuitos impresos.</p>
+        <p class="parrafo">‒ Servomecanismos: reductores, diferencial, regulación y par y transformadores.</p>
+        <p class="parrafo_2">Caracterización de componentes electrónicos en sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Controlador electrónico de velocidad. Descripción, tipos y funcionamiento.</p>
+        <p class="parrafo">‒ Circuito de eliminación de batería. Descripción, tipos y funcionamiento.</p>
+        <p class="parrafo">‒ Receptores. Descripción, tipos y funcionamiento.</p>
+        <p class="parrafo">‒ Servos. Descripción, tipos y funcionamiento.</p>
+        <p class="parrafo">‒ Controlador de vuelo. Descripción, tipos y funcionamiento. Autopilotos.</p>
+        <p class="parrafo">‒ Otros componentes electrónicos.</p>
+        <p class="parrafo_2">Sistemas de comunicaciones:</p>
+        <p class="parrafo_2">‒ Antenas, alcance y calidad de señal.</p>
+        <p class="parrafo">‒ Requisitos y limitaciones físicas.</p>
+        <p class="parrafo">‒ Características y prestaciones en función de la frecuencia y la modulación.</p>
+        <p class="parrafo">‒ Influencia de materiales y apantallamiento.</p>
+        <p class="parrafo_2">Funcionamiento de Sensores payload:</p>
+        <p class="parrafo_2">‒ Sensores de sistemas aéreos no tripulados: </p>
+        <p class="parrafo_2">o Cámaras.</p>
+        <p class="parrafo">o LIDAR.</p>
+        <p class="parrafo">o Multiespectral.</p>
+        <p class="parrafo">o Radar.</p>
+        <p class="parrafo">o Sonar.</p>
+        <p class="parrafo">o Ultrasonidos.</p>
+        <p class="parrafo">o Otros.</p>
+        <p class="parrafo_2">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo_2">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de planificación y realización de planos de circuitos eléctricos y electrónicos y componentes electrónicos de sistemas aéreos no tripulados, mediante programas informáticos, teniendo en cuenta los sistemas de comunicación, sensores y tecnologías adecuadas según tipo de proyecto, utilizando la documentación técnica o del proyecto y aplicando la normativa vigente para cada entorno especifico.</p>
+        <p class="parrafo_2">Las funciones antes citadas incluyen aspectos como:</p>
+        <p class="parrafo_2">‒ La interpretación de planos de montaje de los sistemas que componen los drones. </p>
+        <p class="parrafo">‒ El montaje y funcionamiento de circuitos eléctricos y electrónicos en sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La determinación de parámetros básicos de circuitos eléctricos y electrónicos en sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La detección de interferencias magnéticas de componentes en sistemas aéreos no tripulados en el entorno.</p>
+        <p class="parrafo">‒ La determinación de sistemas de comunicaciones y sensores adecuadas según aplicación.</p>
+        <p class="parrafo">‒ La aplicación de la normativa vigente y documentación del proyecto. </p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales a), f), g), h) k), l), o), p) r), s), t), u), y v), así como las competencias profesionales y sociales a), b), e), g), h) i), k), l), n), ñ), o), p) r), s), t), u), v), w) y, x) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos generales del módulo están relacionadas con:</p>
+        <p class="parrafo_2">‒ La elaboración de planos de circuitos eléctricos y electrónicos de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ El montaje y verificación de circuitos eléctricos y electrónicos y otros elementos de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ El análisis del magnetismo en los sistemas aéreos no tripulados. </p>
+        <p class="parrafo">‒ El análisis y valoración de los sistemas de comunicación adecuados. </p>
+        <p class="parrafo">‒ La verificación de la funcionalidad de los elementos integrados en el sistema. </p>
+        <p class="parrafo">‒ La selección de la normativa vigente y la documentación técnica y administrativa. </p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Configuración y control.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 5.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código:5094.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1.<strong> </strong>Caracteriza sistemas de control de sistemas aéreos no tripulados relacionándolos con el sistema y la eficiencia operativa.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado los principios fundamentales de los sistemas de control.</p>
+        <p class="parrafo">b) Se han identificado las técnicas básicas de funcionamiento de un sistema de control.</p>
+        <p class="parrafo">c) Se ha relacionado la eficiencia de los sistemas de control con los distintos sistemas aéreos no tripulados.</p>
+        <p class="parrafo">d) Se han determinado las etapas de sistemas de control de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">e) Se ha tenido en cuenta la documentación técnica y normativa vigente en el control de drones.</p>
+        <p class="parrafo_2">2. Utiliza sistemas de control de sistemas aéreos no tripulados, aplicando protocolos establecidos en la documentación técnica y normativa.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han determinado los requisitos de utilización de sistemas de control.</p>
+        <p class="parrafo">b) Se han clasificado modelos de sistemas de control.</p>
+        <p class="parrafo">c) Se ha caracterizado la utilización de sistemas de control.</p>
+        <p class="parrafo">d) Se han valorado la adecuación de los sistemas de control al modelo de sistema aéreo no tripulado a utilizar.</p>
+        <p class="parrafo">e) Se ha elaborado la configuración de sistemas de control.</p>
+        <p class="parrafo">f) Se ha verificado la configuración del sistema de control.</p>
+        <p class="parrafo_2">3. Relaciona la automatización de sistemas de control con sus aplicaciones determinando su potencial e identificando sus limitaciones.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha caracterizado la automatización de sistemas de control.</p>
+        <p class="parrafo">b) Se ha justificado el papel de la automatización de sistemas de control.</p>
+        <p class="parrafo">c) Se ha determinado el potencial de las técnicas existentes de automatización, así como sus limitaciones.</p>
+        <p class="parrafo">d) Se ha descrito el funcionamiento de sistemas de automatización.</p>
+        <p class="parrafo">e) Se ha elaborado la configuración de sistemas de automatización de control.</p>
+        <p class="parrafo_2">4. Identifica disfunciones y averías de sistemas de control y automatización, evaluando y seleccionando soluciones o alternativas que optimicen el diseño o la implementación.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han recopilado los problemas de los sistemas de control y automatización.</p>
+        <p class="parrafo">b) Se han buscado soluciones a las disfunciones identificadas.</p>
+        <p class="parrafo">c) Se han valorado las características diferenciadoras de las variables disponibles en los sistemas de control y automatización.</p>
+        <p class="parrafo">d) Se han evaluado diferentes opciones en el diseño e implementación de sistemas de control y automatización.</p>
+        <p class="parrafo_2">
+          <strong>Duración: 45 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo_2">Caracterización de sistemas de control:</p>
+        <p class="parrafo_2">‒ Fundamentos de los sistemas de control.</p>
+        <p class="parrafo">‒ Etapas para el control de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Campos de aplicaciones.</p>
+        <p class="parrafo">‒ Normativa vigente de aplicación. </p>
+        <p class="parrafo_2">Utilización de sistemas de control:</p>
+        <p class="parrafo_2">‒ Protocolos de implementación de sistemas de control.</p>
+        <p class="parrafo">‒ Modelos de sistemas de control. Técnicas de sistemas de control. </p>
+        <p class="parrafo">‒ Componentes básicos de un sistema de control.</p>
+        <p class="parrafo">‒ Tipos de sistemas de control.</p>
+        <p class="parrafo">‒ Configuración de sistemas de control.</p>
+        <p class="parrafo">‒ Técnicas de verificación de sistemas de control.</p>
+        <p class="parrafo_2">Automatización del sistema de control:</p>
+        <p class="parrafo_2">‒ Componentes básicos de un sistema de automatización.</p>
+        <p class="parrafo">‒ Tipos de sistemas de automatización.</p>
+        <p class="parrafo">‒ Configuración de sistemas de automatización.</p>
+        <p class="parrafo">‒ Técnicas de verificación de sistemas de automatización.</p>
+        <p class="parrafo_2">Problemas de sistemas de control y automatización:</p>
+        <p class="parrafo_2">‒ Métodos en la resolución de problemas de sistemas de control y automatización. </p>
+        <p class="parrafo">‒ Propuesta de soluciones.</p>
+        <p class="parrafo">‒ Interpretación de variables.</p>
+        <p class="parrafo">‒ Comprobación de averías y disfunciones.</p>
+        <p class="parrafo">‒ Optimización en el diseño e implementación de sistemas de control y automatización. </p>
+        <p class="parrafo_2">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo_2">Este módulo profesional contiene la formación necesaria para desempeñar las funciones de seleccionar, optimizar y analizar los sistemas de control y configuración de sistemas aéreos no tripulados más adecuados según método de control.</p>
+        <p class="parrafo">Las funciones antes citadas incluyen aspectos como:</p>
+        <p class="parrafo_2">‒ La determinación de los sistemas de control de drones.</p>
+        <p class="parrafo">‒ La aplicación del método más adecuado según tipo de sistemas aéreo no tripulado.</p>
+        <p class="parrafo">‒ La relación entre la automatización y aplicaciones de sistemas de control.</p>
+        <p class="parrafo">‒ La configuración del sistema de control. </p>
+        <p class="parrafo">‒ La optimización de sistemas de control en el diseño e implementación ante las limitaciones o problemas detectados.</p>
+        <p class="parrafo">‒ La aplicación de la normativa vigente y documentación del proyecto. </p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales a), g), h), i), j), k), m), n), ñ), o), p) q), r), s), t), u), y v) así como las competencias profesionales y sociales a), b), d), e), f), h) i), j), k), l), m), n), ñ), r), s), t), u), v), w) y, x) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos generales del módulo están relacionadas con:</p>
+        <p class="parrafo_2">‒ La caracterización de sistemas de configuración y control de sistemas aéreos no tripulados. </p>
+        <p class="parrafo">‒ La aplicación de protocolos y técnicas en los sistemas de control y automatización. </p>
+        <p class="parrafo">‒ La aplicación de técnicas de automatización del sistema de control.</p>
+        <p class="parrafo">‒ El análisis de resolución de problemas de sistemas de control, evaluando y seleccionando las distintas alternativas. </p>
+        <p class="parrafo">‒ La optimización del diseño o la implementación de sistemas.</p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Mantenimiento y pruebas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 7.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5095.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1.<strong> </strong>Aplica criterios de uso y normas de seguridad en las actividades que se desarrollan en el taller, analizando los trabajos que hay que realizar, identificando los riesgos asociados y las medidas y equipos para prevenirlos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las normas de seguridad y de uso en el taller.</p>
+        <p class="parrafo">b) Se han identificado los riesgos inherentes a los procesos y manejo de equipos y máquinas.</p>
+        <p class="parrafo">c) Se han aplicado las normas del taller en el uso y control de las herramientas y materiales.</p>
+        <p class="parrafo">d) Se ha verificado la calibración de los equipos y herramientas usados en las prácticas, según estándares de calibración exigidos.</p>
+        <p class="parrafo">e) Se han relacionado las precauciones y medidas de seguridad que se deben tomar cuando se trabaja con electricidad, gases, aceites, combustibles y otros productos químicos.</p>
+        <p class="parrafo">f) Se han descrito las acciones o protocolos que se deben realizar en caso de una incidencia, incendio, quemaduras, intoxicación, entre otros.</p>
+        <p class="parrafo">g) Se ha cumplido la normativa vigente de prevención de riesgos laborales en las operaciones realizadas.</p>
+        <p class="parrafo_2">2. Realiza operaciones con herramientas y equipos de comprobación usados en el mantenimiento de sistemas aéreos no tripulados, identificando las características de funcionamiento de las herramientas y equipos de medida utilizados.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han determinado las herramientas y equipos a utilizar en un sistema aéreo no tripulado.</p>
+        <p class="parrafo">b) Se han realizado medidas y comprobaciones de partes y componentes de un sistema aéreo no tripulado.</p>
+        <p class="parrafo">c) Se han caracterizado los materiales metálicos, aplicando tratamientos necesarios y realizando reparación de daños.</p>
+        <p class="parrafo">d) Se han caracterizado los materiales compuestos realizando reparación de daños.</p>
+        <p class="parrafo">e) Se han caracterizado polímeros realizando reparación de daños.</p>
+        <p class="parrafo">f) Se han realizado tratamientos superficiales sobre distintos sustratos.</p>
+        <p class="parrafo_2">3. Realiza operaciones de desmontaje, inspección, reparación y montaje, seleccionando los procedimientos y métodos de trabajo.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado defectos utilizando métodos de inspección adecuados.</p>
+        <p class="parrafo">b) Se han realizado desmontajes y montajes de distintas partes y componentes del sistema aéreo no tripulado.</p>
+        <p class="parrafo">c) Se han realizado reparaciones de partes y componentes del sistema aéreo no tripulado.</p>
+        <p class="parrafo">d) Se ha justificado la reparación aplicable a cada defecto existente del sistema aéreo no tripulado.</p>
+        <p class="parrafo">e) Se han realizado revisiones y pruebas aplicables al sistema aéreo no tripulado.</p>
+        <p class="parrafo">f) Se han descrito revisiones y pruebas periódicas, así como directivas de aeronavegabilidad.</p>
+        <p class="parrafo_2">4. Realiza operaciones de calibración y actualización de un sistema aéreo no tripulado, aplicando los procedimientos establecidos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han determinado los protocolos de calibración según tipo de elemento.</p>
+        <p class="parrafo">b) Se han llevado a cabo tareas de calibración y ajuste de elementos existentes en el sistema aéreo no tripulado.</p>
+        <p class="parrafo">c) Se han realizado pruebas de verificación de ajustes de los elementos del sistema.</p>
+        <p class="parrafo">d) Se han llevado a cabo tareas de actualización de componentes existentes en el sistema aéreo no tripulado.</p>
+        <p class="parrafo">e) Se ha justificado la necesidad de realizar calibraciones y actualizaciones de los sistemas y componentes del sistema aéreo no tripulado.</p>
+        <p class="parrafo_2">5. Realiza tareas de mantenimiento de los sistemas y componentes del sistema aéreo no tripulado, analizando y seleccionando distintos tipos de planes.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha determinado el tipo de mantenimiento a realizar.</p>
+        <p class="parrafo">b) Se han seleccionado los procedimientos de trabajo que hay que aplicar en las tareas de mantenimiento.</p>
+        <p class="parrafo">c) Se han realizado tareas de mantenimiento en sistemas y componentes del sistema aéreo no tripulado.</p>
+        <p class="parrafo">d) Se han realizado tareas de ajuste en sistemas y componentes del sistema aéreo no tripulado.</p>
+        <p class="parrafo">e) Se han detectado averías o disfunciones frecuentes en el sistema aéreo no tripulado.</p>
+        <p class="parrafo_2">6. Realiza pruebas de los sistemas y componentes del sistema aéreo no tripulado, configurando e integrando elementos según protocolo establecido.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han seleccionado los procedimientos de trabajo que hay que aplicar en las pruebas del sistema aéreo no tripulado.</p>
+        <p class="parrafo">b) Se han realizado pruebas en sistemas y componentes del sistema aéreo no tripulado.</p>
+        <p class="parrafo">c) Se han observado los datos obtenidos de las pruebas realizadas.</p>
+        <p class="parrafo">d) Se han analizado los datos de las pruebas para la toma de decisiones en las organizaciones y mejora de la eficiencia operativa.</p>
+        <p class="parrafo">e) Se han realizado las pruebas en condiciones de seguridad.</p>
+        <p class="parrafo_2">
+          <strong>Duración: 60 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo_2">Aplicación de normas de seguridad y prevención de riesgos laborales en sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Prevención de riesgos laborales:</p>
+        <p class="parrafo_2">o Riesgos inherentes a los procesos y manejo de equipos y máquinas.</p>
+        <p class="parrafo">o Prevención y protección colectiva. Equipos de protección individual.</p>
+        <p class="parrafo">o Señalización de seguridad en el taller.</p>
+        <p class="parrafo">o Señalización de seguridad en trabajos «in situ».</p>
+        <p class="parrafo">o Fichas de seguridad.</p>
+        <p class="parrafo_2">‒ Aspectos de las prácticas laborales seguras, incluidas las precauciones que se deben tomar cuando se trabaja con electricidad, gases, aceites, combustibles y productos químicos.</p>
+        <p class="parrafo">‒ Protocolos o acciones que hay que llevar a cabo en caso de incendio, quemaduras, intoxicación, entre otros.</p>
+        <p class="parrafo">‒ Normativa de aplicación.</p>
+        <p class="parrafo_2">Realización de operaciones con herramientas, materiales y tratamientos superficiales:</p>
+        <p class="parrafo_2">‒ Herramientas, equipos y materiales:</p>
+        <p class="parrafo_2">o Tipos comunes de herramientas.</p>
+        <p class="parrafo">o Puesta a punto de herramientas, equipos y materiales.</p>
+        <p class="parrafo_2">‒ Equipos de medición y comprobación. Protocolos de actuación. </p>
+        <p class="parrafo">‒ Materiales metálicos utilizados, tratamientos y reparación de daños.</p>
+        <p class="parrafo">‒ Materiales compuestos utilizados y reparación de daños.</p>
+        <p class="parrafo">‒ Polímeros utilizados y reparación de daños.</p>
+        <p class="parrafo">‒ Tratamientos superficiales y su aplicación.</p>
+        <p class="parrafo_2">Realización de operaciones de desmontaje, inspección, reparación y montaje:</p>
+        <p class="parrafo_2">‒ Técnicas de desmontar, reparar y montar sistemas aéreos no tripulados. </p>
+        <p class="parrafo">‒ Puesta en servicio de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Tipos de defectos y técnicas de inspección.</p>
+        <p class="parrafo">‒ Revisiones y pruebas periódicas: después del montaje, diaria, servicio, anual, general, chequeo de carga de pago, otras revisiones y directivas de aeronavegabilidad.</p>
+        <p class="parrafo_2">Realización de operaciones de calibrado y actualización de sistemas aéreos no tripulados:</p>
+        <p class="parrafo_2">‒ Protocolos de calibración y ajuste de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Elementos de ajuste. Necesidad de calibración y actualización:</p>
+        <p class="parrafo_2">o Controlador de vuelo.</p>
+        <p class="parrafo">o Transmisor.</p>
+        <p class="parrafo">o Controlador electrónico de velocidad, ESC.</p>
+        <p class="parrafo">o Otros elementos.</p>
+        <p class="parrafo_2">‒ Actualización del Software.</p>
+        <p class="parrafo">‒ Protocolos de verificación y funcionamiento de actualizaciones.</p>
+        <p class="parrafo_2">Realización de actividades de mantenimiento de componentes del sistema aéreo no tripulado:</p>
+        <p class="parrafo_2">‒ Mantenimiento de sistemas aéreo no tripulado. Tipos de mantenimiento. Planificación según tipo de elemento.</p>
+        <p class="parrafo">‒ Protocolos de actuación en el mantenimiento según tipología en:</p>
+        <p class="parrafo_2">o Baterías, carga, equilibrado y seguridad.</p>
+        <p class="parrafo">o Hélices.</p>
+        <p class="parrafo">o Motores.</p>
+        <p class="parrafo">o Componentes electrónicos.</p>
+        <p class="parrafo">o Sensores.</p>
+        <p class="parrafo">o Otros elementos.</p>
+        <p class="parrafo_2">‒ Análisis de averías o disfunciones frecuentes y su resolución.</p>
+        <p class="parrafo_2">Realización de pruebas simuladas de los sistemas y componentes del sistema aéreo no tripulado:</p>
+        <p class="parrafo_2">‒ Pruebas en sistemas y componentes del sistema aéreo no tripulado. Tipos de pruebas.</p>
+        <p class="parrafo">‒ Protocolos de actuación en las pruebas.</p>
+        <p class="parrafo">‒ Configuración e integración de elementos en las pruebas.</p>
+        <p class="parrafo">‒ Datos obtenidos en las pruebas realizadas.</p>
+        <p class="parrafo">‒ Análisis de datos de las pruebas para la toma de decisiones en las organizaciones. Eficiencia operativa de las pruebas.</p>
+        <p class="parrafo">‒ Seguridad en las pruebas. Principios legales y éticos.</p>
+        <p class="parrafo_2">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo_2">Este módulo profesional contiene la información necesaria para desempeñar las funciones de mantenimiento de sistemas aéreos no tripulados, así como la realización de pruebas para la mejora de la eficiencia operativa en las organizaciones, aplicando la normativa vigente en condiciones de seguridad.</p>
+        <p class="parrafo">Las funciones antes citadas incluyen como:</p>
+        <p class="parrafo_2">‒ Planificar y realizar los planes de mantenimiento de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Poner a punto de herramientas, equipos o materiales en la realización de operaciones de desmontaje, reparación, montaje o inspección de los sistemas. </p>
+        <p class="parrafo">‒ Puesta en servicio de componentes, elementos y partes de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Aplicar normas de seguridad en la realización operaciones tanto en las operaciones de mantenimiento como en las pruebas, con el objetivo de la mejora de la eficiencia operativa. </p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales h) j), k), l), m), n), ñ), o), p) q), r), s), t), u), y v) así como las competencias profesionales y sociales a), b), c), d), e), f), h) j), k), l), m), n), ñ), o), p) r), s), t), u), v), w) y, x) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo_2">‒ La aplicación de normas de seguridad y prevención de riesgos laborales en las actividades.</p>
+        <p class="parrafo">‒ La puesta a punto y en servicio de las herramientas, equipos, materiales y equipos de medida para su utilización en las distintas fases de un proyecto.</p>
+        <p class="parrafo">‒ La realización de operaciones de desmontaje, montaje, reparación, mantenimiento, inspección, calibración y actualización, entre otras, de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La realización de pruebas de sistemas aéreos para la mejora de la eficiencia operativa, diseño e implementación de los mismos. </p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Aplicaciones profesionales.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 2.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código:5096.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1.<strong> </strong>Selecciona sistemas aéreos no tripulados, aplicándolos a la ingeniería civil.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las principales aplicaciones en ingeniería civil de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se ha relacionado la aplicación del sistema aéreo no tripulado con los sistemas de control y su carga de pago.</p>
+        <p class="parrafo">c) Se han evaluado los riesgos y medidas de prevención que se requieren para estas aplicaciones.</p>
+        <p class="parrafo">d) Se han definido las prestaciones o servicios que se pueden realizar con sistemas aéreos no tripulados en empresas, organizaciones o entidades de la ingeniería civil.</p>
+        <p class="parrafo">e) Se han caracterizado los agentes, usuarios, gestores y proveedores, entre otros, de cada sector implicado.</p>
+        <p class="parrafo">f) Se ha identificado el marco normativo y de regulación de las operaciones que se pueden llevar a cabo.</p>
+        <p class="parrafo_2">2. Selecciona sistemas aéreos no tripulados, aplicándolos en la gestión de eventos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las principales aplicaciones en eventos de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se ha relacionado la aplicación del sistema aéreo no tripulado con los sistemas de control y su carga de pago.</p>
+        <p class="parrafo">c) Se han evaluado los riesgos y medias de prevención que se requieren para estas aplicaciones.</p>
+        <p class="parrafo">d) Se han definido las prestaciones o servicios que se pueden realizar con sistemas aéreos no tripulados en las empresas, organizaciones o entidades de la gestión de eventos.</p>
+        <p class="parrafo">e) Se han caracterizado los agentes, usuarios, gestores y proveedores, entre otros, de cada sector implicado.</p>
+        <p class="parrafo">f) Se ha identificado el marco normativo y de regulación de las operaciones que se pueden llevar a cabo.</p>
+        <p class="parrafo_2">3. Selecciona sistemas aéreos no tripulados, aplicándolos en emergencias.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las principales aplicaciones en emergencias de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se ha relacionado la aplicación del sistema aéreo no tripulado con los sistemas de control y su carga de pago.</p>
+        <p class="parrafo">c) Se han evaluado los riesgos y medias de prevención que se requieren para estas aplicaciones.</p>
+        <p class="parrafo">d) Se han definido las prestaciones o servicios que se pueden realizar con sistemas aéreos no tripulados de las empresas, organizaciones o entidades de emergencias.</p>
+        <p class="parrafo">e) Se han caracterizado los agentes, usuarios, gestores y proveedores, entre otros, de cada sector implicado.</p>
+        <p class="parrafo">f) Se ha identificado el marco normativo y de regulación de las operaciones que se pueden llevar a cabo.</p>
+        <p class="parrafo_2">4. Selecciona sistemas aéreos no tripulados, aplicándolos en investigación.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las principales aplicaciones en investigación de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se ha relacionado la aplicación del sistema aéreo no tripulado con los sistemas de control y su carga de pago.</p>
+        <p class="parrafo">c) Se han evaluado los riesgos y medias de prevención que se requieren para estas aplicaciones.</p>
+        <p class="parrafo">d) Se han definido las prestaciones o servicios que se pueden realizar con sistemas aéreos no tripulados en empresas, organizaciones o entidades dedicadas a la investigación.</p>
+        <p class="parrafo">e) Se han caracterizado los agentes, usuarios, gestores y proveedores, entre otros, de cada sector implicado.</p>
+        <p class="parrafo">f) Se ha identificado el marco normativo y de regulación de las operaciones que se pueden llevar a cabo.</p>
+        <p class="parrafo_2">5. Selecciona sistemas aéreos no tripulados, aplicándolos en otros sectores.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado las principales aplicaciones en otras aplicaciones de los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se ha relacionado la aplicación del sistema aéreo no tripulado con los sistemas de control y su carga de pago.</p>
+        <p class="parrafo">c) Se han evaluado los riesgos y medias de prevención que se requieren para estas aplicaciones.</p>
+        <p class="parrafo">d) Se han definido las prestaciones o servicios que se pueden realizar con sistemas aéreos no tripulados en empresas, organizaciones o entidades de otros sectores.</p>
+        <p class="parrafo">e) Se han caracterizado los agentes, usuarios, gestores y proveedores, entre otros, de cada sector implicado.</p>
+        <p class="parrafo">f) Se ha identificado el marco normativo y de regulación de las operaciones que se pueden llevar a cabo.</p>
+        <p class="parrafo_2">
+          <strong>Duración: 15 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo_2">Sistemas aéreos no tripulados aplicados en la ingeniería civil:</p>
+        <p class="parrafo_2">‒ Aplicaciones de sistemas aéreos no tripulados en ingeniería civil:</p>
+        <p class="parrafo_2">o Cartografía.</p>
+        <p class="parrafo">o Prospección y explotación de recursos minerales.</p>
+        <p class="parrafo">o Hidrológicas.</p>
+        <p class="parrafo">o Agricultura.</p>
+        <p class="parrafo">o Masas forestales.</p>
+        <p class="parrafo">o Control de obras y avaluación de impactos.</p>
+        <p class="parrafo">o Patrimonio y herencia cultural.</p>
+        <p class="parrafo">o Líneas eléctricas.</p>
+        <p class="parrafo">o Auditorías energéticas.</p>
+        <p class="parrafo">o Inspecciones de infraestructuras.</p>
+        <p class="parrafo_2">‒ Agentes implicados: gestores, proveedores, usuarios, entre otros. </p>
+        <p class="parrafo">‒ Servicios y prestaciones.</p>
+        <p class="parrafo">‒ Beneficios, barreras y riesgos de estas herramientas.</p>
+        <p class="parrafo">‒ Sistemas de control y carga de pago.</p>
+        <p class="parrafo">‒ Marco normativo y regulatorio de las operaciones, según tipo de sector.</p>
+        <p class="parrafo_2">Sistemas aéreos no tripulados aplicados en la gestión de eventos:</p>
+        <p class="parrafo_2">‒ Aplicaciones de sistemas aéreos no tripulados en eventos:</p>
+        <p class="parrafo_2">o Periodismo.</p>
+        <p class="parrafo">o Fotografía aérea.</p>
+        <p class="parrafo">o Control.</p>
+        <p class="parrafo">o Turismo.</p>
+        <p class="parrafo_2">‒ Agentes implicados: gestores, proveedores, usuarios, entre otros. </p>
+        <p class="parrafo">‒ Servicios y prestaciones.</p>
+        <p class="parrafo">‒ Beneficios, barreras y riesgos de estas herramientas.</p>
+        <p class="parrafo">‒ Sistemas de control y carga de pago.</p>
+        <p class="parrafo">‒ Marco normativo y regulatorio de las operaciones, según tipo de sector.</p>
+        <p class="parrafo_2">Sistemas aéreos no tripulados aplicados en emergencias:</p>
+        <p class="parrafo_2">‒ Aplicaciones de sistemas aéreos no tripulados en emergencias:</p>
+        <p class="parrafo_2">o Extinción de incendios.</p>
+        <p class="parrafo">o Búsqueda y rescate.</p>
+        <p class="parrafo">o Catástrofes.</p>
+        <p class="parrafo">o Otras. </p>
+        <p class="parrafo_2">‒ Agentes implicados: gestores, proveedores, usuarios, entre otros. </p>
+        <p class="parrafo">‒ Servicios y prestaciones.</p>
+        <p class="parrafo">‒ Beneficios, barreras y riesgos de estas herramientas.</p>
+        <p class="parrafo">‒ Sistemas de control y carga de pago.</p>
+        <p class="parrafo">‒ Marco normativo y regulatorio de las operaciones, según tipo de sector.</p>
+        <p class="parrafo_2">Sistemas aéreos no tripulados aplicados en investigación:</p>
+        <p class="parrafo_2">‒ Aplicaciones de sistemas aéreos no tripulados en investigación:</p>
+        <p class="parrafo_2">o Control de calidad del aire.</p>
+        <p class="parrafo">o Estudio de datos atmosféricos.</p>
+        <p class="parrafo">o Trabajos colaborativos.</p>
+        <p class="parrafo_2">‒ Agentes implicados: gestores, proveedores, usuarios, entre otros.</p>
+        <p class="parrafo">‒ Servicios y prestaciones.</p>
+        <p class="parrafo">‒ Beneficios, barreras y riesgos de estas herramientas.</p>
+        <p class="parrafo">‒ Sistemas de control y carga de pago.</p>
+        <p class="parrafo">‒ Marco normativo y regulatorio de las operaciones, según tipo de sector.</p>
+        <p class="parrafo_2">Sistemas aéreos no tripulados aplicados en otros sectores:</p>
+        <p class="parrafo_2">‒ Otras aplicaciones:</p>
+        <p class="parrafo_2">o Transporte mercancías.</p>
+        <p class="parrafo">o Arqueología.</p>
+        <p class="parrafo">o Geología.</p>
+        <p class="parrafo">o Vigilancia.</p>
+        <p class="parrafo">o Manipulación de materiales nocivos.</p>
+        <p class="parrafo">o Juguetes.</p>
+        <p class="parrafo">o Otros.</p>
+        <p class="parrafo_2">‒ Agentes implicados: gestores, proveedores, usuarios, entre otros. </p>
+        <p class="parrafo">‒ Servicios y prestaciones.</p>
+        <p class="parrafo">‒ Beneficios, barreras y riesgos de estas herramientas.</p>
+        <p class="parrafo">‒ Sistemas de control y carga de pago.</p>
+        <p class="parrafo">‒ Marco normativo y regulatorio de las operaciones, según tipo de sector.</p>
+        <p class="parrafo_2">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo_2">Esté módulo profesional contiene la información necesaria para desempeñar las funciones de seleccionar sistemas aéreos no tripulados para su aplicación en distintos sectores actuales o futuros y relacionar la mejora de la eficiencia operativa de las organizaciones y empresas que se pueden implementar aplicando principios legales y éticos.</p>
+        <p class="parrafo">Las funciones antes citadas incluyen como:</p>
+        <p class="parrafo_2">‒ Caracterizar y relacionar los sistemas aéreos no tripulados con las aplicaciones de esos sistemas en sectores actuales o futuros.</p>
+        <p class="parrafo">‒ Determinar la interrelación o coordinación entre los agentes o actores implicados en el diseño o la implementación de los sistemas. </p>
+        <p class="parrafo">‒ Identificar los beneficios riesgos y barreras del uso de estas herramientas. </p>
+        <p class="parrafo">‒ Aplicar la normativa y regulación de las operaciones en la prestación de servicios por parte de las empresas, organizaciones y entidades. </p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales b), c), d), e), f), j), r), s), t), u), y, v) así como las competencias profesionales y sociales a), b), c), d), q), r), s), t), u), v), w) y, x) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo_2">‒ La selección de los sistemas aéreos no tripulados según tipo sector.</p>
+        <p class="parrafo">‒ La aplicación de esos sistemas aéreos no tripulados en las organizaciones y empresas o entidades para la mejora de la eficiencia operativa y económica.</p>
+        <p class="parrafo">‒ La identificación de los agentes o actores implicados en el diseño o implementación de esos sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La identificación de los beneficios, riesgos y barreras del uso de estas herramientas. </p>
+        <p class="parrafo">‒ La selección y la aplicación de la normativa y regulación de las operaciones en las prestaciones o servicios. </p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Legislación y procedimientos de aplicación.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 3.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5097.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1.<strong> </strong>Caracteriza el marco normativo interpretando los reglamentos aplicables.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido la estructura y funciones del organismo que regula la normativa aeronáutica.</p>
+        <p class="parrafo">b) Se han definido los objetivos principales del organismo que regula la normativa aeronáutica.</p>
+        <p class="parrafo">c) Se han diferenciado las competencias principales de las diferentes partes del reglamento que regula los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">d) Se han definido las funciones de la autoridad aeronáutica.</p>
+        <p class="parrafo_2">2. Selecciona las instrucciones que regulan el funcionamiento de las operaciones con sistemas aéreos no tripulados identificando las obligaciones respecto al tipo de operación.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han caracterizado las operaciones con sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se han identificado las principales instrucciones de funcionamiento de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">c) Se han definido los requisitos que debe cumplir un operador de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">d) Se han enunciado las obligaciones respecto al tipo de operación con sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">3. Define los procedimientos que debe seguir un operador de sistemas aéreos no tripulados teniendo en cuenta los tipos de escenarios.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido los distintos tipos de escenarios en la operación de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se han enumerado las responsabilidades de un operador aéreo.</p>
+        <p class="parrafo">c) Se han identificado las limitaciones y barreras, entre otras.</p>
+        <p class="parrafo">d) Se han enunciado los procedimientos que aplican según el tipo de operación a llevar a cabo.</p>
+        <p class="parrafo_2">4. Define los conocimientos que se requieren a un piloto de un sistema aéreo no tripulado aplicándolos en la operación del sistema.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido los conocimientos requeridos para pilotos de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">b) Se ha recogido los datos que intervienen en la realización del vuelo de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">c) Se han enumerado las capacidades y limitaciones del vuelo de sistemas aéreos no tripulados respecto al entorno de trabajo.</p>
+        <p class="parrafo">d) Se han identificado los procedimientos y normas de seguridad a aplicar en la operación de sistemas aéreos no tripulados.</p>
+        <p class="parrafo_2">
+          <strong>Duración: 20 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo_2">Caracterización del marco normativo:</p>
+        <p class="parrafo_2">‒ Aspectos aplicables de la Ley 48/1960 de Navegación Aérea y de la Ley 21/2003 de Seguridad Aérea y Reglamento de la Circulación Aérea, aprobado por el Real Decreto 57/2002, de 18 de enero.</p>
+        <p class="parrafo">‒ La autoridad Aeronáutica: AESA.</p>
+        <p class="parrafo">‒ Reglamentación sobre RPAs.</p>
+        <p class="parrafo">‒ El piloto RPA, requisitos. </p>
+        <p class="parrafo">‒ Seguros.</p>
+        <p class="parrafo">‒ Transporte de Mercancías Peligrosas.</p>
+        <p class="parrafo">‒ Notificaciones de accidentes e incidentes.</p>
+        <p class="parrafo">‒ Limitaciones establecidas por la Ley 1/1982 de protección del honor e intimidad personal.</p>
+        <p class="parrafo">‒ Actualización normativa.</p>
+        <p class="parrafo_2">Selección de instrucciones en las operaciones:</p>
+        <p class="parrafo_2">‒ El Manual de Operaciones.</p>
+        <p class="parrafo">‒ Tipos de operaciones.</p>
+        <p class="parrafo">‒ Instrucciones de funcionamiento de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Requisitos de un operador de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Obligaciones según tipo de operación.</p>
+        <p class="parrafo">‒ Normativa específica de referencia de aplicación en las operaciones de aeronaves pilotadas de forma remota: </p>
+        <p class="parrafo_2">o Reglamento de Ejecución (UE) 2019/947 de la Comisión de 24 de mayo de 2019 relativo a las normas y los procedimientos aplicables a la utilización de aeronaves no tripuladas. </p>
+        <p class="parrafo">o Reglamento Delegado (UE) 2019/945 de la Comisión de 12 de marzo de 2019 sobre los sistemas de aeronaves no tripuladas y los operadores de terceros países de sistemas de aeronaves no tripulada.</p>
+        <p class="parrafo">o Real Decreto 1036/2017, de 15 de diciembre, por el que se regula la utilización civil de las aeronaves pilotadas por control remoto, y se modifican el Real Decreto 552/2014, de 27 de junio, por el que se desarrolla el Reglamento del aire y disposiciones operativas comunes para los servicios y procedimientos de navegación aérea </p>
+        <p class="parrafo">o Real Decreto 57/2002, de 18 de enero, por el que se aprueba el Reglamento de Circulación Aérea.</p>
+        <p class="parrafo">o Resolución de 4 de diciembre de 2020, de la Dirección de la Agencia Estatal de Seguridad Aérea, por la que se aprueban escenarios estándar nacionales (STS-ES) para operaciones de UAS en la categoría «específica» al amparo de una declaración operacional de conformidad con el Reglamento de Ejecución (UE) 2019/947 de la Comisión, de 24 de mayo de 2019, relativo a las normas y procedimientos aplicables a la utilización de aeronaves no tripuladas.</p>
+        <p class="parrafo_2">‒ Normativa de requisitos de obligado cumplimiento para la utilización de sistemas de aeronaves no tripuladas, según categoría operacional.</p>
+        <p class="parrafo">‒ Otra normativa de referencia y actualización de la misma. </p>
+        <p class="parrafo_2">Procedimientos Operacionales:</p>
+        <p class="parrafo_2">‒ Escenarios operacionales.</p>
+        <p class="parrafo">‒ Limitaciones relacionadas con el espacio en que se opera.</p>
+        <p class="parrafo">‒ Vuelo nocturno.</p>
+        <p class="parrafo">‒ Limitaciones operativas: Control desde vehículos en marcha, transferencia de control entre estaciones.</p>
+        <p class="parrafo">‒ Personal de vuelo.</p>
+        <p class="parrafo">‒ Supervisión de la operación.</p>
+        <p class="parrafo">‒ Prevención de accidentes.</p>
+        <p class="parrafo_2">Definición de conocimientos:</p>
+        <p class="parrafo_2">‒ Factores Humanos en los RPAs:</p>
+        <p class="parrafo_2">o Consciencia situacional.</p>
+        <p class="parrafo">o Comunicación.</p>
+        <p class="parrafo">o Carga de trabajo, rendimiento humano.</p>
+        <p class="parrafo">o Trabajo en grupo: Liderazgo.</p>
+        <p class="parrafo">o Aspectos de salud que pueden afectar al pilotaje de RPAs.</p>
+        <p class="parrafo_2">‒ Navegación e interpretación de Mapas:</p>
+        <p class="parrafo_2">o La Tierra: longitud y latitud, posicionamiento.</p>
+        <p class="parrafo">o Cartas aeronáuticas: Interpretación y uso.</p>
+        <p class="parrafo">o Navegación.</p>
+        <p class="parrafo">o Limitaciones de altura y distancia.</p>
+        <p class="parrafo">o GPS, uso y limitaciones.</p>
+        <p class="parrafo_2">‒ Performance de la Aeronave:</p>
+        <p class="parrafo_2">o Perfil del vuelo.</p>
+        <p class="parrafo">o Performance de la Aeronave.</p>
+        <p class="parrafo">o Planificación: Tipo de vuelo, meteorología, estudio de la zona en mapa.</p>
+        <p class="parrafo">o Determinación de riesgos.</p>
+        <p class="parrafo_2">‒ Comunicación y Fraseología:</p>
+        <p class="parrafo_2">o Principios generales de la transmisión por radio.</p>
+        <p class="parrafo">o Emisores, receptores, antenas.</p>
+        <p class="parrafo">o Uso de la radio.</p>
+        <p class="parrafo">o Alfabeto internacional para las comunicaciones.</p>
+        <p class="parrafo">o Comunicaciones y fraseología.</p>
+        <p class="parrafo_2">‒ Conocimiento General de la Aeronave:</p>
+        <p class="parrafo_2">o Clasificación de los RPAs.</p>
+        <p class="parrafo">o Aeronavegabilidad.</p>
+        <p class="parrafo">o Registro.</p>
+        <p class="parrafo">o Célula de las aeronaves.</p>
+        <p class="parrafo">o Grupo motopropulsor.</p>
+        <p class="parrafo">o Equipos de a bordo.</p>
+        <p class="parrafo">o Sistemas de control de la aeronave.</p>
+        <p class="parrafo">o Instrumentos de la estación de control.</p>
+        <p class="parrafo">o Sistemas de seguridad de control de altura.</p>
+        <p class="parrafo">o Sistema de vuelta a casa.</p>
+        <p class="parrafo_2">‒ Meteorología:</p>
+        <p class="parrafo_2">o Viento.</p>
+        <p class="parrafo">o Nubes.</p>
+        <p class="parrafo">o Frentes.</p>
+        <p class="parrafo">o Turbulencia.</p>
+        <p class="parrafo">o Visibilidad diurna y nocturna.</p>
+        <p class="parrafo">o Cizalladura.</p>
+        <p class="parrafo">o Información meteorológica.</p>
+        <p class="parrafo">o Previsiones meteorológicas.</p>
+        <p class="parrafo">o Tormentas solares.</p>
+        <p class="parrafo_2">‒ Conocimientos ATC:</p>
+        <p class="parrafo_2">o Clasificación del espacio aéreo.</p>
+        <p class="parrafo">o Documentos de Información Aeronáutica: NOTAM, AIP.</p>
+        <p class="parrafo">o Organización del ATS en España.</p>
+        <p class="parrafo">o Espacio Aéreo controlado, no controlado y segregado.</p>
+        <p class="parrafo">o Instrucciones ATC.</p>
+        <p class="parrafo_2">‒ Comunicaciones Avanzadas:</p>
+        <p class="parrafo_2">o Uso de Espacio Radioeléctrico, frecuencias.</p>
+        <p class="parrafo">o Comunicaciones con ATC.</p>
+        <p class="parrafo_2">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo_2">Esté módulo profesional contiene la información necesaria para desempeñar las funciones de interpretar la reglamentación aplicable del marco normativo, seleccionar instrucción y definir procedimientos en operaciones de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">Las funciones antes citadas incluyen como:</p>
+        <p class="parrafo_2">‒ Caracterizar el organismo que regula la normativa aeronáutica.</p>
+        <p class="parrafo">‒ Obtener los conocimientos de la legislación y procedimientos de aplicación de sistemas aéreos no tripulados. </p>
+        <p class="parrafo">‒ Diferenciar las competencias principales del reglamento que regula los sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Conocer las obligaciones respecto al tipo de operación con sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ Conocer las responsabilidades de un operador aéreo.</p>
+        <p class="parrafo">‒ Aplicar seguridad operacional.</p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales b), c), d), e), f), r), s), t), u), y v) así como las competencias profesionales y sociales a), b), c), d), q), r), s), t), u), v), w) y, x) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo_2">‒ La identificación de la reglamentación aplicable a las operaciones en sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La realización de operaciones seguras de sistemas aéreos no tripulados.</p>
+        <p class="parrafo">‒ La identificación de responsabilidades de los distintos agentes implicados.</p>
+        <p class="parrafo">‒ La determinación de conocimientos y competencias que deben adquirir los pilotos de sistemas aéreos no tripulados.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">
+          <strong>Espacios:</strong>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla">Superficie m<sup>2</sup></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">30 alumnos</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">20 alumnos</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula Polivalente.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_der">60</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_der">40</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica/ taller de ensamblaje y reparaciones.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_der">210</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_der">140</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Zona de pruebas de vuelo (*).</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_der">2000</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_der">2000</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="cita">(*) Espacio no necesariamente ubicado en el centro formativo.</p>
+        <p class="parrafo_2">
+          <strong>Equipamientos:</strong>
+        </p>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Espacio formativo</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Equipamiento</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula Polivalente.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Sistemas de proyección.</p>
+            <p class="cuerpo_tabla_izq">Medios audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Ordenadores instalados en red.</p>
+            <p class="cuerpo_tabla_izq">Conexión a internet.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq">Programas informáticos específicos del curso de especialización.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica/ taller de ensamblaje y reparaciones.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Bancos de trabajo.</p>
+            <p class="cuerpo_tabla_izq">Máquinas y herramientas de uso común y colectivo para mecanizado.</p>
+            <p class="cuerpo_tabla_izq">Equipos de soldadura blanda.</p>
+            <p class="cuerpo_tabla_izq">Taladradoras portátiles.</p>
+            <p class="cuerpo_tabla_izq">Taladradora de columna.</p>
+            <p class="cuerpo_tabla_izq">Compresor.</p>
+            <p class="cuerpo_tabla_izq">Armario con herramienta específica de drones.</p>
+            <p class="cuerpo_tabla_izq">Carro con herramientas.</p>
+            <p class="cuerpo_tabla_izq">Equipo de herramientas específicas de metrología.</p>
+            <p class="cuerpo_tabla_izq">Ordenador portátil con software específico.</p>
+            <p class="cuerpo_tabla_izq">Impresora 3D.</p>
+            <p class="cuerpo_tabla_izq">Polímetros digitales.</p>
+            <p class="cuerpo_tabla_izq">Fuentes de alimentación.</p>
+            <p class="cuerpo_tabla_izq">Baterías de diferentes voltajes.</p>
+            <p class="cuerpo_tabla_izq">Cargadores de baterías.</p>
+            <p class="cuerpo_tabla_izq">Pistolas aerográficas de imprimación.</p>
+            <p class="cuerpo_tabla_izq">Equipos y medios de seguridad.</p>
+            <p class="cuerpo_tabla_izq">Drones de distintas clases.</p>
+            <p class="cuerpo_tabla_izq">Componentes específicos de drones:</p>
+            <p class="cuerpo_tabla_izq">Estructuras.</p>
+            <p class="cuerpo_tabla_izq">Motores para cada tipo de dron.</p>
+            <p class="cuerpo_tabla_izq">Hélices según diseño.</p>
+            <p class="cuerpo_tabla_izq">Baterías para drones.</p>
+            <p class="cuerpo_tabla_izq">Cargadores de baterías.</p>
+            <p class="cuerpo_tabla_izq">Sensores payload específicos.</p>
+            <p class="cuerpo_tabla_izq">Componentes electrónicos.</p>
+            <p class="cuerpo_tabla_izq">Controlador de batería con o sin alarma.</p>
+            <p class="cuerpo_tabla_izq">Distribuidor de corriente.</p>
+            <p class="cuerpo_tabla_izq">Variadores o ESC.</p>
+            <p class="cuerpo_tabla_izq">Controladores de vuelo.</p>
+            <p class="cuerpo_tabla_izq">Estabilizadores.</p>
+            <p class="cuerpo_tabla_izq">Tren de aterrizaje.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica/ taller de ensamblaje y reparaciones.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Tornillería específica.</p>
+            <p class="cuerpo_tabla_izq">Herramientas de medida y ajuste.</p>
+            <p class="cuerpo_tabla_izq">Cuerpo o estructura.</p>
+            <p class="cuerpo_tabla_izq">Brazos del rotor o tubos de distintos materiales.</p>
+            <p class="cuerpo_tabla_izq">Emisoras.</p>
+            <p class="cuerpo_tabla_izq">Transmisor y receptor de radio.</p>
+            <p class="cuerpo_tabla_izq">Antena.</p>
+            <p class="cuerpo_tabla_izq">Soporte de motor.</p>
+            <p class="cuerpo_tabla_izq">Módulo GPS.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de conexiones.</p>
+            <p class="cuerpo_tabla_izq">Sistema de video.</p>
+            <p class="cuerpo_tabla_izq">Cámara para dron.</p>
+            <p class="cuerpo_tabla_izq">Gimbal (o cardán), motor de gimbal o cardán, unidad de control.</p>
+            <p class="cuerpo_tabla_izq">Bancadas para drones.</p>
+            <p class="cuerpo_tabla_izq">Otros componentes auxiliares, según tipo de dron.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Zona de pruebas de vuelo (*).</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Radio banda aérea.</p>
+            <p class="cuerpo_tabla_izq">Drones de distintas clases.</p>
+            <p class="cuerpo_tabla_izq">Portátil con software específico de planificación y control de vuelo.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="cita">(*) Espacio no necesariamente ubicado en el centro formativo.</p>
+        <h5 class="anexo_num">ANEXO III A)</h5>
+        <h5 class="anexo_tit">Especialidades del profesorado con atribución docente en los módulos profesionales del curso de especialización en Aeronaves pilotadas de forma remota-Drones</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulo profesional</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Especialidad del profesorado</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Cuerpo</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5091. Sistemas aéreos no tripulados.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Sistemas Energéticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y procesos de mantenimiento de vehículos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrotécnicos y Automáticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrónicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">‒ Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5092. Partes y componentes.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Equipos Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">‒ Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">‒ Instalación y Mantenimiento de Equipos Térmicos y de Fluidos.</p>
+            <p class="cuerpo_tabla_izq">‒ Mantenimiento de vehículos.</p>
+            <p class="cuerpo_tabla_izq">‒ Mecanizado y Mantenimiento de Máquinas.</p>
+            <p class="cuerpo_tabla_izq">‒ Oficina de Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Profesores Técnicos de Formación Profesional</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5093. Electrónica y sistemas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Sistemas Energéticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y procesos de mantenimiento de vehículos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrotécnicos y Automáticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrónicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">‒ Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5094. Configuración y control.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Equipos Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">‒ Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">‒ Instalación y Mantenimiento de Equipos Térmicos y de Fluidos.</p>
+            <p class="cuerpo_tabla_izq">‒ Mantenimiento de vehículos.</p>
+            <p class="cuerpo_tabla_izq">‒ Mecanizado y Mantenimiento de Máquinas.</p>
+            <p class="cuerpo_tabla_izq">‒ Oficina de Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5095. Mantenimiento y pruebas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Equipos Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">‒ Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">‒ Instalación y Mantenimiento de Equipos Térmicos y de Fluidos.</p>
+            <p class="cuerpo_tabla_izq">‒ Mantenimiento de vehículos.</p>
+            <p class="cuerpo_tabla_izq">‒ Mecanizado y Mantenimiento de Máquinas.</p>
+            <p class="cuerpo_tabla_izq">‒ Oficina de Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5096. Aplicaciones profesionales.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Sistemas Energéticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y procesos de mantenimiento de vehículos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrotécnicos y Automáticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrónicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">‒ Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5097. Legislación y procedimientos de aplicación.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Sistemas Energéticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Organización y procesos de mantenimiento de vehículos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrotécnicos y Automáticos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrónicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">‒ Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesor Especialista.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III B)</h5>
+        <h5 class="anexo_tit">Titulaciones habilitantes a efectos de docencia</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Cuerpo</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Especialidad del profesorado</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">‒ Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">‒ Profesores de Enseñanza Secundaria.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Aeronáutico, especialidad en Aeronaves, especialidad en Equipos y Materiales Aeroespaciales.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Agrícola: especialidad en Explotaciones Agropecuarias, especialidad en Industrias Agrarias y Alimentarias, especialidad en Mecanización y Construcciones Rurales.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico en Obras Públicas, especialidad en Construcciones Civiles.</p>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Máquinas Navales.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Organización y Proyectos de Sistemas Energéticos</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Máquinas Navales.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">‒ Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">‒ Profesores de Enseñanza Secundaria.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Organización y procesos de mantenimiento de vehículos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Navegación Marítima.</p>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Forestal, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">‒ Sistemas Electrotécnicos y Automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Aeronáutico, especialidad en Aeronavegación.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Industrial, especialidad en Electricidad, especialidad en Electrónica Industrial.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">‒ Profesores Técnicos de Formación Profesional.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Mecanizado y Mantenimiento de Máquinas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Técnico Superior en Producción por Mecanizado u otros títulos equivalentes.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Mantenimiento de vehículos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Técnico Superior en Automoción u otros títulos equivalentes.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III C)</h5>
+        <h5 class="anexo_tit">Titulaciones requeridas para impartir los módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos Profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5091. Sistemas aéreos no tripulados.</p>
+            <p class="cuerpo_tabla_izq">5093. Electrónica y sistemas.</p>
+            <p class="cuerpo_tabla_izq">5096. Aplicaciones profesionales.</p>
+            <p class="cuerpo_tabla_izq">5097. Legislación y procedimientos de aplicación.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Título de Grado universitario o titulación equivalente, además de la formación pedagógica y didáctica de nivel de Postgrado.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5092. Partes y componentes.</p>
+            <p class="cuerpo_tabla_izq">5094. Configuración y control.</p>
+            <p class="cuerpo_tabla_izq">5095. Mantenimiento y pruebas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Título de Grado universitario o titulación equivalente, además de la formación pedagógica y didáctica de nivel de Postgrado.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III D)</h5>
+        <h5 class="anexo_tit">Titulaciones habilitantes a efectos de docencia para impartir módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</h5>
+        <table class="tabla_ancha">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5091. Sistemas aéreos no tripulados.</p>
+            <p class="cuerpo_tabla_izq">5093. Electrónica y sistemas.</p>
+            <p class="cuerpo_tabla_izq">5096. Aplicaciones profesionales.</p>
+            <p class="cuerpo_tabla_izq">5097. Legislación y procedimientos de aplicación.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Agrícola, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Forestal, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Industrial, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Minas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Aeronáutico, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico Naval, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Ingeniero Técnico de Obras Públicas, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Radioelectrónica Naval.</p>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">‒ Diplomado en Navegación Marítima.</p>
+            <p class="cuerpo_tabla_izq">Además de alguno de los anteriores, se requerirá la formación pedagógica y didáctica de nivel de Postgrado recogida en Real Decreto 1834/2008, de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la educación secundaria obligatoria, el bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5092. Partes y componentes.</p>
+            <p class="cuerpo_tabla_izq">5094. Configuración y control.</p>
+            <p class="cuerpo_tabla_izq">5095. Mantenimiento y pruebas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">‒ Técnico Superior en Producción por Mecanizado u otros títulos equivalentes.</p>
+            <p class="cuerpo_tabla_izq">‒ Técnico superior en Automoción u otros títulos equivalentes.</p>
+            <p class="cuerpo_tabla_izq">Además, se requerirá la formación equivalente a la formación pedagógica y didáctica recogida en la Orden EDU/2645/2011, de 23 de septiembre, por la que se establece la formación equivalente a la formación pedagógica y didáctica exigida para aquellas personas que estando en posesión de una titulación declarada equivalente a efectos de docencia no pueden realizar los estudios de máster.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 24/05/2022</li>
+  <li>Fecha de publicación: 15/06/2022</li>
+  <li>Fecha de entrada en vigor: 05/07/2022</li>
+  <li>Aplicable en la forma indicada en la disposición final 4.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 2, 9, 11,el anexo III, las referencias indicadas y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+  <li>CORRECCIÓN de errores, en BOE núm. 156, de 30 de junio de 2022 (Ref. <a href="/buscar/doc.php?id=BOE-A-2022-10806">BOE-A-2022-10806</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 2, 9, 11,el anexo III, las referencias indicadas y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+  <li>CORRECCIÓN de errores, en BOE núm. 156, de 30 de junio de 2022 (Ref. <a href="/buscar/doc.php?id=BOE-A-2022-10806">BOE-A-2022-10806</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>MODIFICA:
+    <ul class="bullet-boe">
+      <li>el anexo III del Real Decreto 1085/2020, de 9 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2020-17274">BOE-A-2020-17274</a>).</li>
+      <li>el anexo IV del Real Decreto 1445/2018, de 14 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2019-545">BOE-A-2019-545</a>).</li>
+    </ul>
+  </li>
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>la Ley Orgánica 3/2022, de 31 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2022-5139">BOE-A-2022-5139</a>).</li>
+      <li>el Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Aeronaves</li>
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Homologación de títulos académicos</li>
+  <li>Mecánica</li>
+  <li>Títulos académicos y profesionales</li>
+  <li>Vehículos No Tripulados</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

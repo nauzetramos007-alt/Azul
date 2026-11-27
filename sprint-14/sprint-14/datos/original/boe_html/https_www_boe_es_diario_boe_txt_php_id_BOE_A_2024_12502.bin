@@ -1,0 +1,2073 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2024-12502 Real Decreto 565/2024, de 18 de junio, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Comercio electrónico y se fijan los aspectos básicos del currículo." />
+    <title>BOE-A-2024-12502 Real Decreto 565/2024, de 18 de junio, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Comercio electrónico y se fijan los aspectos básicos del currículo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12502"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2024-12502" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#date_document" content="2024-06-18" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#number" content="565" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1001"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2024-12502" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2024-06-18" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#number" content="565" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1001"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2024/06/18/565"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 565/2024, de 18 de junio, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Comercio electrónico y se fijan los aspectos básicos del currículo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2024-06-20" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2024/06/18/565/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2024-12502" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2024-12502" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2024-12502" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2024-12502" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2024-12502" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2024-12502" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2024-12502" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2024-12502</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><span class="linkBack">anterior</span></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2024-12503"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2024-12502</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 565/2024, de 18 de junio, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Comercio electrónico y se fijan los aspectos básicos del currículo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 149, de 20 de junio de 2024, páginas 71539 a 71570 (32 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Formación Profesional y Deportes</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2024-12502</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2024/06/18/565" title="Permalink ELI">https://www.boe.es/eli/es/rd/2024/06/18/565</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2024/06/20/pdfs/BOE-A-2024-12502.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2024-12502" href="/diario_boe/epub.php?id=BOE-A-2024-12502">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2024-12502">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en su artículo 39.3 que los cursos de especialización tendrán una oferta modular, de duración variable, que integre los contenidos teórico-prácticos adecuados a los diversos campos profesionales. En su artículo 39.6, establece que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">Por otro lado, el artículo 42.2 dispone que los cursos de especialización complementarán o profundizarán en las competencias de quienes ya dispongan de un título de formación profesional o cumplan las condiciones de acceso que para cada uno se determine.</p>
+        <p class="parrafo">A efectos de la Clasificación Internacional Normalizada de la Educación (CINE-11), los cursos de especialización se considerarán un programa secuencial de los títulos de referencia que dan acceso a los mismos.</p>
+        <p class="parrafo">Por su parte, la Ley Orgánica 2/2006, de 3 de mayo, en sus artículos 6.3 y 6.4 establece, en relación con la formación profesional, que el Gobierno fijará los objetivos, competencias, contenidos, resultados de aprendizaje y criterios de evaluación del currículo básico. Los contenidos del currículo básico requerirán el 50 por 100 de los horarios para las comunidades autónomas que tengan lengua cooficial y el 60 por 100 para aquellas que no la tengan.</p>
+        <p class="parrafo">Además, esta misma ley, en su artículo 6.5, establece que las administraciones educativas podrán, si así lo consideran, exceptuar los cursos de especialización de las enseñanzas de Formación Profesional de los porcentajes requeridos en enseñanzas mínimas, pudiendo establecer su oferta con una duración a partir del número de horas previsto en el currículo básico de cada uno de ellos.</p>
+        <p class="parrafo">Asimismo, el artículo 41.7 establece que podrán acceder a un curso de especialización de formación profesional quienes estén en posesión de un título de Técnico o de Técnico Superior asociados al mismo o cumplan los requisitos que para cada curso de especialización se determinen.</p>
+        <p class="parrafo">La Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional, dispone en sus artículos 5.1 y 5.3 a) y b) que el Sistema de Formación Profesional está compuesto por el conjunto articulado de actuaciones dirigidas a identificar las competencias profesionales del mercado laboral, asegurar las ofertas de formación idóneas, posibilitar la adquisición de la correspondiente formación o, en su caso, el reconocimiento de las competencias profesionales, y poner a disposición de las personas un servicio de orientación y acompañamiento profesional que permita el diseño de itinerarios formativos individuales y colectivos y cumplirá conforme a un modelo de formación profesional, de reconocimiento y acreditación de competencias y de orientación profesional basado en itinerarios formativos facilitadores de la progresión en la formación y estructurado en una doble escala en cinco grados ascendentes (A, B, C, D y E) descriptivos de las ofertas formativas organizadas en unidades diseñadas según el Catálogo Nacional de Estándares de Competencia profesionales y en tres niveles de competencia profesional (1, 2 y 3), de acuerdo con lo dispuesto en el Catálogo Nacional de Estándares de Competencia profesionales, según los criterios establecidos de conocimientos, iniciativa, autonomía y complejidad de las tareas, en cada una de las ofertas de formación profesional.</p>
+        <p class="parrafo">Asimismo, esta misma ley indica en su artículo 28 como Grado E de la oferta del Sistema de Formación Profesional a los cursos de especialización, estableciendo en el artículo 51.1 que los cursos de especialización tienen como objeto complementar y profundizar en las competencias de quienes ya disponen de un título de formación profesional o cumplan las condiciones de acceso que para cada uno de los cursos se determinen. En su artículo 52.1 establece una duración básica de entre 300 y 900 horas, y en su caso podrán desarrollarse con carácter dual.</p>
+        <p class="parrafo">Además, en el artículo 54.2 se determina que quienes superen un curso de especialización de Formación Profesional de Grado Superior obtendrán el título de Máster de Formación Profesional.</p>
+        <p class="parrafo">El Real Decreto 659/2023 de 18 de julio, por el que se desarrolla la ordenación del Sistema de Formación Profesional, regula en su artículo 116 los aspectos básicos del currículo de los cursos de especialización de formación profesional e indica el contenido que deberán tener las disposiciones estatales que lo establezcan, siendo este la identificación, el perfil profesional, el diseño curricular básico, el entorno profesional y los parámetros básicos de contexto formativo.</p>
+        <p class="parrafo">En cada curso de especialización se deben especificar los títulos de formación profesional que dan acceso al mismo.</p>
+        <p class="parrafo">Las administraciones educativas podrán incorporar especificaciones puntuales según lo establecido en el artículo 7.5 del citado real decreto, relativo a los Grados D y E, atendiendo a la realidad socioeconómica del territorio y a las necesidades de su tejido empresarial.</p>
+        <p class="parrafo">Asimismo, en su artículo 28 indica que los Grados C, D y E podrán tener oferta modular, a partir de un módulo profesional, para su adaptación a las necesidades y circunstancias personales y laborales, así como al ritmo personal de aprendizaje.</p>
+        <p class="parrafo">Además, según lo dispuesto en el artículo 119.b) del Real Decreto 659/2023, de 18 de julio, se podrá incorporar en el currículo básico, cuando se considere necesario, un periodo de formación en empresa u organismo equiparado.</p>
+        <p class="parrafo">Así, este real decreto, conforme a lo previsto en el Real Decreto 659/2023, de 18 de julio, establece y regula, en los aspectos y elementos básicos antes indicados, el curso de especialización de Formación Profesional de Grado Superior en Comercio electrónico.</p>
+        <p class="parrafo">En relación con el contenido de carácter básico de este real decreto, se ha recurrido a una norma reglamentaria para establecer bases estatales conforme con el Tribunal Constitucional, que admite «excepcionalmente», que las bases puedan establecerse mediante normas reglamentarias en determinados supuestos como ocurre en el presente caso, cuando «resulta complemento indispensable para asegurar el mínimo común denominador establecido en las normas legales básicas» (así, entre otras, en las STC 25/1983, de 7 de abril, 32/1983, de 28 de abril, y 48/1988, de 22 de marzo).</p>
+        <p class="parrafo">Asimismo, cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de las potenciales personas destinatarias a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En la tramitación de este real decreto se han cumplido los trámites establecidos en la Ley 50/1997, de 27 de noviembre, del Gobierno, y en la Ley 39/2015, de 1 de octubre. Han sido consultadas las comunidades autónomas, ha emitido dictamen el Consejo Escolar del Estado y han informado el Consejo General de la Formación Profesional y el Ministerio de Política Territorial y Memoria Democrática.</p>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales.</p>
+        <p class="parrafo">Este real decreto se enmarca en el Componente 20 (Plan Estratégico de Impulso de la Formación), como parte de la Reforma 01: Plan de Modernización de la Formación Profesional. Proyecto 01. Renovación del Catálogo de Títulos en Sectores Estratégicos, perteneciente al Plan de Recuperación, Transformación y Resiliencia (PRTR). El presente real decreto contribuye a dar cumplimiento al hito auxiliar de definición C20.R1, establecido en 42 nuevas titulaciones en el Q4 de 2024 así como el número de titulaciones establecido en el texto del componente 20 del PRTR, que asciende a 60 nuevas titulaciones.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación, Formación Profesional y Deportes, y previa deliberación del Consejo de Ministros en su reunión del día 18 de junio de 2024,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Este real decreto tiene por objeto el establecimiento del Curso de especialización de Formación Profesional de Grado Superior en Comercio electrónico, así como de los aspectos básicos de su currículo. Dicho curso de especialización tiene carácter oficial y validez en todo el territorio nacional.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Identificación del curso de especialización, perfil profesional y entorno profesional del curso de especialización en el sector o sectores</h5>
+        <h5 class="articulo">Artículo 2. Identificación.</h5>
+        <p class="parrafo">El curso de especialización de Comercio electrónico queda identificado para todo el territorio nacional por los siguientes elementos:</p>
+        <p class="parrafo_2">a) Denominación: Comercio electrónico.</p>
+        <p class="parrafo">b) Nivel: Formación Profesional de Grado Superior.</p>
+        <p class="parrafo">c) Duración: 700 horas.</p>
+        <p class="parrafo">d) Familia Profesional: Comercio y Marketing (Únicamente a efectos de clasificación de las enseñanzas de formación profesional).</p>
+        <p class="parrafo">e) Ramas de conocimiento: Ciencias Sociales y Jurídicas.</p>
+        <p class="parrafo">f) Equivalencia en créditos ECTS: 43.</p>
+        <p class="parrafo">g) Referente en la Clasificación Internacional Normalizada de la Educación: P-5.5.4.</p>
+        <p class="parrafo">h) Referencia del Marco Español de Cualificaciones para el aprendizaje permanente: 5 C.</p>
+        <h5 class="articulo">Artículo 3. Perfil profesional del curso de especialización.</h5>
+        <p class="parrafo">El perfil profesional del Curso de especialización de Formación Profesional de Grado Superior en Comercio electrónico queda determinado por su competencia general y sus competencias profesionales y para la empleabilidad.</p>
+        <h5 class="articulo">Artículo 4. Competencia general.</h5>
+        <p class="parrafo">La competencia general de este curso de especialización consiste en administrar plataformas de comercio electrónico, gestionar campañas de marketing relacional segmentadas y enfocadas a la clientela online, optimizar la logística de pedidos online y ejecutar acciones del servicio de atención a la clientela, persona consumidora y persona usuaria que compra por internet, cumpliendo con la normativa vigente aplicable.</p>
+        <h5 class="articulo">Artículo 5. Competencias profesionales y para la empleabilidad.</h5>
+        <p class="parrafo">Las competencias profesionales y para la empleabilidad de este curso de especialización son las que se relacionan a continuación:</p>
+        <p class="parrafo_2">a) Mantener y optimizar el funcionamiento de una plataforma de comercio electrónico, asegurando su disponibilidad, usabilidad y fiabilidad, con el fin de asegurar el nivel de servicio establecido por la organización.</p>
+        <p class="parrafo">b) Gestionar la información comercial alojada en la plataforma de comercio electrónico de acuerdo con los estándares previamente establecidos por la organización, su estrategia comercial y la normativa aplicable, con el fin de mantenerla actualizada y optimizada.</p>
+        <p class="parrafo">c) Monitorizar los indicadores clave de rendimiento (KPIs) de la plataforma de comercio electrónico, aplicando las acciones de optimización necesarias para que los resultados de las actuaciones se ajusten a los objetivos previstos por la organización.</p>
+        <p class="parrafo">d) Segmentar la base de datos del sistema de gestión de la clientela y/o personas usuarias (CRM) a partir de datos de personas usuarias fiables y de perfiles previamente definidos, con el fin de identificar nuevas oportunidades comerciales, personalizar la atención y fidelizar, respetando la normativa de protección de datos de carácter personal vigente.</p>
+        <p class="parrafo">e) Ejecutar acciones de dinamización y optimización de campañas de marketing relacional, con el fin de adecuarse a los cambios, alcanzar los objetivos establecidos en la estrategia comercial de la organización y garantizar un servicio de calidad.</p>
+        <p class="parrafo">f) Monitorizar los indicadores clave de rendimiento (KPIs) de las campañas de marketing relacional dirigidas a la clientela de comercio electrónico, aplicando las acciones de optimización necesarias para que los resultados de las actuaciones se ajusten a los objetivos previstos por la organización.</p>
+        <p class="parrafo">g) Coordinar las actividades de la cadena logística del comercio electrónico, realizando el seguimiento de mercancías, la gestión de devoluciones y el control de incidencias de acuerdo con los protocolos, nivel de servicio y de calidad establecidos por la empresa.</p>
+        <p class="parrafo">h) Elaborar un presupuesto del servicio logístico de tiendas online, calculando los costes en función de las variables que intervienen en la ejecución del servicio de distribución y considerando sus posibles desviaciones.</p>
+        <p class="parrafo">i) Gestionar la relación con las personas proveedoras de la cadena logística del comercio electrónico, utilizando los sistemas de información y comunicación adecuados.</p>
+        <p class="parrafo">j) Identificar adecuadamente la consulta, queja o reclamación de la clientela/persona consumidora/persona usuaria de comercio electrónico, deduciendo líneas de actuación, informando y orientando, siguiendo protocolos corporativos establecidos, y aplicando la normativa vigente.</p>
+        <p class="parrafo">k) Derivar quejas y reclamaciones de comercio electrónico hacia los departamentos de empresa y/o organismos externos competentes para gestionarlas, promoviendo la resolución del conflicto, controlando el proceso documental, y detectando anomalías o retrasos en el procedimiento.</p>
+        <p class="parrafo">l) Adaptarse a las nuevas situaciones laborales originadas por cambios tecnológicos y organizativos en su actividad laboral.</p>
+        <p class="parrafo">m) Cumplir las tareas propias de su nivel con autonomía y responsabilidad, efectuándolas de forma individual o como miembro de un equipo de trabajo.</p>
+        <p class="parrafo">n) Comunicarse eficazmente, respetando la autonomía y competencia de las personas que intervienen en su ámbito de trabajo.</p>
+        <p class="parrafo">ñ) Cumplir las normas de calidad, de accesibilidad universal y diseño para todos que afectan a su actividad profesional.</p>
+        <p class="parrafo">o) Actuar con espíritu emprendedor e iniciativa personal en la elección o aplicación de los procedimientos de su actividad profesional.</p>
+        <p class="parrafo">p) Ejercer sus derechos y cumplir con las obligaciones derivadas de su actividad profesional, de acuerdo con lo establecido en la legislación vigente, participando activamente en la vida económica, social y cultural.</p>
+        <h5 class="articulo">Artículo 6.  Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el curso de especialización.</h5>
+        <p class="parrafo">a) Gestión del comercio electrónico COM709_3 (Real Decreto 297/2021, de 27 de abril) que comprende las siguientes unidades de competencia:</p>
+        <p class="parrafo_2">UC2387_3: Gestionar plataformas de comercio electrónico.</p>
+        <p class="parrafo">UC2388_3: Administrar sistemas relacionales de gestión de clientes y/o usuarios (CRM).</p>
+        <p class="parrafo">UC1005_3: Colaborar en la optimización de la cadena logística con los criterios establecidos por la organización.</p>
+        <p class="parrafo_2">b) Atención al cliente, consumidor o usuario COM087_3: (Real Decreto 295/2004, de 20 de febrero, Real Decreto 109/2008, de 1 de febrero, Real Decreto 930/2020, de 27 de octubre, Orden EFP/63/2021, de 21 de enero) que comprende las siguientes unidades de competencia:</p>
+        <p class="parrafo_2">UC0245_3: Gestionar las quejas y reclamaciones del cliente/consumidor/usuario.</p>
+        <h5 class="articulo">Artículo 7. Entorno profesional.</h5>
+        <p class="parrafo">1. Las personas que hayan obtenido el Título de Máster de Formación Profesional o certificación académica de asistencia con aprovechamiento que acredita la superación de este curso de especialización pueden ejercer su actividad en todos los sectores económicos que desarrollen actividades de marketing, comunicación y venta online, tanto comercial como industrial, así como en todos los eslabones de la cadena de suministro.</p>
+        <p class="parrafo">Desarrollan su actividad profesional dentro del área/departamento de marketing, publicidad, desarrollo de talento y negocio, transformación digital y comunicación, en las áreas de negocio y/o marca digital, dedicado a actividades de gestión del comercio electrónico y de la atención al cliente, en entidades de naturaleza pública o privada, en empresas de gran tamaño, medianas y pequeñas empresas, microempresas o startup, tanto por cuenta propia como ajena, con independencia de su forma jurídica.</p>
+        <p class="parrafo">Desarrollan su actividad dependiendo en su caso, funcional y/o jerárquicamente de un superior. Puede tener personal a su cargo en ocasiones, por temporadas o de forma estable.</p>
+        <p class="parrafo">En el desarrollo de la actividad profesional, se aplican los principios de accesibilidad universal o diseño para todas las personas de acuerdo con la normativa aplicable.</p>
+        <p class="parrafo">2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:</p>
+        <p class="parrafo_2">a) Operadores de venta en comercio electrónico.</p>
+        <p class="parrafo">b) Especialistas en gestión de relaciones con clientes (CRM).</p>
+        <p class="parrafo">c) Técnicos en logística de aprovisionamiento.</p>
+        <p class="parrafo">d) Empleados de información a la persona usuaria.</p>
+        <p class="parrafo">e) Técnicos en comercio electrónico.</p>
+        <p class="parrafo">f) Técnicos en logística de almacenes.</p>
+        <p class="parrafo">g) Agentes y representantes comerciales.</p>
+        <p class="parrafo">h) Técnicos de logística de comercio electrónico.</p>
+        <p class="parrafo">i) Especialistas en comercio electrónico.</p>
+        <p class="parrafo">j) Operadores de telemarketing.</p>
+        <p class="parrafo">k) Especialistas de atención al cliente.</p>
+        <p class="parrafo">l) Especialistas de atención al cliente digital.</p>
+        <p class="parrafo">m) Empleados administrativos de almacenamiento y recepción.</p>
+        <p class="parrafo">n) Teleoperadores.</p>
+        <p class="parrafo">ñ) Empleados de control de abastecimientos e inventario.</p>
+        <p class="parrafo">o) Directores de comercio electrónico (e-Commerce Manager).</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Enseñanzas del curso de especialización y parámetros básicos de contexto formativo</h5>
+        <h5 class="articulo">Artículo 8. Módulos profesionales.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este curso de especialización quedan desarrollados en el anexo I, cumpliendo lo previsto en el artículo 12 del Real Decreto 659/2023, de 18 de julio, por el que se establece la ordenación general del Sistema de Formación Profesional. Dichos módulos son los que a continuación se relacionan:</p>
+        <p class="parrafo_2">a) 5130. Administración de plataformas de comercio electrónico.</p>
+        <p class="parrafo">b) 5131. Gestión del marketing relacional aplicado al comercio electrónico.</p>
+        <p class="parrafo">c) 5132. Logística del comercio electrónico.</p>
+        <p class="parrafo">d) 5133. Atención al cliente, consumidor y/o usuario de comercio electrónico.</p>
+        <p class="parrafo_2">Este curso de especialización incorpora un periodo de formación en empresa según se indica en el artículo 159.2 y 159.4 del Real Decreto 659/2023, de 18 de julio.</p>
+        <p class="parrafo">2. Las administraciones competentes podrán implantar de manera íntegra el curso de especialización objeto de este real decreto en cuanto a diseño curricular y duración. En caso de optar por complementar el currículo básico en el marco de sus competencias se regirán por lo dispuesto en los artículos 6.3, 6.4 y 6.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 9. Espacios y equipamientos.</h5>
+        <p class="parrafo">1. Los espacios necesarios para el desarrollo de las enseñanzas de este curso de especialización son los establecidos en el anexo II.</p>
+        <p class="parrafo">2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza aprendizaje con la ergonomía y la movilidad requeridas dentro del mismo.</p>
+        <p class="parrafo">b) Deberán cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo.</p>
+        <p class="parrafo">c) Deberán respetar los espacios o superficies de seguridad que exijan las máquinas y equipos en funcionamiento.</p>
+        <p class="parrafo">d) Respetarán la normativa sobre prevención de riesgos laborales y cuantas otras normas sean de aplicación.</p>
+        <p class="parrafo_2">3. Los espacios formativos establecidos podrán ser ocupados por diferentes grupos que cursen el mismo u otros cursos de especialización, o etapas educativas.</p>
+        <p class="parrafo">4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.</p>
+        <p class="parrafo">5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar al alumnado la adquisición de los resultados de aprendizaje y la calidad de la enseñanza. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) El equipamiento (equipos, máquinas, entre otros) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con la normativa de seguridad y de prevención de riesgos laborales y con cuantas otras sean de aplicación.</p>
+        <p class="parrafo">b) La cantidad y características del equipamiento deberán estar en función del número de personas matriculadas y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.</p>
+        <p class="parrafo_2">6. Las administraciones competentes velarán por que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.</p>
+        <h5 class="articulo">Artículo 10. Profesorado.</h5>
+        <p class="parrafo">1. La docencia de los módulos profesionales que constituyen las enseñanzas de este curso de especialización corresponde al profesorado de las especialidades establecidas en el anexo III pertenecientes a los cuerpos indicados en dicho anexo, sin perjuicio de lo establecido en la disposición transitoria sexta del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">2. Las condiciones de acceso a los cuerpos a que se refiere el apartado anterior serán las recogidas en el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">3. Para la impartición de módulos profesionales en centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios para el profesorado serán los mismos que los exigidos para el acceso a las especialidades de los cuerpos docentes a que se refiere el apartado anterior, según la atribución docente que se establece para cada módulo en el anexo III. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los resultados de aprendizaje de los módulos profesionales y, si dichos elementos citados no estuvieran incluidos, además de la titulación, deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.</p>
+        <p class="parrafo">4. En caso de contar con otros perfiles colaboradores, estos deberán cumplir los requisitos indicados en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Acceso, exenciones, vinculación a otros estudios y titulación</h5>
+        <h5 class="articulo">Artículo 11. Requisitos de acceso al curso de especialización.</h5>
+        <p class="parrafo">Para acceder al curso de especialización en Comercio electrónico es necesario estar en posesión de alguno de los siguientes títulos o cumplir los requisitos que puedan disponer las administraciones competentes en aplicación a lo previsto en el artículo 121.2 del Real Decreto 659/2023, de 18 de julio:</p>
+        <p class="parrafo_2">a) Técnico Superior en Vitivinicultura, establecido en el Real Decreto 1688/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Vitivinicultura y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">b) Técnico Superior en Gestión de Alojamientos Turísticos, establecido por el Real Decreto 1686/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Gestión de Alojamientos Turísticos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">c) Técnico Superior en Agencias de Viajes y Gestión de Eventos, establecido por el Real Decreto 1254/2009, de 24 de julio, por el que se establece el título de Técnico Superior en Agencias de Viajes y Gestión de Eventos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">d) Técnico Superior en Guía, Información y Asistencias Turísticas, establecido por el Real Decreto 1255/2009, de 24 de julio, por el que se establece el título de Técnico Superior en Guía, Información y Asistencias Turísticas y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">e) Técnico Superior en Procesos y Calidad en la Industria Alimentaria, establecido en el Real Decreto 451/2010, de 16 de abril, por el que se establece el título de Técnico Superior en Procesos y Calidad en la Industria Alimentaria y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">f) Técnico Superior en Asistencia a la Dirección, establecido en el Real Decreto 1582/2011, de 4 de noviembre, por el que se establece el título de Técnico Superior en Asistencia a la Dirección y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">g) Técnico Superior en Administración y Finanzas, establecido por el Real Decreto 1584/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Administración y Finanzas y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">h) Técnico Superior en Marketing y Publicidad, establecido por el Real Decreto 1571/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Marketing y Publicidad y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">i) Técnico Superior en Transporte y Logística, establecido en el Real Decreto 1572/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Transporte y Logística y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">j) Técnico Superior en Gestión de Ventas y Espacios Comerciales, establecido por el Real Decreto 1573/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Gestión de Ventas y Espacios Comerciales y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">k) Técnico Superior en Comercio Internacional, establecido por el Real Decreto 1574/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Comercio Internacional y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">l) Técnico Superior en Estilismo y Dirección de Peluquería, establecido en el Real Decreto 1577/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Estilismo y Dirección de Peluquería y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">m) Técnico Superior en Producción de Audiovisuales y Espectáculos, establecido en el Real Decreto 1681/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Producción de audiovisuales y espectáculos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">n) Técnico Superior en Asesoría de Imagen Personal y Corporativa, establecido en el Real Decreto 1685/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Asesoría de Imagen Personal y Corporativa y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">ñ) Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia, establecido en el Real Decreto 174/2013, de 8 de marzo, por el que se establece el título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia y se fijan sus enseñanzas mínimas, actualizado por el Real Decreto 404/2023, de 29 de mayo, por el que se actualizan los títulos de la formación profesional del sistema educativo de Técnico en Preimpresión Digital, Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia y Técnico Superior en Diseño y Gestión de la Producción Gráfica, de la familia profesional Artes Gráficas, y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">o) Técnico Superior en Diseño y Gestión de Producción Gráfica, establecido en el Real Decreto 175/2013, de 8 de marzo, por el que se establece el título de Técnico Superior en Diseño y Gestión de la Producción Gráfica y se fijan sus enseñanzas mínimas, actualizado por el Real Decreto 404/2023, de 29 de mayo, por el que se actualizan los títulos de la formación profesional del sistema educativo de Técnico en Preimpresión Digital, Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia y Técnico Superior en Diseño y Gestión de la Producción Gráfica, de la familia profesional Artes Gráficas, y se fijan sus enseñanzas mínimas.</p>
+        <h5 class="articulo">Artículo 12. Exención del periodo de formación en empresa u organismo equiparado.</h5>
+        <p class="parrafo">La exención del periodo de formación en empresa u organismo equiparado se ajustará a lo establecido en el artículo 131 del Real Decreto 659/2023, de 18 de julio.</p>
+        <h5 class="articulo">Artículo 13. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.</h5>
+        <p class="parrafo">1. La correspondencia de las unidades de competencia, con los módulos profesionales que forman las enseñanzas del Curso de especialización en Comercio electrónico, para su convalidación o exención, queda determinada en el anexo IV A).</p>
+        <p class="parrafo">2. La correspondencia de los módulos profesionales que forman las enseñanzas del Curso de especialización en Comercio electrónico, con las unidades de competencia, para su acreditación, queda determinada en el anexo IV B).</p>
+        <h5 class="articulo">Artículo 14. Vinculación a otros estudios.</h5>
+        <p class="parrafo">A efectos de facilitar el régimen de convalidaciones, en este real decreto se han asignado 43 créditos ECTS entre todos los módulos profesionales de este curso de especialización.</p>
+        <h5 class="articulo">Artículo 15.  Titulación.</h5>
+        <p class="parrafo">1. Las personas que accedan al curso de especialización de Formación Profesional de Grado Superior según lo requerido en el artículo 121.1, 121.2.a) y 121.2.b) del Real Decreto 659/2023, de 18 de julio, y que superen la totalidad de los módulos profesionales que lo componen, obtendrán el Título de Máster de Formación Profesional en Comercio electrónico.</p>
+        <p class="parrafo">2. Las personas que accedan al curso de especialización de Formación Profesional de Grado Superior según lo requerido en el artículo 121.2.c) del Real Decreto 659/2023, de 18 de julio, y que superen la totalidad de los módulos profesionales que lo componen, obtendrán una certificación académica de asistencia con aprovechamiento en sustitución del título de Máster de Formación Profesional, que solo podrá otorgarse a quienes cuenten con un título de Técnico Superior de Formación Profesional.</p>
+        <h5 class="articulo">Disposición adicional primera. Regulación del ejercicio de la profesión.</h5>
+        <p class="parrafo">El curso de especialización establecido en este real decreto no constituye una regulación del ejercicio de profesión regulada alguna.</p>
+        <h5 class="articulo">Disposición adicional segunda. Formación presencial, semipresencial y virtual.</h5>
+        <p class="parrafo">La oferta formativa de este curso de especialización podrá ofertarse en modalidad presencial, semipresencial y virtual, siempre que se garantice que el alumnado pueda conseguir los resultados de aprendizaje de estos, de acuerdo con lo dispuesto en este real decreto conforme a los principios de diseño para todos y accesibilidad universal. Para ello, las administraciones competentes adoptarán las medidas necesarias y dictarán las instrucciones precisas en los términos establecidos en la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional y en el Real Decreto 659/2023, de 18 de julio.</p>
+        <h5 class="articulo">Disposición adicional tercera. Accesibilidad universal en las enseñanzas de este curso de especialización.</h5>
+        <p class="parrafo">1. Las administraciones competentes incluirán en el currículo de este curso de especialización los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en «diseño para todas las personas».</p>
+        <p class="parrafo">2. Asimismo, dichas administraciones adoptarán las medidas necesarias para que este alumnado pueda acceder y cursar dicho curso de especialización en las condiciones establecidas en el artículo 16 y en la disposición final segunda del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, y en el artículo 21 del Real Decreto 193/2023, de 21 de marzo, por el que se regulan las condiciones básicas de accesibilidad y no discriminación de las personas con discapacidad para el acceso y utilización de los bienes y servicios a disposición del público.</p>
+        <h5 class="articulo">Disposición final primera. Modificación del Real Decreto 497/2024, de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen, en el ámbito de la Formación Profesional, cursos de especialización de grado medio y superior.</h5>
+        <p class="parrafo">Se modifica el Real Decreto 497/2024, de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen, en el ámbito de la Formación Profesional, cursos de especialización de grado medio y superior y se fijan sus enseñanzas mínimas, añadiendo una disposición adicional quinta, cuya redacción es la que sigue:</p>
+        <blockquote class="sangrado">
+      <h5 class="articulo">«Disposición adicional quinta. Módulos profesionales asignados a personas expertas del sector productivo.</h5>
+      <p class="parrafo">A los efectos previstos en el artículo 165.6 del Real Decreto 659/2023, de 18 de julio, además de los módulos profesionales que figuran en los respectivos anexos III de los reales decretos de establecimiento a que hace referencia el artículo primero, se considerarán asignados directamente a un perfil de persona experta del sector productivo los siguientes, sin perjuicio del resto de especialidades de los cuerpos de profesorado que tuvieran asignadas en dichos anexos.</p>
+      <table class="tabla">
+        <colgroup>
+          <col/>
+          <col/>
+          <col/>
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Cód</th>
+            <th>Módulo Profesional</th>
+            <th>Curso de Especialización de Grado Medio / Superior</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cuerpo_tabla_centro">5002</td>
+            <td class="cuerpo_tabla_izq">Técnicas complementarias en cultivos celulares.</td>
+            <td class="cuerpo_tabla_izq">Cultivos celulares.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5005</td>
+            <td class="cuerpo_tabla_izq">Aplicaciones de cultivos celulares</td>
+            <td class="cuerpo_tabla_izq">Cultivos celulares.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5007</td>
+            <td class="cuerpo_tabla_izq">Audiodescripción de obras audiovisuales, eventos y espectáculos en vivo.</td>
+            <td class="cuerpo_tabla_izq">Audiodescripción y Subtitulación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5008</td>
+            <td class="cuerpo_tabla_izq">Subtitulación de obras audiovisuales, eventos y espectáculos en vivo</td>
+            <td class="cuerpo_tabla_izq">Audiodescripción y Subtitulación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5009</td>
+            <td class="cuerpo_tabla_izq">Locución, autoría y audionavegación.</td>
+            <td class="cuerpo_tabla_izq">Audiodescripción y Subtitulación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5011</td>
+            <td class="cuerpo_tabla_izq">Procesos productivos inteligentes.</td>
+            <td class="cuerpo_tabla_izq">Fabricación inteligente.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5012</td>
+            <td class="cuerpo_tabla_izq">Metrología e instrumentación inteligente.</td>
+            <td class="cuerpo_tabla_izq">Digitalización del mantenimiento industrial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5012</td>
+            <td class="cuerpo_tabla_izq">Metrología e instrumentación inteligente.</td>
+            <td class="cuerpo_tabla_izq">Fabricación inteligente.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5013</td>
+            <td class="cuerpo_tabla_izq">Entornos conectados a red e Internet de las cosas.</td>
+            <td class="cuerpo_tabla_izq">Fabricación inteligente.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5014</td>
+            <td class="cuerpo_tabla_izq">Virtualización de máquinas y procesos productivos</td>
+            <td class="cuerpo_tabla_izq">Fabricación inteligente.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5016</td>
+            <td class="cuerpo_tabla_izq">Masas madre de cultivo y prefermentos.</td>
+            <td class="cuerpo_tabla_izq">Panadería y bollería artesanales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5017</td>
+            <td class="cuerpo_tabla_izq">Tecnología del frío aplicada a la panadería artesanal.</td>
+            <td class="cuerpo_tabla_izq">Panadería y bollería artesanales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5018</td>
+            <td class="cuerpo_tabla_izq">Panes artesanos de cereales tradicionales, especiales y pseudocereales.</td>
+            <td class="cuerpo_tabla_izq">Panadería y bollería artesanales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5019</td>
+            <td class="cuerpo_tabla_izq">Bollería artesanal y hojaldres.</td>
+            <td class="cuerpo_tabla_izq">Panadería y bollería artesanales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5020</td>
+            <td class="cuerpo_tabla_izq">Cata y maridaje de productos de panificación.</td>
+            <td class="cuerpo_tabla_izq">Panadería y bollería artesanales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5021</td>
+            <td class="cuerpo_tabla_izq">Incidentes de ciberseguridad.</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de la información.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5022</td>
+            <td class="cuerpo_tabla_izq">Bastionado de redes y sistemas.</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de la información.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5023</td>
+            <td class="cuerpo_tabla_izq">Puesta en producción segura</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de la información.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5024</td>
+            <td class="cuerpo_tabla_izq">Análisis forense informático</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de la información.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5025</td>
+            <td class="cuerpo_tabla_izq">Hacking ético</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de la información.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5026</td>
+            <td class="cuerpo_tabla_izq">Normativa de ciberseguridad.</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de la información.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5027</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en proyectos industriales</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de operación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5028</td>
+            <td class="cuerpo_tabla_izq">Sistemas de control industrial seguros</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de operación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5029</td>
+            <td class="cuerpo_tabla_izq">Redes de comunicaciones industriales seguras.</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de operación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5030</td>
+            <td class="cuerpo_tabla_izq">Análisis forense en ciberseguridad industrial.</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de operación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5031</td>
+            <td class="cuerpo_tabla_izq">Seguridad integral.</td>
+            <td class="cuerpo_tabla_izq">Ciberseguridad en entornos de las tecnologías de operación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5032</td>
+            <td class="cuerpo_tabla_izq">Estrategias del mantenimiento industrial.</td>
+            <td class="cuerpo_tabla_izq">Digitalización del mantenimiento industrial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5033</td>
+            <td class="cuerpo_tabla_izq">Seguridad en el mantenimiento industrial.</td>
+            <td class="cuerpo_tabla_izq">Digitalización del mantenimiento industrial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5034</td>
+            <td class="cuerpo_tabla_izq">Monitorización de maquinaria, sistemas y equipos</td>
+            <td class="cuerpo_tabla_izq">Digitalización del mantenimiento industrial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5035</td>
+            <td class="cuerpo_tabla_izq">Sistemas avanzados de ayuda al mantenimiento</td>
+            <td class="cuerpo_tabla_izq">Digitalización del mantenimiento industrial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5036</td>
+            <td class="cuerpo_tabla_izq">Gestión y logística del mantenimiento de material rodante ferroviario.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento avanzado de sistemas de material rodante ferroviario.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5037</td>
+            <td class="cuerpo_tabla_izq">Sistemas embarcados en vehículos ferroviarios.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento avanzado de sistemas de material rodante ferroviario.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5038</td>
+            <td class="cuerpo_tabla_izq">Tracción eléctrica ferroviaria.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento avanzado de sistemas de material rodante ferroviario.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5039</td>
+            <td class="cuerpo_tabla_izq">Motores térmicos de combustión ferroviarios.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento avanzado de sistemas de material rodante ferroviario.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5040</td>
+            <td class="cuerpo_tabla_izq">Arquitectura del bogie.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento avanzado de sistemas de material rodante ferroviario.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5041</td>
+            <td class="cuerpo_tabla_izq">Sistemas de frenado ferroviario y neumática auxiliar</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento avanzado de sistemas de material rodante ferroviario.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5043</td>
+            <td class="cuerpo_tabla_izq">Sistemas de telecomunicaciones ferroviarias.</td>
+            <td class="cuerpo_tabla_izq">Sistemas de señalización y telecomunicaciones ferroviarias.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5044</td>
+            <td class="cuerpo_tabla_izq">Infraestructuras de sistemas de señalización y seguridad ferroviaria.</td>
+            <td class="cuerpo_tabla_izq">Sistemas de señalización y telecomunicaciones ferroviarias.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5045</td>
+            <td class="cuerpo_tabla_izq">Sistemas de control y gestión tráfico ferroviario.</td>
+            <td class="cuerpo_tabla_izq">Sistemas de señalización y telecomunicaciones ferroviarias.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5046</td>
+            <td class="cuerpo_tabla_izq">Normativa de señalización y seguridad ferroviaria.</td>
+            <td class="cuerpo_tabla_izq">Sistemas de señalización y telecomunicaciones ferroviarias.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5048</td>
+            <td class="cuerpo_tabla_izq">Programación y motores de videojuegos</td>
+            <td class="cuerpo_tabla_izq">Desarrollo de videojuegos y realidad virtual.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5049</td>
+            <td class="cuerpo_tabla_izq">Diseño gráfico 2D y 3D.</td>
+            <td class="cuerpo_tabla_izq">Desarrollo de videojuegos y realidad virtual.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5050</td>
+            <td class="cuerpo_tabla_izq">Programación en red e inteligencia artificial</td>
+            <td class="cuerpo_tabla_izq">Desarrollo de videojuegos y realidad virtual.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5051</td>
+            <td class="cuerpo_tabla_izq">Realidad virtual y realidad aumentada.</td>
+            <td class="cuerpo_tabla_izq">Desarrollo de videojuegos y realidad virtual.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5052</td>
+            <td class="cuerpo_tabla_izq">Diseño, gestión, publicación y producción.</td>
+            <td class="cuerpo_tabla_izq">Desarrollo de videojuegos y realidad virtual.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5053</td>
+            <td class="cuerpo_tabla_izq">Implementación de redes 5G.</td>
+            <td class="cuerpo_tabla_izq">Implementación de redes 5G.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5054</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de infraestructuras y redes 5G</td>
+            <td class="cuerpo_tabla_izq">Implementación de redes 5G.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5055</td>
+            <td class="cuerpo_tabla_izq">Metodología BIM</td>
+            <td class="cuerpo_tabla_izq">Modelado de la información de la construcción (BIM).</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5056</td>
+            <td class="cuerpo_tabla_izq">Modelos de arquitectura y estructuras</td>
+            <td class="cuerpo_tabla_izq">Modelado de la información de la construcción (BIM).</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5057</td>
+            <td class="cuerpo_tabla_izq">Modelos de instalaciones mecánicas y sostenibilidad</td>
+            <td class="cuerpo_tabla_izq">Modelado de la información de la construcción (BIM).</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5058</td>
+            <td class="cuerpo_tabla_izq">Modelos de instalaciones eléctricas y comunicaciones</td>
+            <td class="cuerpo_tabla_izq">Modelado de la información de la construcción (BIM).</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5059</td>
+            <td class="cuerpo_tabla_izq">Control, gestión y presupuestos</td>
+            <td class="cuerpo_tabla_izq">Modelado de la información de la construcción (BIM).</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5060</td>
+            <td class="cuerpo_tabla_izq">Seguridad en vehículos híbridos y eléctricos.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5061</td>
+            <td class="cuerpo_tabla_izq">Sistemas de propulsión en vehículos híbridos y eléctricos</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5062</td>
+            <td class="cuerpo_tabla_izq">Sistemas eléctricos de alto voltaje, baterías y recarga.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5063</td>
+            <td class="cuerpo_tabla_izq">Transmisión de fuerzas y gestión térmica.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5065</td>
+            <td class="cuerpo_tabla_izq">Tecnologías de fabricación aditiva</td>
+            <td class="cuerpo_tabla_izq">Fabricación aditiva.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5066</td>
+            <td class="cuerpo_tabla_izq">Diseño de estructuras aligeradas y optimización topológica en fabricación.</td>
+            <td class="cuerpo_tabla_izq">Fabricación aditiva.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5067</td>
+            <td class="cuerpo_tabla_izq">Modelado, laminado e impresión 3D.</td>
+            <td class="cuerpo_tabla_izq">Fabricación aditiva.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5068</td>
+            <td class="cuerpo_tabla_izq">Escaneado y reparación de mallas 3D.</td>
+            <td class="cuerpo_tabla_izq">Fabricación aditiva.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5069</td>
+            <td class="cuerpo_tabla_izq">Post procesado</td>
+            <td class="cuerpo_tabla_izq">Fabricación aditiva.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5070</td>
+            <td class="cuerpo_tabla_izq">Manejo, reparación y costos de la fabricación aditiva.</td>
+            <td class="cuerpo_tabla_izq">Fabricación aditiva.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5071</td>
+            <td class="cuerpo_tabla_izq">Modelos de Inteligencia Artificial.</td>
+            <td class="cuerpo_tabla_izq">Inteligencia Artificial y Big Data.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5072</td>
+            <td class="cuerpo_tabla_izq">Sistemas de aprendizaje automático</td>
+            <td class="cuerpo_tabla_izq">Inteligencia Artificial y Big Data.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5073</td>
+            <td class="cuerpo_tabla_izq">Programación de inteligencia Artificial.</td>
+            <td class="cuerpo_tabla_izq">Inteligencia Artificial y Big Data.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5074</td>
+            <td class="cuerpo_tabla_izq">Sistemas de Big Data.</td>
+            <td class="cuerpo_tabla_izq">Inteligencia Artificial y Big Data.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5075</td>
+            <td class="cuerpo_tabla_izq">Big Data aplicado</td>
+            <td class="cuerpo_tabla_izq">Inteligencia Artificial y Big Data.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5076</td>
+            <td class="cuerpo_tabla_izq">Seguridad en vehículos con sistemas de alto voltaje.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento y seguridad en sistemas de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5077</td>
+            <td class="cuerpo_tabla_izq">Tracción eléctrica e híbrida en vehículos.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento y seguridad en sistemas de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5078</td>
+            <td class="cuerpo_tabla_izq">Sistemas de alto voltaje, almacenamiento y recarga eléctrica.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento y seguridad en sistemas de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5079</td>
+            <td class="cuerpo_tabla_izq">Sistemas de transmisión, freno regenerativo y control térmico.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento y seguridad en sistemas de vehículos híbridos y eléctricos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5081</td>
+            <td class="cuerpo_tabla_izq">Instalación de dispositivos y sistemas conectados, IoT.</td>
+            <td class="cuerpo_tabla_izq">Instalación y mantenimiento de sistemas conectados a internet, IoT.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5082</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de dispositivos y sistemas conectados, IoT.</td>
+            <td class="cuerpo_tabla_izq">Instalación y mantenimiento de sistemas conectados a internet, IoT.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5083</td>
+            <td class="cuerpo_tabla_izq">Fabricación de elementos aeroespaciales de materiales compuestos por moldeo manual</td>
+            <td class="cuerpo_tabla_izq">Materiales compuestos en la industria aeroespacial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5084</td>
+            <td class="cuerpo_tabla_izq">Fabricación automática en materiales compuestos</td>
+            <td class="cuerpo_tabla_izq">Materiales compuestos en la industria aeroespacial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5085</td>
+            <td class="cuerpo_tabla_izq">Polimerización y mecanizado de piezas aeroespaciales de material compuesto</td>
+            <td class="cuerpo_tabla_izq">Materiales compuestos en la industria aeroespacial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5086</td>
+            <td class="cuerpo_tabla_izq">Verificación de elementos de materiales compuestos</td>
+            <td class="cuerpo_tabla_izq">Materiales compuestos en la industria aeroespacial.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5087</td>
+            <td class="cuerpo_tabla_izq">Robótica colaborativa.</td>
+            <td class="cuerpo_tabla_izq">Robótica colaborativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5088</td>
+            <td class="cuerpo_tabla_izq">Configuración y programación.</td>
+            <td class="cuerpo_tabla_izq">Robótica colaborativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5089</td>
+            <td class="cuerpo_tabla_izq">Robots Móviles Autónomos.</td>
+            <td class="cuerpo_tabla_izq">Robótica colaborativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5090</td>
+            <td class="cuerpo_tabla_izq">Seguridad y mantenimiento.</td>
+            <td class="cuerpo_tabla_izq">Robótica colaborativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5091</td>
+            <td class="cuerpo_tabla_izq">Sistemas aéreos no tripulados.</td>
+            <td class="cuerpo_tabla_izq">Aeronaves pilotadas de forma remota-Drones.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5092</td>
+            <td class="cuerpo_tabla_izq">Partes y componentes.</td>
+            <td class="cuerpo_tabla_izq">Aeronaves pilotadas de forma remota-Drones.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5093</td>
+            <td class="cuerpo_tabla_izq">Electrónica y sistemas.</td>
+            <td class="cuerpo_tabla_izq">Aeronaves pilotadas de forma remota-Drones.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5094</td>
+            <td class="cuerpo_tabla_izq">Configuración y control.</td>
+            <td class="cuerpo_tabla_izq">Aeronaves pilotadas de forma remota-Drones.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5095</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento y pruebas.</td>
+            <td class="cuerpo_tabla_izq">Aeronaves pilotadas de forma remota-Drones.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5096</td>
+            <td class="cuerpo_tabla_izq">Aplicaciones profesionales.</td>
+            <td class="cuerpo_tabla_izq">Aeronaves pilotadas de forma remota-Drones.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5097</td>
+            <td class="cuerpo_tabla_izq">Legislación y procedimientos de aplicación</td>
+            <td class="cuerpo_tabla_izq">Aeronaves pilotadas de forma remota-Drones.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5105</td>
+            <td class="cuerpo_tabla_izq">Procesos de una auditoría energética</td>
+            <td class="cuerpo_tabla_izq">Auditoría energética.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5106</td>
+            <td class="cuerpo_tabla_izq">Toma de datos y mediciones de consumos energéticos.</td>
+            <td class="cuerpo_tabla_izq">Auditoría energética.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5107</td>
+            <td class="cuerpo_tabla_izq">Análisis de la situación energética de edificios e instalaciones</td>
+            <td class="cuerpo_tabla_izq">Auditoría energética.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">5108</td>
+            <td class="cuerpo_tabla_izq">Evaluación de la mejora energética de edificios e instalaciones.</td>
+            <td class="cuerpo_tabla_izq">Auditoría energética.»</td>
+          </tr>
+        </tbody>
+      </table>
+    </blockquote>
+        <h5 class="articulo">Disposición final segunda. Modificación del Real Decreto 499/2024, de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen títulos de Formación Profesional de grado medio y se fijan sus enseñanzas mínimas.</h5>
+        <p class="parrafo">El Real Decreto 499/2024, de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen títulos de Formación Profesional de grado medio y se fijan sus enseñanzas mínimas, queda modificado como sigue:</p>
+        <p class="parrafo_2">Uno. El apartado 6.º del artículo séptimo.uno.b) queda redactado del siguiente modo:</p>
+        <blockquote class="sangrado">
+      <p class="parrafo_2">«6.º 1713. Proyecto intermodular, cuyo código, duración del currículo básico, y resultados de aprendizaje y criterios de evaluación figuran como anexo II de este real decreto.»</p>
+    </blockquote>
+        <p class="parrafo_2">Dos. El apartado 5.º del artículo séptimo.dos.c) queda redactado del siguiente modo:</p>
+        <blockquote class="sangrado">
+      <p class="parrafo_2">«5.º 1713. Proyecto intermodular, cuyo código, duración del currículo básico, y resultados de aprendizaje y criterios de evaluación figuran como anexo II de este real decreto.»</p>
+    </blockquote>
+        <p class="parrafo_2">Tres. El apartado 5.º del artículo séptimo.tres.c) queda redactado del siguiente modo:</p>
+        <blockquote class="sangrado">
+      <p class="parrafo_2">«5.º 1713. Proyecto intermodular, cuyo código, duración del currículo básico, y resultados de aprendizaje y criterios de evaluación figuran como anexo II de este real decreto.»</p>
+    </blockquote>
+        <p class="parrafo_2">Cuatro. Se añade una nueva disposición adicional quinta, con el siguiente tenor literal:</p>
+        <blockquote class="sangrado">
+      <h5 class="articulo">«Disposición adicional quinta. Módulos profesionales asignados a personas expertas del sector productivo.</h5>
+      <p class="parrafo">A los efectos previstos en el artículo 165.6 del Real Decreto 659/2023, de 18 de julio, además de los módulos profesionales que figuran en los respectivos anexos III de los reales decretos de establecimiento a que hace referencia el artículo primero, se considerarán asignados directamente a un perfil de persona experta del sector productivo los siguientes, sin perjuicio del resto de especialidades de los cuerpos de profesorado que tuvieran asignadas en dichos anexos.</p>
+      <table class="tabla">
+        <colgroup>
+          <col/>
+          <col/>
+          <col/>
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Cód</th>
+            <th>Módulo Profesional</th>
+            <th>Ciclo Formativo de Grado Medio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios</td>
+            <td class="cuerpo_tabla_izq">Actividades Ecuestres.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios</td>
+            <td class="cuerpo_tabla_izq">Conducción de vehículos de transporte por carretera.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios</td>
+            <td class="cuerpo_tabla_izq">Atención a personas en situación de dependencia.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0053</td>
+            <td class="cuerpo_tabla_izq">Logística sanitaria en emergencias</td>
+            <td class="cuerpo_tabla_izq">Emergencias Sanitarias.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0059</td>
+            <td class="cuerpo_tabla_izq">Planes de emergencias y dispositivos de riesgo previsibles</td>
+            <td class="cuerpo_tabla_izq">Emergencias Sanitarias.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0060</td>
+            <td class="cuerpo_tabla_izq">Teleemergencia</td>
+            <td class="cuerpo_tabla_izq">Emergencias Sanitarias.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0214</td>
+            <td class="cuerpo_tabla_izq">Apoyo a la comunicación</td>
+            <td class="cuerpo_tabla_izq">Atención a personas en situación de dependencia.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0723</td>
+            <td class="cuerpo_tabla_izq">Elaboración de moldes y modelos</td>
+            <td class="cuerpo_tabla_izq">Conformado por moldeo de metales y polímeros.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0847</td>
+            <td class="cuerpo_tabla_izq">Sondeos</td>
+            <td class="cuerpo_tabla_izq">Excavaciones y sondeos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0850</td>
+            <td class="cuerpo_tabla_izq">Trabajos geotécnicos</td>
+            <td class="cuerpo_tabla_izq">Excavaciones y sondeos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0881</td>
+            <td class="cuerpo_tabla_izq">Perforaciones</td>
+            <td class="cuerpo_tabla_izq">Excavaciones y sondeos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0893</td>
+            <td class="cuerpo_tabla_izq">Talla y montaje de piedra natural</td>
+            <td class="cuerpo_tabla_izq">Piedra natural.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0896</td>
+            <td class="cuerpo_tabla_izq">Montaje de piedra natural</td>
+            <td class="cuerpo_tabla_izq">Piedra natural.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0973</td>
+            <td class="cuerpo_tabla_izq">Tracción eléctrica.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de material Rodante ferroviario.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0997</td>
+            <td class="cuerpo_tabla_izq">Fábricas</td>
+            <td class="cuerpo_tabla_izq">Construcción.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0999</td>
+            <td class="cuerpo_tabla_izq">Encofrados</td>
+            <td class="cuerpo_tabla_izq">Construcción.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1000</td>
+            <td class="cuerpo_tabla_izq">Hormigón armado</td>
+            <td class="cuerpo_tabla_izq">Construcción.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1002</td>
+            <td class="cuerpo_tabla_izq">Obras de urbanización</td>
+            <td class="cuerpo_tabla_izq">Construcción.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1003</td>
+            <td class="cuerpo_tabla_izq">Solados, alicatados y chapados</td>
+            <td class="cuerpo_tabla_izq">Obras de interior, decoración y rehabilitación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1003</td>
+            <td class="cuerpo_tabla_izq">Solados, alicatados y chapados</td>
+            <td class="cuerpo_tabla_izq">Construcción.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1004</td>
+            <td class="cuerpo_tabla_izq">Cubiertas</td>
+            <td class="cuerpo_tabla_izq">Construcción.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1005</td>
+            <td class="cuerpo_tabla_izq">Impermeabilizaciones y aislamientos</td>
+            <td class="cuerpo_tabla_izq">Construcción.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1077</td>
+            <td class="cuerpo_tabla_izq">Sostenimiento</td>
+            <td class="cuerpo_tabla_izq">Excavaciones y sondeos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1079</td>
+            <td class="cuerpo_tabla_izq">Excavaciones con arranque selectivo</td>
+            <td class="cuerpo_tabla_izq">Excavaciones y sondeos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1080</td>
+            <td class="cuerpo_tabla_izq">Operaciones de carga y transporte en excavaciones</td>
+            <td class="cuerpo_tabla_izq">Excavaciones y sondeos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1081</td>
+            <td class="cuerpo_tabla_izq">Operación y manejo de maquinaria de excavación</td>
+            <td class="cuerpo_tabla_izq">Excavaciones y sondeos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1194</td>
+            <td class="cuerpo_tabla_izq">Revestimientos continuos</td>
+            <td class="cuerpo_tabla_izq">Obras de interior, decoración y rehabilitación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1195</td>
+            <td class="cuerpo_tabla_izq">Particiones prefabricadas</td>
+            <td class="cuerpo_tabla_izq">Obras de interior, decoración y rehabilitación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1196</td>
+            <td class="cuerpo_tabla_izq">Mamparas y suelos técnicos</td>
+            <td class="cuerpo_tabla_izq">Obras de interior, decoración y rehabilitación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1197</td>
+            <td class="cuerpo_tabla_izq">Techos suspendidos</td>
+            <td class="cuerpo_tabla_izq">Obras de interior, decoración y rehabilitación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1198</td>
+            <td class="cuerpo_tabla_izq">Revestimientos ligeros</td>
+            <td class="cuerpo_tabla_izq">Obras de interior, decoración y rehabilitación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1199</td>
+            <td class="cuerpo_tabla_izq">Pintura decorativa en construcción</td>
+            <td class="cuerpo_tabla_izq">Obras de interior, decoración y rehabilitación.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1302</td>
+            <td class="cuerpo_tabla_izq">Animación musical en vivo.</td>
+            <td class="cuerpo_tabla_izq">Video Disc-Jockey y Sonido.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1303</td>
+            <td class="cuerpo_tabla_izq">Animación visual en vivo.</td>
+            <td class="cuerpo_tabla_izq">Video Disc-Jockey y Sonido.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1322</td>
+            <td class="cuerpo_tabla_izq">Herrado de équidos</td>
+            <td class="cuerpo_tabla_izq">Actividades Ecuestres.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1323</td>
+            <td class="cuerpo_tabla_izq">Desbrave y doma a la cuerda de potros.</td>
+            <td class="cuerpo_tabla_izq">Actividades Ecuestres.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1324</td>
+            <td class="cuerpo_tabla_izq">Adiestramiento.</td>
+            <td class="cuerpo_tabla_izq">Actividades Ecuestres.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1325</td>
+            <td class="cuerpo_tabla_izq">Técnicas de equitación.</td>
+            <td class="cuerpo_tabla_izq">Actividades Ecuestres.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1333</td>
+            <td class="cuerpo_tabla_izq">Guía de baja y media montaña.</td>
+            <td class="cuerpo_tabla_izq">Guía en el medio natural y de tiempo libre.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1335</td>
+            <td class="cuerpo_tabla_izq">Técnicas de tiempo libre.</td>
+            <td class="cuerpo_tabla_izq">Guía en el medio natural y de tiempo libre.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1339</td>
+            <td class="cuerpo_tabla_izq">Maniobras con cuerdas.</td>
+            <td class="cuerpo_tabla_izq">Guía en el medio natural y de tiempo libre.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1559</td>
+            <td class="cuerpo_tabla_izq">Replanteo en Redes de Agua</td>
+            <td class="cuerpo_tabla_izq">Redes y estaciones de tratamiento de aguas.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1565</td>
+            <td class="cuerpo_tabla_izq">Construcción en redes y estaciones de tratamiento de agua.</td>
+            <td class="cuerpo_tabla_izq">Redes y estaciones de tratamiento de aguas.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1610</td>
+            <td class="cuerpo_tabla_izq">Seguridad y calidad alimentaria en el comercio</td>
+            <td class="cuerpo_tabla_izq">Comercialización de Productos Alimentarios.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1611</td>
+            <td class="cuerpo_tabla_izq">Preparación y acondicionamiento de productos frescos y transformados</td>
+            <td class="cuerpo_tabla_izq">Comercialización de Productos Alimentarios.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1618</td>
+            <td class="cuerpo_tabla_izq">Preparación de embarcaciones de recreo para trabajos de mantenimiento.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de embarcaciones de recreo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1618</td>
+            <td class="cuerpo_tabla_izq">Preparación de embarcaciones de recreo para trabajos de mantenimiento.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1625</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de cubiertas de madera y adaptación/reparación de mobiliario en embarcaciones de recreo.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de embarcaciones de recreo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1630</td>
+            <td class="cuerpo_tabla_izq">Mecanizado de elementos de carpintería de ribera.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1631</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de cubiertas y cascos de madera en embarcaciones de recreo.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1632</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de elementos estructurales de madera de embarcaciones de recreo.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1633</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de elementos interiores de madera y mobiliario de embarcaciones de recreo.</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1638</td>
+            <td class="cuerpo_tabla_izq">Aserrado y despiece de la madera.</td>
+            <td class="cuerpo_tabla_izq"> Procesado y Transformación de la Madera.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1639</td>
+            <td class="cuerpo_tabla_izq">Tratamientos de la madera.</td>
+            <td class="cuerpo_tabla_izq"> Procesado y Transformación de la Madera.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1640</td>
+            <td class="cuerpo_tabla_izq">Fabricación de tableros.</td>
+            <td class="cuerpo_tabla_izq"> Procesado y Transformación de la Madera.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1643</td>
+            <td class="cuerpo_tabla_izq">Automatización del mecanizado de la madera.</td>
+            <td class="cuerpo_tabla_izq"> Procesado y Transformación de la Madera.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1674</td>
+            <td class="cuerpo_tabla_izq">Ordenamiento jurídico en seguridad.</td>
+            <td class="cuerpo_tabla_izq"> Seguridad.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1675</td>
+            <td class="cuerpo_tabla_izq">Habilidades Sociopersonales.</td>
+            <td class="cuerpo_tabla_izq"> Seguridad.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1676</td>
+            <td class="cuerpo_tabla_izq">Tecnología aplicada a la seguridad.</td>
+            <td class="cuerpo_tabla_izq"> Seguridad.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1677</td>
+            <td class="cuerpo_tabla_izq">Acondicionamiento físico y defensa personal.</td>
+            <td class="cuerpo_tabla_izq"> Seguridad.»</td>
+          </tr>
+        </tbody>
+      </table>
+    </blockquote>
+        <h5 class="articulo">Disposición final tercera. Modificación del Real Decreto 500/2024, de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen títulos de Formación Profesional de grado superior y se fijan sus enseñanzas mínimas.</h5>
+        <p class="parrafo">Se modifica el Real Decreto 500/2024, de 21 de mayo, por el que se modifican determinados reales decretos por los que se establecen títulos de Formación Profesional de grado superior y se fijan sus enseñanzas mínimas, añadiendo una nueva disposición adicional octava, cuya redacción queda como sigue:</p>
+        <blockquote class="sangrado">
+      <h5 class="articulo">«Disposición adicional octava. Módulos profesionales asignados a personas expertas del sector productivo.</h5>
+      <p class="parrafo">A los efectos previstos en el artículo 165.6 del Real Decreto 659/2023, de 18 de julio, además de los módulos profesionales que figuran en los respectivos anexos III de los reales decretos de establecimiento a que hace referencia el artículo primero, se considerarán asignados directamente a un perfil de persona experta del sector productivo los siguientes, sin perjuicio del resto de especialidades de los cuerpos de profesorado que tuvieran asignadas en dichos anexos.</p>
+      <table class="tabla">
+        <colgroup>
+          <col/>
+          <col/>
+          <col/>
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Cód</th>
+            <th>Módulo Profesional</th>
+            <th>Ciclo Formativo de Grado Superior</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios.</td>
+            <td class="cuerpo_tabla_izq">Higiene Bucodental.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios.</td>
+            <td class="cuerpo_tabla_izq">Mediación Comunicativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios.</td>
+            <td class="cuerpo_tabla_izq">Promoción de Igualdad de Género.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios.</td>
+            <td class="cuerpo_tabla_izq">Integración Social.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios.</td>
+            <td class="cuerpo_tabla_izq">Animación sociocultural y turística.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0020</td>
+            <td class="cuerpo_tabla_izq">Primeros auxilios.</td>
+            <td class="cuerpo_tabla_izq">Educación Infantil.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0083</td>
+            <td class="cuerpo_tabla_izq">Cata y cultura vitivinícola.</td>
+            <td class="cuerpo_tabla_izq">Vitivinicultura.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0202</td>
+            <td class="cuerpo_tabla_izq">Elaboración de moldes y protectores auditivos.</td>
+            <td class="cuerpo_tabla_izq">Audiología Protésica.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0203</td>
+            <td class="cuerpo_tabla_izq">Elección y adaptación de prótesis auditivas.</td>
+            <td class="cuerpo_tabla_izq">Audiología Protésica.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0204</td>
+            <td class="cuerpo_tabla_izq">Atención al hipoacúsico.</td>
+            <td class="cuerpo_tabla_izq">Audiología Protésica.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0325</td>
+            <td class="cuerpo_tabla_izq">Tecnología industrial aplicada a la actividad ortoprotésica.</td>
+            <td class="cuerpo_tabla_izq">Ortoprótesis y Productos de Apoyo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0326</td>
+            <td class="cuerpo_tabla_izq">Diseño y moldeado anatómico.</td>
+            <td class="cuerpo_tabla_izq">Ortoprótesis y Productos de Apoyo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0327</td>
+            <td class="cuerpo_tabla_izq">Adaptación de ortesis prefabricadas.</td>
+            <td class="cuerpo_tabla_izq">Ortoprótesis y Productos de Apoyo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0328</td>
+            <td class="cuerpo_tabla_izq">Elaboración y adaptación de productos ortésicos a medida.</td>
+            <td class="cuerpo_tabla_izq">Ortoprótesis y Productos de Apoyo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0329</td>
+            <td class="cuerpo_tabla_izq">Elaboración y adaptación de prótesis externas.</td>
+            <td class="cuerpo_tabla_izq">Ortoprótesis y Productos de Apoyo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0330</td>
+            <td class="cuerpo_tabla_izq">Adaptación de productos de apoyo.</td>
+            <td class="cuerpo_tabla_izq">Ortoprótesis y Productos de Apoyo.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0343</td>
+            <td class="cuerpo_tabla_izq">Sistemas aumentativos y alternativos de comunicación.</td>
+            <td class="cuerpo_tabla_izq">Mediación Comunicativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0343</td>
+            <td class="cuerpo_tabla_izq">Sistemas aumentativos y alternativos de comunicación.</td>
+            <td class="cuerpo_tabla_izq">Integración Social.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0673</td>
+            <td class="cuerpo_tabla_izq">Operación en centrales eléctricas.</td>
+            <td class="cuerpo_tabla_izq">Centrales eléctricas.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0674</td>
+            <td class="cuerpo_tabla_izq">Mantenimiento de centrales eléctricas.</td>
+            <td class="cuerpo_tabla_izq">Centrales eléctricas.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0675</td>
+            <td class="cuerpo_tabla_izq">Coordinación de equipos humanos.</td>
+            <td class="cuerpo_tabla_izq">Centrales eléctricas.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0683</td>
+            <td class="cuerpo_tabla_izq">Gestión del montaje de parques eólicos.</td>
+            <td class="cuerpo_tabla_izq">Energías renovables.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0684</td>
+            <td class="cuerpo_tabla_izq">Operación y mantenimiento de parques eólicos.</td>
+            <td class="cuerpo_tabla_izq">Energías renovables.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0732</td>
+            <td class="cuerpo_tabla_izq">Exploración de la cavidad oral.</td>
+            <td class="cuerpo_tabla_izq">Higiene Bucodental.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0733</td>
+            <td class="cuerpo_tabla_izq">Intervención bucodental.</td>
+            <td class="cuerpo_tabla_izq">Higiene Bucodental.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0791</td>
+            <td class="cuerpo_tabla_izq">Programas de educación ambiental.</td>
+            <td class="cuerpo_tabla_izq">Educación y control ambiental.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0855</td>
+            <td class="cuerpo_tabla_izq">Prótesis completas.</td>
+            <td class="cuerpo_tabla_izq">Prótesis dentales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0857</td>
+            <td class="cuerpo_tabla_izq">Restauraciones y estructuras metálicas en prótesis fija.</td>
+            <td class="cuerpo_tabla_izq">Prótesis dentales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">0858</td>
+            <td class="cuerpo_tabla_izq">Prótesis parciales removibles metálicas, de resina y mixta.</td>
+            <td class="cuerpo_tabla_izq">Prótesis dentales.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1088</td>
+            <td class="cuerpo_tabla_izq">Color, iluminación y acabados 2D y 3D.</td>
+            <td class="cuerpo_tabla_izq">Animaciones 3D, juegos y entornos interactivos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1091</td>
+            <td class="cuerpo_tabla_izq">Desarrollo de entornos interactivos multidispositivo.</td>
+            <td class="cuerpo_tabla_izq">Animaciones 3D, juegos y entornos interactivos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1099</td>
+            <td class="cuerpo_tabla_izq">Control de sonido en directo.</td>
+            <td class="cuerpo_tabla_izq">Sonido para audiovisuales y espectáculos.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1113</td>
+            <td class="cuerpo_tabla_izq">Intervención socioeducativa con personas sordociegas.</td>
+            <td class="cuerpo_tabla_izq">Mediación Comunicativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1114</td>
+            <td class="cuerpo_tabla_izq">Contexto de la mediación comunicativa con personas sordociegas.</td>
+            <td class="cuerpo_tabla_izq">Mediación Comunicativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1117</td>
+            <td class="cuerpo_tabla_izq">Intervención con personas con dificultades de comunicación.</td>
+            <td class="cuerpo_tabla_izq">Mediación Comunicativa.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1277</td>
+            <td class="cuerpo_tabla_izq">Organización y supervisión de la doma y manejo de équidos.</td>
+            <td class="cuerpo_tabla_izq">Ganadería y Asistencia en Sanidad Animal.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1350</td>
+            <td class="cuerpo_tabla_izq">Técnicas de radiología especial.</td>
+            <td class="cuerpo_tabla_izq">Imagen para el Diagnóstico y Medicina Nuclear.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1351</td>
+            <td class="cuerpo_tabla_izq">Técnicas de tomografía computarizada y ecografía.</td>
+            <td class="cuerpo_tabla_izq">Imagen para el Diagnóstico y Medicina Nuclear.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1352</td>
+            <td class="cuerpo_tabla_izq">Técnicas de imagen por resonancia magnética.</td>
+            <td class="cuerpo_tabla_izq">Imagen para el Diagnóstico y Medicina Nuclear.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1353</td>
+            <td class="cuerpo_tabla_izq">Técnicas de imagen en medicina nuclear.</td>
+            <td class="cuerpo_tabla_izq">Imagen para el Diagnóstico y Medicina Nuclear.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1354</td>
+            <td class="cuerpo_tabla_izq">Técnicas de radiofarmacia.</td>
+            <td class="cuerpo_tabla_izq">Imagen para el Diagnóstico y Medicina Nuclear.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1359</td>
+            <td class="cuerpo_tabla_izq">Simulación del tratamiento.</td>
+            <td class="cuerpo_tabla_izq">Radioterapia y Dosimetría.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1360</td>
+            <td class="cuerpo_tabla_izq">Dosimetría física y clínica.</td>
+            <td class="cuerpo_tabla_izq">Radioterapia y Dosimetría.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1361</td>
+            <td class="cuerpo_tabla_izq">Tratamientos con teleterapia.</td>
+            <td class="cuerpo_tabla_izq">Radioterapia y Dosimetría.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1362</td>
+            <td class="cuerpo_tabla_izq">Tratamientos con braquiterapia.</td>
+            <td class="cuerpo_tabla_izq">Radioterapia y Dosimetría.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1382</td>
+            <td class="cuerpo_tabla_izq">Citología general.</td>
+            <td class="cuerpo_tabla_izq">Anatomía Patológica y Citodiagnóstico.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1572</td>
+            <td class="cuerpo_tabla_izq">Planificación y replanteo.</td>
+            <td class="cuerpo_tabla_izq">Gestión del Agua.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1578</td>
+            <td class="cuerpo_tabla_izq">Operaciones en redes e instalaciones de agua.</td>
+            <td class="cuerpo_tabla_izq">Gestión del Agua.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1588</td>
+            <td class="cuerpo_tabla_izq">Sistemas de radiodiagnóstico, radioterapia e imagen médica.</td>
+            <td class="cuerpo_tabla_izq">Electromedicina Clínica.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1589</td>
+            <td class="cuerpo_tabla_izq">Sistemas de monitorización, registro y cuidados críticos.</td>
+            <td class="cuerpo_tabla_izq">Electromedicina Clínica.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1590</td>
+            <td class="cuerpo_tabla_izq">Sistemas de laboratorio y hemodiálisis.</td>
+            <td class="cuerpo_tabla_izq">Electromedicina Clínica.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1592</td>
+            <td class="cuerpo_tabla_izq">Tecnología sanitaria en el ámbito clínico.</td>
+            <td class="cuerpo_tabla_izq">Electromedicina Clínica.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1651</td>
+            <td class="cuerpo_tabla_izq">Tráfico, circulación de vehículos y transporte por carretera.</td>
+            <td class="cuerpo_tabla_izq">Formación para la movilidad segura y sostenible.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1652</td>
+            <td class="cuerpo_tabla_izq">Organización de la formación de personas conductoras.</td>
+            <td class="cuerpo_tabla_izq">Formación para la movilidad segura y sostenible.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1656</td>
+            <td class="cuerpo_tabla_izq">Educación vial.</td>
+            <td class="cuerpo_tabla_izq">Formación para la movilidad segura y sostenible.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1658</td>
+            <td class="cuerpo_tabla_izq">Didáctica de la formación para la seguridad vial.</td>
+            <td class="cuerpo_tabla_izq">Formación para la movilidad segura y sostenible.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1659</td>
+            <td class="cuerpo_tabla_izq">Movilidad segura y sostenible.</td>
+            <td class="cuerpo_tabla_izq">Formación para la movilidad segura y sostenible.</td>
+          </tr>
+          <tr>
+            <td class="cuerpo_tabla_centro">1660</td>
+            <td class="cuerpo_tabla_izq">Proyecto de formación para la movilidad segura y sostenible.</td>
+            <td class="cuerpo_tabla_izq">Formación para la movilidad segura y sostenible.»</td>
+          </tr>
+        </tbody>
+      </table>
+    </blockquote>
+        <h5 class="articulo">Disposición final cuarta. Título competencial.</h5>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales.</p>
+        <h5 class="articulo">Disposición final quinta. Entrada en vigor.</h5>
+        <p class="parrafo">Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 18 de junio de 2024.</p>
+        <p class="firma_rey">FELIPE R.</p>
+        <p class="firma_ministro">La Ministra de Educación, Formación Profesional y Deportes,</p>
+        <p class="firma_ministro">MARÍA DEL PILAR ALEGRÍA CONTINENTE</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <table class="tabla">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Código Módulo</th>
+          <th>Módulo Profesional</th>
+          <th>Horas</th>
+          <th>ECTS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_centro">5130</td>
+          <td class="cuerpo_tabla_izq">Administración de plataformas de comercio electrónico</td>
+          <td class="cuerpo_tabla_centro">110</td>
+          <td class="cuerpo_tabla_centro">14</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_centro">5131</td>
+          <td class="cuerpo_tabla_izq">Gestión del marketing relacional aplicado al comercio electrónico.</td>
+          <td class="cuerpo_tabla_centro">70</td>
+          <td class="cuerpo_tabla_centro">8</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_centro">5132</td>
+          <td class="cuerpo_tabla_izq">Logística del comercio electrónico.</td>
+          <td class="cuerpo_tabla_centro">110</td>
+          <td class="cuerpo_tabla_centro">14</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_centro">5133</td>
+          <td class="cuerpo_tabla_izq">Atención al cliente, consumidor y/o usuario de comercio electrónico.</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">7</td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Administración de plataformas de comercio electrónico.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 14.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Duración: 110 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5130.</strong>
+        </p>
+        <p class="parrafo_2">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1. Mantiene y optimiza el funcionamiento de la plataforma de comercio electrónico, asegurando su disponibilidad, usabilidad y fiabilidad, con el fin de conseguir los objetivos de nivel de servicio establecido por la organización.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha monitorizado el estado de la plataforma, comprobando parámetros técnicos como la velocidad de carga, memoria caché, tráfico, rendimiento, optimización de imágenes y vídeos y posibles errores, entre otros, con herramientas de analítica digital específicas.</p>
+        <p class="parrafo">b) Se han comparado los datos de monitorización de la plataforma con los establecidos como referencia por la organización, reconociendo los valores fuera del rango esperado.</p>
+        <p class="parrafo">c) Se han trasladado los datos de monitorización y análisis de la plataforma a los informes de rendimiento con la periodicidad establecida, focalizando en ellos las posibles incidencias.</p>
+        <p class="parrafo">d) Se han corregido las posibles incidencias detectadas, aplicando las técnicas correspondientes (comprimir imágenes, optimizar caché, rediseñar formatos u otros) y en los plazos establecidos, de acuerdo con los objetivos de nivel de servicio establecido por la organización.</p>
+        <p class="parrafo">e) Se ha hecho seguimiento de nuevas tendencias aplicables a la plataforma, mediante búsquedas online, acudiendo a seminarios, congresos, plataformas de formación, incorporando agregadores de noticias y/o aplicaciones.</p>
+        <p class="parrafo">f) Se han aplicado los nuevos planes de desarrollo y propuestas de optimización web, a partir de la información generada en el seguimiento de nuevas tendencias, escalando estas iniciativas al responsable de área apropiado.</p>
+        <p class="parrafo_2">2. Gestiona la información comercial alojada en la plataforma de comercio electrónico de acuerdo con los estándares previamente establecidos por la organización, su estrategia comercial y la normativa aplicable, con el fin de mantenerla actualizada y optimizada.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han gestionado las fichas de producto y/o servicio, incorporando actualizaciones en los plazos establecidos (diario, semanal u otros) según la variación de los objetivos de comerciales, movimientos de mercado, competencia u otras variables que condicionen el posicionamiento o limiten el tráfico web.</p>
+        <p class="parrafo">b) Se han actualizado las condiciones comerciales (precios, impuestos, descuentos, gastos de transporte, política de devoluciones, disponibilidad u otras variables) al detectar su variación o por instrucciones recibidas del área correspondiente, en los plazos (diario, semanal u otros) y mediante los protocolos establecidos por la marca u organización.</p>
+        <p class="parrafo">c) Se ha revisado la información proporcionada sobre los productos y/o servicios sustitutivos y complementarios periódicamente (diario, semanal u otros), comprobando la idoneidad respecto a la semejanza en el grado de satisfacción o reemplazo de los mismos, contrastando la información con el reporte de las personas usuarias, y modificando, en su caso, la presentación de aquellos que no se adecúan a los seleccionados inicialmente.</p>
+        <p class="parrafo">d) Se han publicado las ofertas, campañas, promociones u otras acciones, incorporando la información de los productos y/o servicios, indicando los plazos de la oferta y las condiciones de la misma según los estándares de comunicación, los protocolos establecidos por la organización y la normativa aplicable para la defensa de las personas consumidoras y usuarias.</p>
+        <p class="parrafo">e) Se han revisado las valoraciones de la clientela y/o personas usuarias con la periodicidad prevista (diaria, semanal u otras), recopilando las sugerencias, incidencias, comentarios sobre la idoneidad de los productos y/o servicios, grado de satisfacción del mismo, la experiencia de persona usuaria, la marca u otras, reportando a las áreas correspondientes las conclusiones de dicha revisión.</p>
+        <p class="parrafo">f) Se han revisado las imágenes del producto, servicio, vídeos u otros medios gráficos, comprobando la idoneidad y obsolescencia de los mismos según la evolución de los gustos de clientela y/o personas usuarias y las tendencias de mercado, entre otras variables que les condicionen.</p>
+        <p class="parrafo_2">3. Ejecuta el seguimiento del inventario, volumen comercial y stock de productos, de forma coordinada con el departamento de logística y/o almacén, garantizando la trazabilidad del proceso y conseguir los objetivos establecidos por la organización.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha revisado el estado del inventario ofertado en la plataforma con la periodicidad establecida (diaria, semanal u otras), comparando con las previsiones comerciales en el periodo siguiente y anticipándose a las posibles roturas de stock.</p>
+        <p class="parrafo">b) Se ha garantizado la capacidad de unidades de venta, comunicando las desviaciones detectadas entre el stock necesario y el disponible, según los medios establecidos por la organización.</p>
+        <p class="parrafo">c) Se han comunicado las roturas de stock o las dificultades de suministro detectadas al departamento de logística y/o almacén.</p>
+        <p class="parrafo">d) Se ha actualizado en la plataforma la información de los productos y/o servicios afectados, retirándolos o sustituyéndolos según el protocolo establecido por la organización.</p>
+        <p class="parrafo">e) Se ha efectuado una redirección permanente de la ficha de producto de una referencia eliminada para evitar la aparición de un error de página web inexistente, conservando el posicionamiento en buscadores alcanzado.</p>
+        <p class="parrafo_2">4. Ejecuta el control de pedidos y gestión de envíos de la plataforma de comercio electrónico, de forma coordinada con el departamento de logística y/o almacén, garantizando la trazabilidad del proceso y conseguir los objetivos establecidos por la organización.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha coordinado la gestión de los pedidos con el departamento comercial y/o logística, identificando las solicitudes en curso por fechas de salida, incluyendo datos como referencia única, localización de entrega, detalles de la clientela, importe, modo de pago u otra información que facilite su identificación (para ellos y el cliente).</p>
+        <p class="parrafo">b) Se ha actualizado el estado del pedido, generando información (como cancelado, entregado, enviado, error de pago, pago pendiente, aceptado, transferencia u otro), permitiendo el cambio de estado del mismo por las diferentes fases del proceso, generando en su caso una respuesta inmediata a la clientela y/o personas usuarias informando del nuevo estado.</p>
+        <p class="parrafo">c) Se ha visualizado la gestión logística a partir de la generación de la venta, con información del itinerario, posible fecha de entrega, número de seguimiento en su caso, transporte u otra información de interés, facilitando su seguimiento.</p>
+        <p class="parrafo">d) Se han supervisado los pedidos con posibles incidencias derivadas del suministro o entrega, contrastando la información facilitada a la clientela con los datos de la plataforma, subsanando o modificando la entrega, satisfaciendo las expectativas de la clientela y/o personas usuarias, según los protocolos establecidos por la organización.</p>
+        <p class="parrafo">e) Se ha generado la factura de venta al finalizar el proceso, facilitando una copia a la clientela y/o persona usuaria, generando otra para trámites contables y fiscales de la organización.</p>
+        <p class="parrafo">f) Se ha generado el albarán de entrega al finalizar el proceso, facilitando el original a la clientela y/o persona usuaria, una copia para el transportista y otra para trámites contables y fiscales de la organización.</p>
+        <p class="parrafo_2">5. Monitoriza los indicadores clave de rendimiento (KPIs) de la plataforma de comercio electrónico, aplicando las acciones de optimización necesarias para que los resultados de las actuaciones se ajusten a los objetivos previstos por la organización.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha monitorizado la plataforma de comercio electrónico de forma permanente y activa con herramientas de analítica digital generales o específicas, detectando los objetivos estratégicos con resultados inadecuados.</p>
+        <p class="parrafo">b) Se han definido los indicadores clave (KPIs) del comercio electrónico según el modelo de negocio digital y los objetivos establecidos por la organización, determinando qué medir y el umbral de éxito de dicha medición.</p>
+        <p class="parrafo">c) Se han monitorizado los indicadores clave (KPIs) con la periodicidad prevista, usando herramientas de analítica digital del comercio electrónico genéricas o específicas, comparando los datos obtenidos con los de los competidores, entre otras utilidades.</p>
+        <p class="parrafo">d) Se han obtenido los datos para la monitorización de los indicadores clave (KPIs) directamente a través de la web o bien extraído utilizando herramientas informáticas específicas para ello.</p>
+        <p class="parrafo">e) Se ha analizado la trayectoria de la clientela y/o personas usuarias a partir de información recabada de datos personales, dirección de envío o facturación, pedidos formalizados, promociones o descuentos acumulados, carritos abandonados, últimas conexiones u otros datos que permitan identificar su perfil y preferencias, mejorando la atención en la comercialización y usabilidad de la plataforma.</p>
+        <p class="parrafo">f) Se han aplicado las conclusiones derivadas de los datos analizados sobre el contenido de la plataforma de comercio electrónico, optimizando y retroalimentado las acciones realizadas.</p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Gestión del marketing relacional aplicado al comercio electrónico.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 8.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Duración: 70 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5131.</strong>
+        </p>
+        <p class="parrafo_2">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1. Ejecuta acciones de captación de datos personales de clientela potencial para generar o alimentar la base de datos del sistema de gestión de clientela y/o personas usuarias (CRM) con el fin de dirigirle campañas de marketing relacional, aplicando la normativa vigente.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha creado el perfil de clientela y/o persona usuaria ideal, analizando información demográfica, de consumo y/o de tendencias recopilada previamente.</p>
+        <p class="parrafo">b) Se han determinado contenidos de atracción adecuados para cada perfil de persona usuaria (emails personalizados, publicaciones en blogs, ebook, herramientas de captación de ventas, u otras), supervisando su creación.</p>
+        <p class="parrafo">c) Se han generado contenidos de atracción fácilmente indexables por los principales motores de búsqueda, supervisando su adecuación al SEO.</p>
+        <p class="parrafo">d) Se han diseñado sistemas de captación de datos personales de personas destinatarias de campañas de marketing relacional (/como formularios online y ventanas emergentes, entre otros), supervisando su implementación técnica.</p>
+        <p class="parrafo">e) Se ha comprobado que las acciones de captación recopilan los datos correctamente, almacenándolos en la base de datos del sistema de gestión de clientela y/o personas usuarias (CRM).</p>
+        <p class="parrafo">f) Se ha comprobado que las acciones de captación cumplen con la normativa de protección de datos de carácter personal.</p>
+        <p class="parrafo_2">2. Comprueba la base de datos del sistema de gestión de clientela y/o personas usuarias (CRM), verificando la idoneidad de la información para asegurar la fiabilidad y trazabilidad de la misma, respetando la normativa de protección de datos de carácter personal vigente.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han revisado los datos, comprobando su precisión, depurando la información, identificando discrepancias, errores de sintaxis y redundancias, entre otros.</p>
+        <p class="parrafo">b) Se ha comprobado el número de rebotados o emails que no permiten la comunicación con la persona usuaria que lo ha facilitado, mediante acciones de email marketing y su posterior análisis de resultados de las acciones que se han realizado sobre ellos.</p>
+        <p class="parrafo">c) Se ha detectado la inclusión de emails sospechosos y que representen algún riesgo frente a la seguridad de la información, con ayuda de los resultados de las acciones de depuración de base de datos que se han realizado sobre ellos.</p>
+        <p class="parrafo">d) Se ha ejecutado la revisión, depurado, edición de permisos concedidos, eliminación de las personas usuarias que han decidido tramitar la baja de sus datos personales y exclusión de dicha información como objetivo de acciones o campañas, con el apoyo de los reportes de las herramientas como las campañas de email marketing, entre otros.</p>
+        <p class="parrafo">e) Se ha comprobado la base de datos activa, depurada y unificada con acciones de filtrado y eliminación de información errónea, configurando herramientas de cumplimentación de datos para las personas usuarias, permitiendo una nutrición continua de la misma, así como un trabajo cómodo y fluido con ella.</p>
+        <p class="parrafo">f) Se han actualizado los datos de forma periódica (diario, semanal u otros), revisando los análisis de resultados de acciones, campañas y demás eventos de reporte planificados o de seguimiento.</p>
+        <p class="parrafo_2">3. Segmenta la base de datos del sistema de gestión de clientela y/o personas usuarias (CRM) a partir de perfiles previamente definidos, identificando nuevas oportunidades comerciales, personalizar la atención y fidelizar, respetando la normativa de protección de datos de carácter personal vigente.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha comprendido la estructura de la base de datos de clientela y/o personas usuarias del sistema de gestión (CRM).</p>
+        <p class="parrafo">b) Se han creado los segmentos por perfiles similares de clientela y/o personas usuarias afines a la estrategia de marketing y ventas de cada producto y/o servicio.</p>
+        <p class="parrafo">c) Se han agrupado los perfiles similares en listas de públicos objetivo nuevas o preexistentes, almacenándolas en la base de datos del sistema de gestión de clientela y/o personas usuarias (CRM).</p>
+        <p class="parrafo">d) Se ha generado embudos (<em>funnels</em>) automatizados de marketing y ventas, utilizando herramientas informáticas específicas.</p>
+        <p class="parrafo">e) Se ha compartido la base de datos de clientela y/o personas usuarias con otros departamentos (ventas, marketing, servicio de atención al cliente u otros) o áreas de negocio, realizando las respectivas acciones de marketing o campañas de comunicación, como, análisis de la propia base de datos y de los resultados de la ejecución de dichas acciones sobre ella.</p>
+        <p class="parrafo_2">4. Ejecuta acciones de dinamización y optimización comercial de campañas de marketing relacional con el fin de adecuarse a los cambios, conseguir los objetivos establecidos en la estrategia comercial de la organización y garantizar un servicio de calidad.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han dinamizado las campañas de marketing relacional, generando tráfico online con el envío de emails, sms u otras acciones, informando de productos y promociones relevantes para la clientela y/o persona usuaria.</p>
+        <p class="parrafo">b) Se han medido los resultados de las campañas de captación de clientela potencial, recopilando los resultados de las acciones generadas por el tráfico online e identificando los cambios surgidos que permitan optimizar resultados.</p>
+        <p class="parrafo">c) Se han aplicado los resultados de las campañas de marketing relacional en la estrategia comercial online, definiendo promociones, descuentos u otras acciones alineadas con el impacto generado, en coordinación con las áreas de negocio y/o marca de la organización.</p>
+        <p class="parrafo">d) Se ha optimizado la taxonomía de navegación y de productos a partir de los objetivos comerciales establecidos, el margen de productos, el comportamiento online esperado de la clientela y/o persona usuaria u otras variables definidas y de interés.</p>
+        <p class="parrafo">e) Se han ubicado los mensajes comerciales de productos destacados u ofertados, en espacios relevantes de la página principal u otras, en función la información recibida del área de negocio y/o marca sobre su posicionamiento y los objetivos comerciales establecidos.</p>
+        <p class="parrafo">f) Se han optimizado los mensajes comerciales de productos destacados u ofertados a partir de la información recibida de la analítica web o del área de negocio y/o marca, cambiando su ubicación, eliminando los desactualizados, destacando otros de mayor impacto u otras acciones alineadas con la estrategia comercial.</p>
+        <p class="parrafo_2">5. Monitoriza los indicadores clave (KPIs) del sistema relacional (CRM) haciendo un seguimiento y optimización eficaz de las acciones desarrolladas, con el fin de detectar patrones e identificar tendencias.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han monitorizado los datos procedentes de registros y demás eventos de interacción de las personas usuarias de la base de datos de forma permanente y activa, con herramientas de analítica y de reporte.</p>
+        <p class="parrafo">b) Se han definido los indicadores clave (KPIs) de la estrategia de marketing relacional, determinando qué medir y el umbral de medición exitoso.</p>
+        <p class="parrafo">c) Se han monitorizado los indicadores clave (KPIs) con la periodicidad prevista, empleando herramientas de analítica aplicadas a un sistema de Gestión de las Relaciones con los Clientes y/o personas usuarias (CRM), comparando los datos con los de los competidores, entre otras utilidades.</p>
+        <p class="parrafo">d) Se han obtenido los datos para la monitorización de los indicadores clave (KPIs) directamente a través de la interfaz de cada sistema de Gestión de las Relaciones con los Clientes y/o personas usuarias (CRM) o bien utilizando herramientas específicas para ello.</p>
+        <p class="parrafo">e) Se han analizado los datos extraídos de la monitorización, cruzado con otras informaciones, comprobado tendencias, resultados, repercusión u otros factores, comparado con los de la competencia, objetivos de cada acción y/o histórico, recogiéndose en los informes para su análisis.</p>
+        <p class="parrafo">f) Se han aplicado las conclusiones extraídas de los datos analizados sobre los registros y demás eventos de interacción de las personas usuarias de la base de datos, optimizando y retroalimentado la misma, como las acciones a realizar en un futuro sobre ella.</p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Logística del comercio electrónico.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 14.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Duración: 110 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5132.</strong>
+        </p>
+        <p class="parrafo_2">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1. Coordina las actividades de la cadena logística del comercio electrónico, realizando el seguimiento de las mercancías de acuerdo con los niveles de servicio y calidad establecidos por la empresa.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han definido las actividades logísticas de cada operación a partir de la información de los pedidos y/o necesidades de mercancías previstas, procedentes de la plataforma de comercio electrónico.</p>
+        <p class="parrafo">b) Se ha organizado el proceso logístico, considerando las fases, plazos y acuerdos establecidos en la operación, suministro y/o contrato de distribución, asegurando el cumplimiento de la normativa vigente y el nivel de calidad del servicio, y minimizando los costes de distribución.</p>
+        <p class="parrafo">c) Se han coordinado las actividades del proceso logístico, utilizando el sistema y/o aplicación de gestión de operaciones que considere al menos los siguientes datos:</p>
+        <p class="parrafo_2">– Descripción del pedido, características de las mercancías, identificación de lotes, bultos y/o unidades de carga.</p>
+        <p class="parrafo">– Puntos y fecha de origen/recogida y destino/entrega.</p>
+        <p class="parrafo">– Centros de consolidación, centros de distribución de carga o plataformas logísticas de distribución.</p>
+        <p class="parrafo">– Puertos y aeropuertos, puntos de tránsito entre otros.</p>
+        <p class="parrafo">– Personas proveedoras de servicio de transporte.</p>
+        <p class="parrafo">– Facturación de las operaciones y/o fases/servicios del proceso logístico.</p>
+        <p class="parrafo_2">d) Se ha asegurado la trazabilidad de las mercancías mediante el establecimiento de un sistema de seguimiento que se adecue a la normativa vigente, considerando: tipo de mercancía, origen, lote, stock, destino y persona destinataria entre otros.</p>
+        <p class="parrafo">e) Se ha realizado el seguimiento continuo de la operación, verificando el paso por los almacenes intermedios, centros de distribución, transbordos, aduanas y en general, puntos intermedios establecidos, cumpliendo el calendario y horarios previstos, utilizando los sistemas de información y comunicación disponibles.</p>
+        <p class="parrafo_2">2. Elabora un presupuesto del servicio logístico, calculando los costes en función de las variables que intervienen en la ejecución del servicio de distribución y sus posibles desviaciones.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha calculado el coste estimado de la gestión logística de mercancías, considerando todos los costes asociados a cada operación y/o departamento y al menos:</p>
+        <p class="parrafo_2">– Costes de almacenaje y stock.</p>
+        <p class="parrafo">– Coste de operaciones auxiliares de conservación y mantenimiento.</p>
+        <p class="parrafo">– Coste de transporte, recogida y/o entrega de las mercancías.</p>
+        <p class="parrafo">– Costes de manipulación de la mercancía (carga, descarga, preparación entre otros).</p>
+        <p class="parrafo">– Costes de devoluciones.</p>
+        <p class="parrafo">– Coste de gestión de la documentación e información, entre otros.</p>
+        <p class="parrafo_2">b) Se ha elaborado el presupuesto o informe que recoge el escandallo de costes y las estimaciones de coste por operación o servicio con la clientela, de forma detallada, y utilizando hojas de cálculo u otras aplicaciones informáticas adecuadas.</p>
+        <p class="parrafo">c) Se ha transmitido el informe que recoge el presupuesto de costes, en tiempo y forma, a las personas designadas por la organización o al departamento encargado de la elaboración de la oferta.</p>
+        <p class="parrafo">d) Se ha realizado el control de costes mediante la comparación de los costes realmente producidos con los presupuestados inicialmente.</p>
+        <p class="parrafo">e) Se han determinado las medidas correctoras a partir de la identificación, interpretación y análisis de la información sobre las causas de las variaciones producidas respecto de los costes previstos.</p>
+        <p class="parrafo">f) Se han transmitido las propuestas de mejora para la eficiencia de la cadena logística, en tiempo y forma, a las personas designadas por la organización o a los superiores jerárquicos.</p>
+        <p class="parrafo_2">3. Gestiona las operaciones sujetas a la logística inversa, determinando el tratamiento a dar a las mercancías retornadas y mejorando la eficiencia de la cadena logística.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha identificado el tratamiento para las mercancías retornadas ‐reparación, reciclado, eliminación o reutilización en mercados secundarios‐ a partir de la información procedente de la persona remitente o la persona destinataria, utilizando el sistema de comunicación establecido.</p>
+        <p class="parrafo">b) Se han organizado las actividades relacionadas con la logística inversa según la política de devolución o acuerdos alcanzados con la clientela.</p>
+        <p class="parrafo">c) Se ha evitado la obsolescencia y/o contaminación de las mercancías, tomando las medidas necesarias en función de las cualidades de los productos retornados y cumpliendo la normativa sanitaria y medioambiental vigente.</p>
+        <p class="parrafo">d) Se ha coordinado la recogida de los envases retornables con la entrega de nueva mercancía, cumpliendo la normativa vigente y optimizando la ruta, los espacios y los tiempos.</p>
+        <p class="parrafo">e) Se ha realizado la gestión de las unidades y/o equipos de carga (contenedores, paletas, cajas y otros embalajes de las mercancías) considerando su reutilización en otras operaciones de la cadena logística y evitando el transporte en vacío.</p>
+        <p class="parrafo">f) Se ha organizado la reutilización de envases y embalajes en otras operaciones o por otro operador, de acuerdo a las especificaciones, recomendaciones y normativa vigente.</p>
+        <p class="parrafo_2">4. Gestiona la relación con personas proveedoras de la cadena logística, utilizando los sistemas de información y comunicación adecuados.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha validado la información procedente del sistema de comunicación y seguimiento de las mercancías establecido por la organización, registrando la información en la aplicación o sistema de comunicación establecido con la persona proveedora.</p>
+        <p class="parrafo">b) Se ha transmitido la información procedente del sistema de comunicación y seguimiento de las mercancías a las personas proveedoras, informando de las incidencias.</p>
+        <p class="parrafo">c) Se han organizado las incidencias y contingencias ocurridas durante el proceso logístico, detectando aquellas que se repiten y/o son susceptibles de prever su existencia.</p>
+        <p class="parrafo">d) Se han calculado periódicamente los indicadores de calidad y eficiencia de la cadena logística, «Key Performance Indicators» (KPI), siguiendo los criterios establecidos por la organización y/o las recomendaciones de organizaciones reconocidas, nacional e internacionalmente y considerando, al menos:</p>
+        <p class="parrafo_2">– Entregas a tiempo: porcentaje de entregas a tiempo.</p>
+        <p class="parrafo">– Entregas completas: porcentaje de entrega completas.</p>
+        <p class="parrafo">– Calidad en la entrega: porcentaje pedidos con incidencias.</p>
+        <p class="parrafo">– Tiempo de descarga: porcentaje pedidos descargados a tiempo.</p>
+        <p class="parrafo_2">e) Se han propuesto las conclusiones, mejoras y acciones correctoras oportunas, considerando la interpretación de los resultados del cálculo de los indicadores logísticos de calidad y eficiencia respecto al nivel del servicio entre los elementos de la cadena logística.</p>
+        <p class="parrafo_2">5. Analiza y controla las incidencias más habituales en la cadena logística, aplicando los procedimientos oportunos para resolverlas.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha ejecutado la resolución de las incidencias y reclamaciones procedentes de personas proveedoras y clientela en el menor tiempo posible, realizando las gestiones necesarias.</p>
+        <p class="parrafo">b) Se han determinado los cambios de responsabilidad en los imprevistos, incidencias y reclamaciones de la cadena logística, mediante la comprobación de los documentos adecuados.</p>
+        <p class="parrafo">c) Se han resuelto las dificultades sobrevenidas dentro de la cadena logística de manera consensuada con los operadores implicados, por escrito.</p>
+        <p class="parrafo">d) Se han elaborado los planes de acción alternativos para la resolución de imprevistos más frecuentes, evaluando necesidades de recursos humanos y materiales.</p>
+        <p class="parrafo">e) Se ha realizado la resolución de las contingencias, emergencias y/o desabastecimiento de las mercancías, siguiendo lo definido en el protocolo de imprevistos y/o plan de emergencia acordado con la clientela.</p>
+        <p class="parrafo_2">
+          <strong>Módulo Profesional: Atención al cliente, consumidor y/o usuario de comercio electrónico.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 7.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Duración: 60 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5133.</strong>
+        </p>
+        <p class="parrafo_2">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo_2">1. Identifica adecuadamente la consulta, queja o reclamación de la clientela/persona consumidora/persona usuaria online de comercio electrónico, deduciendo líneas de actuación.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han identificado adecuadamente el interlocutor y la empresa con la clientela/persona consumidora/persona usuaria de comercio electrónico al iniciar la relación presencial, telefónica o telemática.</p>
+        <p class="parrafo">b) Se ha adoptado la actitud correcta durante la atención al cliente: modos amables, interés por el interlocutor y su petición.</p>
+        <p class="parrafo">c) Se ha atendido la petición con diligencia y por el canal establecido para la atención a la clientela/persona consumidora/persona usuaria de comercio electrónico.</p>
+        <p class="parrafo">d) Se han ordenado los hechos cronológicamente y determinado las partes intervinientes, obteniendo una idea general del objeto de la consulta, queja o reclamación.</p>
+        <p class="parrafo">e) Se han identificado y valorado los siguientes elementos en los aspectos puntuales del relato, concretando el contexto que rodea la situación expuesta por el solicitante:</p>
+        <p class="parrafo_2">– Las lagunas existentes.</p>
+        <p class="parrafo">– Los criterios y elementos subjetivos del mismo introducidos por la clientela/persona consumidora o usuaria de comercio electrónico.</p>
+        <p class="parrafo">– El objetivo de la persona consumidora detectando si desea información o presentar denuncia/reclamación.</p>
+        <p class="parrafo_2">f) Se ha deducido si la respuesta puede ser inmediata, aplazada o si es posible que la persona consumidora presente denuncia o reclamación, para la adopción de las medidas que se requieran en el procedimiento establecido.</p>
+        <p class="parrafo_2">2. Informa y orienta a la persona consumidora de sus derechos y de posibles mecanismos de mediación/arbitraje en relación con la cuestión planteada, siguiendo protocolos establecidos y aplicando la normativa vigente sobre comercio electrónico.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han pospuesto las respuestas aplicando un criterio de prudencia y adoptando una actitud correcta cuando las consultas son complejas y requieren la búsqueda de información/solución.</p>
+        <p class="parrafo">b) Se ha orientado a la persona consumidora/usuaria para que exprese claramente su problema en la cumplimentación de la documentación de consumo (formulario de desistimiento, hojas de reclamaciones, otras).</p>
+        <p class="parrafo">c) Se han especificado adecuadamente los mecanismos de mediación/arbitraje y los documentos necesarios que ha de presentar para la tramitación y verificación del fundamento de la reclamación/consulta (facturas, contratos, presupuestos, resguardos, folletos, etc.) en la información que se suministra a la persona consumidora.</p>
+        <p class="parrafo">d) Se ha identificado la fuente de información más fiable y obtenido los datos necesarios por medios convencionales o electrónicos ante la consulta planteada, cumpliendo los procedimientos establecidos para su resolución.</p>
+        <p class="parrafo">e) Se ha elaborado la respuesta a la consulta planteada, en su caso, describiendo clara y ordenadamente posibles situaciones y vías de actuación.</p>
+        <p class="parrafo">f) Se ha transmitido la solución a la consulta planteada a la clientela/persona consumidora/persona usuaria mediante cita, correo postal, teléfono o a través de medios electrónicos, en tiempo y forma establecidos.</p>
+        <p class="parrafo_2">3. Deriva quejas y reclamaciones hacia los departamentos de empresa y/o entidades y organismos competentes para gestionarlas, satisfaciendo el objetivo o interés de la persona consumidora en la resolución del conflicto.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se han determinado las prioridades de forma conjunta con el equipo profesional en la ejecución del plan de actuación previamente establecido por la empresa/organización, en función de la complejidad del problema y de acuerdo con las pautas establecidas.</p>
+        <p class="parrafo">b) Se han identificado adecuadamente los departamentos de empresa, organismos, instituciones y/o instancias con competencias para resolver el problema.</p>
+        <p class="parrafo">c) Se han presentado las reclamaciones en tiempo, forma y contenido, siguiendo el procedimiento administrativo establecido por la ley y/o, en su caso, por la organización y/o empresa, utilizando medios convencionales o electrónicos.</p>
+        <p class="parrafo">d) Se ha verificado la recepción correcta y tratamiento de la reclamación con el departamento de empresa/organismo ante la que se ha presentado.</p>
+        <p class="parrafo">e) Se ha facilitado información sobre las fases de tramitación de la reclamación a la clientela/persona consumidora/persona usuaria de comercio electrónico, utilizando medios convencionales o electrónicos.</p>
+        <p class="parrafo_2">4. Controla el proceso de reclamación de consumo en el ámbito del comercio electrónico, detectando anomalías o retrasos.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Se ha realizado el seguimiento de la reclamación tramitada ante organismos/empresas, obteniendo información de la fase en que se encuentra y adoptando, en su caso, medidas en el momento preciso.</p>
+        <p class="parrafo">b) Se ha verificado que las respuestas llegan en forma y plazo establecidos.</p>
+        <p class="parrafo">c) Se ha informado/orientado a la persona reclamante de cada actuación y resultado obtenido, ya sea de forma oral, escrita y/o por medios electrónicos, señalando las posibles opciones a decidir por parte de la clientela/persona consumidora/persona usuaria de comercio electrónico.</p>
+        <p class="parrafo">d) Se ha organizado y procesado la información recogida, aplicando técnicas de archivo, estadísticas y, en su caso, de tratamiento informático de la información para facilitar el análisis posterior de los datos.</p>
+        <p class="parrafo">e) Se han detectado anomalías o retrasos durante el control del proceso de reclamación, identificando posibles soluciones y escalándolas al área corporativa responsable.</p>
+        <p class="parrafo_2">5. Identifica oportunidades de mejora de la calidad de sistemas, procedimientos y herramientas del comercio electrónico, escuchando la voz de la clientela a través de todos los canales habilitados.</p>
+        <p class="parrafo_2">Criterios de evaluación:</p>
+        <p class="parrafo_2">a) Identifica personas usuarias y/o clientela de comercio electrónico dispuestos a proporcionar información de calidad sobre la mejora de sistemas, procedimientos y/o herramientas empleados, con el fin de incentivar su comportamiento.</p>
+        <p class="parrafo">b) Revisa las opiniones de producto/servicio vertidas en canales propios (web/blog corporativo, tienda online, redes sociales, etc.), así como en medios ajenos (redes sociales, foros, directorios, <em>marketplaces</em>, etc.), identificando aspectos de mejora concretos.</p>
+        <p class="parrafo">c) Analiza los productos y/o servicios que las personas usuarias intenta localizar utilizando el buscador interno de la web/tienda online, identificando necesidades no satisfechas y/o una arquitectura de la información deficiente.</p>
+        <p class="parrafo">d) Revisa las conversaciones comerciales mantenidas a través del chat de la web/tienda online, identificando frases literales y términos empleados por personas usuarias y/o clientela para referirse a los productos/servicios y que sean susceptibles de ser incorporados a los argumentarios de ventas y textos publicitarios.</p>
+        <p class="parrafo">e) Analiza el contenido de quejas y sugerencias en redes sociales, identificando y caracterizando el problema con las frases literales y términos empleados por las personas usuarias y/o clientela.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">Espacio formativo</th>
+          <th colspan="2">Superficie m<sup>2</sup></th>
+        </tr>
+        <tr>
+          <th>30 alumnos</th>
+          <th>20 alumnos</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Aula polivalente.</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">40</td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">Equipamientos:</p>
+        <table class="tabla">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Espacio formativo</th>
+          <th>Equipamiento</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Aula polivalente</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">Ordenadores instalados en red.</p>
+            <p class="cuerpo_tabla_izq">Conexión a Internet.</p>
+            <p class="cuerpo_tabla_izq">Medios audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq">Programas informáticos específicos del curso de especialización.</p>
+            <p class="cuerpo_tabla_izq">Almacenamiento de archivos en la nube.</p>
+            <p class="cuerpo_tabla_izq">Aplicaciones de ofimática de escritorio/en la nube.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Especialidades del profesorado con atribución docente en los módulos profesionales del curso de especialización de Comercio electrónico</h5>
+        <table class="tabla">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Módulo Profesional</th>
+          <th>Especialidad del profesorado</th>
+          <th>Cuerpo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5130. Administración de plataformas de comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">– Procesos Comerciales.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5131. Gestión del marketing relacional aplicado al comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">– Organización y Gestión Comercial.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5132. Logística del comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">– Procesos Comerciales.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" rowspan="2">5133. Atención al cliente, consumidor y/o usuario de comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">– Procesos Comerciales.</td>
+          <td class="cuerpo_tabla_izq">
+            <p class="cuerpo_tabla_izq">– Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Profesores de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">– Cuerpo a extinguir de Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq" colspan="2">– Según lo establecido en el capítulo IV del título V del Real Decreto 659/2023, de 18 de julio.</td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO IV A)</h5>
+        <h5 class="anexo_tit">Correspondencia de las unidades de competencia acreditadas con los módulos profesionales para su convalidación</h5>
+        <table class="tabla">
+      <colgroup>
+        <col width="50%"/>
+        <col width="50%"/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Unidades de competencia acreditadas</th>
+          <th>Módulos profesionales convalidables</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">UC2387_3: Gestionar plataformas de comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">5130. Administración de plataformas de comercio electrónico.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">UC2388_3: Administrar sistemas relacionales de gestión de clientes y/o usuarios (CRM).</td>
+          <td class="cuerpo_tabla_izq">5131. Gestión del marketing relacional aplicado al comercio electrónico.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">UC1005_3: Colaborar en la optimización de la cadena logística con los criterios establecidos por la organización.</td>
+          <td class="cuerpo_tabla_izq">5132. Logística del comercio electrónico.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">UC0245_3: Gestionar las quejas y reclamaciones del cliente /consumidor / usuario.</td>
+          <td class="cuerpo_tabla_izq">5133. Atención al cliente, consumidor y/o usuario de comercio electrónico.</td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO IV B)</h5>
+        <h5 class="anexo_tit">Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación</h5>
+        <table class="tabla">
+      <colgroup>
+        <col width="50%"/>
+        <col width="50%"/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Módulos profesionales superados</th>
+          <th>Unidades de competencia acreditables</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">5130. Administración de plataformas de comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">UC2387_3: Gestionar plataformas de comercio electrónico</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">5131. Gestión del marketing relacional aplicado al comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">UC2388_3: Administrar sistemas relacionales de gestión de clientes y/o usuarios (CRM).</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">5132. Logística del comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">UC1005_3: Colaborar en la optimización de la cadena logística con los criterios establecidos por la organización.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">5133. Atención al cliente, consumidor y/o usuario de comercio electrónico.</td>
+          <td class="cuerpo_tabla_izq">UC0245_3: Gestionar las quejas y reclamaciones del cliente /consumidor / usuario</td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 18/06/2024</li>
+  <li>Fecha de publicación: 20/06/2024</li>
+  <li>Fecha de entrada en vigor: 10/07/2024</li>
+  <li>Entrada en vigor: 10 de julio de 2024.</li>
+</ul>
+<h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>MODIFICA:
+    <ul class="bullet-boe">
+      <li>el art. 7 y AÑADE la disposición adicional 5 al Real Decreto 499/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10684">BOE-A-2024-10684</a>).</li>
+      <li>la disposición adicional 5 del Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+    </ul>
+  </li>
+  <li>AÑADE la disposición adicional 8 al Real Decreto 500/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10685">BOE-A-2024-10685</a>).</li>
+  <li>DE CONFORMIDAD con el Real Decreto 659/2023, de 18 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2023-16889">BOE-A-2023-16889</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Comercio electrónico</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>
