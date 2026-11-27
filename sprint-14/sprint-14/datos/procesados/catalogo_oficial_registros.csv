@@ -1,0 +1,233 @@
+﻿grado,nivel,familia_catalogo,codigo_oficial,denominacion_catalogo,observaciones_catalogo,pagina_pdf
+D,1,Actividades Físicas y Deportivas,12342501,Acceso y conservación en instalaciones deportivas,,8
+D,2,Actividades Físicas y Deportivas,12142501,Actividades ecuestres,Oferta también incluida en la siguiente familia profesional: Agraria,9
+D,2,Actividades Físicas y Deportivas,12142502,Guía en el medio natural y de tiempo libre,,9
+D,3,Actividades Físicas y Deportivas,12242501,Acondicionamiento físico,,10
+D,3,Actividades Físicas y Deportivas,12242502,Enseñanza y animación sociodeportiva,,10
+D,1,Administración y Gestión,12342002,Informática de oficina,Oferta también incluida en la siguiente familia profesional: Informática y Comunicaciones,11
+D,1,Administración y Gestión,12342101,Servicios administrativos,,11
+D,2,Administración y Gestión,12142101,Gestión administrativa,,12
+D,3,Administración y Gestión,12242101,Asistencia a la dirección,,13
+D,3,Administración y Gestión,12242102,Administración y finanzas,,13
+D,1,Agraria,12340101,Agrojardinería y composiciones florales,,14
+D,1,Agraria,12340102,Actividades agropecuarias,,14
+D,1,Agraria,12340103,Aprovechamientos forestales,,14
+D,2,Agraria,12140101,Producción agroecológica,,15
+D,2,Agraria,12140102,Producción agropecuaria,,15
+D,2,Agraria,12140103,Jardinería y floristería,,15
+D,2,Agraria,12140104,Aprovechamiento y conservación del medio natural,,15
+D,2,Agraria,12142501,Actividades ecuestres,Oferta también incluida en la siguiente familia profesional: Actividades Físicas y Deportivas,15
+D,3,Agraria,12240101,Gestión forestal y del medio natural,,16
+D,3,Agraria,12240102,Paisajismo y medio rural,,16
+D,3,Agraria,12240103,Ganadería y asistencia en sanidad animal,,16
+D,1,Artes Gráficas,12341801,Artes gráficas,,17
+D,2,Artes Gráficas,12141801,Postimpresión y acabados gráficos,,18
+D,2,Artes Gráficas,12141802,Preimpresión digital,,18
+D,2,Artes Gráficas,12141803,Impresión gráfica,,18
+D,3,Artes Gráficas,12241801,Diseño y gestión de la producción gráfica,,19
+D,3,Artes Gráficas,12241802,Diseño y edición de publicaciones impresas y multimedia,,19
+D,3,Artes y Artesanías,12242601,Artista fallero y construcción de escenografía.,,20
+D,3,Artes y Artesanías,12242602,Diseño y construcción artesanal de instrumentos musicales de cuerda,,20
+D,1,Comercio y Marketing,12342201,Servicios comerciales,,21
+D,2,Comercio y Marketing,12142201,Actividades comerciales,,22
+D,2,Comercio y Marketing,12142202,Comercialización de productos alimentarios,Oferta también incluida en la siguiente familia profesional: Hostelería y Turismo,22
+D,3,Comercio y Marketing,12242201,Comercio internacional,,23
+D,3,Comercio y Marketing,12242202,Gestión de ventas y espacios comerciales.,,23
+D,3,Comercio y Marketing,12242203,Marketing y publicidad,,23
+D,3,Comercio y Marketing,12242204,Transporte y logística,,23
+D,1,Edificación y Obra Civil,12341401,Reforma y mantenimiento de edificios,,24
+D,2,Edificación y Obra Civil,12141401,Construcción,,25
+D,2,Edificación y Obra Civil,12141402,"Obras de interior, decoración y rehabilitación.",,25
+D,3,Edificación y Obra Civil,12241401,Proyectos de edificación,,26
+D,3,Edificación y Obra Civil,12241402,Proyectos de obra civil,,26
+D,3,Edificación y Obra Civil,12241403,Organización y control de obras de construcción,,26
+D,1,Electricidad y Electrónica,12340802,Fabricación de elementos metálicos,Oferta también incluida en la siguiente familia profesional: Fabricación Mecánica,27
+D,1,Electricidad y Electrónica,12341001,Electricidad y electrónica,,27
+D,1,Electricidad y Electrónica,12341002,Instalaciones electrotécnicas y mecánica,Oferta también incluida en la siguiente familia profesional: Fabricación Mecánica,27
+D,2,Electricidad y Electrónica,12141001,Instalaciones eléctricas y automáticas,,28
+D,2,Electricidad y Electrónica,12141002,Instalaciones de telecomunicaciones,,28
+D,3,Electricidad y Electrónica,12241001,Sistemas electrotécnicos y automatizados,,29
+D,3,Electricidad y Electrónica,12241002,Sistemas de telecomunicaciones e informáticos,,29
+D,3,Electricidad y Electrónica,12241003,Mantenimiento electrónico,,29
+D,3,Electricidad y Electrónica,12241004,Automatización y robótica industrial,,29
+D,3,Electricidad y Electrónica,12241005,Electromedicina clínica,,29
+D,2,Energía y Agua,12141101,Redes y estaciones de tratamiento de aguas.,,30
+D,3,Energía y Agua,12241101,Eficiencia energética y energía solar térmica,,31
+D,3,Energía y Agua,12241102,Energías renovables.,,31
+D,3,Energía y Agua,12241103,Centrales eléctricas,,31
+D,3,Energía y Agua,12241104,Gestión del agua,,31
+D,1,Fabricación Mecánica,12340801,Fabricación y montaje,Oferta también incluida en la siguiente familia profesional: Instalación y Mantenimiento,32
+D,1,Fabricación Mecánica,12340802,Fabricación de elementos metálicos,Oferta también incluida en la siguiente familia profesional: Electricidad y Electrónica,32
+D,1,Fabricación Mecánica,12341002,Instalaciones electrotécnicas y mecánica,Oferta también incluida en la siguiente familia profesional: Electricidad y Electrónica,32
+D,2,Fabricación Mecánica,12101005,Joyería,,33
+D,2,Fabricación Mecánica,12140801,Mecanizado_loe,,33
+D,2,Fabricación Mecánica,12140802,Soldadura y calderería,,33
+D,2,Fabricación Mecánica,12140803,Conformado por moldeo de metales y polímeros,,33
+D,2,Fabricación Mecánica,12141206,Montaje de estructuras e instalación de sistemas aeronáuticos,Oferta también incluida en la siguiente familia profesional: Transporte y Mantenimiento de Vehículos,33
+D,3,Fabricación Mecánica,12201055,Óptica de anteojería,,34
+D,3,Fabricación Mecánica,12240801,Programación de la producción en fabricación mecánica,,34
+D,3,Fabricación Mecánica,12240802,Construcciones metálicas,,34
+D,3,Fabricación Mecánica,12240803,Diseño en fabricación mecánica,,34
+D,3,Fabricación Mecánica,12240804,Programación de la producción en moldeo de metales y polímeros,,34
+D,1,Hostelería y Turismo,12342401,Cocina y restauración,,35
+D,1,Hostelería y Turismo,12342402,Alojamiento y lavandería,,35
+D,1,Hostelería y Turismo,12342403,Actividades de panadería y pastelería,Oferta también incluida en la siguiente familia profesional: Industrias Alimentarias,35
+D,2,Hostelería y Turismo,12142202,Comercialización de productos alimentarios,Oferta también incluida en la siguiente familia profesional: Comercio y Marketing,36
+D,2,Hostelería y Turismo,12142401,Cocina y gastronomía,,36
+D,2,Hostelería y Turismo,12142402,Servicios en restauración,,36
+D,3,Hostelería y Turismo,12242401,Gestión de alojamientos turísticos,,37
+D,3,Hostelería y Turismo,12242402,"Guía, información y asistencias turísticas",,37
+D,3,Hostelería y Turismo,12242403,Agencias de viajes y gestión de eventos,,37
+D,3,Hostelería y Turismo,12242404,Dirección de cocina,,37
+D,3,Hostelería y Turismo,12242405,Dirección de servicios de restauración,,37
+D,1,Imagen Personal,12340501,Peluquería y estética,,38
+D,2,Imagen Personal,12140501,Estética y belleza,,39
+D,2,Imagen Personal,12140502,Peluquería y cosmética capilar,,39
+D,3,Imagen Personal,12240501,Estética integral y bienestar,,40
+D,3,Imagen Personal,12240502,Estilismo y dirección de peluquería,,40
+D,3,Imagen Personal,12240503,Asesoría de imagen personal y corporativa,,40
+D,3,Imagen Personal,12240504,Caracterización y maquillaje profesional,,40
+D,3,Imagen Personal,12240505,Termalismo y bienestar,,40
+D,2,Imagen y Sonido,12141901,Video disc-jockey y sonido,,41
+D,3,Imagen y Sonido,12241901,Sonido para audiovisuales y espectáculos.,,42
+D,3,Imagen y Sonido,12241902,Producción de audiovisuales y espectáculos.,,42
+D,3,Imagen y Sonido,12241903,Realización de proyectos audiovisuales y espectáculos,,42
+D,3,Imagen y Sonido,12241904,"Animaciones 3d, juegos y entornos interactivos",,42
+D,3,Imagen y Sonido,12241905,"Iluminación, captación y tratamiento de imagen",,42
+D,1,Industrias Alimentarias,12340301,Industrias alimentarias,,43
+D,1,Industrias Alimentarias,12342403,Actividades de panadería y pastelería,Oferta también incluida en la siguiente familia profesional: Hostelería y Turismo,43
+D,2,Industrias Alimentarias,12140301,"Panadería, repostería y confitería",,44
+D,2,Industrias Alimentarias,12140302,Aceites de oliva y vinos,,44
+D,2,Industrias Alimentarias,12140303,Elaboración de productos alimenticios,,44
+D,3,Industrias Alimentarias,12240301,Vitivinicultura,,45
+D,3,Industrias Alimentarias,12240302,Procesos y calidad en la industria alimentaria,,45
+D,2,Industrias Extractivas,12141301,Piedra natural,,46
+D,2,Industrias Extractivas,12141302,Excavaciones y sondeos,,46
+D,1,Informática y Comunicaciones,12342001,Informática y comunicaciones,,47
+D,1,Informática y Comunicaciones,12342002,Informática de oficina,Oferta también incluida en la siguiente familia profesional: Administración y Gestión,47
+D,2,Informática y Comunicaciones,12142001,Sistemas microinformáticos y redes,,48
+D,3,Informática y Comunicaciones,12242001,Administración de sistemas informáticos en red,,49
+D,3,Informática y Comunicaciones,12242002,Desarrollo de aplicaciones multiplataforma,,49
+D,3,Informática y Comunicaciones,12242003,Desarrollo de aplicaciones web,,49
+D,1,Instalación y Mantenimiento,12340801,Fabricación y montaje,Oferta también incluida en la siguiente familia profesional: Fabricación Mecánica,50
+D,1,Instalación y Mantenimiento,12340901,Mantenimiento de viviendas,,50
+D,2,Instalación y Mantenimiento,12140901,Instalaciones de producción de calor,,51
+D,2,Instalación y Mantenimiento,12140902,Instalaciones frigoríficas y de climatización,,51
+D,2,Instalación y Mantenimiento,12140903,Mantenimiento electromecánico,,51
+D,3,Instalación y Mantenimiento,12240901,Desarrollo de proyectos de instalaciones térmicas y de fluidos,,52
+D,3,Instalación y Mantenimiento,12240902,Mantenimiento de instalaciones térmicas y de fluidos,,52
+D,3,Instalación y Mantenimiento,12240903,Mecatrónica industrial,,52
+D,1,"Madera, Mueble y Corcho",12341601,Carpintería y mueble fpb,,53
+D,2,"Madera, Mueble y Corcho",12141601,Carpintería y mueble,,54
+D,2,"Madera, Mueble y Corcho",12141602,Instalación y amueblamiento,,54
+D,2,"Madera, Mueble y Corcho",12141603,Procesado y transformación de la madera,,54
+D,3,"Madera, Mueble y Corcho",12241601,Diseño y amueblamiento,,55
+D,1,Marítimo - Pesquera,12340201,Actividades marítimo-pesqueras,,56
+D,1,Marítimo - Pesquera,12341202,Mantenimiento de embarcaciones deportivas y de recreo,Oferta también incluida en la siguiente familia profesional: Transporte y Mantenimiento de Vehículos,56
+D,2,Marítimo - Pesquera,12140201,Cultivos acuícolas.,,57
+D,2,Marítimo - Pesquera,12140202,Mantenimiento y control de la maquinaria de buques y embarcaciones,,57
+D,2,Marítimo - Pesquera,12140203,Navegación y pesca de litoral,,57
+D,2,Marítimo - Pesquera,12140204,Operaciones subacuáticas e hiperbáricas,,57
+D,3,Marítimo - Pesquera,12240201,Transporte marítimo y pesca de altura.,,58
+D,3,Marítimo - Pesquera,12240202,Acuicultura,,58
+D,3,Marítimo - Pesquera,12240203,Organización del mantenimiento de maquinaria de buques y embarcaciones,,58
+D,2,Química,12140401,Planta química,,59
+D,2,Química,12140402,Operaciones de laboratorio,,59
+D,3,Química,12240401,Laboratorio de análisis y de control de calidad,,60
+D,3,Química,12240402,Química industrial,,60
+D,3,Química,12240403,"Fabricación de productos farmacéuticos, biotecnológicos y afines",,60
+D,2,Sanidad,12101901,Cuidados auxiliares de enfermería,,61
+D,2,Sanidad,12140601,Emergencias sanitarias,,61
+D,2,Sanidad,12140602,Farmacia y parafarmacia,,61
+D,3,Sanidad,12201952,Dietética,,62
+D,3,Sanidad,12240601,Audiología protésica,,62
+D,3,Sanidad,12240602,Prótesis dentales,,62
+D,3,Sanidad,12240603,Ortoprótesis y productos de apoyo,,62
+D,3,Sanidad,12240604,Anatomía patológica y citodiagnóstico,,62
+D,3,Sanidad,12240605,Documentación y administración sanitarias,,62
+D,3,Sanidad,12240606,Higiene bucodental,,62
+D,3,Sanidad,12240607,Imagen para el diagnóstico y medicina nuclear,,62
+D,3,Sanidad,12240608,Laboratorio clínico y biomédico,,62
+D,3,Sanidad,12240609,Radioterapia y dosimetría,,62
+D,2,Seguridad y Medio Ambiente,12140701,Emergencias y protección civil,,63
+D,2,Seguridad y Medio Ambiente,12140702,Seguridad,,63
+D,2,Seguridad y Medio Ambiente,12140703,Sanidad ambiental aplicada,,63
+D,3,Seguridad y Medio Ambiente,12240701,Educación y control ambiental,,64
+D,3,Seguridad y Medio Ambiente,12240702,Coordinación de emergencias y protección civil,,64
+D,3,Seguridad y Medio Ambiente,12240703,Química y salud ambiental,,64
+D,3,Seguridad y Medio Ambiente,12240704,Prevención de riesgos profesionales,,64
+D,1,Servicios Socioculturales y a la Comunidad,12342301,Actividades domésticas y limpieza de edificios,,65
+D,2,Servicios Socioculturales y a la Comunidad,12142301,Atención a personas en situación de dependencia,,66
+D,2,Servicios Socioculturales y a la Comunidad,12142302,Servicios funerarios,,66
+D,3,Servicios Socioculturales y a la Comunidad,12242301,Educación infantil,,67
+D,3,Servicios Socioculturales y a la Comunidad,12242302,Animación sociocultural y turística,,67
+D,3,Servicios Socioculturales y a la Comunidad,12242303,Integración social,,67
+D,3,Servicios Socioculturales y a la Comunidad,12242304,Promoción de igualdad de género,,67
+D,3,Servicios Socioculturales y a la Comunidad,12242305,Mediación comunicativa,,67
+D,3,Servicios Socioculturales y a la Comunidad,12242306,Formación para la movilidad segura y sostenible,,67
+D,1,"Textil, Confección y Piel",12341701,Arreglo y reparación de artículos textiles y de piel,,68
+D,1,"Textil, Confección y Piel",12341702,Tapicería y cortinaje,,68
+D,2,"Textil, Confección y Piel",12141701,Confección y moda,,69
+D,2,"Textil, Confección y Piel",12141702,Calzado y complementos de moda,,69
+D,2,"Textil, Confección y Piel",12141703,Fabricación y ennoblecimiento de productos textiles,,69
+D,3,"Textil, Confección y Piel",12241701,Patronaje y moda,,70
+D,3,"Textil, Confección y Piel",12241702,Diseño y producción de calzado y complementos,,70
+D,3,"Textil, Confección y Piel",12241703,Vestuario a medida y de espectáculos.,,70
+D,3,"Textil, Confección y Piel",12241704,Diseño técnico en textil y piel,,70
+D,1,Transporte y Mantenimiento de Vehículos,12341201,Mantenimiento de vehículos,,71
+D,1,Transporte y Mantenimiento de Vehículos,12341202,Mantenimiento de embarcaciones deportivas y de recreo,Oferta también incluida en la siguiente familia profesional: Marítimo - Pesquera,71
+D,2,Transporte y Mantenimiento de Vehículos,12141201,Carrocería,,72
+D,2,Transporte y Mantenimiento de Vehículos,12141202,Electromecánica de vehículos automóviles,,72
+D,2,Transporte y Mantenimiento de Vehículos,12141203,Electromecánica de maquinaria,,72
+D,2,Transporte y Mantenimiento de Vehículos,12141204,Conducción de vehículos de transporte por carretera,,72
+D,2,Transporte y Mantenimiento de Vehículos,12141205,Mantenimiento de material rodante ferroviario,,72
+D,2,Transporte y Mantenimiento de Vehículos,12141206,Montaje de estructuras e instalación de sistemas aeronáuticos,Oferta también incluida en la siguiente familia profesional: Fabricación Mecánica,72
+D,2,Transporte y Mantenimiento de Vehículos,12141207,Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo,,72
+D,2,Transporte y Mantenimiento de Vehículos,12141208,Mantenimiento de embarcaciones de recreo,,72
+D,3,Transporte y Mantenimiento de Vehículos,12241201,Automoción,,73
+D,3,Transporte y Mantenimiento de Vehículos,12241202,Mantenimiento aeromecánico de aviones con motor de pistón,,73
+D,3,Transporte y Mantenimiento de Vehículos,12241203,Mantenimiento aeromecánico de aviones con motor de turbina,,73
+D,3,Transporte y Mantenimiento de Vehículos,12241204,Mantenimiento aeromecánico de helicópteros con motor de pistón,,73
+D,3,Transporte y Mantenimiento de Vehículos,12241205,Mantenimiento aeromecánico de helicópteros con motor de turbina,,73
+D,3,Transporte y Mantenimiento de Vehículos,12241206,Mantenimiento de sistemas electrónicos y aviónicos en aeronaves,,73
+D,1,Vidrio y Cerámica,12341501,Vidriería y alfarería,,74
+D,2,Vidrio y Cerámica,12141501,Fabricación de productos cerámicos,,75
+D,3,Vidrio y Cerámica,12241501,Desarrollo y fabricación de productos cerámicos,,76
+E,2,Agraria,12540101,Floristería y arte floral,,5
+E,2,Agraria,12540102,Insecticultura,,5
+E,3,Comercio y Marketing,12442201,Posicionamiento en buscadores (seo/sem) y comunicación en redes sociales,,6
+E,3,Comercio y Marketing,12442202,Redacción de contenidos digitales para marketing y ventas,,6
+E,3,Comercio y Marketing,12442203,Comercio electrónico,,6
+E,2,Electricidad y Electrónica,12541001,Implementación de redes 5g,,7
+E,2,Electricidad y Electrónica,12541002,Instalación y mantenimiento de sistemas conectados a internet (iot),,7
+E,3,Electricidad y Electrónica,12441001,Ciberseguridad en entornos de las tecnologías de operación,,8
+E,3,Electricidad y Electrónica,12441002,Sistemas de señalización y telecomunicaciones ferroviarias,,8
+E,3,Electricidad y Electrónica,12441003,Robótica colaborativa,,8
+E,3,Electricidad y Electrónica,12441004,Desarrollo de equipos y sistemas electrónicos,,8
+E,3,Energía y Agua,12441101,Auditoría energética,,9
+E,3,Fabricación Mecánica,12440801,Fabricación aditiva,,10
+E,3,Fabricación Mecánica,12440802,Materiales compuestos en la industria aeroespacial,,10
+E,2,Hostelería y Turismo,12542401,Panadería y bollería artesanales,,11
+E,2,Hostelería y Turismo,12542402,"Coordinación del personal en reuniones profesionales, congresos, incentivos, ferias/exposiciones (mice)",,11
+E,2,Hostelería y Turismo,12542403,Maestría de corte y cata de jamón y paleta curados,,11
+E,3,Hostelería y Turismo,12442401,Turismo micológico,,12
+E,3,Imagen y Sonido,12441901,Audiodescripción y subtitulación,,13
+E,3,Industrias Alimentarias,12440301,Tecnología y gestión quesera,,14
+E,3,Informática y Comunicaciones,12442001,Ciberseguridad en entornos de las tecnologías de la información,,15
+E,3,Informática y Comunicaciones,12442002,Desarrollo de videojuegos y realidad virtual,,15
+E,3,Informática y Comunicaciones,12442003,Inteligencia artificial y big data,,15
+E,3,Informática y Comunicaciones,12442004,Desarrollo de aplicaciones en lenguaje python,,15
+E,3,Informática y Comunicaciones,12442005,Despliegue de productos software en contenedores,,15
+E,3,Informática y Comunicaciones,12442006,Recursos y servicios en la nube,,15
+E,3,Instalación y Mantenimiento,12440901,Digitalización del mantenimiento industrial,,16
+E,3,Instalación y Mantenimiento,12440902,Fabricación inteligente,,16
+E,3,Instalación y Mantenimiento,12440903,Modelado de la información de la construcción (bim),,16
+E,3,Inteligencia Artificial y Data,12442701,Aprendizaje automático: gestión de datos y entrenamiento,,17
+E,3,Inteligencia Artificial y Data,12442702,"Aprendizaje automático: instalación, despliegue y explotación de sistemas",,17
+E,3,Química,12440401,Cultivos celulares,,18
+E,2,Transporte y Mantenimiento de Vehículos,12541201,Mantenimiento de vehículos híbridos y eléctricos,,19
+E,2,Transporte y Mantenimiento de Vehículos,12541202,Montaje integral y mantenimiento de bicicletas y vehículos de movilidad personal,,19
+E,3,Transporte y Mantenimiento de Vehículos,12441201,Mantenimiento avanzado de sistemas de material rodante ferroviario,,20
+E,3,Transporte y Mantenimiento de Vehículos,12441202,Mantenimiento y seguridad en sistemas de vehículos híbridos y eléctricos,,20
+E,3,Transporte y Mantenimiento de Vehículos,12441203,Aeronaves pilotadas de forma remota-drones,,20
+E,3,Transporte y Mantenimiento de Vehículos,12441204,Inspección técnica y peritación de sinietros en vehículos,,20
