@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2008-19175 Orden ESD/3407/2008, de 3 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad." />
+    <title>BOE-A-2008-19175 Orden ESD/3407/2008, de 3 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-19175"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2008-19175" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#date_document" content="2008-11-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#number" content="esd3407" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/230"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1673"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4736"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2008-19175" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2008-11-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#number" content="esd3407" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/230"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1673"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4736"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden ESD/3407/2008, de 3 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2008-11-28" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2008/11/03/esd3407/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2008-19175" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2008-19175" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2008-19175" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2008-19175" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2008-19175" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2008-19175" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2008-19175" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2008-19175</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2008-19174"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2008-19176"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2008-19175</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden ESD/3407/2008, de 3 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 287, de 28 de noviembre de 2008, páginas 47591 a 47602 (12 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Política Social y Deporte</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2008-19175</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2008/11/03/esd3407" title="Permalink ELI">https://www.boe.es/eli/es/o/2008/11/03/esd3407</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF2">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2008/11/28/pdfs/A47591-47602.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2008-19175">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">
+El Real Decreto 1395/2007, de 29 de octubre, establece el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.
+La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.
+La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.
+El Real Decreto 954/2008, de 6 de junio, en su disposición derogatoria primera, deroga el Real Decreto 1070/1993, de 2 de julio, por el que se establece el currículo del ciclo formativo de grado supe rior correspondiente al título de Técnico Superior en Análisis y Control, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.
+De conformidad con lo anterior y una vez que el Real Decreto 1395/2007, de 29 de octubre, ha fijado el perfil profesional del título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, Política Social y Deporte, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad, respetando el perfil profesional del mismo.
+Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.
+Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.
+Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.
+Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.
+Por todo lo anterior, en su virtud, dispongo :
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO I
+</h5>
+        <h5 class="capitulo_tit">
+Disposiciones generales
+</h5>
+        <h5 class="articulo">
+Artículo 1. Objeto.
+</h5>
+        <p class="parrafo">
+Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad establecido en el Real Decreto 1395/2007, de 29 de octubre.
+</p>
+        <h5 class="articulo">
+Artículo 2. Ámbito de aplicación.
+</h5>
+        <p class="parrafo">
+El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación, Política Social y Deporte de conformidad con lo establecido en el artículo 149.3 de la Constitución.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO II
+</h5>
+        <h5 class="capitulo_tit">
+Currículo
+</h5>
+        <h5 class="articulo">
+Artículo 3. Currículo.
+</h5>
+        <p class="parrafo">
+1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad establecido en el Real Decreto 1395/2007, de 29 de octubre, queda determinado en los términos fijados en esta Orden.
+</p>
+        <p class="parrafo">
+2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad referido en el punto anterior.
+3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad referido en el punto 1 de este artículo.
+4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.
+</p>
+        <h5 class="articulo">
+Artículo 4. Duración y secuenciación de los módulos profesionales.
+</h5>
+        <p class="parrafo">
+1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2.000 horas.
+</p>
+        <p class="parrafo">
+2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.
+3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo señalados como tales en el anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.
+4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.
+5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.
+6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.
+7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.
+</p>
+        <h5 class="articulo">
+Artículo 5. Espacios y equipamientos.
+</h5>
+        <p class="parrafo">
+Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre prevención de riesgos laborales, así como la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo II del Real Decreto 1395/2007, de 29 de octubre, por el que se establece el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+</p>
+        <h5 class="articulo">
+Artículo 6. Profesorado.
+</h5>
+        <p class="parrafo">
+1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 1395/2007, de 29 de octubre, por el que se establece el título de Técnico Superior en Laboratorio de Análisis y Control de Calidad.
+</p>
+        <p class="parrafo">
+2. Las titulaciones requeridas y cualesquiera otros requisitos necesarios para la impartición de los módulos profesionales que integran el Título señalado en el artículo 1 de esta Orden para el profesorado de los centros de titularidad privada o de titularidad pública de otras Administraciones distintas de las educativas, se concretan en el anexo III C del Real Decreto 1395/2007, de 29 de octubre, por el que se establece el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+</p>
+        <h5 class="articulo">
+Artículo 7. Módulo profesional de proyecto.
+</h5>
+        <p class="parrafo">
+1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+</p>
+        <p class="parrafo">
+2. Con carácter general este módulo será impartido por el tutor de formación en centros de trabajo.
+3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de formación en centros de trabajo. El profesor responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.
+4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutorización individual y colectiva. En cualquier caso, al menos el 50% de la duración total se llevará a cabo de forma presencial, completándose con la tutorización a distancia empleando las tecnologías de la información y la comunicación.
+5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de formación en centros de trabajo.
+</p>
+        <h5 class="articulo">
+Artículo 8. Enseñanza bilingüe.
+</h5>
+        <p class="parrafo">
+1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada en al menos dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.
+</p>
+        <p class="parrafo">
+2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada se elegirán módulos profesionales de ambos cursos.
+3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.
+4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas en su horario individual, al menos tres horas semanales, para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.
+5. Con carácter excepcional y de forma transitoria, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales compartirá, un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso, con un profesor de la especialidad de inglés. En este supuesto, la programación de dicho módulo incluirá unidades de trabajo o didácticas que se desarrollen exclusivamente en lengua inglesa, y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO III
+</h5>
+        <h5 class="capitulo_tit">
+Adaptaciones del currículo
+</h5>
+        <h5 class="articulo">
+Artículo 9. Adaptación al entorno socio-productivo.
+</h5>
+        <p class="parrafo">
+1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.
+</p>
+        <p class="parrafo">
+2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.
+3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.
+4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como una cultura de respeto ambiental, el trabajo de calidad y bajo normas de calidad, la creatividad, la innovación y la igualdad de géneros.
+</p>
+        <h5 class="articulo">
+Artículo 10. Adaptación al entorno educativo.
+</h5>
+        <p class="parrafo">
+1. Los centros de formación profesional gestionados por el Ministerio de Educación, Política Social y Deporte desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.
+</p>
+        <p class="parrafo">
+2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO IV
+</h5>
+        <h5 class="capitulo_tit">
+Otras ofertas y modalidad de estas enseñanzas
+</h5>
+        <h5 class="articulo">
+Artículo 11. Oferta a distancia.
+</h5>
+        <p class="parrafo">
+1. Los módulos profesionales susceptibles de ser ofertados en la modalidad a distancia son exclusivamente los señalados en el anexo IV de esta Orden.
+</p>
+        <p class="parrafo">
+2. Los módulos profesionales ofertados a distancia que, por sus características, requieran que se establezcan actividades de enseñanza-aprendizaje presenciales que faciliten al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, son los señalados en el anexo IV. Asimismo, en el mismo anexo se indica el porcentaje de aprendizajes en el aula de éstos módulos profesionales.
+3. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.
+4. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+</p>
+        <h5 class="articulo">
+Artículo 12. Oferta combinada.
+</h5>
+        <p class="parrafo">
+Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.
+</p>
+        <h5 class="articulo">
+Artículo 13. Oferta para personas adultas.
+</h5>
+        <p class="parrafo">
+1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.
+</p>
+        <p class="parrafo">
+2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.
+3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.
+4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación, Política Social y Deporte podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.
+</p>
+        <h5 class="articulo">
+Disposición adicional primera. Autorización para impartir estas enseñanzas.
+</h5>
+        <p class="parrafo">
+Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.
+</p>
+        <h5 class="articulo">
+Disposición adicional segunda. Implantación de estas enseñanzas.
+</h5>
+        <p class="parrafo">
+1. En el curso 2008-2009 se implantará el primer curso del ciclo formativo al que hace referencia el artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Análisis y Control.
+</p>
+        <p class="parrafo">
+2. En el curso 2009-2010 se implantará el segundo curso del ciclo formativo al que hace referencia el artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Análisis y Control.
+</p>
+        <h5 class="articulo">
+Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.
+</h5>
+        <p class="parrafo">
+El profesorado que vaya impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación, Política Social y Deporte llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.
+</p>
+        <h5 class="articulo">
+Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.
+</h5>
+        <p class="parrafo">
+Las Direcciones Provinciales y las Consejerías de Educación programarán cursos de formación intensiva de lengua inglesa destinados a todos los profesores de formación profesional que vayan a impartir docencia en dicha lengua, quienes tendrán la obligación de asistir a los mismos. La formación que se oferte a estas especialidades de profesorado será de tres tipos:
+a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.
+</p>
+        <p class="parrafo">
+b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el período de realización del módulo profesional de Formación en Centros de Trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.
+c) Formación en país anglófono, mediante un curso, visitas culturales e instituciones y conferencias, que se realizará al final del curso una vez finalizada las actividades escolares en los centros formativos.
+</p>
+        <h5 class="articulo">
+Disposición transitoria. Sustitución de títulos relacionados con estas enseñanzas.
+</h5>
+        <p class="parrafo">
+1. El alumno que, al finalizar el curso escolar 2007‑2008, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Análisis y Control amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2010‑2011, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1395/2007, de 29 de octubre, por el que se establece el Título de Técnico Superior en Análisis y Control, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+</p>
+        <p class="parrafo">
+2. Al alumno que, al finalizar el curso escolar 2007‑2008, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Análisis y Control amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 1395/2007, de 29 de octubre, por el que se establece el Título de Técnico Superior en Análisis y Control, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+3. El alumno que, al finalizar el curso escolar 2008‑2009, no cumpla las condiciones requeridas para obtener el Título de Técnico Superior en Análisis y Control amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumno que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1395/2007, de 29 de octubre, por el que se establece el Título de Técnico Superior en Análisis y Control, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+</p>
+        <h5 class="articulo">
+Disposición final primera. Aplicación de la Orden.
+</h5>
+        <p class="parrafo">
+Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.
+</p>
+        <h5 class="articulo">
+Disposición final segunda. Entrada en vigor.
+</h5>
+        <p class="parrafo">
+Esta Orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».
+</p>
+        <p class="parrafo_2">
+Madrid, 3 de noviembre de 2008.-La Ministra de Educación, Política Social y Deporte, Mercedes Cabrera Calvo‑Sotelo.
+</p>
+        <h5 class="capitulo_tit">
+ANEXO I
+Módulos profesionales
+</h5>
+        <h5 class="subseccion">
+Módulo profesional 0065: Muestreo y preparación de la muestra
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Organización del plan de muestreo:
+Problema analítico. Etapas implicadas en la resolución de un problema analítico.
+</p>
+        <p class="parrafo">
+Plan de muestreo.
+Requisitos básicos del muestreo. Requerimientos normativos.
+Consideraciones estadísticas: Tamaño y número de muestras. Nivel de calidad aceptable (NCA).
+Prevención de errores en la manipulación de muestras.
+Procedimiento normalizado de muestreo.
+Normas oficiales para la realización de tomas de muestra.
+Tratamiento de residuos.
+Implicaciones del muestreo en el conjunto del análisis.
+</p>
+        <p class="parrafo_2">
+Toma de muestras:
+</p>
+        <p class="parrafo">
+Manipulación, conservación, transporte y almacenamiento de la muestra.
+</p>
+        <p class="parrafo">
+Preparación de material y equipos de muestreo.
+Fuentes de error en la toma y manipulación de muestra.
+Manejo y mantenimiento de material y equipos de muestreo.
+Limpieza, desinfección o esterilización.
+Técnicas de toma de muestras.
+Tipos de muestreo.
+Aparatos utilizados en el muestreo.
+Establecimiento de puntos de muestreo.
+</p>
+        <p class="parrafo_2">
+Preparación de los equipos de tratamiento de muestras:
+</p>
+        <p class="parrafo">
+Montaje y mantenimiento de equipos e instalaciones.
+</p>
+        <p class="parrafo">
+Plan de mantenimiento de equipos y servicios auxiliares de laboratorio.
+Técnicas de limpieza y desinfección del material.
+Cumplimiento de normas de seguridad.
+Incidencia del orden y limpieza en la ejecución de tareas.
+</p>
+        <p class="parrafo_2">
+Preparación de muestras:
+</p>
+        <p class="parrafo">
+Operaciones básicas de laboratorio: Operaciones de pretratamiento de la muestra (molienda, mezclado, disolución, disgregación, mineralización por microondas); Operaciones mecánicas (tamización, filtración, decantación, centrifugación); operaciones térmicas (destilación; evaporación; secado; cristalización); operaciones difusionales (extracción: sólido-líquido y líquido-líquido; adsorción; absorción; cromatografía).
+</p>
+        <p class="parrafo">
+Relación entre el tipo de muestra y el análisis.
+Tratamiento de la muestra para el análisis.
+Cumplimiento de normas de seguridad.
+Cumplimiento de la normativa de protección ambiental.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0066: Análisis químicos
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Clasificación de materiales y reactivos para análisis químico:
+Clasificación de análisis químicos.
+</p>
+        <p class="parrafo">
+Reactivos químicos.
+Manejo de fichas de datos de seguridad.
+Reacciones químicas.
+Estequiometría.
+Velocidad de reacción. Equilibrio químico.
+Análisis cualitativo por métodos directos.
+Aplicación de técnicas de separación.
+Limpieza y orden del laboratorio.
+Precaución en el manejo de productos químicos.
+</p>
+        <p class="parrafo_2">
+Preparación de disoluciones:
+</p>
+        <p class="parrafo">
+Propiedades de las disoluciones.
+</p>
+        <p class="parrafo">
+Concentración de una disolución.
+Calculo de concentraciones.
+Calibración de aparatos volumétricos.
+Medidas de masas y volúmenes.
+Valoración de disoluciones.
+Reactivos indicadores.
+Cumplimiento de normas de calidad, salud laboral y protección ambiental.
+Incidencia del orden y limpieza durante las fases del proceso.
+</p>
+        <p class="parrafo_2">
+Aplicación de técnicas de análisis cuantitativo:
+</p>
+        <p class="parrafo">
+Métodos volumétricos de análisis: volumetrías ácido-base; volumetrías de complejos; volumetrías redox; volumetrías de precipitación.
+</p>
+        <p class="parrafo">
+Curvas de valoración: punto de equivalencia. Indicadores.
+Conceptos generales de gravimetría.
+Aplicaciones de las diferentes volumetrías.
+Métodos de análisis gravimétricos.
+Limpieza del material volumétrico y gravimétrico.
+Aplicación de la normativa de prevención de riesgos laborales.
+Planificación en la realización de los análisis químicos para rentabilizar el tiempo.
+</p>
+        <p class="parrafo_2">
+Análisis de funciones orgánicas:
+</p>
+        <p class="parrafo">
+Átomo de carbono. Enlaces.
+</p>
+        <p class="parrafo">
+Mecanismo de reacción.
+Reacciones en química orgánica.
+Principales funciones orgánicas.
+Identificación de elementos en una muestra orgánica por métodos directos.
+Separación de mezclas.
+Identificación de compuestos y formación de derivados.
+Análisis de grupos funcionales.
+Análisis cuantitativos de proteínas (Kjeldahl), grasas (Soxhlet) e hidratos de carbono.
+Cumplimiento de normas de seguridad y salud laboral.
+Rigor, rapidez y limpieza en la ejecución del análisis.
+Respeto y cumplimiento de las normas ambientales.
+</p>
+        <p class="parrafo_2">
+Valoración de los resultados en análisis químico:
+</p>
+        <p class="parrafo">
+Establecimiento de criterios de aceptación y rechazo de datos.
+</p>
+        <p class="parrafo">
+Representación gráfica y cálculos estadísticos.
+Evaluación de los resultados analíticos.
+Valoración de errores y cifras significativas.
+Consulta de la normativa aplicable.
+Metodología de elaboración de informe.
+Manejo de aplicaciones informáticas.
+Confidencialidad en el tratamiento de los resultados.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0067: Análisis instrumental.
+</h5>
+        <h5 class="capitulo_tit">
+Contenidos
+</h5>
+        <p class="parrafo">
+Selección de técnicas instrumentales:
+Principios y características del análisis instrumental.
+</p>
+        <p class="parrafo">
+Métodos electroquímicos: potenciometría; conductimetría; electrogravimetría; voltamperometría.
+Métodos ópticos. Técnicas espectroscópicas.Espectrofotometría UV-visible; espectrofotometría infrarroja (IR); espectrofotometría de absorción atómica; espectrofotometría de emisión; fluorescencia; espectrometría de masas; espectroscopia de resonancia magnética nuclear; difracción de rayos X; refractometría, polarimetría; nefelometría, turbidimetría.
+Métodos de separación. Cromatografía en papel, capa fina y columna; cromatografía de partición, afinidad, exclusión molecular, intercambio iónico y adsorción; cromatografía de líquidos de alta resolución (HPLC); cromatografía de gases; cromatografía de fluidos supercríticos; electroforesis: Electroforesis capilar y en gel.
+Parámetros que intervienen en las analíticas instrumentales.
+Criterios de selección de técnicas instrumentales.
+Factores que condicionan la selección de la técnica analítica instrumental.
+Iniciativa personal para aportar ideas y acordar procedimientos.
+Reconocimiento y valoración de la iniciativa en la selección del tipo de análisis.
+</p>
+        <p class="parrafo_2">
+Preparación de equipos, reactivos y muestras para análisis instrumental:
+</p>
+        <p class="parrafo">
+Preparación de reactivos, concentraciones y disoluciones.
+</p>
+        <p class="parrafo">
+Acondicionado de las muestras para el análisis instrumental.
+Detalles constructivos de equipos de análisis instrumental.
+Puesta a punto y funcionamiento de equipos e instrumentos.
+Mantenimiento y limpieza de los equipos instrumentales.
+Riesgos laborales asociados a la preparación del análisis.
+Riesgos medioambientales asociados a la preparación del análisis.
+</p>
+        <p class="parrafo_2">
+Análisis de muestras por técnicas analíticas instrumentales:
+</p>
+        <p class="parrafo">
+Aplicación de métodos electroquímicos.
+</p>
+        <p class="parrafo">
+Ensayos mediante métodos ópticos.
+Aplicación de técnicas espectroscópicas.
+Aplicación de métodos de separación.
+Evaluación de los riesgos asociados a los equipos de análisis instrumental.
+Aplicación de métodos de calibrado.
+Criterios de seguridad en las actividades de limpieza, funcionamiento y mantenimiento de equipos.
+</p>
+        <p class="parrafo_2">
+Interpretación de resultados de análisis instrumental:
+</p>
+        <p class="parrafo">
+Expresión de los resultados analíticos con parámetros de calidad y estadísticos.
+</p>
+        <p class="parrafo">
+Criterios para garantizar: la trazabilidad, la eliminación y tratamiento de residuos.
+Bases metodológicas para la elaboración de informes.
+Interpretación de gráficas de datos.
+Tratamiento informático de los datos.
+Tablas de datos y gráficos de propiedades químicas.
+Registro y redacción de informes.
+Normativa y criterios de referencia aplicable.
+Valoración de la interpretación de los resultados.
+Implicaciones de los resultados y de su error de determinación.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0068: Ensayos físicos
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Preparación de las condiciones para los ensayos físicos:
+Tipos de enlaces químicos.
+</p>
+        <p class="parrafo">
+Cambios de estado y constantes físicas.
+Interpretación de diagramas de equilibrio.
+Tipos, características y tratamiento de materiales.
+Clasificación de los materiales y sus propiedades mecánicas, eléctricas, térmicas, ópticas y magnéticas.
+Materiales metálicos, poliméricos, cerámicos y compuestos.
+Fundamento de los diferentes tipos de ensayos físicos.
+Acondicionado de los materiales para el ensayo.
+Normativa aplicable.
+Cumplimiento de normas de seguridad y salud laboral.
+Etiquetado y almacenamiento de residuos.
+Valoración de la importancia de la probeta para la obtención de resultados fiables.
+</p>
+        <p class="parrafo_2">
+Preparación de equipos para ensayos físicos:
+</p>
+        <p class="parrafo">
+Manejo y uso de los distintos equipos.
+</p>
+        <p class="parrafo">
+Técnicas y procedimientos de mantenimiento básico.
+Regulación de parámetros y calibrado de equipos.
+Riesgos asociados a los equipos de ensayos físicos.
+Seguridad en las actividades de limpieza, funcionamiento y mantenimiento de equipos.
+</p>
+        <p class="parrafo_2">
+Análisis de muestras por ensayos físicos:
+</p>
+        <p class="parrafo">
+Fundamentos de los ensayos físicos.
+</p>
+        <p class="parrafo">
+Preparación y acondicionamiento de la probeta para ensayos mecánicos.
+Ensayos de características de materiales.
+Metrología dimensional.
+Ensayos mecánicos destructivos: ensayos de tracción, compresión e impacto. Determinación de la dureza.
+Ensayos mecánicos no destructivos o de defectos: líquidos penetrantes, partículas magnéticas, corrientes inducidas, rayos X, ultrasonidos.
+Análisis de estructuras microscópicas: Análisis metalográfico de aleaciones metálicas. Preparación de la probeta metalográfica.
+Evaluación de la corrosión en materiales metálicos y del envejecimiento en materiales polímeros.
+Incidencia del orden y limpieza durante las fases del proceso.
+Aplicación de la normativa de prevención de riesgos laborales.
+Aplicación de la normativa de protección ambiental.
+Reconocimiento y valoración de las normas de competencia técnica.
+Análisis de la importancia de los ensayos físicos para determinar la calidad de los materiales.
+</p>
+        <p class="parrafo_2">
+Análisis de resultados de los ensayos físicos:
+</p>
+        <p class="parrafo">
+Unidades y cambio de unidades.
+</p>
+        <p class="parrafo">
+Registro de datos.
+Manejo de programas informáticos de tratamiento de datos avanzado.
+Interpretación de gráficas.
+Manejo de tablas de datos y gráficos de propiedades físicas.
+Cumplimentación de boletines de análisis.
+Aseguramiento de la calidad.
+Elaboración y presentación de informes de ensayos físicos.
+Rigurosidad en la presentación de informes.
+Cumplimiento de tiempos establecidos.
+Aplicación de las normas de calidad en el conjunto del proceso.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0069: Ensayos fisicoquímicos.
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Preparación de las condiciones para ensayos fisicoquímicos:
+Principios de Termodinámica.
+</p>
+        <p class="parrafo">
+Equilibrios de fases. Cambios de estado e intercambio de calor.
+Estado de la materia y sus propiedades.
+Propiedades fisicoquímicas del estado líquido y gaseoso (densidad, viscosidad, tensión superficial) y eléctricas, térmicas, ópticas.
+Tipos y propiedades de las disoluciones. Solubilidad, electrolitos, atracciones interiónicas, coloides.
+El estado fundido. Propiedades reológicas.
+Preparación de la muestra para el ensayo fisicoquímico.
+Aplicación de normas de seguridad y salud laboral.
+Etiquetado y almacenamiento de residuos.
+</p>
+        <p class="parrafo_2">
+Preparación de equipos para ensayos fisicoquímicos:
+</p>
+        <p class="parrafo">
+Medida de masas, volúmenes y temperatura.
+</p>
+        <p class="parrafo">
+Medida de humedad, presión y caudal.
+Manejo y uso de los equipos de ensayos.
+Mantenimiento básico.
+Calibrado de equipos.
+Riesgos asociados a los equipos de ensayos fisicoquímicos.
+Criterios de seguridad en las actividades de limpieza, funcionamiento y mantenimiento de equipos.
+</p>
+        <p class="parrafo_2">
+Análisis de muestras mediante ensayos fisicoquímicos:
+</p>
+        <p class="parrafo">
+Fundamentos de los ensayos.
+</p>
+        <p class="parrafo">
+Aplicación de procedimientos normalizados de trabajo.
+Ejecución de ensayos: medida de densidad, viscosidad, tensión superficial, punto de fusión y ebullición. Medida de la capacidad calorífica, calor de reacción, calor de disolución. Medida del índice de refracción y de la rotación específica. Refractometría y polarimetría. Medida de potencial y conductividad de disoluciones. Medición de potenciales electroquímicos normales. Otras medidas fisicoquímicas: transparencia, turbidez, color, tamaño, radiactividad, constante dieléctrica, entalpía de fusión, cristalización, temperatura de transición vítrea, índice de fluidez MFI, entre otras.
+Caracterización de sustancias.
+Aplicación de normas de competencia técnica.
+Incidencia del orden y limpieza durante las fases del ensayo.
+</p>
+        <p class="parrafo_2">
+Evaluación de resultados de ensayos fisicoquímicos:
+</p>
+        <p class="parrafo">
+Unidades y cambio de unidades.
+</p>
+        <p class="parrafo">
+Registro de datos.
+Manejo de programas informáticos de tratamiento de datos avanzado.
+Interpretación de gráficas.
+Cumplimentación de boletines de análisis.
+Aseguramiento de la calidad.
+Rigurosidad en la presentación de informes.
+Tablas de datos y gráficos de propiedades fisicoquímicas.
+Aplicación de las normas de calidad en el conjunto del proceso.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0070: Ensayos microbiológicos
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Preparación de las muestras y medios de cultivo:
+Clasificación y características de los microorganismos.
+</p>
+        <p class="parrafo">
+Nutrición microbiana: Modelos nutricionales.
+Crecimiento microbiano: Requerimientos físicos y químicos.
+Agentes antimicrobianos.
+Manipulación de muestras y material de microbiología.
+Métodos de descontaminación y controles de esterilidad.
+Clasificación, selección y preparación de medios de cultivo.
+Preparación de la muestra.
+Esterilización y preparación de medios de cultivo y de material de laboratorio.
+Valoración de la importancia de las normas de seguridad biológica.
+Cumplimiento de normas de seguridad y salud laboral.
+Tratamiento de los residuos para su eliminación.
+</p>
+        <p class="parrafo_2">
+Preparación de equipos para ensayos microbiológicos:
+</p>
+        <p class="parrafo">
+Materiales y aparatos del laboratorio de microbiología.
+</p>
+        <p class="parrafo">
+Instrucciones de uso de los equipos.
+Puesta en funcionamiento de los equipos.
+Mantenimiento básico.
+Regulación de parámetros y calibrado de equipos.
+Riesgos asociados a los equipos de ensayos microbiológicos.
+Seguridad en las actividades de limpieza, funcionamiento y mantenimiento de equipos.
+</p>
+        <p class="parrafo_2">
+Ejecución de ensayos microbiológicos:
+</p>
+        <p class="parrafo">
+Fundamentos y manejo del microscopio.
+</p>
+        <p class="parrafo">
+Examen microscópico: observación de microorganismos vivos y teñidos.Técnicas de tinción: tinción simple, tinción de Gram, otras.
+Técnicas de siembra: inoculación y aislamiento.
+Crecimiento e incubación de microorganismos.
+Técnicas de recuento de microorganismos.
+Determinación de la sensibilidad de un microorganismo a agentes antimicrobianos: antibiograma.
+Pruebas de identificación bacteriana.
+Microorganismos marcadores (indicadores e índices).
+Microbiología alimentaria. Técnicas para el análisis microbiológico de alimentos.
+Microbiología de muestras atmosféricas. Técnicas para el análisis microbiológico del aire, superficies y en sistemas de refrigeración e instalaciones de aire acondicionado.
+Control microbiológico de manipuladores.
+Calidad sanitaria de aguas. Principales grupos de microorganismos en aguas superficiales y residuales. Aguas potables. Técnicas para el análisis microbiológico de aguas.
+Pruebas microbiológicas de contaminación ambiental, de biotoxicidad, biodeterioro, biodegradación y biorremediación.
+Ensayos mediante técnicas microbiológicas rápidas.
+Tratamiento de los residuos para su eliminación.
+Condiciones de asepsia en el análisis microbiológico.
+Cumplimiento de normas de seguridad y salud laboral.
+Planificación en la realización de los análisis microbiológicos para rentabilizar el tiempo.
+</p>
+        <p class="parrafo_2">
+Evaluación de resultados de los ensayos microbiológicos:
+</p>
+        <p class="parrafo">
+Normativa básica aplicada al análisis microbiológico.
+</p>
+        <p class="parrafo">
+Criterios microbiológicos de referencia.
+Bases de datos informatizadas para la identificación de microorganismos.
+Manejo de aplicaciones informáticas.
+Registro de datos.
+Representación de curvas de calibrado.
+Cálculo de los resultados.
+Redacción y presentación de informes.
+Cumplimentación de boletines de análisis.
+Aseguramiento de la trazabilidad.
+Interpretación de los resultados.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0071: Ensayos biotecnológicos
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Extracción de proteínas y ácidos nucleicos:
+Estructura de proteínas y ácidos nucleicos.
+</p>
+        <p class="parrafo">
+Material, reactivos y aparatos del laboratorio de biotecnología.
+Manipulación y preparación de muestras en biotecnología. Contaminación cruzada.
+Contaminantes que pueden afectar a la muestra durante su preparación.
+Registro y conservación de muestras.
+Preparación de muestras.
+Preparación de medios y equipos.
+Técnicas de extracción de proteínas.
+Técnicas de extracción de ácidos nucleicos.
+Etiquetado, registro y conservación de los extractos.
+Eliminación de residuos.
+Normas de asepsia y seguridad.
+Seguridad en las actividades de limpieza, funcionamiento y mantenimiento de equipos.
+Gestión de los residuos.
+</p>
+        <p class="parrafo_2">
+Clonación de ácidos nucleicos:
+</p>
+        <p class="parrafo">
+Recombinación genética.
+</p>
+        <p class="parrafo">
+Transferencia genética in vivo: transformación, transducción y conjugación. Plásmidos.
+Vectores de clonación.
+Bioinformática. Biología computacional e informática biomédica. Bases de datos en la Red. Análisis de secuencias en la Red.
+Tecnología del ADN recombinante.
+Enzimas de restricción y expresión.
+Células huésped.
+Aislamiento de clones y amplificación (PCR).
+Extracción y purificación de ácidos nucleicos y proteínas.
+Aplicaciones de la tecnología del ADN recombinante.
+Mantenimiento de cultivos celulares y microbianos.
+Corte y unión de fragmentos de ácidos nucleicos.
+Introducción del vector de clonación en el huésped adecuado.
+Preparación de medios de cultivo diferenciales para discriminar las células con la secuencia recombinante.
+Eliminación de residuos.
+Normativa aplicable al campo biotecnológico.
+Alcance de la biotecnología: bioética.
+</p>
+        <p class="parrafo_2">
+Identificación de microorganismos y proteínas:
+</p>
+        <p class="parrafo">
+Técnicas electroforéticas.
+</p>
+        <p class="parrafo">
+Técnicas de tipado molecular de microorganismos.
+Ensayos de tipo inmunológico: Western blotting, inmunoaglutinación, ELISAs, entre otros.
+Ensayos de tipo genético: PCR, transferencia Southern, transferencia Northern, RAPD, RFLP, hibridación en colonia, hibridación slot-blot y dot-blot, otros.
+Nuevas tendencias en biotecnología.
+</p>
+        <p class="parrafo_2">
+Identificación de agentes tóxicos y mutagénicos:
+</p>
+        <p class="parrafo">
+Toxinas naturales. Principales tóxicos antropogénicos.
+</p>
+        <p class="parrafo">
+Mutaciones; tipos.
+Ensayos de toxicidad y mutagenicidad; test de Ames.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0072: Calidad y seguridad en el laboratorio
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Aplicación de sistemas de gestión de calidad:
+Concepto de calidad. Evolución.
+</p>
+        <p class="parrafo">
+Normas de calidad: Normalización. Normas de calidad ISO 9000.
+Manuales y sistemas de calidad en el laboratorio.
+Documentos de los sistemas de calidad.
+Acreditación de laboratorio.
+Auditoría y evaluación de la calidad.
+</p>
+        <p class="parrafo_2">
+Tratamientos de los resultados analíticos:
+</p>
+        <p class="parrafo">
+Expresión de los resultados analíticos: incertidumbre e intervalos de confianza.
+</p>
+        <p class="parrafo">
+Estadística aplicada.
+Ensayos de significación: Evaluación de datos anómalos. Análisis de la variancia ANOVA.
+Evaluación de la recta de regresión: Incertidumbre. Límites de detección LD y cuantificación LC.
+La calidad en las medidas analíticas y en el control. Gráficos de control.
+Organización de la información. Programas de tratamiento estadístico de datos.
+Técnicas de elaboración de informes.
+</p>
+        <p class="parrafo_2">
+Aplicación de normas de competencia técnica en los laboratorios de análisis y ensayos:
+</p>
+        <p class="parrafo">
+Normas de competencia técnicas.
+</p>
+        <p class="parrafo">
+Trazabilidad de las mediciones. Calibración. Certificado de calibración. Materiales de referencia.
+Aseguramiento de la calidad de los materiales de ensayo.
+Certificación de parámetros, matrices y técnicas analíticas.
+Elaboración de procedimientos e instrucciones de trabajo, registros e informes de ensayo, en el contexto del sistema de calidad implantado.
+</p>
+        <p class="parrafo_2">
+Aplicación de medidas de seguridad:
+</p>
+        <p class="parrafo">
+Técnicas de seguridad. Planificación de medidas preventivas.
+</p>
+        <p class="parrafo">
+Análisis de riesgos: Principales fuentes de accidentes en el laboratorio. Elementos de seguridad en el laboratorio.
+Diseño y organización de los laboratorios.
+Equipos de protección personal.
+Prevención del riesgo del trabajo con productos químicos. Normativa. Manipulación de productos químicos.
+Sistemas de prevención de riesgos laborales en el laboratorio.
+Plan de emergencia.
+Almacenamiento de productos químicos.
+Reglas de orden y limpieza.
+</p>
+        <p class="parrafo_2">
+Aplicación de medidas de protección ambiental:
+</p>
+        <p class="parrafo">
+Clasificación de contaminantes en los laboratorios.
+</p>
+        <p class="parrafo">
+Técnicas de prevención y protección ambiental.
+Actuación frente a emergencias ambientales. Plan de emergencias.
+Medida de contaminantes ambientales en el laboratorio.
+Legislación ambiental.
+Sistemas de gestión ambiental.
+Gestión de residuos.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0073: Proyecto de laboratorio de análisis y de control de calidad
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Identificación de necesidades del sector productivo, y de la organización de la empresa:
+Identificación de las funciones de los puestos de trabajo.
+</p>
+        <p class="parrafo">
+Estructura y organización empresarial del sector.
+Actividad de la empresa y su ubicación en el sector.
+Organigrama de la empresa. Relación funcional entre departamentos.
+Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.
+Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.
+Determinación de las relaciones laborales excluidas y relaciones laborales especiales.
+Convenio colectivo aplicable al ámbito profesional.
+La cultura de la empresa: imagen corporativa.
+Sistemas de calidad y seguridad aplicables en el sector.
+</p>
+        <p class="parrafo_2">
+Diseño de proyectos relacionadas con el sector:
+</p>
+        <p class="parrafo">
+Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de formación en centros de trabajo.
+</p>
+        <p class="parrafo">
+Recopilación de información.
+Estructura general de un proyecto.
+Elaboración de un guión de trabajo.
+Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.
+Viabilidad y oportunidad del proyecto.
+Revisión de la normativa aplicable.
+</p>
+        <p class="parrafo_2">
+Planificación de la ejecución del proyecto:
+</p>
+        <p class="parrafo">
+Secuenciación de actividades.
+</p>
+        <p class="parrafo">
+Elaboración de instrucciones de trabajo.
+Elaboración de un plan de prevención de riesgos.
+Documentación necesaria para la planificación de la ejecución del proyecto.
+Cumplimiento de normas de seguridad y ambientales.
+Indicadores de garantía de la calidad de proyectos.
+</p>
+        <p class="parrafo_2">
+Definición de procedimientos de control y evaluación de la ejecución del proyectos:
+</p>
+        <p class="parrafo">
+Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.
+</p>
+        <p class="parrafo">
+Definición del procedimiento de evaluación del proyecto.
+Determinación de las variables susceptibles de evaluación.
+Documentación necesaria para la evaluación del proyecto.
+Control de calidad de proceso y producto final.
+Registro de resultados.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0074: Formación y orientación laboral
+</h5>
+        <p class="parrafo">
+Contenidos
+</p>
+        <p class="parrafo">
+Búsqueda activa de empleo:
+Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+</p>
+        <p class="parrafo">
+Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.
+Identificación de itinerarios formativos relacionados con el Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.
+Definición y análisis del sector profesional del título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+Planificación de la propia carrera:
+</p>
+        <p class="parrafo">
+Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.
+</p>
+        <p class="parrafo">
+Objetivos realistas y coherentes con la formación actual y la proyectada.
+</p>
+        <p class="parrafo_2">
+Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.
+</p>
+        <p class="parrafo">
+Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.
+Técnicas e instrumentos de búsqueda de empleo.
+Valoración del autoempleo como alternativa para la inserción profesional.
+El proceso de toma de decisiones.
+Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.
+</p>
+        <p class="parrafo_2">
+Gestión del conflicto y equipos de trabajo:
+</p>
+        <p class="parrafo">
+Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.
+</p>
+        <p class="parrafo">
+Clases de equipos en la industria del sector químico según las funciones que desempeñan.
+Análisis de la formación de los equipos de trabajo.
+Características de un equipo de trabajo eficaz.
+La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.
+Definición de conflicto: características, fuentes y etapas del conflicto.
+Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.
+</p>
+        <p class="parrafo_2">
+Contrato de trabajo:
+</p>
+        <p class="parrafo">
+El derecho del trabajo.
+</p>
+        <p class="parrafo">
+Intervención de los poderes públicos en las relaciones laborales.
+Análisis de la relación laboral individual.
+Determinación de las relaciones laborales excluidas y relaciones laborales especiales.
+Modalidades de contrato de trabajo y medidas de fomento de la contratación.
+Derechos y deberes derivados de la relación laboral.
+Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.
+Modificación, suspensión y extinción del contrato de trabajo.
+Representación de los trabajadores.
+Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.
+Análisis de un convenio colectivo aplicable al ámbito profesional del Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+Conflictos colectivos de trabajo.
+Nuevos entornos de organización del trabajo: subcontratación, teletrabajo.
+Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales.
+</p>
+        <p class="parrafo_2">
+Seguridad Social, Empleo y Desempleo:
+</p>
+        <p class="parrafo">
+El Sistema de la Seguridad Social como principio básico de solidaridad social.
+</p>
+        <p class="parrafo">
+Estructura del Sistema de la Seguridad Social.
+Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.
+La acción protectora de la Seguridad Social.
+Clases, requisitos y cuantía de las prestaciones.
+Concepto y situaciones protegibles en la protección por desempleo.
+Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.
+</p>
+        <p class="parrafo_2">
+Evaluación de riesgos profesionales:
+</p>
+        <p class="parrafo">
+Importancia de la cultura preventiva en todas las fases de la actividad preventiva.
+</p>
+        <p class="parrafo">
+Valoración de la relación entre trabajo y salud.
+Análisis y determinación de las condiciones de trabajo.
+El concepto de riesgo profesional. Análisis de factores de riesgo.
+La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.
+Análisis de riesgos ligados a las condiciones de seguridad.
+Análisis de riesgos ligados a las condiciones ambientales.
+Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.
+Riesgos específicos en el laboratorio de análisis y de control de calidad.
+Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.
+</p>
+        <p class="parrafo_2">
+Planificación de la prevención de riesgos en la empresa:
+</p>
+        <p class="parrafo">
+Derechos y deberes en materia de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+Responsabilidades en materia de prevención de riesgos laborales.
+Gestión de la prevención en la empresa.
+Representación de los trabajadores en materia preventiva.
+Organismos públicos relacionados con la prevención de riesgos laborales.
+Planificación de la prevención en la empresa.
+Planes de emergencia y de evacuación en entornos de trabajo.
+Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.
+</p>
+        <p class="parrafo_2">
+Aplicación de medidas de prevención y protección en la empresa:
+</p>
+        <p class="parrafo">
+Determinación de las medidas de prevención y protección individual y colectiva.
+</p>
+        <p class="parrafo">
+Protocolo de actuación ante una situación de emergencia.
+Urgencia médica/primeros auxilios. Conceptos básicos.
+Aplicación de técnicas de primeros auxilios.
+Formación a los trabajadores en materia de planes de emergencia y aplicación de técnicas de primeros auxilios.
+Vigilancia de la salud de los trabajadores.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0075: Empresa e Iniciativa Emprendedora
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Iniciativa emprendedora:
+Innovación y desarrollo económico. Principales características de la innovación en la actividad de laboratorio de análisis y de control de calidad (materiales, tecnología, organización del proceso, etc.)
+</p>
+        <p class="parrafo">
+La cultura emprendedora como necesidad social.
+El carácter emprendedor.
+Factores claves de los emprendedores: iniciativa, creatividad y formación.
+La colaboración entre emprendedores.
+La actuación de los emprendedores como empresarios de un laboratorio de análisis y de control de calidad.
+La actuación de los emprendedores como empresarios en el sector químico.
+El riesgo en la actividad emprendedora.
+Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.
+Objetivos personales versus objetivos empresariales.
+Plan de empresa: la idea de negocio en el ámbito del laboratorio y de control de calidad.
+Buenas prácticas de cultura emprendedora en la actividad de laboratorio y en el ámbito local.
+</p>
+        <p class="parrafo_2">
+La empresa y su entorno:
+</p>
+        <p class="parrafo">
+Funciones básicas de la empresa.
+</p>
+        <p class="parrafo">
+La empresa como sistema.
+El entorno general de la empresa.
+Análisis del entorno general de una «pyme» de laboratorio y control de calidad.
+El entorno específico de la empresa.
+Análisis del entorno específico de una «pyme» de laboratorio y control de calidad.
+Relaciones de una «pyme» de laboratorio y control de calidad con el conjunto de la sociedad.
+La cultura de la empresa: imagen corporativa.
+La responsabilidad social corporativa.
+El balance social.
+La ética empresarial.
+Responsabilidad social y ética de las empresas del sector químico.
+</p>
+        <p class="parrafo_2">
+Creación y puesta en marcha de una empresa:
+</p>
+        <p class="parrafo">
+Concepto de empresa.
+</p>
+        <p class="parrafo">
+Tipos de empresa.
+La responsabilidad de los propietarios de la empresa.
+La fiscalidad en las empresas.
+Elección de la forma jurídica. Dimensión y número de socios.
+Trámites administrativos para la constitución de una empresa.
+Viabilidad económica y viabilidad financiera de una «pyme» de laboratorio y de control de calidad.
+Análisis de las fuentes de financiación y elaboración del presupuesto de una «pyme» de laboratorio y de control de calidad.
+Ayudas, subvenciones e incentivos fiscales para una «pyme» de laboratorio y control de calidad.
+Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.
+</p>
+        <p class="parrafo_2">
+Función administrativa:
+</p>
+        <p class="parrafo">
+Concepto de contabilidad y nociones básicas.
+</p>
+        <p class="parrafo">
+Operaciones contables: registro de la información económica de una empresa.
+La contabilidad como imagen fiel de la situación económica.
+Análisis de la información contable.
+Obligaciones fiscales de las empresas.
+Requisitos y plazos para la presentación de documentos oficiales.
+Gestión administrativa de una empresa de laboratorio y de control de calidad.
+</p>
+        <h5 class="subseccion">
+Módulo profesional 0076: Formación en Centros de Trabajo
+</h5>
+        <p class="parrafo_2">
+Contenidos
+</p>
+        <p class="parrafo">
+Identificación de la estructura y organización empresarial:
+Estructura y organización empresarial del sector químico.
+</p>
+        <p class="parrafo">
+Actividad de la empresa y su ubicación en el sector químico.
+Organigrama de la empresa. Relación funcional entre departamentos.
+Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.
+Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.
+Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.
+Sistema de calidad establecido en el centro de trabajo.
+Sistema de seguridad establecido en el centro de trabajo.
+</p>
+        <p class="parrafo_2">
+Aplicación de hábitos éticos y laborales:
+</p>
+        <p class="parrafo">
+Actitudes personales: empatía, puntualidad.
+</p>
+        <p class="parrafo">
+Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.
+Actitudes ante la prevención de riesgos laborales y ambientales.
+Jerarquía en la empresa. Comunicación con el equipo de trabajo.
+Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.
+Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.
+</p>
+        <p class="parrafo_2">
+Organización del procedimiento de trabajo:
+</p>
+        <p class="parrafo">
+Normativa aplicada a cada tipo de análisis.
+</p>
+        <p class="parrafo">
+Fases del proceso.
+Aprovisionamiento y almacenaje de materiales.
+Procedimiento normalizado de muestreo según los indicadores de calidad.
+Normativa sobre prevención de riesgos.
+</p>
+        <p class="parrafo_2">
+Preparación de equipos y servicios auxiliares:
+</p>
+        <p class="parrafo">
+Equipos y servicios auxiliares.
+</p>
+        <p class="parrafo">
+Instrucciones y procedimientos para realizar el mantenimiento de los equipos y servicios auxiliares.
+Métodos de calibrado.
+Control de las condiciones de asepsia.
+Limpieza de equipos e instrumentos del laboratorio.
+Prevención de riesgos y protección ambiental de las fases de preparación.
+</p>
+        <p class="parrafo_2">
+Realización de análisis y ensayos:
+</p>
+        <p class="parrafo">
+Métodos y técnicas analíticas.
+</p>
+        <p class="parrafo">
+Técnicas de identificación de analitos.
+Selección del reactivo según el tipo de análisis.
+Selección de la técnica de muestreo.
+Adaptación de la muestra a las condiciones del ensayo.
+Preparación de las disoluciones valorándolas frente a un reactivo patrón.
+Aplicación de técnicas de ensayos o análisis que caracterizan la muestra.
+Técnicas de eliminación de residuos.
+Normas de seguridad y salud laboral relacionadas con las sustancias orgánicas.
+</p>
+        <p class="parrafo_2">
+Análisis de los resultados:
+</p>
+        <p class="parrafo">
+Reconocimiento y aplicación de tablas, patrones y normas establecidas.
+</p>
+        <p class="parrafo">
+Especificaciones para elaboración del informe sobre los resultados.
+Comparación entre muestras.
+Reconocimiento y aplicación de criterios de aceptación y rechazo de datos sospechosos.
+Gráficas para el cálculo de concentraciones.
+Registro de datos.
+Calidad del proceso.</p>
+        <table class="tabla">
+      <tr>
+        <td colspan="5">
+          <p class="cuerpo_tabla_izq">ANEXO II
+Secuenciación y distribución horaria semanal de los módulos profesionales
+</p>
+          <p class="cuerpo_tabla_izq">Ciclo formativo de Grado Superior: Laboratorio de Análisis y de Control de Calidad</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">Módulo profesional</p>
+        </td>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">Duración Horas</p>
+        </td>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">Primer curso Horas/semana</p>
+        </td>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Segundo curso</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">2 trimestres Horas/semana</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">1 trimestre Horas</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0065 Muestreo y preparación de la muestra	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">195</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0066 Análisis químicos	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">295</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0069 Ensayos fisicoquímicos	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0070 Ensayos microbiológicos	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0074 Formación y orientación laboral	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0067 Análisis instrumental	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">180</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0068 Ensayos físicos	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0071 Ensayos biotecnológicos	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0072 Calidad y seguridad en el laboratorio	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">80</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0075 Empresa e iniciativa emprendedora	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0076 Formación en centros de trabajo	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0073 Proyecto de laboratorio de análisis y de control de calidad	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der"> 40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">     Total en el ciclo formativo	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">440</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="5">
+          <p class="cuerpo_tabla_izq">1 Módulos profesionales soporte.
+2 Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        </td>
+      </tr>
+    </table>
+        <h5 class="capitulo_tit">ANEXO III
+Módulos susceptibles de ser impartidos en lengua inglesa
+</h5>
+        <p class="parrafo_2">
+0066 Análisis químicos.
+</p>
+        <p class="parrafo">
+0067 Análisis instrumental.
+0068 Ensayos físicos.
+0069 Ensayos fisicoquímicos.
+0070 Ensayos microbiológicos.
+0071 Ensayos biotecnológicos.
+0072 Calidad y seguridad en el laboratorio.</p>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">ANEXO IV
+Módulos profesionales susceptibles de ser impartidos a distancia</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulo profesional</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Porcentaje de aprendizajes en el aula</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0072 Calidad y seguridad en el laboratorio	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">20%</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0073 Proyecto de laboratorio de análisis y de control de calidad	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">10%</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0074 Formación y orientación laboral	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">10%</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0075 Empresa e iniciativa emprendedora	</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">10%</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 03/11/2008</li>
+  <li>Fecha de publicación: 28/11/2008</li>
+  <li>Fecha de entrada en vigor: 29/11/2008</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+  <li>SE SUSTITUYE los arts. 7, 9,4 y 11 por el 5, 7.4 y 9 y SE SUPRIME el anexo IV, por Orden EDU/2184/2009, de 3 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-13249">BOE-A-2009-13249</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+  <li>SE SUSTITUYE los arts. 7, 9,4 y 11 por el 5, 7.4 y 9 y SE SUPRIME el anexo IV, por Orden EDU/2184/2009, de 3 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-13249">BOE-A-2009-13249</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1395/2007, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2007-20083">BOE-A-2007-20083</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Real Decreto 1538/2006, de 15 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2007-92">BOE-A-2007-92</a>).</li>
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Análisis</li>
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Control de calidad</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Laboratorios</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

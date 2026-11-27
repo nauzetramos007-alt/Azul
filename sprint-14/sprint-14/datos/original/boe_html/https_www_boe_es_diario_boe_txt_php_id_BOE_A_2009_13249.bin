@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2009-13249 Orden EDU/2184/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Farmacia y Parafarmacia." />
+    <title>BOE-A-2009-13249 Orden EDU/2184/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Farmacia y Parafarmacia.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-13249"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13249" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#number" content="edu2184" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3605"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13249" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#number" content="edu2184" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3605"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/2184/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Farmacia y Parafarmacia." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2009-08-10" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2184/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2009-13249" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2009-13249" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2009-13249" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2009-13249" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2009-13249" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2009-13249" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2009-13249" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2009-13249</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2009-13248"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2009-13250"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2009-13249</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/2184/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Farmacia y Parafarmacia.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 192, de 10 de agosto de 2009, páginas 67816 a 67840 (25 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2009-13249</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2009/07/03/edu2184" title="Permalink ELI">https://www.boe.es/eli/es/o/2009/07/03/edu2184</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2009/08/10/pdfs/BOE-A-2009-13249.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2009-13249">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1689/2007, de 14 de diciembre, establece el título de Técnico en Farmacia y Parafarmacia y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 954/2008, de 6 de junio, en su Disposición derogatoria primera, deroga el Real Decreto 559/1995, de 7 de abril, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Farmacia, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1689/2007, de 14 de diciembre, ha fijado el perfil profesional del título de Técnico en Farmacia y Parafarmacia, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Farmacia y Parafarmacia, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico en Farmacia y Parafarmacia.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">   </p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Farmacia y Parafarmacia establecido en el Real Decreto 1689/2007, de 14 de diciembre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Farmacia y Parafarmacia establecido en el Real Decreto 1689/2007, de 14 de diciembre, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico en Farmacia y Parafarmacia referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico en Farmacia y Parafarmacia referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el Anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el Anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo señalados como tales en el Anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el Anexo III de esta Orden.</p>
+        <h5 class="articulo">Artículo 6. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los Anexos III A y III B del Real Decreto 1689/2007, de 14 de diciembre, por el que se establece el título de Técnico en Farmacia y Parafarmacia.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 3 del Real Decreto 1689/2007, de 14 de diciembre, por el que se establece el título de Técnico en Farmacia y Parafarmacia, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el Anexo III C del Real Decreto 1689/2007, de 14 de diciembre citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por el interesado, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral de que, al menos tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por el interesado. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de trabajadores por cuenta propia, declaración del interesado de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 7. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 8. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2009-2010 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico en Farmacia.</p>
+        <p class="parrafo">2. En el curso 2010-2011 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico en Farmacia.</p>
+        <h5 class="articulo">Disposición adicional tercera. Actualización de órdenes de currículo.</h5>
+        <p class="parrafo">1. Se actualizan las órdenes de currículo de los ciclos de Grado Medio y Grado Superior relacionadas en el anexo IV.</p>
+        <p class="parrafo">2. Se sustituye el artículo 5, el artículo 7.4 y el artículo 9 de las órdenes de currículo de los ciclos de Grado Medio relacionados en el anexo IV por el artículo 5, el artículo 7.4 y el artículo 9 de esta orden, respectivamente.</p>
+        <p class="parrafo">3. Se elimina el anexo III de las órdenes de currículo de los ciclos de Grado Medio relacionados en el anexo IV de esta orden.</p>
+        <p class="parrafo">4. Se sustituye el artículo 7, el artículo 9.4 y el artículo 11 de las órdenes de currículo de los ciclos de Grado Superior relacionados en el anexo IV por el artículo 5, el artículo 7.4 y el artículo 9 de esta orden, respectivamente.</p>
+        <p class="parrafo">5. Se elimina el anexo IV de las órdenes de currículo de los ciclos de Grado Superior relacionados en el anexo IV de esta orden.</p>
+        <h5 class="articulo">Disposición transitoria. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumno que, al finalizar el curso escolar 2008-2009, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico en Farmacia amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2011-2012, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1689/2007, de 14 de diciembre, por el que se establece el Título de Técnico en Farmacia y Parafarmacia, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumno que, al finalizar el curso escolar 2008-2009, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico en Farmacia amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 1689/2007, de 14 de diciembre, por el que se establece el Título de Técnico en Farmacia y Parafarmacia, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumno que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para obtener el Título de Técnico en Farmacia amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumno que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1689/2007, de 14 de diciembre, por el que se establece el Título de Técnico en Farmacia y Parafarmacia, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 3 de julio de 2009.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="capitulo_num">ANEXO I</h5>
+        <h5 class="capitulo">Módulos Profesionales</h5>
+        <p class="parrafo">Módulo Profesional: Disposición y venta de productos.</p>
+        <p class="parrafo">Código: 0099.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Atención al usuario:</p>
+        <p class="parrafo_2">Elementos de la comunicación.</p>
+        <p class="parrafo">Tipos de comunicación.</p>
+        <p class="parrafo">Dificultades de la comunicación.</p>
+        <p class="parrafo">Habilidades personales y sociales que mejoran la comunicación interpersonal.</p>
+        <p class="parrafo">Técnicas de comunicación.</p>
+        <p class="parrafo">Características de la información y asesoramiento de productos.</p>
+        <p class="parrafo">Fases de atención al usuario.</p>
+        <p class="parrafo">Fichero de usuarios.</p>
+        <p class="parrafo_2">Actividades de venta:</p>
+        <p class="parrafo_2">Tipología de usuarios.</p>
+        <p class="parrafo">Principios del vendedor.</p>
+        <p class="parrafo">Fases de la venta.</p>
+        <p class="parrafo">Marketing interno y externo.</p>
+        <p class="parrafo">Proceso de decisión de compra.</p>
+        <p class="parrafo">Plan de acción de la empresa.</p>
+        <p class="parrafo">Normativa y legislación.</p>
+        <p class="parrafo_2">Organización de los productos de parafarmacia:</p>
+        <p class="parrafo_2">Principios del merchandising.</p>
+        <p class="parrafo">Conceptos básicos de la implantación de espacios comerciales.</p>
+        <p class="parrafo">«Puntos calientes» y «puntos fríos» en el establecimiento comercial.</p>
+        <p class="parrafo">Animación en el punto de venta.</p>
+        <p class="parrafo">La publicidad en el lugar de venta.</p>
+        <p class="parrafo">Colocación del surtido. Niveles del lineal.</p>
+        <p class="parrafo">Tipos de empaquetado y embalaje.</p>
+        <p class="parrafo">Informe comercial del vendedor.</p>
+        <p class="parrafo_2">Atención de reclamaciones:</p>
+        <p class="parrafo_2">Técnicas para afrontar conflictos y reclamaciones.</p>
+        <p class="parrafo">Procedimientos para reclamar. Legislación.</p>
+        <p class="parrafo">Indicadores para el control de calidad del establecimiento.</p>
+        <p class="parrafo">Sistemas de información. Registro manual y automatizado.</p>
+        <p class="parrafo">Información que debe ser registrada en el establecimiento.</p>
+        <p class="parrafo">Mejora del servicio prestado.</p>
+        <p class="parrafo_2">Módulo Profesional: Oficina de farmacia.</p>
+        <p class="parrafo">Código: 0100.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Administración de documentación farmacéutica:</p>
+        <p class="parrafo_2">Estructura del sistema sanitario público y privado.</p>
+        <p class="parrafo">Prestación farmacéutica.</p>
+        <p class="parrafo">Establecimientos y servicios farmacéuticos.</p>
+        <p class="parrafo">Distribución farmacéutica. Almacenes farmacéuticos.</p>
+        <p class="parrafo">Laboratorios farmacéuticos.</p>
+        <p class="parrafo">Organizaciones farmacéuticas.</p>
+        <p class="parrafo">Legislación vigente aplicada al ámbito de actividad.</p>
+        <p class="parrafo">El personal auxiliar de farmacia. Funciones.</p>
+        <p class="parrafo">Documentación en establecimientos y servicios de farmacia.</p>
+        <p class="parrafo">Información y documentación relativas al sistema de fármaco-vigilancia.</p>
+        <p class="parrafo_2">Control del almacén de productos farmacéuticos y parafarmacéuticos:</p>
+        <p class="parrafo_2">El almacén de productos farmacéuticos y parafarmacéuticos.</p>
+        <p class="parrafo">Normas de seguridad e higiene en almacenes sanitarios.</p>
+        <p class="parrafo">Sistema de almacenaje y criterios de ordenación de productos.</p>
+        <p class="parrafo">Gestión de stock.</p>
+        <p class="parrafo">Valoración de existencias: Inventarios, elaboración de fichas de almacén.</p>
+        <p class="parrafo">Códigos farmacéuticos identificativos de los medicamentos.</p>
+        <p class="parrafo">Aplicaciones informáticas de gestión y control de almacén.</p>
+        <p class="parrafo">Estudio básico de la estabilidad de los medicamentos.</p>
+        <p class="parrafo">Control de caducidad, conservación y almacenamiento.</p>
+        <p class="parrafo">Control de productos. Alteraciones más frecuentes. Causas.</p>
+        <p class="parrafo">Control de temperaturas de las instalaciones y el frigorífico: operaciones de mantenimiento de los termómetros.</p>
+        <p class="parrafo_2">Control de pedidos:</p>
+        <p class="parrafo_2">Documentación y herramientas en operaciones de compraventa.</p>
+        <p class="parrafo">Adquisición de productos: elaboración y recepción de pedidos.</p>
+        <p class="parrafo">Requisitos necesarios en condiciones especiales de adquisición de estupefacientes y productos psicotrópicos.</p>
+        <p class="parrafo">Almacenes de distribución y laboratorios fabricantes.</p>
+        <p class="parrafo">Condiciones de devolución de productos.</p>
+        <p class="parrafo">Aplicaciones informáticas.</p>
+        <p class="parrafo_2">Trámite de facturación de recetas:</p>
+        <p class="parrafo_2">Organismos y entidades aseguradoras.</p>
+        <p class="parrafo">Modalidades y tipos de aportaciones en la prestación farmacéutica.</p>
+        <p class="parrafo">La receta médica.</p>
+        <p class="parrafo">Facturación de recetas.</p>
+        <p class="parrafo">Aplicaciones informáticas en la facturación de recetas.</p>
+        <p class="parrafo_2">Aplicación de las «TIC» en la gestión de almacén:</p>
+        <p class="parrafo_2">Operaciones básicas en el manejo del ordenador.</p>
+        <p class="parrafo">Aplicaciones informáticas (hojas de cálculo, procesadores de texto y aplicaciones específicas).</p>
+        <p class="parrafo">Transmisión de la información: redes de comunicación y correo electrónico.</p>
+        <p class="parrafo_2">   </p>
+        <p class="parrafo_2">Módulo Profesional: Dispensación de productos farmacéuticos.</p>
+        <p class="parrafo">Código: 0101.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Interpretación de la demanda o prescripción de productos farmacéuticos:</p>
+        <p class="parrafo_2">Dispensación de productos farmacéuticos.</p>
+        <p class="parrafo">Dispensación y venta de medicamentos.</p>
+        <p class="parrafo">Condiciones de prescripción y requisitos de dispensación.</p>
+        <p class="parrafo">Registro de medicamentos dispensados.</p>
+        <p class="parrafo">Acondicionamiento de medicamentos.</p>
+        <p class="parrafo">Condiciones de dispensación e información farmacológica.</p>
+        <p class="parrafo">Aplicaciones informáticas de dispensación de productos farmacéuticos y consejos de utilización.</p>
+        <p class="parrafo_2">Dispensación de medicamentos:</p>
+        <p class="parrafo_2">Origen del medicamento y mecanismo de acción.</p>
+        <p class="parrafo">Biofarmacia y farmacocinética básica.</p>
+        <p class="parrafo">Proceso de LADMER.</p>
+        <p class="parrafo">Reacciones adversas a medicamentos.</p>
+        <p class="parrafo">Interacciones de los medicamentos.</p>
+        <p class="parrafo">Medicamentos en circunstancias especiales.</p>
+        <p class="parrafo">Administración de medicamentos.</p>
+        <p class="parrafo">Relación dosis-efecto.</p>
+        <p class="parrafo">Sistemas de clasificación de medicamentos.</p>
+        <p class="parrafo">Grupos terapéuticos.</p>
+        <p class="parrafo">Catálogo de especialidades farmacéuticas.</p>
+        <p class="parrafo">Servicio personalizado de dosificación postdispensación.</p>
+        <p class="parrafo">Aplicaciones informáticas de bases de datos del medicamento.</p>
+        <p class="parrafo_2">Dispensación de productos farmacéuticos de uso hospitalario:</p>
+        <p class="parrafo_2">El sistema de distribución de dosis unitarias.</p>
+        <p class="parrafo">Reenvasado de medicamentos.</p>
+        <p class="parrafo">Fármacos con controles específicos.</p>
+        <p class="parrafo">Legislación vigente.</p>
+        <p class="parrafo">Medicamentos en situaciones fisiológicas especiales.</p>
+        <p class="parrafo">Aplicación informática de gestión y distribución en el servicio hospitalario.</p>
+        <p class="parrafo_2">Dispensación de productos homeopáticos:</p>
+        <p class="parrafo_2">Antecedentes y evolución de la homeopatía.</p>
+        <p class="parrafo">Principios fundamentales de la homeopatía.</p>
+        <p class="parrafo">Criterios terapéuticos de Hahnemann.</p>
+        <p class="parrafo">Farmacología y farmacognosia homeopática.</p>
+        <p class="parrafo">Homeopatía veterinaria.</p>
+        <p class="parrafo_2">Dispensación de productos fitoterapéuticos:</p>
+        <p class="parrafo_2">Reconocimiento de la organografía y de la fisiología vegetal.</p>
+        <p class="parrafo">Aislamiento, identificación y cuantificación de productos activos.</p>
+        <p class="parrafo">Fitoterapia en la terapéutica actual.</p>
+        <p class="parrafo">Utilización terapéutica de las plantas medicinales.</p>
+        <p class="parrafo">Bases de datos de plantas medicinales.</p>
+        <p class="parrafo_2">Dispensación de medicamentos de uso animal:</p>
+        <p class="parrafo_2">Medicamentos de uso animal más habituales en la aplicación terapéutica.</p>
+        <p class="parrafo">Residuos de los medicamentos en los alimentos de origen animal.</p>
+        <p class="parrafo">Definición del límite máximo de residuos.</p>
+        <p class="parrafo">Bases de datos de medicamentos de uso animal.</p>
+        <p class="parrafo">Catálogo de medicamentos de uso animal.</p>
+        <p class="parrafo_2">Módulo Profesional: Dispensación de productos parafarmacéuticos.</p>
+        <p class="parrafo">Código: 0102.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Interpretación de demandas y prescripciones de productos parafarmacéuticos:</p>
+        <p class="parrafo_2">Condiciones de dispensación y venta.</p>
+        <p class="parrafo">Codificación de productos de parafarmacia.</p>
+        <p class="parrafo">Productos parafarmacéuticos que forman parte de la prestación farmacéutica.</p>
+        <p class="parrafo">Condiciones de dispensación e identificación del cupón-precinto.</p>
+        <p class="parrafo">Regulación comunitaria de los productos sanitarios.</p>
+        <p class="parrafo">Material de acondicionamiento de productos sanitarios. Marcado de conformidad «CE». Datos que deben figurar obligatoriamente en los envases y en la etiqueta.</p>
+        <p class="parrafo">Aplicaciones informáticas de bases de datos de parafarmacia.</p>
+        <p class="parrafo_2">Selección de productos sanitarios y biocidas:</p>
+        <p class="parrafo_2">Definición y clasificación de productos sanitarios.</p>
+        <p class="parrafo">Material de cura y sutura.</p>
+        <p class="parrafo">Agujas quirúrgicas.</p>
+        <p class="parrafo">Productos sanitarios para inmovilización y sujeción.</p>
+        <p class="parrafo">Material para insuficiencia venosa.</p>
+        <p class="parrafo">Equipos de inyección.</p>
+        <p class="parrafo">Sondas, catéteres y cánulas.</p>
+        <p class="parrafo">Material de protección e higiene.</p>
+        <p class="parrafo">Productos infantiles.</p>
+        <p class="parrafo">Otros productos y materiales.</p>
+        <p class="parrafo">Productos sanitarios de uso específico en hospitales.</p>
+        <p class="parrafo">Biocidas de uso humano y animal.</p>
+        <p class="parrafo">Prevención de picaduras.</p>
+        <p class="parrafo_2">Selección de los productos dermofarmacéuticos:</p>
+        <p class="parrafo_2">Dermofarmacia.</p>
+        <p class="parrafo">Formas cosméticas más usuales.</p>
+        <p class="parrafo">Estructura y tipos de piel.</p>
+        <p class="parrafo">Cosmética de la piel.</p>
+        <p class="parrafo">Efectos de la radiación solar sobre la piel.</p>
+        <p class="parrafo">Productos para la protección solar.</p>
+        <p class="parrafo">Cosmética del cabello.</p>
+        <p class="parrafo">Productos de higiene infantil.</p>
+        <p class="parrafo">Cosmética decorativa.</p>
+        <p class="parrafo">Reacciones adversas de productos cosméticos.</p>
+        <p class="parrafo">Fichas de cosmetovigilancia.</p>
+        <p class="parrafo_2">Selección de productos para la higiene bucodental:</p>
+        <p class="parrafo_2">Salud bucodental.</p>
+        <p class="parrafo">Higiene bucodental en la infancia.</p>
+        <p class="parrafo">Principales trastornos bucodentales.</p>
+        <p class="parrafo">Productos cosméticos dentales.</p>
+        <p class="parrafo">Productos con registro DENT.</p>
+        <p class="parrafo_2">Selección de preparados dietéticos:</p>
+        <p class="parrafo_2">Alimentación y funciones de los nutrientes en el organismo.</p>
+        <p class="parrafo">Características específicas de la alimentación del lactante. Defectos enzimáticos en la lactancia.</p>
+        <p class="parrafo">Preparados alimenticios infantiles.</p>
+        <p class="parrafo">Nutrición y embarazo.</p>
+        <p class="parrafo">Nutrición y vejez.</p>
+        <p class="parrafo">Suplementos alimentarios.</p>
+        <p class="parrafo">Vitaminas y sales minerales.</p>
+        <p class="parrafo">Complementos dietéticos.</p>
+        <p class="parrafo">Clasificación de las dietas.</p>
+        <p class="parrafo">Dietas especiales.</p>
+        <p class="parrafo">Productos dietéticos. Productos para el control de la obesidad.</p>
+        <p class="parrafo">Tipos de dietas y productos dietéticos susceptibles de financiación.</p>
+        <p class="parrafo_2">Dispensación de productos de ortopedia, prótesis, audioprótesis y óptica oftálmica:</p>
+        <p class="parrafo_2">Material de ortopedia, prótesis, audioprótesis y óptica oftálmica más habituales en establecimientos y servicios farmacéuticos.</p>
+        <p class="parrafo">Registro de material de ortopedia, prótesis y audioprótesis.</p>
+        <p class="parrafo">Condiciones de dispensación.</p>
+        <p class="parrafo">Manejo del catálogo de material de ortopedia, prótesis y audioprótesis.</p>
+        <p class="parrafo">Trastornos de la audición y la visión.</p>
+        <p class="parrafo">Aplicaciones informáticas de bases de datos de material de ortopedia, prótesis y audioprótesis.</p>
+        <p class="parrafo_2">Módulo Profesional: Operaciones básicas de laboratorio.</p>
+        <p class="parrafo">Código: 0103.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Preparación y mantenimiento de materiales de laboratorio:</p>
+        <p class="parrafo_2">Materiales habituales en el laboratorio. Tipos, manipulación y aplicaciones.</p>
+        <p class="parrafo">Servicios auxiliares del laboratorio: Sistemas de calefacción. Instalación de frío en el laboratorio. Trabajo a vacío en el laboratorio. Depuración del agua en el laboratorio.</p>
+        <p class="parrafo">Técnicas y procedimientos de limpieza y esterilización del material. Tipos de desinfectantes y antisépticos.</p>
+        <p class="parrafo_2">Preparación de disoluciones:</p>
+        <p class="parrafo_2">Formas de expresión de la concentración. Cálculos.</p>
+        <p class="parrafo">Métodos de medida y unidades: Concepto de sensibilidad, especificidad, precisión y exactitud en las medidas.</p>
+        <p class="parrafo">Formulación inorgánica. Elementos químicos. La tabla periódica de los elementos. Tipos de enlace químico. Tipos de nomenclaturas internacionales.</p>
+        <p class="parrafo">Operaciones de preparación de disoluciones: Materiales y equipos utilizados.</p>
+        <p class="parrafo">Preparación de diluciones simples.</p>
+        <p class="parrafo_2">Separación de sustancias:</p>
+        <p class="parrafo_2">Manipulación de sustancias: Desintegración mecánica de sólidos, mezcla y emulsificación.</p>
+        <p class="parrafo">Separaciones mecánicas: Tamizado, filtración, centrifugación y decantación.</p>
+        <p class="parrafo">Separaciones difusionales: Destilación, evaporación, extracción, cristalización, absorción y adsorción.</p>
+        <p class="parrafo">Procedimientos normalizados de operación. Equipos utilizados. Fundamentos de las técnicas más empleadas.</p>
+        <p class="parrafo_2">Identificación y caracterización de sustancias:</p>
+        <p class="parrafo_2">Procedimientos físicos y químicos para la identificación de sustancias.</p>
+        <p class="parrafo">Ensayos físicos y análisis químicos.</p>
+        <p class="parrafo">Operaciones de preparación para la identificación de sustancias.</p>
+        <p class="parrafo">Materiales, instrumentos y aparatos de medida.</p>
+        <p class="parrafo">Preparación de disoluciones y reactivos.</p>
+        <p class="parrafo">Medición de parámetros. Densidad, viscosidad, punto de ebullición, punto de fusión, pH.</p>
+        <p class="parrafo_2">Toma de muestras:</p>
+        <p class="parrafo_2">Puntos de muestreo.</p>
+        <p class="parrafo">Métodos manual o automático de toma de muestras.</p>
+        <p class="parrafo">Equipo y material de muestreo.</p>
+        <p class="parrafo">Procedimientos de envasado, transporte, marcaje y acondicionamiento de muestras.</p>
+        <p class="parrafo_2">Módulo Profesional: Formulación magistral.</p>
+        <p class="parrafo">Código: 0104.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Puesta a punto de equipos de elaboración de productos farmacéuticos y afines:</p>
+        <p class="parrafo_2">Normativa comunitaria estatal y autonómica sobre correcta elaboración y control de calidad de fórmulas magistrales y preparados oficinales.</p>
+        <p class="parrafo">Características generales del local de preparación.</p>
+        <p class="parrafo">Documentación general: procedimientos normalizados de limpieza de la zona, procedimientos normalizados de mantenimiento y calibración, programas de ejecución, normas de higiene, y atribuciones del personal.</p>
+        <p class="parrafo">Utillaje en el local de preparación. Tipos de equipos y materiales, clasificación, manipulación y aplicaciones.</p>
+        <p class="parrafo">Verificación y mantenimiento del utillaje. Técnicas y procedimientos de limpieza y desinfección.</p>
+        <p class="parrafo_2">Control de materias primas:</p>
+        <p class="parrafo_2">Terminología básica en la elaboración de medicamentos.</p>
+        <p class="parrafo">Abreviaturas utilizadas en formulación magistral.</p>
+        <p class="parrafo">Real Farmacopea Española.</p>
+        <p class="parrafo">Materias primas: legislación vigente, origen, etiquetado y almacenaje.</p>
+        <p class="parrafo">Excipientes utilizados en formulaciones.</p>
+        <p class="parrafo">Ensayos para el reconocimiento y control de calidad de materias primas.</p>
+        <p class="parrafo_2">Control de material de acondicionamiento:</p>
+        <p class="parrafo_2">Acondicionamiento. Funciones.</p>
+        <p class="parrafo">Legislación vigente.</p>
+        <p class="parrafo">Tipos de material de acondicionamiento.</p>
+        <p class="parrafo">Ensayos para el control de calidad del material de acondicionamiento.</p>
+        <p class="parrafo">Tipos de envases.</p>
+        <p class="parrafo">Documentación relativa al material de acondicionamiento primario.</p>
+        <p class="parrafo_2">Elaboración de productos farmacéuticos y afines:</p>
+        <p class="parrafo_2">Extracción mediante disolventes.</p>
+        <p class="parrafo">Destilación.</p>
+        <p class="parrafo">Evaporación.</p>
+        <p class="parrafo">División de sólidos. Pulverización. Tamización.</p>
+        <p class="parrafo">Homogeneización de componentes.</p>
+        <p class="parrafo">Desecación.</p>
+        <p class="parrafo">Liofilización.</p>
+        <p class="parrafo">Filtración.</p>
+        <p class="parrafo">Granulación.</p>
+        <p class="parrafo">Esterilización.</p>
+        <p class="parrafo">Sistemas dispersos homogéneos: disoluciones.</p>
+        <p class="parrafo">Sistemas dispersos heterogéneos: dispersiones coloidales, suspensiones, emulsiones, microemulsiones, y aerosoles.</p>
+        <p class="parrafo_2">   </p>
+        <p class="parrafo_2">Envasado de productos farmacéuticos y afines:</p>
+        <p class="parrafo_2">Vías de administración de medicamentos.</p>
+        <p class="parrafo">Formas farmacéuticas.</p>
+        <p class="parrafo">Utillaje para elaboración de fórmulas magistrales y preparados oficinales.</p>
+        <p class="parrafo">Ensayos y control de fórmulas magistrales y preparados oficinales.</p>
+        <p class="parrafo">Documentación relativa a las fórmulas magistrales y preparados oficinales.</p>
+        <p class="parrafo">Etiquetado.</p>
+        <p class="parrafo">Dispensación e información al usuario.</p>
+        <p class="parrafo">Conservación y caducidad de las fórmulas magistrales y preparados oficinales.</p>
+        <p class="parrafo_2">Módulo Profesional: Promoción de la salud.</p>
+        <p class="parrafo">Código: 0105.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Promoción de la salud:</p>
+        <p class="parrafo_2">Concepto de promoción, prevención, protección de la salud.</p>
+        <p class="parrafo">Niveles de planificación: plan, programa y proyecto.</p>
+        <p class="parrafo">Detección de factores de riesgo.</p>
+        <p class="parrafo">Valoración de estilos de vida saludables.</p>
+        <p class="parrafo">Salud y enfermedad.</p>
+        <p class="parrafo">Salud comunitaria: valoración y promoción.</p>
+        <p class="parrafo">Factores y condicionantes que influyen en la salud.</p>
+        <p class="parrafo">Indicadores de salud.</p>
+        <p class="parrafo">Parámetros somatométricos: concepto, técnicas de medida e interpretación. Equipo y limpieza.</p>
+        <p class="parrafo">Registro de datos.</p>
+        <p class="parrafo_2">Desarrollo de programas de educación para la salud:</p>
+        <p class="parrafo_2">Agentes y campos (el técnico y la farmacia). Estrategia y métodos.</p>
+        <p class="parrafo">Técnicas y dificultades de comunicación en salud.</p>
+        <p class="parrafo">Programación y componentes.</p>
+        <p class="parrafo">Higiene de la alimentación.</p>
+        <p class="parrafo">Higiene personal.</p>
+        <p class="parrafo">Higiene sexual. Enfermedades de transmisión sexual y profilaxis.</p>
+        <p class="parrafo">Infección y profilaxis. Epidemiología de enfermedades transmisibles.</p>
+        <p class="parrafo">Clasificación de drogas de abuso.</p>
+        <p class="parrafo">Situaciones sanitarias relacionadas con la drogodependencia: intoxicaciones, síndrome de abstinencia.</p>
+        <p class="parrafo">Programas de prevención en el intercambio de jeringuillas y dispensación de metadona.</p>
+        <p class="parrafo">Tratamiento de la drogodependencia en situaciones de urgencia.</p>
+        <p class="parrafo_2">Realización de controles analíticos sencillos:</p>
+        <p class="parrafo_2">Tipos de muestras.</p>
+        <p class="parrafo">Obtención de muestras.</p>
+        <p class="parrafo">Identificación de las muestras.</p>
+        <p class="parrafo">Conservación de muestras.</p>
+        <p class="parrafo">Seguridad y prevención de riesgos en el laboratorio. Normas básicas de higiene.</p>
+        <p class="parrafo">Técnicas de limpieza, desinfección y esterilización.</p>
+        <p class="parrafo">Principios elementales de los métodos de análisis clínicos: químicos, enzimáticos, inmunológicos.</p>
+        <p class="parrafo">Fotometría de reflexión. Autocontrol asistido.</p>
+        <p class="parrafo">Expresión y registro de resultados. Protección de datos personales.</p>
+        <p class="parrafo">Interpretación de las variaciones en las constantes biológicas.</p>
+        <p class="parrafo">Interferencias en los parámetros biológicos analizados.</p>
+        <p class="parrafo_2">Apoyo psicológico al usuario:</p>
+        <p class="parrafo_2">Desarrollo de la personalidad.</p>
+        <p class="parrafo">Etapas evolutivas en psicología.</p>
+        <p class="parrafo">Cambios psicológicos y adaptación en la enfermedad.</p>
+        <p class="parrafo">Psicología del enfermo crónico.</p>
+        <p class="parrafo">Psicología del enfermo oncológico.</p>
+        <p class="parrafo">Psicología del enfermo geriátrico.</p>
+        <p class="parrafo">Psicología del enfermo con SIDA.</p>
+        <p class="parrafo">Psicología del enfermo terminal.</p>
+        <p class="parrafo">Psicología del niño y adolescente con enfermedad crónica.</p>
+        <p class="parrafo">Psicología del embarazo.</p>
+        <p class="parrafo">Estrés y ansiedad.</p>
+        <p class="parrafo">Mecanismos de defensa ante la enfermedad.</p>
+        <p class="parrafo">Grupos con problemas psíquicos y sus signos.</p>
+        <p class="parrafo">Relación de ayuda.</p>
+        <p class="parrafo">Mecanismos y técnicas de apoyo. Apoyo psicológico.</p>
+        <p class="parrafo_2">Módulo Profesional: Primeros auxilios.</p>
+        <p class="parrafo">Código: 0020.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Valoración inicial de la asistencia en urgencia:</p>
+        <p class="parrafo_2">Sistemas de emergencias. Emergencias médicas.</p>
+        <p class="parrafo">Objetivos y límites de los primeros auxilios.</p>
+        <p class="parrafo">Marco legal, responsabilidad y ética profesional.</p>
+        <p class="parrafo">Tipos de accidentes y sus consecuencias.</p>
+        <p class="parrafo">Signos de compromiso vital en adulto, niño o niña y lactante.</p>
+        <p class="parrafo_2">Parada cardiorespiratoria.</p>
+        <p class="parrafo">Trastornos del ritmo cardíaco.</p>
+        <p class="parrafo_2">Métodos y materiales de protección de la zona.</p>
+        <p class="parrafo">Medidas de autoprotección personal. Medidas de seguridad.</p>
+        <p class="parrafo">Botiquín de primeros auxilios.</p>
+        <p class="parrafo_2">Clasificación de material: materiales básicos y complementos útiles.</p>
+        <p class="parrafo">Características de uso.</p>
+        <p class="parrafo">Sistemas de almacenaje.</p>
+        <p class="parrafo">Mantenimiento y revisión.</p>
+        <p class="parrafo_2">Prioridades de actuación en múltiples víctimas.</p>
+        <p class="parrafo_2">Métodos de triaje simple.</p>
+        <p class="parrafo">Valoración por criterios de gravedad.</p>
+        <p class="parrafo_2">Signos y síntomas de urgencia.</p>
+        <p class="parrafo_2">Nivel de conciencia.</p>
+        <p class="parrafo">Pulso.</p>
+        <p class="parrafo">Respiración.</p>
+        <p class="parrafo_2">Exploración básica ante una urgencia:</p>
+        <p class="parrafo_2">Protocolos de exploración.</p>
+        <p class="parrafo">Métodos de identificación de alteraciones.</p>
+        <p class="parrafo">Signos y síntomas.</p>
+        <p class="parrafo_2">Valoración del nivel de consciencia.</p>
+        <p class="parrafo">Toma de constantes vitales.</p>
+        <p class="parrafo">Protocolos de exploración.</p>
+        <p class="parrafo">Terminología médico-sanitaria en primeros auxilios.</p>
+        <p class="parrafo">Protocolo de transmisión de la información.</p>
+        <p class="parrafo">Valoración de la actuación con seguridad y con confianza en sí mismo.</p>
+        <p class="parrafo_2">Aplicación de técnicas de soporte vital:</p>
+        <p class="parrafo_2">Objetivo y prioridades del soporte vital básico.</p>
+        <p class="parrafo">Control de la permeabilidad de las vías aéreas:</p>
+        <p class="parrafo_2">Técnicas de apertura de la vía aérea.</p>
+        <p class="parrafo">Técnicas de limpieza y desobstrucción de la vía aérea.</p>
+        <p class="parrafo_2">Resucitación cardiopulmonar básica.</p>
+        <p class="parrafo_2">Respiración boca-boca.</p>
+        <p class="parrafo">Respiración boca-nariz.</p>
+        <p class="parrafo">Masaje cardiaco externo.</p>
+        <p class="parrafo_2">Desfibrilación externa semiautomática (DEA):</p>
+        <p class="parrafo_2">Funcionamiento y mantenimiento del desfibrilador externo semiautomático.</p>
+        <p class="parrafo">Protocolo de utilización.</p>
+        <p class="parrafo">Recogida de datos de un desfibrilador externo semiautomático.</p>
+        <p class="parrafo_2">Valoración del accidentado. Supervisión y valoración continua.</p>
+        <p class="parrafo">Atención inicial en lesiones por agentes físicos:</p>
+        <p class="parrafo_2">Traumatismos: fracturas, luxaciones y otras lesiones traumáticas, cuerpos extraños en ojo, oído y nariz; heridas y hemorragias. Atragantamiento.</p>
+        <p class="parrafo">Calor o frío: quemaduras, golpe de calor, hipertermia, hipotermia y congelación.</p>
+        <p class="parrafo">Electricidad: protocolos de actuación en electrocución.</p>
+        <p class="parrafo">Radiaciones.</p>
+        <p class="parrafo_2">Atención inicial en lesiones por agentes químicos y biológicos:</p>
+        <p class="parrafo_2">Tipos de agentes químicos y medicamentos.</p>
+        <p class="parrafo">Vías de entrada y lesiones.</p>
+        <p class="parrafo">Actuaciones según tóxico y vía de entrada.</p>
+        <p class="parrafo">Mordeduras y picaduras.</p>
+        <p class="parrafo">Shock anafiláctico.</p>
+        <p class="parrafo_2">Atención inicial en patología orgánica de urgencia:</p>
+        <p class="parrafo_2">Protocolos de actuación en trastornos cardiovasculares de urgencia: cardiopatía isquémica, insuficiencia cardiaca.</p>
+        <p class="parrafo">Protocolos de actuación en trastornos respiratorios: insuficiencia respiratoria, asma bronquial.</p>
+        <p class="parrafo">Protocolos de actuación en alteraciones neurológicas: accidente vascular cerebral, convulsiones en niños y adultos.</p>
+        <p class="parrafo_2">Actuación inicial en el parto inminente.</p>
+        <p class="parrafo">Actuación limitada al marco de sus competencias.</p>
+        <p class="parrafo">Aplicación de normas y protocolos de seguridad y de autoprotección personal.</p>
+        <p class="parrafo_2">Aplicación de procedimientos de inmovilización y movilización:</p>
+        <p class="parrafo_2">Protocolo de manejo de víctimas.</p>
+        <p class="parrafo">Evaluación de la necesidad de traslado:</p>
+        <p class="parrafo_2">Situación en la zona.</p>
+        <p class="parrafo">Identificación de riesgos.</p>
+        <p class="parrafo">Indicaciones y contraindicaciones del traslado.</p>
+        <p class="parrafo_2">   </p>
+        <p class="parrafo_2">Posiciones de seguridad y espera.</p>
+        <p class="parrafo">Técnicas de inmovilización:</p>
+        <p class="parrafo_2">Fundamentos de actuación ante fracturas.</p>
+        <p class="parrafo">Indicaciones de la inmovilización.</p>
+        <p class="parrafo">Técnicas generales de inmovilización.</p>
+        <p class="parrafo_2">Técnicas de movilización:</p>
+        <p class="parrafo_2">Indicaciones de la movilización en situación de riesgo.</p>
+        <p class="parrafo">Técnicas de movilización simple.</p>
+        <p class="parrafo_2">Confección de camillas y materiales de inmovilización.</p>
+        <p class="parrafo">Protocolo de seguridad y autoprotección personal.</p>
+        <p class="parrafo_2">Aplicación de técnicas de apoyo psicológico y de autocontrol:</p>
+        <p class="parrafo_2">Estrategias básicas de comunicación.</p>
+        <p class="parrafo_2">Elementos de la comunicación.</p>
+        <p class="parrafo">Tipos de comunicación.</p>
+        <p class="parrafo">Dificultades de la comunicación.</p>
+        <p class="parrafo">Técnicas básicas de comunicación en situaciones de estrés.</p>
+        <p class="parrafo">Comunicación con el accidentado</p>
+        <p class="parrafo">Comunicación con familiares.</p>
+        <p class="parrafo_2">Valoración del papel del primer interviniente.</p>
+        <p class="parrafo_2">Reacciones al estrés.</p>
+        <p class="parrafo">Técnicas básicas de ayuda psicológica al interviniente.</p>
+        <p class="parrafo_2">Técnicas facilitadoras de la comunicación interpersonal: Habilidades básicas que mejoran la comunicación.</p>
+        <p class="parrafo">Factores estresores en situaciones de accidente o emergencia.</p>
+        <p class="parrafo">Mecanismos y técnicas de apoyo psicológico.</p>
+        <p class="parrafo_2">Módulo Profesional: Anatomofisiología y patología básicas.</p>
+        <p class="parrafo">Código: 0061.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Reconocimiento de la organización general del organismo:</p>
+        <p class="parrafo_2">Análisis de la estructura jerárquica del organismo.</p>
+        <p class="parrafo">Estudio de la célula.</p>
+        <p class="parrafo">Estudio de los tejidos. Tipos de tejidos básicos, características histológicas fundamentales. Definición de Órgano.</p>
+        <p class="parrafo">Clasificación de los sistemas y aparatos del organismo.</p>
+        <p class="parrafo_2">Localización de las estructuras anatómicas:</p>
+        <p class="parrafo_2">Posición y planos anatómicos.</p>
+        <p class="parrafo">Terminología de posición y dirección.</p>
+        <p class="parrafo">Ubicación de las regiones y cavidades corporales.</p>
+        <p class="parrafo_2">Identificación de los aspectos generales de la patología:</p>
+        <p class="parrafo_2">Valoración de salud y enfermedad. Definición de salud según la OMS.</p>
+        <p class="parrafo">Análisis de la etiología, la patogenia, la fisiopatología y la semiología de la enfermedad. Definición de signo y síntoma.</p>
+        <p class="parrafo">Fases y evolución de la enfermedad. Importancia del periodo subclínico de la enfermedad.</p>
+        <p class="parrafo">Incidencias en el curso de la enfermedad.</p>
+        <p class="parrafo">Clínica de la enfermedad: diagnóstico, pronóstico, terapéutica.</p>
+        <p class="parrafo_2">Reconocimiento de la estructura, funcionamiento y enfermedades del sistema nervioso, órganos de los sentidos y aparato locomotor:</p>
+        <p class="parrafo_2">Anatomía topográfica y funcional del sistema nervioso.</p>
+        <p class="parrafo">Relación de la actividad nerviosa, muscular y sensorial. Tipos de sistemas nerviosos, localización, funciones.</p>
+        <p class="parrafo">Identificación de los órganos de los sentidos.</p>
+        <p class="parrafo">Clasificación de las manifestaciones y enfermedades neurológicas más frecuentes.</p>
+        <p class="parrafo">Identificación de la estructura del hueso. Tipos de teiido oseo.</p>
+        <p class="parrafo">Disposición y nomenclatura de los huesos del esqueleto.</p>
+        <p class="parrafo">Estudio de las articulaciones y los movimientos articulares. Tipos de articulaciones.</p>
+        <p class="parrafo">Estudio de los músculos y la actividad motora.</p>
+        <p class="parrafo">Clasificación de las lesiones y enfermedades osteoarticulares y musculares.</p>
+        <p class="parrafo_2">Reconocimiento de la estructura, funcionamiento y enfermedades del aparato cardiocirculatorio, el aparato respiratorio y la sangre:</p>
+        <p class="parrafo_2">Bases anatomofisiológicas del corazón. Conducción del impulso cardiaco. Alteraciones.</p>
+        <p class="parrafo">Distribución anatómica de los principales vasos sanguíneos y linfáticos.</p>
+        <p class="parrafo">Análisis de la circulación arterial y venosa.</p>
+        <p class="parrafo">Determinación de los parámetros funcionales del corazón y la circulación.</p>
+        <p class="parrafo">Estudio de la patología cardiaca y vascular.</p>
+        <p class="parrafo">Anatomía del aparato respiratorio. Vías altas y vías bajas.</p>
+        <p class="parrafo">Fisiología de la respiración.</p>
+        <p class="parrafo">Clasificación de las manifestaciones patológicas y enfermedades respiratorias.</p>
+        <p class="parrafo">Estudio de la sangre. Grupos sanguíneos. Hemostasia.</p>
+        <p class="parrafo">Clasificación de los trastornos sanguíneos. Anemias, leucemias y poliglobulias.</p>
+        <p class="parrafo_2">Reconocimiento de la estructura, funcionamiento y enfermedades del aparato digestivo y renal:</p>
+        <p class="parrafo_2">Anatomofisiología digestiva.</p>
+        <p class="parrafo">Análisis del proceso de digestión y metabolismo.</p>
+        <p class="parrafo">Clasificación de las manifestaciones patológicas y enfermedades digestivas.</p>
+        <p class="parrafo">Anatomofisiología renal y urinaria.</p>
+        <p class="parrafo">Análisis del proceso de formación de orina.</p>
+        <p class="parrafo">Clasificación de las manifestaciones patológicas y enfermedades renales y urinarias. Cistitis detección y tratamiento.</p>
+        <p class="parrafo_2">Reconocimiento de la estructura, funcionamiento y enfermedades del sistema endocrino, el aparato genital y el sistema inmunológico:</p>
+        <p class="parrafo_2">Análisis de la acción hormonal.</p>
+        <p class="parrafo">Localización y función de las glándulas endocrinas.</p>
+        <p class="parrafo">Estudio de la patología endocrina.</p>
+        <p class="parrafo">Bases anatomofisiológicas del aparato genital femenino y masculino.</p>
+        <p class="parrafo">La reproducción humana. Medidas para impedir las ETS o ITS.</p>
+        <p class="parrafo">Clasificación de las manifestaciones patológicas y enfermedades del aparato genital masculino y del aparato genital femenino.</p>
+        <p class="parrafo">Mecanismos de defensa del organismo.</p>
+        <p class="parrafo">Clasificación de las alteraciones del sistema inmunitario. Enfermedades autoinmunes.</p>
+        <p class="parrafo_2">   </p>
+        <p class="parrafo_2">Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo">Código: 0106.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico en Farmacia y Parafarmacia.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico en Farmacia y Parafarmacia.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico en Farmacia y Parafarmacia.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en la industria de la farmacia y parafarmacia según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Conflicto: características, fuentes y etapas.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del Técnico en Farmacia y Parafarmacia.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales entre otros.</p>
+        <p class="parrafo_2">Seguridad Social, Empleo y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.</p>
+        <p class="parrafo">Riesgos específicos en la industria de la farmacia y parafarmacia.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">Aplicación de medidas de prevención y protección en la empresa.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">   </p>
+        <p class="parrafo_2">Módulo Profesional: Empresa e Iniciativa Emprendedora.</p>
+        <p class="parrafo">Código: 0107.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de farmacia y parafarmacia (materiales, tecnología, organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una oficina de farmacia o de un establecimiento de parafarmacia.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios, en el sector farmacéutico.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la farmacia, parafarmacia y afines.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de la farmacia y parafarmacia y en el ámbito local.</p>
+        <p class="parrafo_2">La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de empresas de farmacia y parafarmacia.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de empresas de farmacia y parafarmacia.</p>
+        <p class="parrafo">Relaciones de empresas de farmacia y parafarmacia con su entorno.</p>
+        <p class="parrafo">Relaciones de empresas de farmacia y parafarmacia con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social corporativa.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector farmacia y parafarmacia.</p>
+        <p class="parrafo">Respeto por la igualdad de género.</p>
+        <p class="parrafo_2">Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de empresas de farmacia y parafarmacia.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de empresas de farmacia y parafarmacia.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para los talleres de farmacia y parafarmacia.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo">Respeto por el cumplimiento de los trámites administrativos y legales.</p>
+        <p class="parrafo_2">   </p>
+        <p class="parrafo_2">Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de empresas de farmacia y parafarmacia.</p>
+        <p class="parrafo">Valoración de la organización y orden en relación con la documentación administrativa generada.</p>
+        <p class="parrafo_2">Módulo Profesional: Formación en Centros de trabajo.</p>
+        <p class="parrafo">Código: 0108.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de sanidad.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de sanidad. Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">Realización de ventas:</p>
+        <p class="parrafo_2">Organización de los productos en el punto de venta.</p>
+        <p class="parrafo">Utilización de diferentes tipos de lenguaje, técnicas y estrategias para una buena comunicación con el usuario.</p>
+        <p class="parrafo">Identificación de la tipología del usuario, sus motivaciones y necesidades de compra.</p>
+        <p class="parrafo">Relaciones de cortesía, amabilidad, respeto, discreción y cordialidad con el usuario.</p>
+        <p class="parrafo">Aplicación de técnicas para la resolución de conflictos y quejas de los usuarios.</p>
+        <p class="parrafo">Atención de reclamaciones de los usuarios.</p>
+        <p class="parrafo_2">Gestión del control del almacén:</p>
+        <p class="parrafo_2">Detección de necesidades de adquisición y reposición de productos.</p>
+        <p class="parrafo">Control del nivel de existencias de productos y materiales.</p>
+        <p class="parrafo">Realización del pedido de productos y materiales.</p>
+        <p class="parrafo">Almacén de los productos según requisitos de conservación y criterios de organización.</p>
+        <p class="parrafo">Retirada de productos caducados.</p>
+        <p class="parrafo">Realización del inventario.</p>
+        <p class="parrafo">Registro y archivo de la documentación.</p>
+        <p class="parrafo_2">Realización de operaciones administrativas para la gestión de la documentación farmacéutica y del cobro y facturación de recetas:</p>
+        <p class="parrafo_2">Manejo de los distintos tipos de documentos en soporte informático y en papel.</p>
+        <p class="parrafo">Clasificación y actualización de la documentación de uso interno.</p>
+        <p class="parrafo">Cumplimentación de la documentación utilizada en el establecimiento o servicio farmacéutico.</p>
+        <p class="parrafo_2">Dispensación de productos farmacéuticos y parafarmacéuticos:</p>
+        <p class="parrafo_2">Comprobación de datos de la prescripción.</p>
+        <p class="parrafo">Selección de productos.</p>
+        <p class="parrafo">Información adecuada al usuario sobre el producto dispensado.</p>
+        <p class="parrafo">Terminología específica en la transmisión de la información.</p>
+        <p class="parrafo">Selección de medicamentos para distribución intrahospitalaria.</p>
+        <p class="parrafo">Revisión de botiquines de las unidades de enfermería.</p>
+        <p class="parrafo_2">Fomento de hábitos saludables:</p>
+        <p class="parrafo_2">Normas básicas sobre prevención de enfermedades infecciosas.</p>
+        <p class="parrafo">Efectos perjudiciales sobre la salud del consumo de tabaco, alcohol y drogas.</p>
+        <p class="parrafo">Pautas básicas sobre los cuidados y el control en las enfermedades crónicas más comunes.</p>
+        <p class="parrafo">Pautas elementales de alimentación adecuadas a las necesidades del usuario.</p>
+        <p class="parrafo">Somatometrías y toma de constantes vitales.</p>
+        <p class="parrafo">Controles analíticos elementales.</p>
+        <p class="parrafo">Riesgos de la automedicación.</p>
+        <p class="parrafo_2">Elaboración de fórmulas magistrales:</p>
+        <p class="parrafo_2">Identificación de materias primas.</p>
+        <p class="parrafo">Preparación de materiales y equipos necesarios.</p>
+        <p class="parrafo">Elaboración de preparados: procedimientos establecidos y ficha técnica.</p>
+        <p class="parrafo">Técnicas de limpieza, desinfección y esterilización de los materiales e instrumentos.</p>
+        <p class="parrafo">Procedimientos de eliminación de residuos.</p>
+        <p class="parrafo_2">Realización de ventas:</p>
+        <p class="parrafo_2">Organización de los productos en el punto de venta.</p>
+        <p class="parrafo">Utilización de diferentes tipos de lenguaje, técnicas y estrategias para una buena comunicación con el usuario.</p>
+        <p class="parrafo">Identificación de la tipología del usuario, sus motivaciones y necesidades de compra.</p>
+        <p class="parrafo">Relaciones de cortesía, amabilidad, respeto, discreción y cordialidad con el usuario</p>
+        <p class="parrafo">Aplicación de técnicas para la resolución de conflictos y quejas de los usuarios.</p>
+        <p class="parrafo">Atención de reclamaciones de los usuarios.</p>
+        <p class="parrafo_2">Gestión del control del almacén:</p>
+        <p class="parrafo_2">Detección de necesidades de adquisición y reposición de productos.</p>
+        <p class="parrafo">Control del nivel de existencias de productos y materiales.</p>
+        <p class="parrafo">Realización del pedido de productos y materiales.</p>
+        <p class="parrafo">Almacén de los productos según requisitos de conservación y criterios de organización.</p>
+        <p class="parrafo">Retirada de productos caducados.</p>
+        <p class="parrafo">Realización del inventario.</p>
+        <p class="parrafo">Registro y archivo de la documentación.</p>
+        <p class="parrafo_2">Realización de operaciones administrativas para la gestión de la documentación farmacéutica y del cobro y facturación de recetas:</p>
+        <p class="parrafo_2">Manejo de los distintos tipos de documentos en soporte informático y en papel.</p>
+        <p class="parrafo">Clasificación y actualización de la documentación de uso interno.</p>
+        <p class="parrafo">Cumplimentación de la documentación utilizada en el establecimiento o servicio farmacéutico.</p>
+        <p class="parrafo">Recetas: identificación y comprobación de requisitos y características.</p>
+        <p class="parrafo">Información adecuada de precios.</p>
+        <p class="parrafo_2">Dispensación de productos farmacéuticos y parafarmacéuticos:</p>
+        <p class="parrafo_2">Comprobación de datos de la prescripción.</p>
+        <p class="parrafo">Selección de productos.</p>
+        <p class="parrafo">Información adecuada al usuario sobre el producto dispensado.</p>
+        <p class="parrafo">Terminología específica en la transmisión de la información.</p>
+        <p class="parrafo">Selección de medicamentos para distribución intrahospitalaria.</p>
+        <p class="parrafo">Revisión de botiquines de las unidades de enfermería.</p>
+        <p class="parrafo_2">Fomento de hábitos saludables:</p>
+        <p class="parrafo_2">Normas básicas sobre prevención de enfermedades infecciosas.</p>
+        <p class="parrafo">Efectos perjudiciales sobre la salud del consumo de tabaco, alcohol y drogas.</p>
+        <p class="parrafo">Pautas básicas sobre los cuidados y el control en las enfermedades crónicas más comunes.</p>
+        <p class="parrafo">Pautas elementales de alimentación adecuadas a las necesidades del usuario.</p>
+        <p class="parrafo">Somatometrías y toma de constantes vitales.</p>
+        <p class="parrafo">Controles analíticos elementales.</p>
+        <p class="parrafo">Riesgos de la automedicación.</p>
+        <p class="parrafo_2">Elaboración de fórmulas magistrales:</p>
+        <p class="parrafo_2">Identificación de materias primas.</p>
+        <p class="parrafo">Preparación de materiales y equipos necesarios.</p>
+        <p class="parrafo">Elaboración de preparados: procedimientos establecidos y ficha técnica.</p>
+        <p class="parrafo">Técnicas de limpieza, desinfección y esterilización de los materiales e instrumentos.</p>
+        <p class="parrafo">Procedimientos de eliminación de residuos.</p>
+        <h5 class="capitulo_num">ANEXO II</h5>
+        <h5 class="capitulo">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <h5 class="seccion">Ciclo Formativo de Grado Medio: Farmacia y Parafarmacia</h5>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Módulo Profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Duración <br/>(horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Primer curso <br/>(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="t_cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">2 trimestres <br/>(h/semana)</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">1 trimestre <br/>(horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0061. Anatomofisiología y patología básicas (1) (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">125</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0099. Disposición y venta de productos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0100. Oficina de farmacia</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">155</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0101. Dispensación de productos farmacéuticos (1)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">245</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0103. Operaciones básicas de laboratorio</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">255</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0106. Formación y orientación laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0020. Primeros auxilios (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0102 Dispensación de productos parafarmacéuticos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">215</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">10</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0104. Formulación magistral. (1)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0105. Promoción de la salud</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">135</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0107. Empresa e iniciativa emprendedora</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0108. Formación en centros de trabajo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+    </table>
+        <p class="citas">(1): Módulos profesionales soporte.</p>
+        <p class="citas">(2): Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="capitulo_num">ANEXO III</h5>
+        <h5 class="capitulo">Espacios y Equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">Superficie m² <br/>30 alumnos</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">Superficie m² <br/>20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula taller de farmacia</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio química</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales <br/>PCs instalados en red <br/>Cañón de proyección <br/>Internet <br/>Programa informático de gestión farmacéutica. <br/>Programa informático de base de datos del medicamento y parafarmacia, óptica y ortopedia. <br/>Lector de código de barras. <br/>Caja registradora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula taller de farmacia.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Productos farmacéuticos y parafarmacéuticos. <br/>Productos de óptica oftálmica, acústica audiométrica y ortopedia. <br/>Frigorífico con congelador. <br/>Cajoneras para clasificación de medicamentos. <br/>Morteros. <br/>Sistema de baño de agua. <br/>Tamices. <br/>PHmetro. <br/>Sistema para medir el punto de fusión. <br/>Capsulero. <br/>Dispensador de líquidos. <br/>Horno esterilizador. <br/>Estufa. <br/>Material fungible de laboratorio. <br/>Pipetas automáticas. <br/>Balanza con precisión de 0,1 mg. <br/>Balanza con precisión de 0,01 g. <br/>Agitador-calentador magnético. <br/>Centrífuga. <br/>Reflectómetro. <br/>Lupa binocular y microscopio. <br/>Tallímetro. <br/>Báscula. <br/>Báscula pediátrica. <br/>Aparatos automáticos de toma de presión arterial y pulso. <br/>Fonendoscopio. <br/>Esfigmomanómetro. <br/>Termómetros. <br/>Cronómetro. <br/>Modelos anatómicos. <br/>Maniquí simulador.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio química.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Material variado de laboratorio (buretas, pipetas, matraces aforados, vasos de precipitados, matraces Erlenmeyer, cronómetros, espátulas, vidrios de reloj). <br/>Instrumental de toma de muestras. <br/>Balanza. <br/>Conductímetro. <br/>Phmetro. <br/>Colorímetro. <br/>Viscosímetro. <br/>Densímetro. <br/>Estufas. <br/>Horno. <br/>Aparatos puntos de fusión y puntos de ebullición. <br/>Equipos de separación difusional: extractores, intercambiadores iónicos, equipos de absorción, cristalizadores, destiladores, centrífugas, evaporadores, secadores. <br/>Equipos de separación mecánica: tamices, centrífugas, entre otros. <br/>Servicios auxiliares de electricidad y agua.</p>
+        </td>
+      </tr>
+    </table>
+        <h5 class="capitulo_num">ANEXO IV</h5>
+        <h5 class="capitulo">Actualización de las Ordenes de currículos para el ámbito de gestión del Ministerio de Educación</h5>
+        <p class="parrafo">Órdenes de currículos de los ciclos de Grado Medio establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación:</p>
+        <p class="parrafo_2">Técnico en Emergencias Sanitarias, Orden ESD/3391/2008, de 3 de noviembre.</p>
+        <p class="parrafo">Técnico en Cocina y Gastronomía, Orden ESD/3408/2008, de 3 de noviembre.</p>
+        <p class="parrafo">Técnico en Mecanizado, Orden ESD/3390/2008, de 3 de noviembre.</p>
+        <p class="parrafo">Técnico en Panadería, Repostería y Confitería, Orden ESD/3389/2008, de 3 de noviembre.</p>
+        <p class="parrafo_2">Órdenes de currículos de los ciclos de Grado Superior establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación:</p>
+        <p class="parrafo_2">Técnico Superior en Educación Infantil, Orden ESD/4066/2008, de 3 de noviembre.</p>
+        <p class="parrafo">Técnico Superior en Laboratorio de Análisis y de Control de Calidad, Orden ESD/3407/2008, de 3 de noviembre.</p>
+        <p class="parrafo">   </p>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 03/07/2009</li>
+  <li>Fecha de publicación: 10/08/2009</li>
+  <li>Fecha de entrada en vigor: 11/08/2009</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>SUSTITUYE:
+    <ul class="bullet-boe">
+      <li>arts. 7, 9,4 y 11 por el 5, 7.4 y 9 y SUPRIME el anexo IV de la Orden ESD/4066/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-3788">BOE-A-2009-3788</a>).</li>
+      <li>arts. 7, 9,4 y 11 por el 5, 7.4 y 9 y SUPRIME el anexo IV de la Orden ESD/3407/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-19175">BOE-A-2008-19175</a>).</li>
+    </ul>
+  </li>
+  <li>ACTUALIZA:
+    <ul class="bullet-boe">
+      <li>arts. 5, 7.4 y 9 y SUPRIME el anexo III de la Orden ESD/3408/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-19176">BOE-A-2008-19176</a>).</li>
+      <li>arts. 5, 7.4 y 9 y SUPRIME el anexo III de la Orden ESD/3391/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-19101">BOE-A-2008-19101</a>).</li>
+      <li>arts. 5, 7.4 y 9 y SUPRIME el anexo III de la Orden ESD/3390/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-19100">BOE-A-2008-19100</a>).</li>
+      <li>arts. 5, 7.4 y 9 y SUPRIME el anexo III de la Orden ESD/3389/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-19099">BOE-A-2008-19099</a>).</li>
+    </ul>
+  </li>
+  <li>DE CONFORMIDAD con el Real Decreto 1689/2007, de 14 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-818">BOE-A-2008-818</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Farmacia</li>
+  <li>Formación profesional</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

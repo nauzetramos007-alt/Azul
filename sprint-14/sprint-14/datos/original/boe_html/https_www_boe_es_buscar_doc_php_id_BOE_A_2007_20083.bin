@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2007-20083 Real Decreto 1395/2007, de 29 de octubre, por el que se establece el título de Técnico Superior en Laboratorio de análisis y de control de calidad y se fijan sus enseñanzas mínimas." />
+    <title>BOE-A-2007-20083 Real Decreto 1395/2007, de 29 de octubre, por el que se establece el título de Técnico Superior en Laboratorio de análisis y de control de calidad y se fijan sus enseñanzas mínimas.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/buscar/doc.php?id=BOE-A-2007-20083"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2007-20083" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#date_document" content="2007-10-29" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#number" content="1395" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/230"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/611"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4736"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2007-20083" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2007-10-29" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#number" content="1395" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/230"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/611"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4736"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 1395/2007, de 29 de octubre, por el que se establece el título de Técnico Superior en Laboratorio de análisis y de control de calidad y se fijan sus enseñanzas mínimas." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2007-11-23" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/10/29/1395/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="doc.php?lang=es&amp;id=BOE-A-2007-20083" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="doc.php?lang=ca&amp;id=BOE-A-2007-20083" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=gl&amp;id=BOE-A-2007-20083" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="doc.php?lang=eu&amp;id=BOE-A-2007-20083" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="doc.php?lang=va&amp;id=BOE-A-2007-20083" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=en&amp;id=BOE-A-2007-20083" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="doc.php?lang=fr&amp;id=BOE-A-2007-20083" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/buscar/">Buscar</a></li>        <li class="destino">Documento BOE-A-2007-20083</li>
+        </ul>
+        <div id="solapa">
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolBdatos">
+<h2 class="fuera">Documento BOE-A-2007-20083</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 1395/2007, de 29 de octubre, por el que se establece el título de Técnico Superior en Laboratorio de análisis y de control de calidad y se fijan sus enseñanzas mínimas.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 281, de 23 de noviembre de 2007, páginas 47920 a 47949 (30 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Ciencia</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2007-20083</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2007/10/29/1395" title="Permalink ELI">https://www.boe.es/eli/es/rd/2007/10/29/1395</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF2">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2007/11/23/pdfs/A47920-47949.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2007-20083">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">
+La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 39.6 que el Gobierno, previa consulta a las Comunidades Autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.
+La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.1 que la Administración General del Estado, de conformidad con lo dispuesto en el artículo 149.1.30.ª y 7.ª de la Constitución y previa consulta al Consejo General de la Formación Profesional, determinará los títulos y los certificados de profesionalidad, que constituirán las ofertas de formación profesional referidas al Catálogo Nacional de Cualificaciones Profesionales.
+El Real Decreto 1538/2006, de 15 de diciembre, ha establecido la ordenación general de la formación profesional del sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.
+Por otra parte, del mismo modo, concreta en el artículo 7 el perfil profesional de dichos títulos, que incluirá la competencia general, las competencias profesionales, personales y sociales, las cualificaciones y, en su caso, las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en los títulos, de modo que cada título incorporará, al menos, una cualificación profesional completa, con el fin de lograr que, en efecto, los títulos de formación profesional respondan a las necesidades demandadas por el sistema productivo y a los valores personales y sociales para ejercer una ciudadanía democrática.
+Este marco normativo hace necesario que ahora el Gobierno, previa consulta a las Comunidades Autónomas, establezca cada uno de los títulos que formarán el Catálogo de títulos de la formación profesional del sistema educativo, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que, sin perjuicio de las competencias atribuidas a las Administraciones educativas en esta materia, constituyan los aspectos básicos del currículo que aseguren una formación común y garanticen la validez de los títulos, en cumplimiento con lo dispuesto en el artículo 6. 2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+A estos efectos, procede determinar para cada título su identificación, su perfil profesional, el entorno profesional, la prospectiva del título en el sector o sectores, las enseñanzas del ciclo formativo, la correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención, los parámetros básicos de contexto formativo para cada módulo profesional; a saber, los espacios, los equipamientos necesarios, las titulaciones y especialidades del profesorado y sus equivalencias a efectos de docencia, de acuerdo con las Comunidades Autónomas, según lo previsto en el artículo 95 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+Asimismo, en cada título también se determinarán los accesos a otros estudios y, en su caso, las modalidades y materias de bachillerato que facilitan la conexión con el ciclo formativo de grado superior, las convalidaciones, exenciones y equivalencias, y la información sobre los requisitos necesarios según la legislación vigente para el ejercicio profesional cuando proceda.
+Con el fin de facilitar el reconocimiento de créditos entre los títulos de técnico superior y las enseñanzas conducentes a títulos universitarios y viceversa, en los ciclos formativos de grado superior se establecerá la equivalencia de cada módulo profesional con créditos europeos, ECTS, tal y como se definen en el Real Decreto 1125/2003, de 5 de septiembre, por el que se establece el sistema europeo de créditos y el sistema de calificaciones en las titulaciones universitarias de carácter oficial y validez en todo el territorio nacional.
+Así, el presente Real Decreto conforme a lo previsto en el Real Decreto 1538/2006, de 15 de diciembre, establece y regula, en los aspectos y elementos básicos antes indicados, el título de formación profesional del sistema educativo de Técnico Superior en Laboratorio de Análisis y de Control de Calidad.
+En el proceso de elaboración de este Real Decreto han sido consultadas las Comunidades Autónomas y han emitido informe el Consejo General de la Formación Profesional, el Consejo Escolar del Estado, y el Ministerio de Administraciones Públicas.
+En su virtud, a propuesta de la Ministra de Educación y Ciencia y previa deliberación del Consejo de Ministros en su reunión del día 26 de octubre de 2007,
+</p>
+        <h5 class="seccion">
+D I S P O N G O :
+</h5>
+        <h5 class="capitulo_num">
+CAPÍTULO I
+</h5>
+        <h5 class="capitulo_tit">
+Disposiciones generales
+</h5>
+        <h5 class="articulo">
+Artículo 1. Objeto.
+</h5>
+        <p class="parrafo">
+1. El presente Real Decreto tiene por objeto el establecimiento del título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad, con carácter oficial y validez en todo el territorio nacional, así como de sus correspondientes enseñanzas mínimas.
+</p>
+        <p class="parrafo">
+2. Lo dispuesto en este Real Decreto sustituye a la regulación del título con la denominación de Técnico Superior en Análisis y Control, contenido en el Real Decreto 811/1993, de 28 de mayo.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO II
+</h5>
+        <h5 class="capitulo_tit">
+Identificación del título, perfil profesional, entorno profesional y prospectiva del título en el sector o sectores
+</h5>
+        <h5 class="articulo">
+Artículo 2. Identificación.
+</h5>
+        <p class="parrafo">
+El título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad queda identificado por los siguientes elementos:
+Denominación: Laboratorio de Análisis y de Control de Calidad.
+</p>
+        <p class="parrafo">
+Nivel: Formación Profesional de Grado Superior.
+Duración: 2.000 horas.
+Familia Profesional: Química.
+Referente europeo: CINE-5b (Clasificación Internacional Normalizada de la Educación).
+</p>
+        <h5 class="articulo">
+Artículo 3. Perfil profesional del título.
+</h5>
+        <p class="parrafo">
+El perfil profesional del título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad queda determinado por su competencia general, sus competencias profesionales, personales y sociales, por la relación de cualificaciones y, en su caso, unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.
+</p>
+        <h5 class="articulo">
+Artículo 4. Competencia general.
+</h5>
+        <p class="parrafo">
+La competencia general de este título consiste en organizar y coordinar las actividades de laboratorio y el plan de muestreo, realizando todo tipo de ensayos y análisis sobre materias y productos en proceso y acabados, orientados a la investigación y al control de calidad, interpretando los resultados obtenidos, y actuando bajo normas de buenas prácticas en el laboratorio.
+</p>
+        <h5 class="articulo">
+Artículo 5. Competencias profesionales, personales y sociales.
+</h5>
+        <p class="parrafo">
+Las competencias profesionales, personales y sociales de este título son las que se relacionan a continuación:
+a) Determinar la técnica analítica más adecuada al tipo de producto, interpretando la documentación específica.
+</p>
+        <p class="parrafo">
+b) Preparar y mantener en las condiciones establecidas los materiales y equipos necesarios para la determinación analítica de la muestra.
+c) Organizar el plan de muestreo y realizar la toma de muestra aplicando normas vigentes establecidas.
+d) Preparar la muestra, previa al análisis, mediante las operaciones básicas de laboratorio y adecuarla a la técnica que se ha de utilizar.
+e) Realizar ensayos y análisis para caracterizar las propiedades físicas, químicas, microbiológicas y biotecnológicas de un producto, actuando bajo normas de competencia técnica seguridad laboral y ambiental.
+f) Evaluar los datos obtenidos del análisis, redactando los informes técnicos correspondientes y registrarlos en los soportes establecidos.
+g) Asegurar el cumplimiento de normas y medidas de protección ambiental y prevención de riesgos laborales en todas las actividades que se realizan en el laboratorio.
+h) Aplicar las tecnologías de la información y comunicación propias del laboratorio, así como mantenerse continuamente actualizado en las mismas.
+i) Mantener la limpieza y el orden en el lugar de trabajo cumpliendo las normas de competencia técnica y los requisitos de salud laboral.
+j) Efectuar consultas, cuando sea necesario, dirigiéndose a la persona adecuada y saber respetar la autonomía de los subordinados, informando cuando sea conveniente.
+k) Mantener el espíritu de innovación y actualización en el ámbito de su trabajo para adaptarse a los cambios tecnológicos y organizativos de su entorno profesional.
+l) Liderar situaciones colectivas que se puedan producir, mediando en conflictos personales y laborales, contribuyendo al establecimiento de un ambiente de trabajo agradable, actuando en todo momento de forma sincera, respetuosa y tolerante.
+m) Participar en la investigación de nuevos métodos de análisis y productos desarrollados en el laboratorio.
+n) Adaptarse a diferentes puestos de trabajo y nuevas situaciones laborales, originados por cambios tecnológicos y organizativos.
+ñ) Resolver problemas y tomar decisiones individuales, siguiendo las normas y procedimientos establecidos, definidos dentro del ámbito de su competencia.
+o) Ejercer sus derechos y cumplir con las obligaciones derivadas de las relaciones laborales, de acuerdo con lo establecido en la legislación vigente.
+p) Gestionar su carrera profesional, analizando las oportunidades de empleo, autoempleo y de aprendizaje.
+q) Participar de forma activa en la vida económica, social y cultural con actitud crítica y responsable.
+</p>
+        <h5 class="articulo">
+Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.
+</h5>
+        <p class="parrafo">
+Cualificaciones profesionales completas incluidas en el título:
+a) Ensayos Microbiológicos y Biotecnológicos QUI020_3 (R.D. 295/2004, 20 febrero), que comprende las siguientes unidades de competencia:
+UC0052_3: Organizar y gestionar la actividad del laboratorio aplicando los procedimientos y normas específicas.
+</p>
+        <p class="parrafo">
+UC0053_3: Organizar el plan de muestreo y realizar la toma de muestras.
+UC0054_3: Realizar ensayos microbiológicos, informando de los resultados.
+UC0055_3: Realizar ensayos biotecnológicos, informando de los resultados.
+</p>
+        <p class="parrafo_2">
+b) Ensayos Físicos y Fisicoquímicos QUI021_3 (R.D. 295/2004, 20 febrero), que comprende las siguientes unidades de competencia:
+</p>
+        <p class="parrafo">
+UC0052_3: Organizar y gestionar la actividad del laboratorio aplicando los procedimientos y normas específicas.
+</p>
+        <p class="parrafo">
+UC0053_3: Organizar el plan de muestreo y realizar la toma de muestras.
+UC0056_3: Realizar los ensayos físicos, evaluando e informando de los resultados.
+UC0057_3: Realizar los ensayos fisicoquímicos, evaluando e informando de los resultados.
+</p>
+        <p class="parrafo_2">
+c) Análisis Químico QUI117_3 (R.D. 1087/2005, 16 de septiembre), que comprende las siguientes unidades de competencia:
+</p>
+        <p class="parrafo">
+UC0052_3: Organizar y gestionar la actividad del laboratorio aplicando los procedimientos y normas específicas.
+</p>
+        <p class="parrafo">
+UC0053_3: Organizar el plan de muestreo y realizar la toma de muestras.
+UC0342_3: Aplicar técnicas instrumentales para el análisis químico, evaluando e informando de los resultados.
+UC0341_3: Realizar análisis por métodos químicos, evaluando e informando de los resultados.
+</p>
+        <h5 class="articulo">
+Artículo 7. Entorno profesional.
+</h5>
+        <p class="parrafo">
+1. Este profesional ejerce su actividad en empresas o laboratorios de distintos sectores donde sea necesario realizar ensayos físicos, fisicoquímicos, análisis químicos e instrumental en materias y productos orientados al control de calidad e investigación, así como en aquellos que sea preciso realizar pruebas microbiológicas y biotecnológicas en áreas ambientales o de alimentación, entre otras.
+</p>
+        <p class="parrafo">
+2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:
+</p>
+        <p class="parrafo">
+Analista de laboratorios de titularidad pública o privada.
+</p>
+        <p class="parrafo">
+Analista de laboratorio químico.
+Analista de laboratorio microbiológico.
+Analista de laboratorio de materiales.
+Analista de laboratorio de industrias agroalimentarias.
+Analista de laboratorio de industrias transformadoras.
+Analista de centros de formación, investigación y desarrollo.
+Analista microbiológico de industrias alimentarias, empresas medioambientales, industrias biotecnológicas.
+Analista microbiológico de aguas potables y residuales.
+Analistas de control microbiológico de la Industria Farmacéutica.
+Analista de materias primas y acabados.
+Técnico de laboratorio de química industrial.
+Técnico en control de calidad en industrias de manufacturas diversas.
+Técnico de ensayos de productos de fabricación mecánica.
+Técnico de ensayos de materiales de construcción.
+</p>
+        <h5 class="articulo">
+Artículo 8. Prospectiva del título en el sector o sectores.
+</h5>
+        <p class="parrafo">
+1. Esta figura profesional actuará en funciones que aseguren la organización y rentabilidad del laboratorio, apoyando al departamento de compras, en la homologación de proveedores y en planes de aseguramiento de la calidad.
+</p>
+        <p class="parrafo">
+2. Las relaciones con producción serán más intensas y participará en la implantación de nuevos procesos.
+3. Existe una integración progresiva de la función de análisis y control en el resto de la propia empresa o de la empresa cliente. La labor de este técnico, por lo tanto, no se limitará solo al análisis y emisión de informes, sino que se extenderá a la obtención y elaboración de otros datos procedentes de producción o incluso del mercado ligados con el control de calidad.
+4. La demanda social de nuevos productos implicará un aumento sustancial de la inversión en los departamentos I+D+I con el objeto de desarrollar nuevas tecnologías y elaborar productos ambientalmente más respetuosos (minimizando efectos secundarios, potenciando la degradación biológica rápida, evitando el uso de metales pesados, disolventes orgánicos o productos fosfatados).
+5. Se producirá un auge de la biotecnología como consecuencia de la implantación de las nuevas técnicas (PCR) y de las tecnologías derivadas del estudio y la utilización de los seres vivos. Esto tendrá aplicación en áreas tan diversas como la salud humana, alimentación o medio ambiente.
+6. La obligatoriedad de comprobar y certificar la inocuidad de cualquier producto químico fabricado (puro, formulado, intermedio o final) en cantidades superiores a 1Tm/año obligará a las empresas a variar su estrategia, de acuerdo con Reglamento Comunitario REACH (Registro, Evaluación y Autorización de Sustancias y Preparados Químicos).
+7. Se tiende a la acreditación de los laboratorios de ensayo para cumplir las exigencias de la normativa europea.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO III
+</h5>
+        <h5 class="capitulo_tit">
+Enseñanzas del ciclo formativo y parámetros básicos de contexto
+</h5>
+        <h5 class="articulo">
+Artículo 9. Objetivos generales.
+</h5>
+        <p class="parrafo">
+Los objetivos generales de este ciclo formativo son los siguientes:
+a) Clasificar y seleccionar los materiales y reactivos, identificando sus condiciones de manipulación y conservación, para organizar el aprovisionamiento y almacenaje.
+</p>
+        <p class="parrafo">
+b) Identificar y caracterizar los productos que se han controlar, analizando la documentación específica asociada, para seleccionar el método de análisis más adecuado.
+c) Seleccionar los materiales y equipos necesarios, relacionando sus características con el tipo de análisis que se va a realizar, para prepararlos y mantenerlos en las condiciones establecidas.
+d) Describir el plan de muestreo, analizando las características que deben cumplir las muestras, para realizar la toma de las mismas.
+e) Caracterizar las operaciones básicas, analizando las transformaciones de la materia que conllevan, para preparar muestras para su análisis.
+f) Identificar las diferentes técnicas analíticas, analizando sus ventajas y aplicaciones, para realizar ensayos y análisis.
+g) Analizar e interpretar los datos obtenidos, identificando las técnicas de presentación de resultados, para evaluar la validez de éstos últimos.
+h) Describir las medidas de protección ambiental y de prevención de riesgos laborales, identificando la normativa aplicable a los procedimientos de trabajo, para asegurar el cumplimiento de normas y medidas de protección ambiental.
+i) Reconocer diferentes programas informáticos de tratamiento de datos y de gestión, relacionándolos con el procesado de resultados analíticos, para aplicarlos a las actividades del laboratorio.
+j) Describir los roles de cada uno de los componentes del grupo de trabajo, identificando en cada caso la responsabilidad asociada, para efectuar consultas.
+k) Identificar los cambios tecnológicos, organizativos, económicos y laborales en su actividad, analizando sus implicaciones en el ámbito de trabajo, para mantener el espíritu de innovación.
+l) Identificar formas de intervención en situaciones colectivas, analizando el proceso de toma de decisiones, para liderar en las mismas.
+m) Valorar la importancia de la renovación de los métodos de análisis y desarrollo de productos, reconociendo técnicas analíticas innovadoras, para participar en la investigación y en el desarrollo de éstas.
+n) Analizar las actividades de trabajo en un laboratorio, identificando su aportación al proceso global para participar activamente en los grupos de trabajo y conseguir los objetivos de la producción.
+ñ) Identificar y valorar las oportunidades de aprendizaje y su relación con el mundo laboral, analizando las ofertas y demandas del mercado para mantener una cultura de actualización e innovación.
+o) Reconocer las oportunidades de negocio, identificando y analizando demandas del mercado para crear y gestionar una pequeña empresa.
+p) Reconocer sus derechos y deberes como agente activo en la sociedad, analizando el marco legal que regula las condiciones sociales y laborales para participar como ciudadano democrático.
+</p>
+        <h5 class="articulo">
+Artículo 10. Módulos profesionales.
+</h5>
+        <p class="parrafo">
+Los módulos profesionales de este ciclo formativo:
+a) Quedan desarrollados en el Anexo I del presente Real Decreto, cumpliendo lo previsto en el artículo 14 del Real Decreto 1538/2006, de 15 de diciembre.
+</p>
+        <p class="parrafo">
+b) Son los que a continuación se relacionan:
+</p>
+        <p class="parrafo">
+Muestreo y preparación de la muestra.
+</p>
+        <p class="parrafo">
+Análisis químicos.
+Análisis instrumental.
+Ensayos físicos.
+Ensayos fisicoquímicos.
+Ensayos microbiológicos.
+Ensayos biotecnológicos.
+Calidad y seguridad en el laboratorio.
+Proyecto de laboratorio de análisis y de control de calidad.
+Formación y orientación laboral.
+Empresa e iniciativa emprendedora.
+Formación en centros de trabajo.
+</p>
+        <p class="parrafo_2">
+c) Las Administraciones educativas establecerán los currículos correspondientes respetando lo establecido en este Real Decreto y de acuerdo con lo dispuesto en el Artículo 17 del Real Decreto 1538/2006, de 5 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.
+</p>
+        <h5 class="articulo">
+Artículo 11. Espacios y equipamientos.
+</h5>
+        <p class="parrafo">
+1. Los espacios y equipamientos mínimos necesarios para el desarrollo de las enseñanzas de este ciclo formativo son los establecidos en el Anexo II de este Real Decreto.
+</p>
+        <p class="parrafo">
+2. Los espacios formativos establecidos pueden ser ocupados por diferentes grupos de alumnos que cursen el mismo u otros ciclos formativos, o etapas educativas.
+3. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.
+</p>
+        <h5 class="articulo">
+Artículo 12. Profesorado.
+</h5>
+        <p class="parrafo">
+1. La atribución docente de los módulos profesionales que constituyen las enseñanzas de este ciclo formativo corresponde al profesorado del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el Anexo III A) de este Real Decreto.
+</p>
+        <p class="parrafo">
+2. Las titulaciones requeridas al profesorado de los cuerpos docentes, con carácter general, son las establecidas en el artículo 13 del Real Decreto 276/2007, de 23 de febrero. Las titulaciones equivalentes, a efectos de docencia, a las anteriores para las distintas especialidades del profesorado son las recogidas en el Anexo III B) del presente Real Decreto.
+3. Las titulaciones requeridas y cualesquiera otros requisitos necesarios para la impartición de los módulos profesionales que formen el título para el profesorado de los centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, se concretan en el Anexo III C) del presente Real Decreto.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO IV
+</h5>
+        <h5 class="capitulo_tit">
+Accesos y vinculación a otros estudios, y correspondencia de módulos profesionales con las unidades de competencia
+</h5>
+        <h5 class="articulo">
+Artículo 13. Preferencias para el acceso a este ciclo formativo en relación con las modalidades y materias de Bachillerato cursadas.
+</h5>
+        <p class="parrafo">
+Tendrán preferencia para acceder a este ciclo formativo aquellos alumnos que hayan cursado la modalidad de Bachillerato de Ciencias y Tecnología y, dentro de estos, los alumnos que hayan superado la materia de Química.
+</p>
+        <h5 class="articulo">
+Artículo 14. Acceso y convalidaciones a otros estudios.
+</h5>
+        <p class="parrafo">
+1. El título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad permite el acceso directo para cursar cualquier otro ciclo formativo de grado superior, en las condiciones de acceso que se establezcan.
+</p>
+        <p class="parrafo">
+2. El título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad permite el acceso directo a las enseñanzas conducentes a los títulos universitarios de grado en las condiciones de admisión que se establezcan.
+3. El Gobierno, oído el Consejo de Universidades, regulará, en norma específica, el reconocimiento de créditos entre los títulos de técnico superior de la formación profesional y las enseñanzas universitarias de grado. A efectos de facilitar el régimen de convalidaciones, se han asignado 120 créditos ECTS en las enseñanzas mínimas establecidas en este Real Decreto entre los módulos profesionales de este ciclo formativo.
+</p>
+        <h5 class="articulo">
+Artículo 15. Convalidaciones y exenciones.
+</h5>
+        <p class="parrafo">
+1. Las convalidaciones de módulos profesionales de los títulos de formación profesional establecidos al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, con los módulos profesionales de los títulos establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se establecen en el Anexo IV del presente Real Decreto.
+</p>
+        <p class="parrafo">
+2. Serán objeto de convalidación los módulos profesionales, comunes a varios ciclos formativos, de igual denominación, contenidos, objetivos expresados como resultados de aprendizaje, criterios de evaluación y similar duración. No obstante lo anterior, y de acuerdo con el artículo 45.2 del Real Decreto 1538/2006, de 15 de diciembre, quienes hubieran superado el módulo profesional de Formación y Orientación Laboral o el módulo profesional de Empresa e Iniciativa Emprendedora en cualquiera de los ciclos formativos correspondientes a los títulos establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación tendrán convalidados dichos módulos en cualquier otro ciclo formativo establecido al amparo de la misma ley.
+3. El módulo profesional de Formación y Orientación Laboral de cualquier Título de formación profesional podrá ser objeto de convalidación siempre que se cumplan los requisitos establecidos en el artículo 45 punto 3 del Real Decreto 1538/2006, de 15 de diciembre, que se acredite, al menos, un año de experiencia laboral, y se posea el certificado de Técnico en Prevención de Riesgos Laborales, Nivel Básico, expedido de acuerdo con lo dispuesto en el Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.
+4. De acuerdo con lo establecido en el artículo 49 del Real Decreto 1538/2006, de 15 de diciembre, podrá determinarse la exención total o parcial del módulo profesional de formación en centros de trabajo por su correspondencia con la experiencia laboral, siempre que se acredite una experiencia relacionada con este ciclo formativo en los términos previstos en dicho artículo.
+</p>
+        <h5 class="articulo">
+Artículo 16. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.
+</h5>
+        <p class="parrafo">
+1. La correspondencia de las unidades de competencia con los módulos profesionales que forman las enseñanzas del título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad Laboratorio de Análisis y de Control de Calidad para su convalidación o exención queda determinada en el Anexo V A) de este Real Decreto.
+</p>
+        <p class="parrafo">
+2. La correspondencia de los módulos profesionales que forman las enseñanzas del título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad con las unidades de competencia para su acreditación, queda determinada en el Anexo V B) de este Real Decreto.
+</p>
+        <h5 class="articulo">
+Disposición adicional primera. Referencia del título en el marco europeo.
+</h5>
+        <p class="parrafo">
+Una vez establecido el marco nacional de cualificaciones, de acuerdo con las Recomendaciones europeas, se determinará el nivel correspondiente de esta titulación en el marco nacional y su equivalente en el europeo.
+</p>
+        <h5 class="articulo">
+Disposición adicional segunda. Oferta a distancia del presente título.
+</h5>
+        <p class="parrafo">
+Los módulos profesionales que forman las enseñanzas de este ciclo formativo podrán ofertarse a distancia, siempre que se garantice que el alumno puede conseguir los resultados de aprendizaje de los mismos, de acuerdo con lo dispuesto en el presente Real Decreto. Para ello, las Administraciones educativas, en el ámbito de sus respectivas competencias, adoptarán las medidas que estimen necesarias y dictarán las instrucciones precisas.
+</p>
+        <h5 class="articulo">
+Disposición adicional tercera. Titulaciones equivalentes.
+</h5>
+        <p class="parrafo">
+1. De acuerdo con lo establecido en la disposición adicional trigesimoprimera de la Ley Orgánica 2/2006, de Educación, los títulos de Técnico Especialista de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa, que a continuación se relacionan, tendrán los mismos efectos académicos y profesionales que el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad, establecido en el presente Real Decreto:
+a) Técnico Especialista en Alimentación, rama Química.
+</p>
+        <p class="parrafo">
+b) Técnico Especialista en Análisis lácteos rama Química.
+c) Técnico Especialista en Análisis y Procesos Básicos, rama Química.
+d) Técnico Especialista en Química de Laboratorio, rama Química.
+e) Técnico Especialista en Ayudante Técnico de Laboratorio, rama Química.
+</p>
+        <p class="parrafo_2">
+2. El título de Técnico Superior en Análisis y Control, establecido por el Real Decreto 811/1993, de 28 de mayo, tendrá los mismos efectos profesionales y académicos que el título de Técnico Superior en Laboratorio de Análisis y de Control de Calidad, establecido en el presente Real Decreto.
+</p>
+        <p class="parrafo">
+3. La formación establecida en este Real Decreto en el módulo profesional de Formación y Orientación Laboral capacita para llevar a cabo responsabilidades profesionales equivalentes a las que precisan las actividades de nivel básico en prevención de riesgos laborales, establecidas en el Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención, siempre que tenga, al menos, 45 horas lectivas.
+</p>
+        <h5 class="articulo">
+Disposición adicional cuarta. Regulación del ejercicio de la profesión.
+</h5>
+        <p class="parrafo">
+1. De conformidad con lo establecido en el Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo, los elementos recogidos en el presente Real Decreto no constituyen una regulación del ejercicio de profesión titulada alguna con respeto al ámbito del ejercicio profesional vinculado por la legislación vigente a las profesiones tituladas.
+</p>
+        <p class="parrafo">
+2. Asimismo, las equivalencias de titulaciones académicas establecidas en el apartado 1 de la disposición adicional tercera de este Real Decreto, se entenderán sin perjuicio del cumplimiento de las disposiciones que habilitan para el ejercicio de las profesiones reguladas.
+</p>
+        <h5 class="articulo">
+Disposición adicional quinta. Equivalencias a efectos de docencia en los procedimientos selectivos de ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional.
+</h5>
+        <p class="parrafo">
+Se declaran equivalentes a efectos de docencia las titulaciones de Técnico especialista y Técnico Superior en una especialidad de formación profesional, siempre que se acredite una experiencia docente en la misma de, al menos, dos años en centros educativos públicos dependientes de la Administración educativa convocante, cumplidos a 31 de agosto de 2007.
+</p>
+        <h5 class="articulo">
+Disposición adicional sexta. Accesibilidad universal en las enseñanzas de este título.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este ciclo formativo los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en diseño para todos.
+</p>
+        <p class="parrafo">
+Asimismo, dichas Administraciones adoptarán las medidas que estimen necesarias para que este alumnado pueda acceder y cursar dicho ciclo formativo en las condiciones establecidas en la disposición final décima de la Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.
+</p>
+        <h5 class="articulo">
+Disposición derogatoria única. Derogación de normas.
+</h5>
+        <p class="parrafo">
+Quedan derogadas todas y cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en este Real Decreto.
+</p>
+        <h5 class="articulo">
+Disposición final primera. Título competencial.
+</h5>
+        <p class="parrafo">
+El presente Real Decreto, tiene carácter de norma básica, al amparo de las competencias que atribuye al Estado el artículo 149.1.1.ª y 30.ª de la Constitución. Se exceptúa del carácter de norma básica el artículo 13.2.
+</p>
+        <h5 class="articulo">
+Disposición final segunda. Implantación del Título.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2008/2009.
+</p>
+        <h5 class="articulo">
+Disposición final tercera. Entrada en vigor.
+</h5>
+        <p class="parrafo">
+El presente Real Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».
+</p>
+        <p class="parrafo_2">
+Dado en Madrid, el 29 de octubre de 2007.
+</p>
+        <p class="firma_rey">
+JUAN CARLOS R.
+</p>
+        <p class="firma_ministro">
+La Ministra de Educación y Ciencia,
+MERCEDES CABRERA CALVO-SOTELO</p>
+        <p class="caja gris info">Aquí aparecen varias imágenes en el original. Consulte el documento PDF de esta disposición.</p>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 29/10/2007</li>
+  <li>Fecha de publicación: 23/11/2007</li>
+  <li>Fecha de entrada en vigor: 24/11/2007</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA el anexo indicado, por Real Decreto 1085/2020, de 9 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2020-17274">BOE-A-2020-17274</a>).</li>
+  <li>SE MODIFICA:
+    <ul class="bullet-boe">
+      <li>los arts. 2, 10, 12, 15, anexos I, III y referencias indicadas, por Real Decreto 500/2024, de 21 de mayo de 2024 (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10685">BOE-A-2024-10685</a>).</li>
+      <li>los arts. 2, 4 y 6 y anexos I y V, por Real Decreto 290/2023, de 18 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2023-10396">BOE-A-2023-10396</a>).</li>
+    </ul>
+  </li>
+  <li>SE DICTA DE CONFORMIDAD estableciendo el currículo del ciclo formativo grado superior: Orden ESD/3407/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-19175">BOE-A-2008-19175</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA:
+    <ul class="bullet-boe">
+      <li>los arts. 2, 10, 12, 15, anexos I, III y referencias indicadas, por Real Decreto 500/2024, de 21 de mayo de 2024 (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10685">BOE-A-2024-10685</a>).</li>
+      <li>los arts. 2, 4 y 6 y anexos I y V, por Real Decreto 290/2023, de 18 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2023-10396">BOE-A-2023-10396</a>).</li>
+    </ul>
+  </li>
+  <li>SE DEROGA el anexo indicado, por Real Decreto 1085/2020, de 9 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2020-17274">BOE-A-2020-17274</a>).</li>
+  <li>SE DICTA DE CONFORMIDAD estableciendo el currículo del ciclo formativo grado superior: Orden ESD/3407/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-19175">BOE-A-2008-19175</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DEROGA el Real Decreto 811/1993, de 28 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-1993-20990">BOE-A-1993-20990</a>).</li>
+  <li>DE CONFORMIDAD con Real Decreto 1538/2006, de 15 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2007-92">BOE-A-2007-92</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Análisis</li>
+  <li>Capacitación profesional</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Laboratorios</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

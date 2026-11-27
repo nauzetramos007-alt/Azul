@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-1995-13287 Real Decreto 548/1995, de 7 de abril, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico superior en Dietética." />
+    <title>BOE-A-1995-13287 Real Decreto 548/1995, de 7 de abril, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico superior en Dietética.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-13287"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-1995-13287" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#date_document" content="1995-04-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#number" content="548" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-1995-13287" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#date_document" content="1995-04-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#number" content="548" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/1995/04/07/548"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 548/1995, de 7 de abril, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico superior en Dietética." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="1995-06-02" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/1995/04/07/548/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-1995-13287" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-1995-13287" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-1995-13287" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-1995-13287" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-1995-13287" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-1995-13287" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-1995-13287" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-1995-13287</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-1995-13286"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-1995-13288"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-1995-13287</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 548/1995, de 7 de abril, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico superior en Dietética.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 131, de 2 de junio de 1995, páginas 16164 a 16172 (9 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Ciencia</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-1995-13287</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/1995/04/07/548" title="Permalink ELI">https://www.boe.es/eli/es/rd/1995/04/07/548</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF2">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/1995/06/02/pdfs/A16164-16172.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-1995-13287">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El artículo 35 de la Ley Orgánica, de 3 de octubre, de Ordenación General del Sistema Educativo, determina que corresponde al Gobierno, previa consulta a las Comunidades Autónomas, establecer los títulos correspondientes a los estudios de formación profesional, así como las enseñanzas mínimas de cada uno de ellos. Por otro lado y conforme al artículo 4 de la citada Ley Orgánica, corresponde también al Gobierno fijar los aspectos básicos del currículo o enseñanzas mínimas para todo el Estado, atribuyendo a las Administraciones educativas competentes el establecimiento propiamente dicho del currículo.</p>
+        <p class="parrafo">En cumplimiento de estos preceptos, el Real Decreto 676/1993, de 7 de mayo, ha establecido las directrices generales sobre los títulos y las correspondientes enseñanzas mínimas de formación profesional, definiendo las características básicas de estas enseñanzas, sus objetivos generales, su organización en módulos profesionales, así como diversos aspectos básicos de su ordenación académica. A su vez, en el marco de las directrices establecidas por el citado Real Decreto, el Gobierno, mediante los correspondientes Reales Decretos, está procediendo a establecer los títulos de formación profesional y sus respectivas enseñanzas mínimas.</p>
+        <p class="parrafo">A medida que se vaya produciendo el establecimiento de cada título de formación profesional y de sus correspondientes enseñanzas mínimas lo que se ha llevado a efecto para el título de Técnico superior en Dietética por medio del Real Decreto 536/1995, de 7 de abril, procede que las Administraciones educativas y, en su caso, el Gobierno, como ocurre en el presente Real Decreto, regulen y establezcan el currículo del correspondiente ciclo formativo en sus respectivos ámbitos de competencia.</p>
+        <p class="parrafo">De acuerdo con los principios generales que han de regir la actividad educativa, según el artículo 2 de la reiterada Ley Orgánica 1/1990, el currículo de los ciclos formativos ha de establecerse con carácter flexible y abierto, de modo que permita la autonomía docente de los centros, posibilitando a los profesores adecuar la docencia a las características de los alumnos y al entorno socio-cultural de los centros. Esta exigencia de flexibilidad es particularmente importante en los currículos de los ciclos formativos, que deben establecerse según prescribe el artículo 13 del Real Decreto 676/1993, teniendo en cuenta, además, las necesidades de desarrollo económico, social y de recursos humanos de la estructura productiva del entorno de los centros educativos.</p>
+        <p class="parrafo">El currículo establecido en el presente Real Decreto requiere, pues, un posterior desarrollo en las programaciones elaboradas por el equipo docente del ciclo formativo que concrete la referida adaptación, incorporando principalmente el diseño de actividades de aprendizaje, en particular las relativas al módulo de formación en centro de trabajo, que tengan en cuenta las posibilidades de formación que ofrecen los equipamientos y recursos del centro educativo y de los centros de producción, con los que se establezcan convenios de colaboración para realizar la formación en centro de trabajo.</p>
+        <p class="parrafo">La elaboración de estas programaciones se basará en las enseñanzas establecidas en el presente Real Decreto, tomando en todo caso como referencia la competencia profesional expresada en el correspondiente perfil profesional del título, en concordancia con la principal finalidad del currículo de la formación profesional específica, orientada a proporcionar a los alumnos la referida competencia y la cualificación profesional que les permita resolver satisfactoriamente las situaciones de trabajo relativas a la profesión.</p>
+        <p class="parrafo">Los objetivos de los distintos módulos profesionales, expresados en términos de capacidades terminales y definidos en el Real Decreto que en cada caso establece el título y sus respectivas enseñanzas mínimas, son una pieza clave del currículo. Definen el comportamiento del alumno en términos de los resultados evaluables que se requieren para alcanzar los aspectos básicos de la competencia profesional. Estos aspectos básicos aseguran una cualificación común del titulado, garantía de la validez del título en todo el territorio del Estado y de la correspondencia europea de las cualificaciones. El desarrollo de las referidas capacidades terminales permitirá a los alumnos alcanzar los logros profesionales identificados en las realizaciones y criterios de realización contenidos en cada unidad de competencia.</p>
+        <p class="parrafo">Los criterios de evaluación correspondientes a cada capacidad terminal permiten comprobar el nivel de adquisición de la misma y constituyen la guía y el soporte para definir las actividades propias del proceso de evaluación.</p>
+        <p class="parrafo">Los contenidos del currículo establecidos en el presente Real Decreto son los indispensables para alcanzar las capacidades terminales y tienen por lo general un carácter interdisciplinar derivado de la naturaleza de la competencia profesional asociada al título. El valor y significado en el empleo de cada unidad de competencia y la necesidad creciente de polivalencia funcional y tecnológica del trabajo técnico determinan la inclusión en el currículo de contenidos pertenecientes a diversos campos del saber tecnológico, aglutinados por los procedimientos de producción subyacentes en cada perfil profesional.</p>
+        <p class="parrafo">Los elementos curriculares de cada módulo profesional incluyen por lo general conocimientos relativos a conceptos, procesos, situaciones y procedimientos que concretan el «saber hacer» técnico relativo a la profesión. Las capacidades actitudinales que pretenden conseguirse deben tomar como referencia fundamental las capacidades terminales del módulo de formación en centro de trabajo y las capacidades profesionales del perfil.</p>
+        <p class="parrafo">Por otro lado, los bloques de contenidos no han de interpretarse como una sucesión ordenada de unidades didácticas. Los profesores deberán desarrollarlas y organizarlas conforme a los criterios que, a su juicio, permitan que se adquiera mejor la competencia profesional. Para ello debe tenerse presente que las actividades productivas requieren de la acción, es decir, del dominio de unos modos operativos del «saber hacer». Por esta razón, los aprendizajes de la formación profesional, y en particular de la específica, deben articularse fundamentalmente en torno a los procedimientos que tomen como referencia los procesos y métodos de producción o de prestación de servicios a los que remiten las realizaciones y el dominio profesional expresados en las unidades de competencia del perfil profesional.</p>
+        <p class="parrafo">Asimismo, para que el aprendizaje sea eficaz, debe establecerse también una secuencia precisa entre todos los contenidos que se incluyen en el período de aprendizaje del módulo profesional. Esta secuencia y organización de los demás tipos de contenido en torno a los procedimientos deberá tener como referencia las capacidades terminales de cada módulo profesional.</p>
+        <p class="parrafo">Finalmente, la teoría y la práctica, como elementos inseparables del lenguaje tecnológico y del proceso de enseñanza-aprendizaje, que se integran en los elementos curriculares de cada módulo, según lo dispuesto en el artículo 3 del Real Decreto 676/1993, deben integrarse también en el desarrollo del currículo que realicen los profesores y en la programación del proceso educativo adoptado en el aula.</p>
+        <p class="parrafo">Estas tres orientaciones sobre la forma de organizar el aprendizaje de los contenidos, resulta por lo general, la mejor estrategia metodológica para aprender y comprender significativamente los contenidos de la formación profesional específica.</p>
+        <p class="parrafo">Las competencias profesionales de los títulos de sanidad se refieren a la función de organización de la unidad/gabinete/servicio, a las funciones necesarias para realizar la prestación del servicio: planificación del trabajo diario, obtención de las muestras, preparación y distribución de las mismas y ejecución adecuada de los protocolos técnicos en condiciones de seguridad y calidad requeridas. Evaluación y control de calidad del servicio realizado o prestado a los pacientes/clientes.</p>
+        <p class="parrafo">El conjunto de los títulos profesionales de sanidad pretende cubrir las necesidades de formación correspondientes a niveles de cualificación profesionales del sector sanitario, tanto desde su vertiente pública como desde la empresa privada en los ámbitos profesionales de: atención primaria y comunitaria, atención especializada, salud pública, servicios generales o centrales y productos sanitarios.</p>
+        <p class="parrafo">Las cualificaciones profesionales identificadas y expresadas en los perfiles de los títulos responden a las necesidades de cualificación en el segmento del trabajo técnico de los procesos tecnológicos de: atención primaria, urgencias, unidades de apoyo, consultas externas, hospitalización, unidades especiales, codificación sanitaria, laboratorios clínicos, anatomía patológica, citología, imagen médica, radioterapia, dietética, farmacia, productos ortésicos, protésicos, ortoprotésicos y ayudas técnicas en general y medio ambiente.</p>
+        <p class="parrafo">En su virtud, a propuesta del Ministro de Educación y Ciencia, previo informe del Consejo Escolar del Estado, y previa deliberación del Consejo de Ministros en su reunión del día 7 de abril de 1995,</p>
+        <p class="parrafo">D I S P O N G O :</p>
+        <p class="parrafo">Artículo 1.</p>
+        <p class="parrafo">1. El presente Real Decreto determina el currículo para las enseñanzas de formación profesional vinculadas al título de Técnico superior en Dietética. A estos efectos, la referencia del sistema productivo se establece en el Real Decreto 536/1995, de 7 de abril, por el que se aprueban las enseñanzas mínimas del título. Los objetivos expresados en términos de capacidades y los criterios de evaluación del currículo del ciclo formativo, son los establecidos en el citado Real Decreto.</p>
+        <p class="parrafo">2. Los contenidos del currículo se establecen en el anexo I.</p>
+        <p class="parrafo">3. En el anexo II del presente Real Decreto se determinan los requisitos de espacios e instalaciones que deben reunir los centros educativos para la impartición del presente ciclo formativo.</p>
+        <p class="parrafo">Artículo 2.</p>
+        <p class="parrafo">El presente Real Decreto será de aplicación en el ámbito territorial de gestión del Ministerio de Educación y Ciencia.</p>
+        <p class="parrafo">Artículo 3.</p>
+        <p class="parrafo">Los módulos profesionales de este ciclo formativo se organizarán en dos cursos académicos:</p>
+        <p class="parrafo">1.º Son módulos profesionales del primer curso:</p>
+        <p class="parrafo">a) Organización y gestión del área de trabajo asignada en la unidad/gabinete de dietética.</p>
+        <p class="parrafo">b) Alimentación equilibrada.</p>
+        <p class="parrafo">c) Control alimentario.</p>
+        <p class="parrafo">d) Fisiopatología aplicada a la dietética.</p>
+        <p class="parrafo">e) Relaciones en el entorno de trabajo.</p>
+        <p class="parrafo">f) Formación y orientación laboral.</p>
+        <p class="parrafo">2.º Son módulos profesiones del segundo curso:</p>
+        <p class="parrafo">a) Dietoterapia.</p>
+        <p class="parrafo">b) Microbiología e higiene alimentaria.</p>
+        <p class="parrafo">c) Educación sanitaria y promoción de la salud.</p>
+        <p class="parrafo">d) Formación en centro de trabajo.</p>
+        <p class="parrafo">Disposición adicional única.</p>
+        <p class="parrafo">De acuerdo con las exigencias de organización y metodología de la educación de adultos, tanto en la modalidad de educación presencial como en la de educación a distancia, el Ministerio de Educación y Ciencia podrá adaptar el currículo al que se refiere el presente Real Decreto conforme a las características, condiciones y necesidades de la población adulta.</p>
+        <p class="parrafo">Disposición final primera.</p>
+        <p class="parrafo">El presente Real Decreto será de aplicación supletoria en la Comunidades Autónomas que se encuentren en pleno ejercicio de sus competencias educativas, de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <p class="parrafo">Disposición final segunda.</p>
+        <p class="parrafo">La distribución horaria semanal de los diferentes módulos profesionales que corresponden a este ciclo formativo será establecida por el Ministerio de Educación y Ciencia.</p>
+        <p class="parrafo">Disposición final tercera.</p>
+        <p class="parrafo">El Ministro de Educación y Ciencia dictará las normas pertinentes en materia de evaluación y promoción de los alumnos.</p>
+        <p class="parrafo">Disposición final cuarta.</p>
+        <p class="parrafo">Se autoriza al Ministro de Educación y Ciencia para dictar las disposiciones que sean precisas para la aplicación de lo dispuesto en este Real Decreto.</p>
+        <p class="parrafo">Disposición final quinta.</p>
+        <p class="parrafo">El presente Real Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo">Dado en Madrid a 7 de abril de 1995.</p>
+        <p class="parrafo">JUAN CARLOS R.</p>
+        <p class="parrafo">El Ministro de Educación y Ciencia,</p>
+        <p class="parrafo">GUSTAVO SUAREZ PERTIERRA</p>
+        <p class="parrafo">ANEXO I</p>
+        <p class="parrafo">Módulo profesional 1: organización y gestión del área de trabajo asignada en la Unidad/Gabinete</p>
+        <p class="parrafo">de Dietética</p>
+        <p class="parrafo">CONTENIDOS (duración 95 horas).</p>
+        <p class="parrafo">a) Organización sanitaria general:</p>
+        <p class="parrafo">Estructura del Sistema Sanitario Público en España.</p>
+        <p class="parrafo">Niveles de asistencia y tipo de prestaciones.</p>
+        <p class="parrafo">Estructuras orgánicas y funcionales tipo de instituciones sanitarias: públicas y privadas.</p>
+        <p class="parrafo">Planificación sanitaria: conceptos, etapas, organización de los servicios sanitarios.</p>
+        <p class="parrafo">Indicadores de salud.</p>
+        <p class="parrafo">El equipo de Atención Primaria. Equipo de salud. Salud Comunitaria.</p>
+        <p class="parrafo">Normas de seguridad e higiene aplicada en almacenes de centros sanitarios.</p>
+        <p class="parrafo">b) Organización sanitaria específica:</p>
+        <p class="parrafo">Organización de un departamento de alimentación y nutrición en un hospital.</p>
+        <p class="parrafo">Planificación y organización de las unidades/gabinetes de nutrición, clínica y/o dietética.</p>
+        <p class="parrafo">Relaciones dietética-cocina-hospital. Ratios personal/usuarios.</p>
+        <p class="parrafo">Integración de las unidades/gabinetes de dietética en el sistema de salud.</p>
+        <p class="parrafo">c) Gestión de existencias e inventarios:</p>
+        <p class="parrafo">Sistemas de almacenaje: ventajas e inconvenientes. Control de almacén.</p>
+        <p class="parrafo">Clasificación de medios materiales sanitarios: criterios.</p>
+        <p class="parrafo">Métodos de valoración de existencias.</p>
+        <p class="parrafo">Elaboración de fichas de almacén.</p>
+        <p class="parrafo">Inventarios: clasificación y elaboración.</p>
+        <p class="parrafo">Plan de mantenimiento de equipos e instrumentación.</p>
+        <p class="parrafo">Normas de seguridad e higiene en centros sanitarios.</p>
+        <p class="parrafo">d) Tratamiento de la información/documentación:</p>
+        <p class="parrafo">Documentación clínica: tipos de documentos: intrahospitalarios, extrahospitalarios e intercentros, utilidades y aplicaciones, criterios de cumplimentación, métodos de circulación de la información.</p>
+        <p class="parrafo">Documentación no clínica: tipos de documentos: intrahospitalarios, extrahospitalarios e intercentros, utilidades y aplicaciones, criterios de cumplimentación, métodos de circulación de la información.</p>
+        <p class="parrafo">Documentación relativa a operaciones de compra-venta: propuestas de pedido, albaranes, facturas, notas de abono/cargo, requisitos legales de cumplimentación.</p>
+        <p class="parrafo">Regímenes de aplicación del IVA.</p>
+        <p class="parrafo">e) Aplicaciones informáticas:</p>
+        <p class="parrafo">Uso de aplicaciones informáticas de gestión y control de almacén, facturación y gestión económica.</p>
+        <p class="parrafo">Utilización de paquetes informáticos para la gestión del fichero de pacientes, historias clínicas, etc.</p>
+        <p class="parrafo">Explotación de bases científicas.</p>
+        <p class="parrafo">f) El proceso de atención o prestación del servicio:</p>
+        <p class="parrafo">Objetivos, fases, operaciones y recursos.</p>
+        <p class="parrafo">Análisis de datos e hipótesis de necesidades.</p>
+        <p class="parrafo">La asesoría dietética.</p>
+        <p class="parrafo">La atención sanitaria como proceso de producción.</p>
+        <p class="parrafo">g) Calidad de la prestación del servicio o del producto:</p>
+        <p class="parrafo">La calidad de los servicios sanitarios: calidad óptima, calidad lógica.</p>
+        <p class="parrafo">Evaluación del proceso. Objetivos y actividades de investigación.</p>
+        <p class="parrafo">Evaluación del paciente/cliente.</p>
+        <p class="parrafo">Optimización del rendimiento de control de calidad.</p>
+        <p class="parrafo">h) Conceptos fundamentales de economía sanitaria:</p>
+        <p class="parrafo">Administración en salud pública:</p>
+        <p class="parrafo">La salud según el desarrollo económico social.</p>
+        <p class="parrafo">Instrumentos de política sanitaria: administración sanitaria.</p>
+        <p class="parrafo">Planificación sanitaria:</p>
+        <p class="parrafo">Conceptos. Etapas.</p>
+        <p class="parrafo">Organización de los servicios sanitarios.</p>
+        <p class="parrafo">Módulo profesional 2: alimentación equilibrada</p>
+        <p class="parrafo">CONTENIDOS (duración 320 horas).</p>
+        <p class="parrafo">a) Energía y requerimientos energéticos del ser humano:</p>
+        <p class="parrafo">Termodinámica y Bioenergética: obtención de energía en los organismos vivos, transformaciones energéticas celulares.</p>
+        <p class="parrafo">Determinación del gasto energético: calorimetría, metabolismo basal, balance energético y regulación.</p>
+        <p class="parrafo">Papel biológico de los alimentos: valor calórico, principio de isodinamia, digestibilidad, acción dinámico-específica.</p>
+        <p class="parrafo">b) Procesos bioquímicos fundamentales de los principales nutrientes:</p>
+        <p class="parrafo">Glúcidos: clasificación. Metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">Lípidos: clasificación. Metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">Proteínas: clasificación. Metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">Vitaminas: clasificación. Metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">Agua: clasificación. Metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">Elementos minerales.</p>
+        <p class="parrafo">Electrólitos (Na, K, Cl): metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">Macroelementos (Mg, Ca, P, Fe, F, I, S): metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">Microelementos (Mn, Cu, Se, Co, Zn, Cr, Mo): metabolismo. Funciones. Necesidades.</p>
+        <p class="parrafo">c) Características bromatológicas de los alimentos:</p>
+        <p class="parrafo">Leche y derivados.</p>
+        <p class="parrafo">Carnes, pescados, crustáceos y moluscos.</p>
+        <p class="parrafo">Huevos y derivados.</p>
+        <p class="parrafo">Legumbres, tubérculos y frutos secos.</p>
+        <p class="parrafo">Hortalizas, verduras, frutas y derivados.</p>
+        <p class="parrafo">Cereales y derivados.</p>
+        <p class="parrafo">Aceites y grasas.</p>
+        <p class="parrafo">Edulcorantes naturales.</p>
+        <p class="parrafo">Condimentos y especias.</p>
+        <p class="parrafo">Aguas. Bebidas estimulantes, alcohólicas y no alcohólicas.</p>
+        <p class="parrafo">d) Necesidades y recomendaciones nutricionales:</p>
+        <p class="parrafo">Aportes dietéticos recomendados: elaboración de recomendaciones, utilización de las recomendaciones.</p>
+        <p class="parrafo">Tablas de composición de alimentos: composición y estructura de las tablas, utilización de las tablas.</p>
+        <p class="parrafo">e) Valoración del estado nutricional de las personas:</p>
+        <p class="parrafo">Estimación de requerimientos energéticos normales:</p>
+        <p class="parrafo">Clasificación y fundamento científico de los métodos empleados.</p>
+        <p class="parrafo">Evaluación de la especificidad de su utilización.</p>
+        <p class="parrafo">Estimación del estado nutricional proteico-calórico:</p>
+        <p class="parrafo">Tablas de crecimiento: tipos, fundamento científico y aplicaciones.</p>
+        <p class="parrafo">Medida de compartimientos corporales:</p>
+        <p class="parrafo">Medidas antropométricas.</p>
+        <p class="parrafo">Determinaciones analíticas.</p>
+        <p class="parrafo">Estimación de la ingesta: estimación de los requerimientos proteicos, estimación de los requerimientos lipídicos, confección de dietas equilibradas, criterios de calidad de una dieta.</p>
+        <p class="parrafo">f) Digestión, absorción y metabolismo:</p>
+        <p class="parrafo">Mecanismos de la secreción ácida.</p>
+        <p class="parrafo">Estímulo e inhibición de la secreción ácida.</p>
+        <p class="parrafo">Secreción intestinal.</p>
+        <p class="parrafo">Procesos digestivos intestinales: absorción de nutrientes.</p>
+        <p class="parrafo">La defecación. Composición de las heces.</p>
+        <p class="parrafo">g) Alimentación equilibrada:</p>
+        <p class="parrafo">Ciclos de crecimiento y desarrollo humano.</p>
+        <p class="parrafo">Alimentación equilibrada del adulto sano.</p>
+        <p class="parrafo">Variaciones de la alimentación según edad y estado fisiológico:</p>
+        <p class="parrafo">Alimentación: durante el embarazo, durante la lactancia, durante la menopausia, en el lactante, en el niño, en el adolescente, en el adulto, en el anciano, en el deporte.</p>
+        <p class="parrafo">Formas alternativas de alimentación. Tipos y características de las dietas.</p>
+        <p class="parrafo">h) Alimentación colectiva:</p>
+        <p class="parrafo">Comportamiento alimentario: valor simbólico de los alimentos, factores socioculturales que influyen en la alimentación, factores personales que influyen en la alimentación, patrón alimentario.</p>
+        <p class="parrafo">Consejo nutricional familiar.</p>
+        <p class="parrafo">Restauración colectiva.</p>
+        <p class="parrafo">Características específicas de la alimentación colectiva.</p>
+        <p class="parrafo">i) Aplicaciones informáticas:</p>
+        <p class="parrafo">Características y especificaciones de utilización de programas específicos para el cálculo y adaptación de necesidades nutritivas en los diferentes estados fisiológicos.</p>
+        <p class="parrafo">Características y especificaciones de utilización de programas específicos para la elaboración de dietas.</p>
+        <p class="parrafo">Módulo profesional 3: dietoterapia</p>
+        <p class="parrafo">CONTENIDOS (duración 240 horas).</p>
+        <p class="parrafo">a) Conceptos y alcance de la Dietoterapia:</p>
+        <p class="parrafo">Parámetros nutricionales modificados en una dieta terapéutica.</p>
+        <p class="parrafo">Clasificación general de dietas terapéuticas.</p>
+        <p class="parrafo">Criterios de administración.</p>
+        <p class="parrafo">Parámetros de evaluación de la calidad de la asistencia.</p>
+        <p class="parrafo">Interacciones medicamentos-nutrientes: factores generales implicados, efectos de los medicamentos sobre los nutrientes, efectos de los nutrientes sobre los medicamentos.</p>
+        <p class="parrafo">Alergia alimentaria: definición y características, mecanismos de actuación, reacciones pseudoalérgicas, alergia alimentaria versus intolerancia alimentaria.</p>
+        <p class="parrafo">Nutrición y alcohol: alcohol, órganos digestivos y metabolismo intermediario, malnutrición en el alcoholismo.</p>
+        <p class="parrafo">b) Dietas generales con características modificadas:</p>
+        <p class="parrafo">Modificaciones energéticas: dietas hipoenergéticas, dietas hiperenergéticas.</p>
+        <p class="parrafo">Modificaciones en textura: dietas blandas, dietas líquidas.</p>
+        <p class="parrafo">c) Dietas adaptadas a situaciones fisiopatológicas. Tipos de dietas y sus indicaciones:</p>
+        <p class="parrafo">Dietas con modificaciones en los carbohidratos: dietas en la diabetes, dietas en la malabsorción y otras anomalías metabólicas de los carbohidratos, dieta exenta de carbohidratos osmóticamente activos, dieta rica en fibra, dieta pobre en fibra, aplicaciones de carbohidratos específicos en dietoterapia.</p>
+        <p class="parrafo">Dietas con modificación de lípidos: dieta de protección biliopancreática, dietas pobres en grasa y colesterol, dietas en hiperlipoproteinemias, uso de triglicéridos de cadena media en dietoterapia.</p>
+        <p class="parrafo">Dietas con modificaciones en proteínas y otras sustancias nitrogenadas: dietas hipoproteicas, dieta exenta de gluten, dietas con restricciones de aminoácidos específicos, dietas con restricción de purinas, dietas hiperproteicas, aplicaciones de los aminoácidos esenciales y análogos en dietoterapia.</p>
+        <p class="parrafo">Dietas con modificación en elementos minerales: dieta hiposódica, dieta con restricción de K, dieta con restricción de Ca, dieta con restricción de Cu. Suplementos vitamínicos y megavitaminoterapia: indicaciones de la terapéutica vitamínica a dosis masivas, hipervitaminosis y sus peligros, vitaminoides.</p>
+        <p class="parrafo">Dietas en patologías específicas del aparato digestivo: dietas en patología oral y faríngea, dietas en patología esofágica, dietas en patología gástrica, dietas en patología hilio-hepática, dietas en patología pancreática, dietas en patología intestinal.</p>
+        <p class="parrafo">Dietas en patologías específicas del riñón y vías urinarias: dieta en la litiasis renal, dieta en la insuficiencia renal, dieta en la hemodiálisis, dieta en la diálisis peritoneal continua ambulatoria, dieta en el trasplante renal.</p>
+        <p class="parrafo">Dietas en patologías específicas cardiacas e hipertensión: dieta en la insuficiencia cardiaca, dieta en la hipertensión.</p>
+        <p class="parrafo">Dietas en patología respiratoria: alteraciones metabólicas originadas en la insuficiencia respiratoria, tratamiento dietético.</p>
+        <p class="parrafo">Dietas en enfermedades carenciales: anemias, hipovitaminosis.</p>
+        <p class="parrafo">Dietas del paciente oncológico: desnutrición y cáncer, alimentación en procesos cancerosos, aplicaciones dietéticas en oncología.</p>
+        <p class="parrafo">Dietas en cirugía: consecuencias fisiopatológicas del acto quirúrgico, dietética en el preoperatorio, dietéticas en el postoperatorio.</p>
+        <p class="parrafo">d) Dietas en situaciones especiales. Tipos de dietas y sus indicaciones:</p>
+        <p class="parrafo">Dietas para pruebas analíticas con finalidad diagnóstica: dieta para la investigación de hemorragias ocultas, dieta para la prueba de la tolerancia oral a la glucosa, dieta para exploraciones radiológicas y gastroenterológicas, dietas para determinaciones endocrinológicas.</p>
+        <p class="parrafo">Dietas a través de sonda nasogástrica y nutrición enteral: nutrición enteral, tipos de alimentos administrables a través de sonda nasogástrica, riesgos asociados.</p>
+        <p class="parrafo">Nutrición parenteral: situaciones fisiopatológicas que la requieren, riesgos asociados. Medidas preventivas necesarias, tipos de nutrientes y formas de administración.</p>
+        <p class="parrafo">Módulo profesional 4: control alimentario</p>
+        <p class="parrafo">CONTENIDOS (duración 190 horas).</p>
+        <p class="parrafo">a) Reglamentación alimentaria:</p>
+        <p class="parrafo">Códex alimentarius. Código alimentario español.</p>
+        <p class="parrafo">Reglamentaciones técnico sanitarias.</p>
+        <p class="parrafo">Tipos de contaminantes.</p>
+        <p class="parrafo">b) Calidad y características organolépticas de los alimentos:</p>
+        <p class="parrafo">Criterios de calidad y factores que influyen en la calidad del alimento.</p>
+        <p class="parrafo">Métodos de evaluación de la calidad. Evaluación subjetiva y objetiva.</p>
+        <p class="parrafo">Control de calidad y muestreo.</p>
+        <p class="parrafo">c) Agentes y mecanismos de transformación de los alimentos:</p>
+        <p class="parrafo">Transformaciones de los principales sistemas bioquímicos alimentarios durante los tratamientos.</p>
+        <p class="parrafo">Alteraciones en los alimentos de origen microbiano.</p>
+        <p class="parrafo">Alteraciones de los alimentos por: oxidación de lípidos, pardeamiento no enzimático, pardeamiento enzimático.</p>
+        <p class="parrafo">d) Técnicas de control y muestreo en alimentos:</p>
+        <p class="parrafo">Puntos críticos y factores de riesgo asociados.</p>
+        <p class="parrafo">Diagramas de flujo de los alimentos: producción, transformación, consumo.</p>
+        <p class="parrafo">Alteraciones bioquímicas y bromatológicas de los alimentos: parámetros analíticos, interpretación de resultados analíticos.</p>
+        <p class="parrafo">Obtención de muestras: equipos y aparatos, reactivos y materiales, medios de transporte, productos conservantes.</p>
+        <p class="parrafo">e) Calidad alimentaria:</p>
+        <p class="parrafo">Grupos alimentarios: composición química, criterios analíticos, criterios organolépticos: color, textura, propiedades coloidales, reología, sabor y aroma.</p>
+        <p class="parrafo">f) Análisis físico-químicos básicos de alimentos («in situ»):</p>
+        <p class="parrafo">Técnicas instrumentales básicas: prestaciones y características de los equipos, calibración y mantenimiento de los equipos e instrumentos.</p>
+        <p class="parrafo">Técnicas químicas simples (Ph, electrodos selectivos).</p>
+        <p class="parrafo">Técnicas bioquímicas (microcolumnas cromatográficas).</p>
+        <p class="parrafo">Técnicas inmunológicas elementales.</p>
+        <p class="parrafo">Módulo profesional 5: microbiología e higiene</p>
+        <p class="parrafo">alimentaria</p>
+        <p class="parrafo">CONTENIDOS (duración 240 horas).</p>
+        <p class="parrafo">a) Microbiología y alimentos:</p>
+        <p class="parrafo">Principios generales de Microbiología aplicada a la alimentación.</p>
+        <p class="parrafo">Microbiología aplicada: técnicas de muestreo, recuento general de microorganismos, detección y enumeración de bacterias indicadoras, detección de patógenos: alteraciones que producen, examen microbiológico de alimentos específicos, microorganismos beneficiosos: fermentaciones, mohos superficiales.</p>
+        <p class="parrafo">Microbiología industrial.</p>
+        <p class="parrafo">Equipos y «kits» de análisis microbiológico rápido.</p>
+        <p class="parrafo">b) Toxicología alimentaria:</p>
+        <p class="parrafo">Evaluación de la toxicidad de los alimentos.</p>
+        <p class="parrafo">Sustancias tóxicas naturales.</p>
+        <p class="parrafo">Sustancias tóxicas de origen químico.</p>
+        <p class="parrafo">Sustancias tóxicas derivadas del uso de aditivos y/o técnicas de conservación.</p>
+        <p class="parrafo">Infecciones e intoxicaciones alimentarias.</p>
+        <p class="parrafo">c) Sistemas y métodos de conservación de productos alimenticios:</p>
+        <p class="parrafo">Principios fundamentales, procedimientos, materiales y aplicaciones: tratamientos físicos: frío, calor, deshidratación, radiaciones físicas; tratamientos químicos: sin modificación organoléptica, con modificación organoléptica.</p>
+        <p class="parrafo">Modificaciones que sufren los alimentos durante el período de almacenamiento: producidos por la luz, la temperatura y el grado de humedad.</p>
+        <p class="parrafo">Embalaje de productos alimentarios: vidrio, materias plásticas y metal.</p>
+        <p class="parrafo">d) Procedimientos y métodos de manipulación de productos alimenticios:</p>
+        <p class="parrafo">Tecnología de obtención y distribución de alimentos.</p>
+        <p class="parrafo">Procedimientos de preelaboración: pelado, descascarillado, troceado, extrusionado, exprimido, congelado, refrigerado; despiece del vacuno, ovino y porcino.</p>
+        <p class="parrafo">Procedimientos de elaboración: acción del calor directo, acción del calor indirecto, acción del frío, técnicas al vacío.</p>
+        <p class="parrafo">Regeneración de productos alimentarios: técnicas de rehidratación, técnicas de reconstitución, técnicas de descongelación, principios, medios y sus aplicaciones.</p>
+        <p class="parrafo">Fundamentos técnicos de los procedimientos.</p>
+        <p class="parrafo">Medios materiales que precisan.</p>
+        <p class="parrafo">Aplicaciones y variaciones dietético-nutritivas que se producen en los alimentos durante su proceso de manipulación.</p>
+        <p class="parrafo">e) Principios de tecnología culinaria:</p>
+        <p class="parrafo">Características y efectos sobre los alimentos de los procedimientos culinarios: técnicas tradicionales: cocción, asado, fritura, estofado; técnicas no tradicionales: vacío, microondas.</p>
+        <p class="parrafo">Características especiales de los procesos culinarios en cocina de colectivos.</p>
+        <p class="parrafo">f) Higiene y limpieza de instalaciones:</p>
+        <p class="parrafo">Manipuladores de alimentos: reglamentación, condiciones higiénico-sanitarias personales, hábitos higiénicos de trabajo.</p>
+        <p class="parrafo">Limpieza de locales e instalaciones.</p>
+        <p class="parrafo">Instalaciones metálicas y corrosión.</p>
+        <p class="parrafo">Tratamiento del agua en función de su utilización.</p>
+        <p class="parrafo">Desinfección del agua y de las instalaciones.</p>
+        <p class="parrafo">g) Métodos de higienización de alimentos:</p>
+        <p class="parrafo">Por acción del calor: UHT, esterilización, tyndalización, pasteurización.</p>
+        <p class="parrafo">Por acción del frío: congelación, refrigeración.</p>
+        <p class="parrafo">Por acción de productos químicos: ácidos, bases.</p>
+        <p class="parrafo">Módulo profesional 6: educación sanitaria y promoción de la salud CONTENIDOS (duración 160 horas).</p>
+        <p class="parrafo">a) Salud pública:</p>
+        <p class="parrafo">Conceptos generales: concepto de salud, Salud Pública, conceptos afines, Medicina Preventiva, Medicina Social.</p>
+        <p class="parrafo">Metodología sanitaria:</p>
+        <p class="parrafo">Fundamentos de la metodología sanitaria.</p>
+        <p class="parrafo">Epidemiología: concepto, partes, etapas de la metodología epidemiológica, vigilancia epidemiológica.</p>
+        <p class="parrafo">b) Estudio de la población:</p>
+        <p class="parrafo">La Demografía como auxiliar de la Epidemiología y la Salud Pública: estructura y dinámica de poblaciones, fuentes de los datos demográficos, factores demográficos.</p>
+        <p class="parrafo">Diagnóstico de salud de la comunidad: indicadores y medidas del estado de salud: incidencia y prevalencia, índice de salud-enfermedad.</p>
+        <p class="parrafo">Clasificación de los indicadores de salud: según la OMS, de exposición, de protección, de resultados.</p>
+        <p class="parrafo">Factores de riesgo: definición y propiedades de los factores de riesgo: definición y propiedades, riesgos sinérgicos y riesgos competitivos, cálculo de porcentajes de riesgo relativo/riesgo absoluto.</p>
+        <p class="parrafo">Estudio de causalidad epidemiológica.</p>
+        <p class="parrafo">c) Medio ambiente social como factor influyente en el estado de salud:</p>
+        <p class="parrafo">Elementos de sociología: conceptos fundamentales, estrato y clases sociales, movilidad social, indicadores de nivel de vida.</p>
+        <p class="parrafo">La familia, el domicilio y su influencia en la salud.</p>
+        <p class="parrafo">Patogénesis socioeconómica. d) Tecnología educativa:</p>
+        <p class="parrafo">Técnicas de grupo aplicadas a la educación: conferencia, trabajo en grupo: pequeño, mediano y grande; comisiones de trabajo, seminarios, estudio de casos.</p>
+        <p class="parrafo">Medios audiovisuales y su aplicación a la educación sanitaria: TV, vídeo, diapositivas, transparencias.</p>
+        <p class="parrafo">Recursos didácticos en educación de la salud: bases de información y programas generales de atención.</p>
+        <p class="parrafo">Procedimientos y estrategias de planificación y evaluación de actividades de formación.</p>
+        <p class="parrafo">e) Técnicas de investigación social. Características y aplicaciones:</p>
+        <p class="parrafo">Técnicas de observación: controlada, no controlada, interna, externa.</p>
+        <p class="parrafo">Sociometría: sociogramas, test sociométricos.</p>
+        <p class="parrafo">Experimentación: experimento provocado, controlado.</p>
+        <p class="parrafo">Escalas sociométricas.</p>
+        <p class="parrafo">Cuestionarios.</p>
+        <p class="parrafo">Entrevistas.</p>
+        <p class="parrafo">f) Aplicaciones informáticas:</p>
+        <p class="parrafo">Características y especificaciones de utilización de programas de cálculo estadísticos y proceso de datos.</p>
+        <p class="parrafo">Características y especificaciones de aplicación de programas para la elaboración de gráficos y tablas de resultados.</p>
+        <p class="parrafo">Módulo profesional 7: fisiopatología aplicada</p>
+        <p class="parrafo">a la Dietética</p>
+        <p class="parrafo">CONTENIDOS (duración 225 horas).</p>
+        <p class="parrafo">a) Digestión, absorción y metabolismo:</p>
+        <p class="parrafo">Organos digestivos: resumen de su estructura y tiempos de tránsito.</p>
+        <p class="parrafo">Digestión: digestión bucal: motilidad, secreción, deglución; digestión gástrica: motilidad, jugo gástrico, regulación de secreción; digestión intestinal: motilidad, secreciones, regulación de secreción; función excretora del hígado, jugo pancreático, intestino grueso: motilidad, formación de heces, defecación.</p>
+        <p class="parrafo">Absorción: glúcidos, lípidos, proteínas, agua y sustancias minerales.</p>
+        <p class="parrafo">Metabolismo: mecanismos de integración corporal, hormonas, regulación y contrarregulación, sistema hipotálamo-hipofisario, hormonas peptídicas, hormonas esteroideas, metabolismo hidrocarbonado, hormonas pancreáticas, hormonas tiroideas, metabolismo del Ca, corteza suprarrenal, glucocorticoides, equilibrio ácido-base, equilibrio hidrosalino, mecanismos y control de hambre-saciedad.</p>
+        <p class="parrafo">b) Fisiopatología de los procesos metabólicos:</p>
+        <p class="parrafo">Fisiopatología del metabolismo graso: lipogénesis, dislipemias, lipoidosis, lipodistrofias.</p>
+        <p class="parrafo">Fisiopatología del metabolismo glucídico: enzimopatías glicídicas, hiperglucemias: diabetes y S. de intolerancia a la glucosa; hipoglucemias.</p>
+        <p class="parrafo">Fisiopatología del metabolismo proteico: disproteinemias, hipoproteinemias y paraproteinemias, nucleoproteínas y ácido úrico, aminoácidos.</p>
+        <p class="parrafo">Fisiopatología del metabolismo vitamínico: hipovitaminosis, hipervitaminosis.</p>
+        <p class="parrafo">Obesidad y delgadez.</p>
+        <p class="parrafo">c) Fisiopatología de los síndromes «constitucionales»:</p>
+        <p class="parrafo">Etiopatogenia de los síndromes «constitucionales»: síndrome infeccioso febril, síndrome neoplásico, síndrome inmunodeficiente, alteraciones hereditarias.</p>
+        <p class="parrafo">Repercusiones nutritivas.</p>
+        <p class="parrafo">d) Fisiopatología del aparago digestivo:</p>
+        <p class="parrafo">Etiopatogenia de los síndromes y enfermedades más frecuentes en: cavidad oral, esófago/estómago, intestino delgado, colon, pancreas exocrino, hígado y vía biliar.</p>
+        <p class="parrafo">Repercusiones nutritivas.</p>
+        <p class="parrafo">e) Fisiopatología de otros aparatos y sistemas:</p>
+        <p class="parrafo">Etiopatogenia de los síndromes y enfermedades más frecuentes en: sistema endocrino, aparato renal, sistema sanguíneo, sistema cardio-circulatorio, aparato respiratorio, aparato locomotor, sistema nervioso.</p>
+        <p class="parrafo">Módulo profesional 8: relaciones en el entorno</p>
+        <p class="parrafo">de trabajo</p>
+        <p class="parrafo">CONTENIDOS (duración 65 horas).</p>
+        <p class="parrafo">a) La comunicación en la empresa:</p>
+        <p class="parrafo">Producción de documentos en los cuales se contengan las tareas asignadas a los miembros de un equipo.</p>
+        <p class="parrafo">Comunicación oral de instrucciones para la consecución de unos objetivos.</p>
+        <p class="parrafo">Tipos de comunicación: oral/escrita, formal/informal, ascendente/descendente/horizontal.</p>
+        <p class="parrafo">Etapas de un proceso de comunicación: emisores, transmisores, canales, mensajes, receptores, decodificadores, «feedback».</p>
+        <p class="parrafo">Redes de comunicación, canales y medios.</p>
+        <p class="parrafo">Dificultades/barreras en la comunicación: el arco de distorsión, los filtros, las personas, el código de racionalidad.</p>
+        <p class="parrafo">Recursos para manipular los datos de la percepción estereotipos, efecto halo, proyección, expectativas, percepción selectiva, defensa perceptiva.</p>
+        <p class="parrafo">La comunicación generadora de comportamientos.</p>
+        <p class="parrafo">Comunicación como fuente de crecimiento.</p>
+        <p class="parrafo">El control de la información. La información como función de dirección.</p>
+        <p class="parrafo">b) Negociación:</p>
+        <p class="parrafo">Concepto y elementos.</p>
+        <p class="parrafo">Estrategias de negociación.</p>
+        <p class="parrafo">Estilos de influencia.</p>
+        <p class="parrafo">c) Solución de problemas y toma de decisiones:</p>
+        <p class="parrafo">Resolución de situaciones conflictivas originadas como consecuencia de las relaciones en el entorno de trabajo.</p>
+        <p class="parrafo">Proceso para la resolución de problemas: enunciado, especificación, diferencias, cambios, hipótesis, posibles causas, causa más probable.</p>
+        <p class="parrafo">Factores que influyen en una decisión: la dificultad del tema, las actitudes de las personas que intervienen en la decisión.</p>
+        <p class="parrafo">Métodos más usuales para la toma de decisiones en grupo: consenso, mayoría.</p>
+        <p class="parrafo">Fases en la toma de decisiones: enunciado, objetivos, clasificación, búsqueda de alternativas, evaluación, elección tentativa, consecuencias adversas, riesgos, probabilidad, gravedad, elección final.</p>
+        <p class="parrafo">d) Estilos de mando:</p>
+        <p class="parrafo">Dirección y/o liderazgo: definición, papel de mando.</p>
+        <p class="parrafo">Estilos de dirección: «laissez-faire», paternalista, burocrático, autocrático, democrático.</p>
+        <p class="parrafo">Teorías, enfoques del liderazgo: Teoría del «gran hombre», Teoría de los rasgos, enfoque situacional, enfoque funcional, enfoque empírico, etc.</p>
+        <p class="parrafo">La Teoría del liderazgo situacional de Paul Hersay.</p>
+        <p class="parrafo">e) Conducción/dirección de equipos de trabajo:</p>
+        <p class="parrafo">Aplicación de las técnicas de dinamización y dirección de grupos.</p>
+        <p class="parrafo">Etapas de una reunión.</p>
+        <p class="parrafo">Tipos de reuniones.</p>
+        <p class="parrafo">Técnicas de dinámica y dirección de grupos.</p>
+        <p class="parrafo">Tipología de los participantes.</p>
+        <p class="parrafo">Preparación de la reunión.</p>
+        <p class="parrafo">Desarrollo de la reunión.</p>
+        <p class="parrafo">Los problemas de las reuniones.</p>
+        <p class="parrafo">f) La motivación en el entorno laboral:</p>
+        <p class="parrafo">Definición de la motivación.</p>
+        <p class="parrafo">Principales teorías de motivación: MacGregor, Maslow, Stogdell, Herzberg, McClelland, Teoría de la equidad, etc.</p>
+        <p class="parrafo">Diagnóstico de factores motivacionales: motivo de logro, locus control.</p>
+        <p class="parrafo">Módulo profesional 9: formación y orientación laboral</p>
+        <p class="parrafo">CONTENIDOS (duración 65 horas).</p>
+        <p class="parrafo">a) Salud laboral:</p>
+        <p class="parrafo">Condiciones de trabajo y seguridad. Salud laboral y calidad de vida. El medio ambiente y su conservación.</p>
+        <p class="parrafo">Factores de riesgo: físicos, químicos, biológicos, organizativos. Medidas de prevención y protección.</p>
+        <p class="parrafo">Técnicas aplicadas de la organización «segura» del trabajo.</p>
+        <p class="parrafo">Técnicas generales de prevención/protección. Análisis, evaluación y propuesta de actuaciones.</p>
+        <p class="parrafo">Casos prácticos.</p>
+        <p class="parrafo">Prioridades y secuencias de actuación en caso de accidentes.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios: consciencia/inconsciencia, reanimación cardiopulmonar, traumatismos, salvamento y transporte de accidentados.</p>
+        <p class="parrafo">b) Legislación y relaciones laborales:</p>
+        <p class="parrafo">Derecho laboral: normas fundamentales.</p>
+        <p class="parrafo">La relación laboral. Modalidades de contratación, salarios e incentivos. Suspensión y extinción del contrato.</p>
+        <p class="parrafo">Seguridad Social y otras prestaciones.</p>
+        <p class="parrafo">Organos de representación.</p>
+        <p class="parrafo">Convenio colectivo. Negociación colectiva.</p>
+        <p class="parrafo">c) Orientación e inserción socio-laboral:</p>
+        <p class="parrafo">El mercado laboral. Estructura. Perspectivas del entorno.</p>
+        <p class="parrafo">El proceso de búsqueda de empleo: fuentes de información, mecanismos de oferta-demanda, procedimientos y técnicas.</p>
+        <p class="parrafo">Iniciativas para el trabajo por cuenta propia. Trámites y recursos de constitución de pequeñas empresas.</p>
+        <p class="parrafo">Recursos de auto-orientación profesional. Análisis y evaluación del propio potencial profesional y de los intereses personales. La superación de hábitos sociales discriminatorios. Elaboración de itinerarios formativos/profesionalizadores. La toma de decisiones.</p>
+        <p class="parrafo">d) Principios de economía:</p>
+        <p class="parrafo">Variables macroeconómicas. Indicadores socioeconómicos. Sus interrelaciones.</p>
+        <p class="parrafo">Economía de mercado: oferta y demanda, mercados competitivos.</p>
+        <p class="parrafo">Relaciones socioeconómicas internacionales: UE.</p>
+        <p class="parrafo">e) Economía y organización de la empresa:</p>
+        <p class="parrafo">Actividad económica de la empresa: criterios de clasificación.</p>
+        <p class="parrafo">La empresa: tipos de modelos organizativos. Areas funcionales. Organigramas.</p>
+        <p class="parrafo">Funcionamiento económico de la empresa:</p>
+        <p class="parrafo">Patrimonio de la empresa.</p>
+        <p class="parrafo">Obtención de recursos: financiación propia, financiación ajena.</p>
+        <p class="parrafo">Interpretación de estados de cuentas anuales.</p>
+        <p class="parrafo">Costes fijos y variables.</p>
+        <p class="parrafo">Módulo profesional de formación en centro de trabajo</p>
+        <p class="parrafo">CONTENIDOS (duración 400 horas).</p>
+        <p class="parrafo">a) Información/documentación de los servicios/ unidades/departamentos de dietética:</p>
+        <p class="parrafo">Documentación sanitaria del servicio/unidad de dietética.</p>
+        <p class="parrafo">Documentación técnico/sanitaria de la empresa.</p>
+        <p class="parrafo">Organización estructural de la empresa/servicio/ unidad.</p>
+        <p class="parrafo">Protocolos de actuación del servicio/unidad/empresa.</p>
+        <p class="parrafo">b) Realización de dietas adaptadas a individuos o colectivos sin patología evidente:</p>
+        <p class="parrafo">Realización de la historia dietética.</p>
+        <p class="parrafo">Selección y calibración de los equipos/aparatos de somatometría.</p>
+        <p class="parrafo">Obtención de los parámetros somatométricos del cliente, necesarios para evaluar su estado nutricional.</p>
+        <p class="parrafo">Determinación del valor de ingesta y su distribución temporal.</p>
+        <p class="parrafo">Elaboración de la dieta ajustada a las necesidades del cliente.</p>
+        <p class="parrafo">Información al cliente sobre las peculiaridades de la dieta y las recomendaciones necesarias para el correcto seguimiento.</p>
+        <p class="parrafo">Determinación de la secuencia temporal de los controles que hay que realizar para comprobar el seguimiento de la misma por parte del cliente.</p>
+        <p class="parrafo">c) Realización de dietas adaptadas a individuos con patologías específicas en función de los protocolos de dietas al uso en la unidad/gabinete:</p>
+        <p class="parrafo">Realización de la historia dietética.</p>
+        <p class="parrafo">Selección y calibración de los equipos/aparatos de somatometría.</p>
+        <p class="parrafo">Obtención de los parámetros somatométricos del paciente, necesarios para evaluar su estado nutricional.</p>
+        <p class="parrafo">Determinación del valor de ingesta y su distribución temporal.</p>
+        <p class="parrafo">Elaboración de la dieta ajustada, en función de la prescripción facultativa y las necesidades del paciente.</p>
+        <p class="parrafo">Información al paciente sobre las peculiaridades de la dieta y las recomendaciones necesarias para el correcto seguimiento.</p>
+        <p class="parrafo">Determinación de la secuencia temporal de los controles que hay que realizar para comprobar el seguimiento de la misma por parte del paciente.</p>
+        <p class="parrafo">Comunicación al facultativo, si procede, de los cambios o modificaciones observados durante los controles efectuados sobre el seguimiento de la dieta.</p>
+        <p class="parrafo">d) Obtención de muestras de alimentos, en las condiciones adecuadas, para su análisis preliminar «in situ» o su remisión al laboratorio correspondiente:</p>
+        <p class="parrafo">Selección y calibración del material apropiado según los protocolos de trabajo.</p>
+        <p class="parrafo">Selección de los puntos de muestreo según los criterios de puntos críticos y los requisitos establecidos.</p>
+        <p class="parrafo">Obtención de muestras de alimentos, en cantidad y calidad suficiente, identificándolas adecuadamente.</p>
+        <p class="parrafo">Realización de análisis «in situ» de muestras de alimentos.</p>
+        <p class="parrafo">Remisión de muestras de alimentos al laboratorio.</p>
+        <p class="parrafo">Información de los resultados, aplicando el procedimiento establecido.</p>
+        <p class="parrafo">e) Supervisión de las etapas del proceso de recepción, conservación y manipulación de alimentos en una empresa y/o institución sanitaria:</p>
+        <p class="parrafo">Selección de las normas de manipulación de alimentos que debe cumplir el personal del establecimiento, en sus diferentes puestos de trabajo.</p>
+        <p class="parrafo">Prescripción del tratamiento higiénico que se debe efectuar en función del tipo de alimentos que se manipulan.</p>
+        <p class="parrafo">Determinación de la calidad alimentaria de los productos en el momento de su recepción, rechazando razonadamente los que no cumplan los criterios establecidos por la empresa/institución.</p>
+        <p class="parrafo">Identificación de los aditivos alimenticios necesarios en función de los tipos de alimentos que se consumen y el uso al que van destinados.</p>
+        <p class="parrafo">Definición de los procesos de transformación de alimentos en función del colectivo de referencia al que dan servicio.</p>
+        <p class="parrafo">f) Realización de actividades de información sanitaria/alimentaria a personas y/o colectivos:</p>
+        <p class="parrafo">Selección y preparación de documentación y materiales de apoyo en actividades de información sanitaria en relación al consumo de productos alimentarios con aditivos.</p>
+        <p class="parrafo">Planificación de charlas con colectivos de consumidores, sobre la presentación, el envasado, etiquetado y los fraudes alimentarios más frecuentes.</p>
+        <p class="parrafo">Determinación de los criterios básicos que deben conocer los consumidores para poder planificarse una alimentación equilibrada.</p>
+        <p class="parrafo">ANEXO II</p>
+        <p class="parrafo">Requisitos de espacios e instalaciones necesarios para poder impartir el currículo del ciclo formativo de técnico superior en Dietética De conformidad con la disposición final segunda del Real Decreto 536/1995, de 7 de abril, por el que se establece el título de Técnico superior en Dietética, los requisitos de espacios e instalaciones de dicho ciclo formativo son:</p>
+        <p class="parrafo">Espacio formativo / Superficie - m2 / Grado de utilización - Porcentaje</p>
+        <p class="parrafo">Taller/laboratorio  / 120 / 30</p>
+        <p class="parrafo">Aula polivalente  /  60 / 70</p>
+        <p class="parrafo">El «grado de utilización» expresa en tanto por ciento la ocupación del espacio, por un grupo de alumnos, prevista para la impartición del ciclo formativo.</p>
+        <p class="parrafo">En el margen permitido por el «grado de utilización», los espacios formativos establecidos pueden ser ocupados por otros grupos de alumnos que cursen el mismo u otros ciclos formativos, u otras etapas educativas.</p>
+        <p class="parrafo">En todo caso, las actividades de aprendizaje asociadas a los espacios formativos (con la ocupación expresada por el grado de utilización) podrán realizarse en superficies utilizadas también para otras actividades formativas afines.</p>
+        <p class="parrafo">No debe interpretarse que los diversos espacios formativos identificados deban diferenciarse necesariamente mediante cerramientos.</p>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 07/04/1995</li>
+  <li>Fecha de publicación: 02/06/1995</li>
+  <li>Fecha de entrada en vigor: 03/06/1995</li>
+</ul>
+<h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>Real Decreto 536/1995, de 7 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-1995-13285">BOE-A-1995-13285</a>).</li>
+      <li>Real Decreto 676/1993, de 7 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-1993-13322">BOE-A-1993-13322</a>).</li>
+      <li>art. 4 de la Ley Orgánica 1/1990, de 3 de octubre (Ref. <a href="/buscar/doc.php?id=BOE-A-1990-24192">BOE-A-1990-24192</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

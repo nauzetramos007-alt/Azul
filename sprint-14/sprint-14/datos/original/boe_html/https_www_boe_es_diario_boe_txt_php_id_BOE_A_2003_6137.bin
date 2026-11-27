@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2003-6137 Real Decreto 277/2003, de 7 de marzo, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Prevención de Riesgos Profesionales." />
+    <title>BOE-A-2003-6137 Real Decreto 277/2003, de 7 de marzo, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Prevención de Riesgos Profesionales.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-6137"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2003-6137" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#date_document" content="2003-03-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#number" content="277" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6496"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2003-6137" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2003-03-07" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#number" content="277" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6496"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2003/03/07/277"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 277/2003, de 7 de marzo, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Prevención de Riesgos Profesionales." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2003-03-27" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2003/03/07/277/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2003-6137" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2003-6137" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2003-6137" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2003-6137" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2003-6137" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2003-6137" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2003-6137" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2003-6137</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2003-6136"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2003-6138"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2003-6137</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 277/2003, de 7 de marzo, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Prevención de Riesgos Profesionales.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <p class="derogada">[Disposición derogada]</p>
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 74, de 27 de marzo de 2003, páginas 12023 a 12037 (15 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Cultura y Deporte</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2003-6137</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2003/03/07/277" title="Permalink ELI">https://www.boe.es/eli/es/rd/2003/03/07/277</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF2">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2003/03/27/pdfs/A12023-12037.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2003-6137">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1161/2001, de 26 de octubre, ha establecido el título de Técnico Superior en Prevención de Riesgos Profesionales y sus correspondientes enseñanzas mínimas, en consonancia con el Real Decreto 676/1993, de 7 de mayo, que a su vez fija las directrices generales sobre los títulos de formación profesional y sus enseñanzas mínimas, enseñanzas que en virtud de la disposición final tercera.2 de la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación, quedan sustituidas por el término «enseñanzas comunes».</p>
+        <p class="parrafo">De conformidad con el artículo 8 de la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación, corresponde a las Administraciones educativas establecer, en sus respectivos ámbitos de competencia, el currículo del correspondiente ciclo formativo.</p>
+        <p class="parrafo">El artículo 1.g) de la citada Ley Orgánica, establece como uno de los principios de calidad del sistema educativo la flexibilidad, para adecuar la estructura y su organización a los cambios, necesidades y demandas de la sociedad, y a las diversas aptitudes, intereses, expectativas y personalidad de los alumnos. Esta exigencia de flexibilidad es particularmente importante en los currículos de los ciclos formativos, que deben establecerse según prescribe el artículo 13 del Real Decreto 676/1993 teniendo en cuenta, además, las necesidades de desarrollo económico, social y de recursos humanos de la estructura productiva del entorno de los centros educativos.</p>
+        <p class="parrafo">El currículo establecido en este real decreto requiere, pues, un posterior desarrollo en las programaciones elaboradas por el equipo docente del ciclo formativo que concrete la referida adaptación, incorporando principalmente el diseño de actividades de aprendizaje, en particular las relativas al módulo de formación en centro de trabajo, que tengan en cuenta las posibilidades de formación que ofrecen los equipamientos y recursos del centro educativo y de los centros de producción, con los que se establezcan convenios de colaboración para realizar la formación en centro de trabajo.</p>
+        <p class="parrafo">La elaboración de estas programaciones se basará en las enseñanzas establecidas en este real decreto, tomando en todo caso como referencia la competencia profesional expresada en el correspondiente perfil profesional del título, en concordancia con la principal finalidad del currículo de la formación profesional específica, orientada a proporcionar a los alumnos la referida competencia profesional que les permita resolver satisfactoriamente las situaciones de trabajo relativas a la profesión.</p>
+        <p class="parrafo">Los objetivos de los distintos módulos profesionales, expresados en términos de capacidades terminales y definidos en el real decreto que establece el título y sus respectivas enseñanzas comunes, son una pieza clave del currículo y definen el comportamiento del alumno en términos de los resultados evaluables que se requieren para alcanzar los aspectos básicos de la competencia profesional. Estos aspectos básicos aseguran una cualificación común del titulado, garantía de la validez del título en todo el territorio del Estado.</p>
+        <p class="parrafo">Los criterios de evaluación correspondientes a cada capacidad terminal permiten comprobar el nivel de adquisición de la misma y constituyen la guía y el soporte para definir las actividades propias del proceso de evaluación.</p>
+        <p class="parrafo">Los contenidos del currículo establecidos en este real decreto son los indispensables para alcanzar las capacidades terminales y tienen por lo general un carácter interdisciplinar derivado de la naturaleza de la competencia profesional asociada al título. El valor y significado en el empleo de cada unidad de competencia y la necesidad creciente de polivalencia funcional y tecnológica del trabajo técnico determinan la inclusión en el currículo de contenidos pertenecientes a diversos campos del saber tecnológico, aglutinados por los procedimientos de producción subyacentes en cada perfil profesional. Los elementos curriculares de cada módulo profesional incluyen por lo general conocimientos relativos a conceptos, procesos, situaciones y procedimientos que concretan el «saber hacer» técnico relativo a la profesión. Las capacidades actitudinales que pretenden conseguirse deben tomar como referencia fundamental las capacidades terminales del módulo de formación en centro de trabajo y las capacidades profesionales del perfil.</p>
+        <p class="parrafo">Por otro lado, los bloques de contenidos no han de interpretarse como una sucesión ordenada de unidades didácticas. Los profesores deberán desarrollarlas y organizarlas conforme a los criterios que, a su juicio, permitan que se adquiera mejor la competencia profesional. Para ello debe tenerse presente que las actividades productivas, requieren de la acción, es decir, del dominio de unos modos operativos, del «saber hacer». Por esta razón, los aprendizajes de la formación profesional, y en particular de la específica, deben articularse fundamentalmente en torno a los procedimientos que tomen como referencia los procesos y métodos de producción o de prestación de servicios a los que remiten las realizaciones y el dominio profesional expresados en las unidades de competencia del perfil profesional.</p>
+        <p class="parrafo">Asimismo, para que el aprendizaje sea eficaz, debe establecerse también una secuencia precisa entre todos los contenidos que se incluyen en el período de aprendizaje del módulo profesional. Esta secuencia y organización de los demás tipos de contenido en torno a los procedimientos, deberá tener como referencia las capacidades terminales de cada módulo profesional.</p>
+        <p class="parrafo">Finalmente, la teoría y la práctica, como elementos inseparables del lenguaje tecnológico y del proceso de enseñanza-aprendizaje, que se integran en los elementos curriculares de cada módulo, según lo dispuesto en el artículo 3 del Real Decreto 676/1993, de 7 de mayo, deben integrarse también en el desarrollo del currículo que realicen los profesores y en la programación del proceso educativo adoptado en el aula.</p>
+        <p class="parrafo">Estas tres orientaciones sobre la forma de organizar el aprendizaje de los contenidos, resulta por lo general, la mejor estrategia metodológica para aprender y comprender significativamente los contenidos de la formación profesional específica.</p>
+        <p class="parrafo">Las competencias profesionales del título de Técnico Superior en Prevención de Riesgos Profesionales se refieren a la gestión de la prevención de riesgos en el proceso de producción de bienes y servicios, a la evaluación y control de riesgos derivados de las condiciones de seguridad, del ambiente de trabajo, y de la organización y de la carga de trabajo; y a la actuación en situaciones de emergencia.</p>
+        <p class="parrafo">El título de Técnico Superior en Prevención de Riesgos Profesionales pretende cubrir las necesidades de formación correspondientes a su nivel de cualificación profesional en el campo de actividad de prevención de riesgos en el proceso de producción, en grandes, medianas y pequeñas empresas, así como en actividades clasificadas como de especial peligrosidad (con exposición a radiaciones ionizantes, a agentes tóxicos y muy tóxicos, a agentes biológicos, explosivos, etc.)</p>
+        <p class="parrafo">Las posibles cualificaciones profesionales relacionadas con el perfil del título responden a las necesidades de cualificación en el segmento del trabajo técnico de seguridad y organización, prevención, higiene industrial, y análisis y control de riesgos.</p>
+        <p class="parrafo">Este real decreto ha sido dictaminado por el Consejo Escolar del Estado.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación, Cultura y Deporte y previa deliberación del Consejo de Ministros en su reunión del día 7 de marzo de 2003,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="articulo">Artículo 1. Determinación del currículo.</h5>
+        <p class="parrafo">1. Este real decreto determina el currículo para las enseñanzas de formación profesional vinculadas al título de Técnico Superior en Prevención de Riesgos Profesionales. A estos efectos, la referencia del sistema productivo se establece en el Real Decreto 1161/2001, de 26 de octubre, por el que se aprueban las enseñanzas comunes del título. Los objetivos expresados en términos de capacidades y los criterios de evaluación del currículo del ciclo formativo, son, de una parte, los establecidos en el citado real decreto y de otra, los determinados en el anexo I de este real decreto para los módulos profesionales incorporados en él.</p>
+        <p class="parrafo">2. Los contenidos del currículo se establecen en el anexo II de este real decreto.</p>
+        <p class="parrafo_2">a) En el apartado 1, la atribución docente de los módulos profesionales incorporados al currículo del ciclo formativo.</p>
+        <p class="parrafo">b) En el apartado 2, los requisitos de espacios e instalaciones que deben reunir los centros educativos para la impartición del presente ciclo formativo.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">Este real decreto será de aplicación en el ámbito territorial de gestión del Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="articulo">Artículo 3. Organización modular del ciclo.</h5>
+        <p class="parrafo">Los módulos profesionales de este ciclo formativo se organizarán en dos cursos académicos:</p>
+        <p class="parrafo_2">1. Son módulos profesionales del primer curso:</p>
+        <p class="parrafo_2">a) Riesgos derivados de las condiciones de seguridad.</p>
+        <p class="parrafo">b) Riesgos físicos ambientales.</p>
+        <p class="parrafo">c) Riesgos químicos y biológicos ambientales.</p>
+        <p class="parrafo">d) Prevención de riesgos derivados de la organización y la carga de trabajo.</p>
+        <p class="parrafo">e) Tecnologías de la información y la comunicación en la empresa.</p>
+        <p class="parrafo_2">2. Son módulos profesionales del segundo curso:</p>
+        <p class="parrafo_2">a) Gestión de la prevención.</p>
+        <p class="parrafo">b) Emergencias.</p>
+        <p class="parrafo">c) Relaciones en el entorno de trabajo.</p>
+        <p class="parrafo">d) Lengua extranjera.</p>
+        <p class="parrafo">e) Formación y orientación laboral.</p>
+        <p class="parrafo">f) Formación en centros de trabajo.</p>
+        <h5 class="articulo">Disposición adicional única. Adaptación del currículo a la educación de adultos.</h5>
+        <p class="parrafo">De acuerdo con las exigencias de organización y metodología de la educación de adultos, tanto en la modalidad de educación presencial como en la de educación a distancia, el Ministerio de Educación, Cultura y Deporte podrá adaptar el currículo al que se refiere este real decreto conforme a las características, condiciones y necesidades de la población adulta.</p>
+        <h5 class="articulo">Disposición final primera. Horario semanal.</h5>
+        <p class="parrafo">La distribución horaria semanal de los diferentes módulos profesionales que corresponden a este ciclo formativo será establecida por el Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="articulo">Disposición final segunda. Evaluación y promoción.</h5>
+        <p class="parrafo">El Ministro de Educación, Cultura y Deporte dictará las normas pertinentes en materia de evaluación y promoción de los alumnos.</p>
+        <h5 class="articulo">Disposición final tercera. Autorización para el desarrollo normativo.</h5>
+        <p class="parrafo">Se autoriza al Ministro de Educación, Cultura y Deporte para dictar las disposiciones que sean precisas para la aplicación de lo dispuesto en este real decreto.</p>
+        <h5 class="articulo">Disposición final cuarta. Entrada en vigor.</h5>
+        <p class="parrafo">El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, a 7 de marzo de 2003.</p>
+        <p class="firma_rey">JUAN CARLOS R.</p>
+        <p class="firma_ministro">La Ministra de Educación, Cultura y Deporte,</p>
+        <p class="firma_ministro">PILAR DEL CASTILLO VERA</p>
+        <h5 class="anexo">ANEXO I</h5>
+        <p class="centro_cursiva">Módulo profesional. Lengua extranjera</p>
+        <table class="tabla_ancha">
+      <thead>
+        <tr>
+          <th>CAPACIDADES TERMINALES</th>
+          <th>CRITERIOS DE EVALUACIÓN</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Comunicarse oralmente con un interlocutor en lengua extranjera interpretando y transmitiendo la información necesaria para establecer los términos que delimiten una relación profesional dentro del sector.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">A partir de una conversación telefónica simulada:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Pedir información sobre un aspecto puntual de una actividad propia del sector, aplicando las fórmulas establecidas y utilizando el léxico adecuado.</p>
+            <p class="cuerpo_tabla_izq">Dar la información requerida escogiendo las fórmulas y léxico necesarios para expresarla con la mayor precisión y concreción.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">A partir de un mensaje grabado relacionado con una actividad profesional habitual del sector, identificar los datos claves para descifrar dicho mensaje.</p>
+            <p class="cuerpo_tabla_izq">Dada una supuesta situación de comunicación cara a cara:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Pedir información sobre un aspecto puntual de una actividad propia del sector definiendo de entre las fórmulas preestablecidas las más adecuadas.</p>
+            <p class="cuerpo_tabla_izq">Dar información sobre un aspecto puntual de una actividad propia del sector definiendo de entre las fórmulas preestablecidas las más adecuadas.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">En una simulada reunión de trabajo:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Interpretar la información recibida.</p>
+            <p class="cuerpo_tabla_izq">Transmitir dicha información seleccionando el registro adecuado.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Interpretar información escrita en lengua extranjera en el ámbito económico, jurídico y financiero propio del sector, analizando los datos fundamentales para llevar a cabo las acciones oportunas.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">Ante una publicación periódica de uno de los países de la lengua extranjera, seleccionar la sección o secciones relacionadas con el sector, identificando correctamente la terminología.</p>
+            <p class="cuerpo_tabla_izq">A partir de un texto legal auténtico del país de la lengua extranjera, identificar las normas jurídicas vigentes que afecten al sector.</p>
+            <p class="cuerpo_tabla_izq">Dado un texto informativo en lengua extranjera sobre el sector profesional:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Buscar datos claves de dicha información.</p>
+            <p class="cuerpo_tabla_izq">Clasificar los datos según su importancia dentro del sector.</p>
+            <p class="cuerpo_tabla_izq">Sintetizar el texto.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Traducir con exactitud cualquier escrito referente al sector profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Redactar y/o cumplimentar documentos e informes propios del sector en lengua extranjera con corrección, precisión, coherencia y cohesión, solicitando y/o facilitando una información de tipo general o detallada.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">A partir de unos datos supuestos, cumplimentar documentos comerciales y de gestión, específicos del sector.</p>
+            <p class="cuerpo_tabla_izq">Redactar una carta:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Aplicando los aspectos formales exigidos en una situación profesional concreta.</p>
+            <p class="cuerpo_tabla_izq">Utilizando las fórmulas preestablecidas en el sector. Organizando la información que se desea dar relacionada con el sector.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Basándose en datos recibidos en distintos contextos (conferencia, documentos, seminario, reunión), elaborar un informe claro, conciso y preciso según su finalidad y/o destinatario, utilizando estructuras y nexos preestablecidos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Analizar las normas de protocolo del país del idioma extranjero, con el fin de dar una adecuada imagen en las relaciones profesionales establecidas con dicho país.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">En una supuesta conversación telefónica, observar las debidas normas de protocolo para identificar al interlocutor o identificarse, filtrar la llamada, informar o informarse, dando una buena imagen de empresa.</p>
+            <p class="cuerpo_tabla_izq">Ante una supuesta estancia de carácter profesional en el país del idioma extranjero, organizar dicha estancia teniendo en cuenta:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Las costumbres horarias.</p>
+            <p class="cuerpo_tabla_izq">Los hábitos profesionales.</p>
+            <p class="cuerpo_tabla_izq">Las normas de protocolo que rigen en dicho país.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Ante una supuesta visita a una empresa extranjera:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Presentarse.</p>
+            <p class="cuerpo_tabla_izq">Informar e informarse, utilizando el lenguaje con corrección y propiedad, y observando las normas de comportamiento que requiera el caso, de acuerdo con el protocolo profesional establecido en el país.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="centro_cursiva">Módulo profesional. Tecnologías de la información y la comunicación en la empresa</p>
+        <table class="tabla_ancha">
+      <thead>
+        <tr>
+          <th>CAPACIDADES TERMINALES</th>
+          <th>CRITERIOS DE EVALUACIÓN</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Realizar operaciones con el sistema de ficheros en el entorno de red.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">Enumerar los elementos más importantes del entorno gráfico del sistema y describir las funciones de cada uno de ellos.</p>
+            <p class="cuerpo_tabla_izq">Describir los tipos de soporte (magnéticos, ópticos, etc.) empleados para almacenar los archivos.</p>
+            <p class="cuerpo_tabla_izq">Describir las funciones de los dispositivos que controlan los soportes de almacenamiento de la información. Describir las unidades físicas y lógicas del sistema más empleadas explicando sus características.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico de instalación de un dispositivo en el ordenador de la estación de trabajo:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Interpretar los manuales técnicos del dispositivo y del sistema operativo, para su configuración.</p>
+            <p class="cuerpo_tabla_izq">Identificar los conectores estándar del sistema y efectuar la conexión de los medios de transmisión utilizados para la instalación de un nuevo dispositivo en el sistema. Configurar el dispositivo comprobando su perfecto funcionamiento.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Realizar la instalación de una aplicación en el ordenador, a partir de la interpretación de los manuales del software y del sistema operativo, comprobando su correcto funcionamiento.</p>
+            <p class="cuerpo_tabla_izq">Diferenciar los sistemas operativos monotarea, multitarea, multiprogramación, multiproceso, sistemas en tiempo real y sistemas distribuidos explicando las características más sobresalientes de cada uno de ellos.</p>
+            <p class="cuerpo_tabla_izq">Describir los principales recursos que gestiona un sistema operativo.</p>
+            <p class="cuerpo_tabla_izq">Explicar la administración de ficheros y de dispositivos y la protección de los ficheros por el sistema.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico de mantenimiento básico de un determinado sistema operativo:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Ejecutar varias aplicaciones a la vez alternando el acceso a cada una de ellas y controlando su ejecución.</p>
+            <p class="cuerpo_tabla_izq">Efectuar las operaciones básicas de mejora del rendimiento del sistema operativo: velocidad de proceso, rendimiento del espacio de memoria, automatización de determinadas operaciones (copias de seguridad, etc.)</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Diferenciar los tipos de redes de área local en función de su topología.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico de conexión de dos ordenadores en una red local punto a punto:</p>
+            <p class="cuerpo_tabla_izq">Interpretar los manuales técnicos de los dispositivos y del software de red para su configuración.</p>
+            <p class="cuerpo_tabla_izq">Identificar los elementos físicos para conectar dos ordenadores y efectuar su conexión.</p>
+            <p class="cuerpo_tabla_izq">Instalar y configurar el software necesario para la comunicación de los ordenadores.</p>
+            <p class="cuerpo_tabla_izq">Identificar los recursos de red a los que se puede acceder, efectuando la configuración, y administrar el acceso a una impresora situada en otro equipo, comprobando su correcto funcionamiento.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Realizar documentos inteligibles y estructurados mediante la utilización de un editor de textos y una hoja de cálculo.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">Aplicar las técnicas básicas de redacción para obtener documentos escritos claros y ordenados, que permitan trasmitir la información que desea comunicar de forma concisa y precisa.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico de adecuación de un documento de texto ya existente (carta, memorando, etc.) a un estilo determinado:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Aplicar plantillas predefinidas a todo el documento. Modificar el formato de los caracteres del documento según el estilo fijado.</p>
+            <p class="cuerpo_tabla_izq">Modificar el formato del contenido de una tabla cambiando la justificación y formato del texto y dimensiones de la misma.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Enumerar los tipos de datos que se utilizan en una hoja de cálculo (texto, números, fecha, moneda, etc.) y describir las operaciones que se pueden realizar con ellos.</p>
+            <p class="cuerpo_tabla_izq">Elaborar un documento, empleando una hoja de cálculo, que tenga las siguientes características:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Trabajo con rangos (contiguos y no contiguos). Inclusión de datos numéricos y operaciones matemáticas.</p>
+            <p class="cuerpo_tabla_izq">Funciones predefinidas para obtener cálculos.</p>
+            <p class="cuerpo_tabla_izq">Fórmulas a partir de los operadores y de las funciones. Formatos de moneda, decimales, fechas, etc. dependiendo de las unidades de las cantidades.</p>
+            <p class="cuerpo_tabla_izq">Distintos formatos de presentación a los subtotales y totales de las operaciones.</p>
+            <p class="cuerpo_tabla_izq">Expandir fórmulas a otras celdas.</p>
+            <p class="cuerpo_tabla_izq">Incluir y modificar gráficos que representen los valores obtenidos.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">A partir de una carta modelo y de unos datos de una hoja de cálculo con registros compuestos de varios campos, efectuar la combinación de ambos documentos</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Crear y obtener la información adecuada, mediante un sistema gestor de bases de datos personal.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">Describir los modelos más importantes de bases de datos. Diferenciar los distintos tipos de relación entre tablas y explicar las reglas de integridad.</p>
+            <p class="cuerpo_tabla_izq">Explicar las características de un sistema gestor de bases de datos relacional.</p>
+            <p class="cuerpo_tabla_izq">Diferenciar los elementos básicos de las bases de datos: campos, registros, tablas, consultas, informes, etc., describiendo sus propiedades.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico en el que se elabore una base de datos personal:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Establecer reglas de validación para evitar valores no válidos en los campos.</p>
+            <p class="cuerpo_tabla_izq">Establecer las relaciones entre campos de las distintas tablas que enlacen unos registros con otros.</p>
+            <p class="cuerpo_tabla_izq">Actualizar los registros en las tablas y ordenarlos por el contenido de diferentes campos.</p>
+            <p class="cuerpo_tabla_izq">Almacenar la información obtenida en formatos distintos al de la aplicación de base de datos (como texto, sin formato, etc.)</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Diferenciar los distintos tipos de consultas a efectuar en una base de datos, y sus funciones.</p>
+            <p class="cuerpo_tabla_izq">Diferenciar los elementos que forman parte del diseño de un formulario y de un informe.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico con una base de datos ya existente, efectuar las siguientes operaciones:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Crear una consulta de selección para obtener los registros cuyo campo cumpla una determinada condición. Definir una consulta de actualización que incremente un campo numérico de todos los registros.</p>
+            <p class="cuerpo_tabla_izq">Crear un formulario para la introducción de datos. Realizar cálculos de resumen mediante los informes. Incluir gráficos en los formularios e informes. Almacenar la información obtenida en formatos distintos al de la aplicación (como texto, sin formato, etc.)</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico con una base de datos ya existente realizar un informe que permita de una serie de campos, obtener unos resultados y organizar la presentación de la información en la que se reflejen cálculos parciales y totales de los valores de las tablas.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico en el que parte de una carta modelo de presentación y de una base de datos con datos de empresas:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Realizar una consulta para obtener el nombre del presidente y dirección postal de la empresa.</p>
+            <p class="cuerpo_tabla_izq">Combinar la carta modelo con el resultado de la consulta anterior para generar cartas personalizadas. Intercambiar información de esta base de datos con otras aplicaciones como editores de texto, hojas de cálculo, páginas web, etc.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Obtener e intercambiar información con otros usuarios utilizando los servicios más adecuados de la red local e Internet.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">Diferenciar los servicios más importantes de comunicación en una red local e Internet, determinando cuál es el más adecuado a cada necesidad.</p>
+            <p class="cuerpo_tabla_izq">En un caso práctico con una red local ya instalada y un ordenador independiente, realizar las siguientes operaciones para conectarlo a la red:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Identificar la compatibilidad de los elementos de red. Conectar los dispositivos físicos necesarios. Configurar el adaptador de red indicando el servicio y protocolo adecuado.</p>
+            <p class="cuerpo_tabla_izq">Interpretar la documentación técnica de los dispositivos y del sistema operativo para su correcta instalación. Identificar el ordenador, el grupo de trabajo dentro de la red y los recursos compartidos.</p>
+            <p class="cuerpo_tabla_izq">Enviar y recibir información a través de los canales de comunicación.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">En un caso práctico configurar el acceso a Internet definiendo las direcciones IP, encaminadores, gateway, proxy, etc. necesarias.</p>
+            <p class="cuerpo_tabla_izq">En un caso práctico de utilización de servicios de Internet:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Localizar una determinada información disponible en Internet mediante portales y buscadores.</p>
+            <p class="cuerpo_tabla_izq">Enviar y recibir un fichero utilizando el servicio adecua-do.</p>
+            <p class="cuerpo_tabla_izq">Participar en un foro, debate o mesa de trabajo.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">En un caso práctico configurar una cuenta de correo definiendo el servidor, cuentas, protocolos, sistemas de seguridad, etc.</p>
+            <p class="cuerpo_tabla_izq">En un caso práctico instalar una aplicación para mantener una conversación con otros usuarios de la red mediante una videoconferencia, chat, etc.</p>
+            <p class="cuerpo_tabla_izq">En un caso práctico almacenar la información obtenida de Internet en un procesador de textos, hoja de cálculo o base de datos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Publicar documentos o exposiciones atractivas que integren texto, imagen, sonido, videoconferencia, mediante presentaciones y páginas web en la red local y en Internet.</td>
+          <td>
+            <p class="cuerpo_tabla_izq">Explicar las técnicas básicas de composición y estructuración de diapositivas de las aplicaciones de presentaciones.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico de creación de una presentación de diapositivas, combinar texto, sonido e imágenes de forma que la información sea comprensible para el receptor, y que incluya:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Transiciones y animaciones.</p>
+            <p class="cuerpo_tabla_izq">Imágenes, dibujos y organigramas.</p>
+            <p class="cuerpo_tabla_izq">Gráficos generados por una hoja de cálculo. Sonidos y vídeos.</p>
+            <p class="cuerpo_tabla_izq">Almacenar las diapositivas en otros formatos.</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Enumerar los elementos básicos y sus funciones, de las páginas web: códigos, enlaces, marcos, applets, etc.</p>
+            <p class="cuerpo_tabla_izq">A partir de un caso práctico en el que se utilice un sitio web, previamente creado, de una red local y de Internet, y mediante el empleo de herramientas editoras de páginas web:</p>
+            <p class="cuerpo_tabla_izq"> </p>
+            <p class="cuerpo_tabla_izq">Realizar una página web principal y varias secundarias, combinando texto, imágenes, gráficos, sonido y otros elementos disponibles.</p>
+            <p class="cuerpo_tabla_izq">Enlazar la página principal con el resto, aplicando un estilo uniforme a todas ellas.</p>
+            <p class="cuerpo_tabla_izq">Incluir elementos como: tablas de texto, texto dinámico, transiciones de fotos, etc.</p>
+            <p class="cuerpo_tabla_izq">Realizar formularios que nos permitan recopilar información de las visitas a las páginas.</p>
+            <p class="cuerpo_tabla_izq">Publicar el sitio web en un sitio previamente creado de una red local y de Internet.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo">ANEXO II</h5>
+        <p class="centro_cursiva">Módulo profesional 1: Gestión de la prevención</p>
+        <p class="centro_redonda">Contenidos (duración 230 horas).</p>
+        <p class="parrafo_2">a) Fundamentos de prevención de riesgos.</p>
+        <p class="parrafo_2">El trabajo y la salud.</p>
+        <p class="parrafo">Los riesgos profesionales y su prevención. Factores de riesgo y técnicas preventivas.</p>
+        <p class="parrafo">Los accidentes de trabajo y las enfermedades profesionales. Otros riesgos para la salud de los trabajadores.</p>
+        <p class="parrafo">Las condiciones de trabajo. Condiciones de seguridad; el medio ambiente de trabajo; la organización y la carga de trabajo.</p>
+        <p class="parrafo_2">b) Estructura organizativa de la prevención de riesgos.</p>
+        <p class="parrafo_2">Modelos de estructuras empresariales (los modelos tradicionales: organización funcional y organización divisional y los nuevos modelos de estructuras empresariales, contrataciones de empresas y tareas).</p>
+        <p class="parrafo">La implicación del modelo de estructura empresarial en la actividad preventiva.</p>
+        <p class="parrafo">Áreas funcionales de la empresa relacionadas con la prevención. Organigramas.</p>
+        <p class="parrafo">Los Comités de Seguridad y Salud: competencias y facultades, reglamento de funcionamiento y vinculación con los responsables de prevención.</p>
+        <p class="parrafo">Los organismos públicos y entidades relacionadas con la prevención de riesgos.</p>
+        <p class="parrafo">La organización de la Prevención dentro de la empresa. Estudio y descripción de los puestos de trabajo implicados en la prevención.</p>
+        <p class="parrafo_2">c) Organización de los procesos productivos y su relación con la prevención de riesgos.</p>
+        <p class="parrafo_2">Tipos de procesos y su esquematización. Análisis de diagramas de procesos. Simbología.</p>
+        <p class="parrafo">Interpretación de técnicas de prevención de riesgos y su protección aplicables a diferentes procesos: fases, operaciones básicas y auxiliares de los procesos tipo.</p>
+        <p class="parrafo">Documentación de los procesos relacionada con la prevención: manuales y fichas de seguridad. Métodos e instrucciones de trabajo: protocolos de producción, procedimientos normalizados de operación.</p>
+        <p class="parrafo">Disposición de instalaciones y equipos de prevención y protección.</p>
+        <p class="parrafo_2">d) Principios de Gestión de la Prevención.</p>
+        <p class="parrafo_2">Sistemas de gestión de la prevención de riesgos laborales.</p>
+        <p class="parrafo">Directrices de la OIT sobre sistemas de seguridad y salud en el trabajo, directrices de la Unión Europea sobre sistemas de seguridad y salud en el trabajo. Normas nacionales experimentales sobre sistemas de gestión de la prevención de riesgos laborales y normas internacionales sobre sistemas de seguridad y salud en el trabajo.</p>
+        <p class="parrafo">Requisitos de los diferentes sistemas.</p>
+        <p class="parrafo_2">Planificación, programación, organización y medidas de actuación para la prevención.</p>
+        <p class="parrafo">Control de la prevención. Auditorías.</p>
+        <p class="parrafo">Metodología para la recogida de datos referentes a: evaluación de riesgos, accidentes, incidentes y enfermedades profesionales. La mejora de métodos.</p>
+        <p class="parrafo">Costes de accidentes de trabajo: para el accidentado, para la empresa y para la sociedad.</p>
+        <p class="parrafo">Elaboración de documentos de recogida de datos y de instrucciones para la prevención.</p>
+        <p class="parrafo">Tratamiento de datos, por métodos estadísticos y por aplicaciones informáticas, para obtención de resultados en la valoración de riesgos.</p>
+        <p class="parrafo_2">e) Fuentes normativas en materia de prevención de riesgos.</p>
+        <p class="parrafo_2">Directivas comunitarias y su transposición a la legislación española.</p>
+        <p class="parrafo">Disposiciones de ámbito estatal, autonómico o local. Convenios de la OIT.</p>
+        <p class="parrafo">Clasificación de normas por sector de actividad y tipo de riesgo.</p>
+        <p class="parrafo">La prevención de riesgos en los convenios colectivos. La prevención de riesgos en las normas internas de las empresas.</p>
+        <p class="parrafo_2">f) Proyecto de elaboración de un manual de un sistema de gestión de la prevención de riesgos profesionales.</p>
+        <p class="centro_cursiva">Módulo profesional 2: Riesgos derivados de las condiciones de seguridad</p>
+        <p class="centro_redonda">Contenidos (duración 220 horas)</p>
+        <p class="parrafo_2">a) Condiciones de seguridad.</p>
+        <p class="parrafo_2">La seguridad en el trabajo.</p>
+        <p class="parrafo">Las técnicas de seguridad.</p>
+        <p class="parrafo_2">Técnicas de seguridad atendiendo al ámbito de aplicación.</p>
+        <p class="parrafo">Técnicas de seguridad atendiendo al sistema de actuación.</p>
+        <p class="parrafo_2">b) Análisis de riesgos. Técnicas aplicables.</p>
+        <p class="parrafo_2">Diferencia entre peligro y riesgo.</p>
+        <p class="parrafo">Etapas a seguir para la valoración de los riesgos (evaluación de riesgos).</p>
+        <p class="parrafo">Método general de evaluación de riesgos. Priorización de riesgos.</p>
+        <p class="parrafo">Planes de acción para la corrección de los riesgos.</p>
+        <p class="parrafo">Métodos cualitativos y semicuantitativos de análisis de riesgos debidos a las condiciones de seguridad.</p>
+        <p class="parrafo_2">Métodos de análisis de riesgos cualitativos para determinar la fiabilidad de los sistemas de seguridad de las instalaciones: método de Hazop.</p>
+        <p class="parrafo">Métodos de análisis de riesgos semicuantitativos, para determinar la fiabilidad de los sistemas de seguridad de las instalaciones: árbol de fallos, árbol de sucesos.</p>
+        <p class="parrafo_2">Inspecciones de seguridad: objetivo, metodología, etapas.</p>
+        <p class="parrafo_2">La planificación de la inspección de seguridad (elección de la persona, la información, la elaboración de la lista de chequeo).</p>
+        <p class="parrafo">La ejecución (metodología a seguir).</p>
+        <p class="parrafo">Las conclusiones (informe final).</p>
+        <p class="parrafo_2">La notificación y el registro de incidentes y accidentes. Normativa.</p>
+        <p class="parrafo_2">Índice de frecuencia, cálculo y significado.</p>
+        <p class="parrafo">Índice de gravedad, cálculo y significado.</p>
+        <p class="parrafo">Índice de incidencia, cálculo y significado.</p>
+        <p class="parrafo">Índice de duración media.</p>
+        <p class="parrafo">Representación gráfica de la evolución de los índices.</p>
+        <p class="parrafo_2">Diagramas de estudio a corto y largo plazo por métodos estadísticos. Índices estadísticos.</p>
+        <p class="parrafo">Definición de accidente e incidente. Similitudes y diferencias. Su tratamiento frente a la prevención de riesgos. La investigación de accidentes. Metodología.</p>
+        <p class="parrafo_2">La recogida de datos: la información de los testigos y la recogida por el investigador.</p>
+        <p class="parrafo">Investigación de accidentes por el árbol de causas.</p>
+        <p class="parrafo_2">c) El lugar y la superficie de trabajo.</p>
+        <p class="parrafo_2">La seguridad en el proyecto.</p>
+        <p class="parrafo">Condiciones generales de los locales.</p>
+        <p class="parrafo">Distribución de maquinaria y equipos.</p>
+        <p class="parrafo">Factores de mejora de la seguridad.</p>
+        <p class="parrafo">El orden y la limpieza.</p>
+        <p class="parrafo">Almacenamiento seguro de materiales.</p>
+        <p class="parrafo">Peligros, medidas preventivas y protectoras; normativa.</p>
+        <p class="parrafo_2">d) Señalización de seguridad.</p>
+        <p class="parrafo_2">Normativa de señalización en centros y locales de trabajo.</p>
+        <p class="parrafo">Las señales de seguridad. Criterios generales sobre señalización.</p>
+        <p class="parrafo_2">Las señales en forma de panel.</p>
+        <p class="parrafo">La señalización acústica y luminosa. La señalización verbal.</p>
+        <p class="parrafo">La señalización gestual.</p>
+        <p class="parrafo_2">Los procedimientos seguros de trabajo y las normas de seguridad.</p>
+        <p class="parrafo_2">Criterios para la elaboración de normas internas. Implantación de normas: sus fases.</p>
+        <p class="parrafo_2">e) La protección individual.</p>
+        <p class="parrafo_2">Equipos de protección individual. Homologación y certificación.</p>
+        <p class="parrafo">Clasificación de la protección individual frente a los distintos riesgos.</p>
+        <p class="parrafo">Criterios para la selección de los equipos de protección individual. Criterios técnicos y participación de los trabajadores.</p>
+        <p class="parrafo">La elección en el mercado, requisitos sobre su comercialización.</p>
+        <p class="parrafo">Elaboración de fichas sobre vida útil y mantenimiento de los equipos de protección individual.</p>
+        <p class="parrafo_2">f) Protección de maquinaria, equipos y herramientas manuales.</p>
+        <p class="parrafo_2">Peligros, prevención intrínseca y protección. Selección de medidas de seguridad.</p>
+        <p class="parrafo">Parámetros a considerar en la elección de las máquinas (requisitos técnicos, lugar de emplazamiento, características del operario y requisitos de comercialización).</p>
+        <p class="parrafo">Calderas y recipientes a presión. Disposiciones mínimas aplicables.</p>
+        <p class="parrafo">Equipos neumohidráulicos.</p>
+        <p class="parrafo">Equipos de elevación y transporte. Manipulación mecánica de cargas. Aparatos móviles.</p>
+        <p class="parrafo_2">g) Prevención del riesgo químico.</p>
+        <p class="parrafo_2">Tipos de peligrosidad de los productos químicos.</p>
+        <p class="parrafo">El etiquetado y las fichas de seguridad.</p>
+        <p class="parrafo">Identificación y envasado de sustancias y preparados peligrosos. Normativa.</p>
+        <p class="parrafo">Almacenamiento de sustancias y preparados en función de sus características y propiedades. Normativa. Intervención en instalaciones peligrosas.</p>
+        <p class="parrafo_2">h) Prevención del riesgo eléctrico.</p>
+        <p class="parrafo_2">Peligros, medidas preventivas y efectos del contacto con la corriente eléctrica.</p>
+        <p class="parrafo_2">Corriente continua y corriente alterna. Corriente monofásica y corriente trifásica. Voltaje e intensidad.</p>
+        <p class="parrafo">Normativa.</p>
+        <p class="parrafo_2">Protección contra contactos, directos e indirectos, con la corriente eléctrica.</p>
+        <p class="parrafo_2">i) Prevención del riesgo de incendio y explosión.</p>
+        <p class="parrafo_2">Peligros, medidas preventivas y protectoras.</p>
+        <p class="parrafo">Sistemas de protección y alarma.</p>
+        <p class="parrafo">Mantenimiento de los equipos de lucha contra incendios. Normativa.</p>
+        <p class="parrafo_2">j) Trabajos de especial peligrosidad, peligros inherentes, medidas preventivas y de protección.</p>
+        <p class="parrafo_2">Trabajos en altura.</p>
+        <p class="parrafo">Trabajos en recintos confinados.</p>
+        <p class="parrafo">Trasvase de líquidos inflamables.</p>
+        <p class="parrafo">Soldadura en presencia de productos inflamables.</p>
+        <p class="parrafo">Establecimiento de procedimientos y métodos de trabajo.</p>
+        <p class="parrafo">Los permisos de trabajo y las instrucciones operativas.</p>
+        <p class="centro_cursiva">Módulo profesional 3: Riesgos físicos ambientales</p>
+        <p class="centro_redonda">Contenidos (duración 180 horas)</p>
+        <p class="parrafo_2">a) El medio ambiente físico de trabajo como factor de riesgo.</p>
+        <p class="parrafo_2">Agentes físicos. Tipos de energías. Fuentes de emisión.</p>
+        <p class="parrafo">Epidemiología de las enfermedades profesionales y enfermedades del trabajo asociadas a riesgos físicos. Efectos de los agentes físicos.</p>
+        <p class="parrafo">Metodología de actuación de la higiene industrial.</p>
+        <p class="parrafo_2">b) Ruido.</p>
+        <p class="parrafo_2">Mecanismo de la audición. Cualidades del sonido. Conceptos de emisión e inmisión de ruidos. Parámetros que los caracterizan.</p>
+        <p class="parrafo">Clases de ruidos: ruido continuo y de impacto. Magnitudes físicas y unidades de medida. Técnicas y equipos de medición.</p>
+        <p class="parrafo">Efectos del ruido. Efectos no auditivos del ruido.</p>
+        <p class="parrafo">Riesgo de exposición. Criterios de valoración:</p>
+        <p class="parrafo_2">Normativa sobre protección de los trabajadores frente a los riesgos derivados de la exposición al ruido durante el trabajo.</p>
+        <p class="parrafo">Normativa de emisión de ruido.</p>
+        <p class="parrafo">La declaración de ruido: su utilidad y consecuencias. Evaluación de la exposición.</p>
+        <p class="parrafo">Ordenanzas municipales sobre ruido.</p>
+        <p class="parrafo">Medidas preventivas de eliminación y reducción del ruido. Control del ruido.</p>
+        <p class="parrafo">Protección colectiva y protección individual acústica. Protección auditiva.</p>
+        <p class="parrafo_2">c) Vibraciones.</p>
+        <p class="parrafo_2">Parámetros que las caracterizan. Clasificación por frecuencias.</p>
+        <p class="parrafo">Efectos sobre el organismo. Vibraciones manobrazo. Vibraciones de cuerpo completo. Técnicas y equipos de medición.</p>
+        <p class="parrafo">Riesgo de exposición. Puestos de trabajo con exposición laboral a vibraciones. Criterios de valoración. Normativa. Evaluación de la exposición: evaluación de riesgos por exposición manobrazo. Evaluación de riesgos por exposición a vibraciones de cuerpo completo.</p>
+        <p class="parrafo">Medidas preventivas de eliminación y reducción de la aceleración o transmisión de las vibraciones: reducción de la exposición mediante medidas técnicas de control. Medidas organizativas.</p>
+        <p class="parrafo">Protección individual frente a vibraciones.</p>
+        <p class="parrafo_2">d) Ambiente térmico.</p>
+        <p class="parrafo_2">El ambiente térmico y el organismo humano: equilibrio térmico y balance térmico. Intercambio térmico entre el hombre y el medio ambiente. Aislamiento térmico de la vestimenta. Termorregulación.</p>
+        <p class="parrafo">Índices de agresividad ambiental por el calor. Técnicas y equipos de medición al calor.</p>
+        <p class="parrafo">Riesgo de exposición. Efectos derivados de la exposición laboral al ambiente térmico. Golpe de calor. Criterios de valoración. Normativa. Evaluación de la exposición al calor: evaluación del riesgo por estrés térmico.</p>
+        <p class="parrafo">Medidas preventivas del estrés térmico. Medidas de prevención y corrección.</p>
+        <p class="parrafo">Exposición al frío. Valoración de la exposición. Protección individual.</p>
+        <p class="parrafo_2">e) Radiaciones.</p>
+        <p class="parrafo_2">Radiaciones no ionizantes: ultravioleta, infrarroja, microondas, radiofrecuencias, láser y campos electromagnéticos: conceptos básicos; unidades de medida. Efectos sobre la salud. Evaluación de la exposición.</p>
+        <p class="parrafo">Radiaciones ionizantes. Interacción con el organismo. Efectos biológicos. Parámetros característicos y dosis. Límites máximos permisibles.</p>
+        <p class="parrafo">Riesgo de exposición: fuentes de exposición laboral. Técnicas y equipos de medición de radiaciones. Criterios de valoración.</p>
+        <p class="parrafo">Normativa y reglamento de protección sanitaria frente a radiaciones ionizantes. Evaluación de la exposición a radiaciones.</p>
+        <p class="parrafo">Medidas preventivas de eliminación y reducción de riesgos debidos a radiaciones. Medidas de control de radiaciones ópticas y láser. Control normativo. Control técnico. La actuación preventiva.</p>
+        <p class="parrafo">Protección colectiva y protección individual: la protección ocular. Protección contra radiaciones electromagnéticas.</p>
+        <p class="centro_cursiva">Módulo profesional 4: Riesgos químicos y biológicos ambientales</p>
+        <p class="centro_redonda">Contenidos (duración 180 horas)</p>
+        <p class="parrafo_2">a) Riesgos de exposición a contaminantes químicos y biológicos en el ambiente de trabajo.</p>
+        <p class="parrafo_2">Epidemiología de las enfermedades profesionales y enfermedades del trabajo asociadas a riesgos por agentes químicos y biológicos. Efectos de los agentes químicos y biológicos.</p>
+        <p class="parrafo">Generalidades sobre la metodología de actuación de la higiene industrial. La encuesta higiénica.</p>
+        <p class="parrafo_2">b) Agentes químicos.</p>
+        <p class="parrafo_2">Productos químicos: sustancias y preparados. Clasificación de los contaminantes químicos del ambiente de trabajo. Posibles orígenes.</p>
+        <p class="parrafo">Toxicología básica. Procesos ADME. Efectos de los contaminantes. Relaciones dosis-efecto y dosis-respuesta. Factores que influyen en la magnitud del efecto de los contaminantes químicos. Interacciones de los tóxicos.</p>
+        <p class="parrafo">Dispositivos de detección y medida. Medición de los contaminantes químicos: toma de muestras (sistemas activos y pasivos) y técnicas analíticas.</p>
+        <p class="parrafo">Riesgo de exposición. Métodos de evaluación del riesgo: criterios de valoración ambientales e indicadores biológicos de exposición. Valores límite de exposición. Estrategia de muestreo y comparación con los valores límite. Evaluación de la exposición laboral: identificación de la posible exposición, determinación de los factores de exposición en el lugar de trabajo, evaluación de la exposición y conclusiones.</p>
+        <p class="parrafo">Normativa sobre la protección de la salud y seguridad de los trabajadores contra los riesgos relacionados con los agentes químicos durante el trabajo.</p>
+        <p class="parrafo">Medidas preventivas de eliminación y reducción de riesgos debidos a los agentes químicos.</p>
+        <p class="parrafo">Protección colectiva y protección individual. Ventilación por dilución. Ventilación por extracción localizada.</p>
+        <p class="parrafo">Envasado y etiquetado de sustancias químicas y preparados peligrosos. Normativa por la que se regula la notificación de sustancias nuevas y clasificación, envasado y etiquetado de sustancias peligrosas.</p>
+        <p class="parrafo">Almacenamiento y manipulación de sustancias y preparados peligrosos. Normativa.</p>
+        <p class="parrafo">Legislación sobre contaminación atmosférica.</p>
+        <p class="parrafo_2">c) Trabajos de especial peligrosidad.</p>
+        <p class="parrafo_2">Soldaduras en presencia de líquidos inflamables, trasvase de líquidos inflamables, trabajos en espacios confinados. Peligros inherentes.</p>
+        <p class="parrafo">Medidas preventivas y de protección. Establecimiento de métodos y procedimientos de trabajo. Normativa.</p>
+        <p class="parrafo_2">d) Agentes biológicos.</p>
+        <p class="parrafo_2">Los agentes biológicos. Definición y clasificación de los contaminantes biológicos.</p>
+        <p class="parrafo">Metodología de muestreos. Técnicas de análisis. Los tipos de agentes biológicos en el trabajo. Enfermedad infecciosa. Orígenes. Vías de entrada de los agentes biológicos en el organismo.</p>
+        <p class="parrafo">Los trabajos con riesgo por agentes biológicos. Enfermedades infecciosas relacionadas con el trabajo.</p>
+        <p class="parrafo">Peligros. Riesgo de exposición. La evaluación del riesgo por agentes biológicos: índole, grado y duración de la exposición, la clasificación del agente en función de su riesgo infeccioso.</p>
+        <p class="parrafo">Criterios de evaluación del riesgo. Normativa y actuaciones preventivas. Normativa sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo. Valores límite de exposición.</p>
+        <p class="parrafo">Guía técnica para la evaluación y control de riesgos relacionados con la exposición a agentes biológicos en el trabajo.</p>
+        <p class="parrafo">Medidas preventivas de eliminación y reducción de riesgos debidos a los agentes biológicos: las medidas técnicas de prevención del riesgo biológico.</p>
+        <p class="parrafo">La vigilancia médica y las medidas sanitarias de prevención del riesgo biológico.</p>
+        <p class="parrafo">Protección colectiva y protección individual.</p>
+        <p class="centro_cursiva">Módulo profesional 5: Prevención de riesgos derivados de la organización y la carga de trabajo</p>
+        <p class="centro_redonda">Contenidos (duración 220 horas)</p>
+        <p class="parrafo_2">a) La organización del trabajo. Factores de naturaleza psicosocial.</p>
+        <p class="parrafo_2">Factores de la estructura de la organización:</p>
+        <p class="parrafo_2">Definición de competencias.</p>
+        <p class="parrafo">Estructura jerárquica.</p>
+        <p class="parrafo">Estilo de mando.</p>
+        <p class="parrafo">Canales de comunicación e información. Relaciones.</p>
+        <p class="parrafo">Desarrollo profesional.</p>
+        <p class="parrafo">Introducción de cambios.</p>
+        <p class="parrafo_2">Características del puesto:</p>
+        <p class="parrafo_2">Factores que intervienen en la tarea.</p>
+        <p class="parrafo">Características individuales: personalidad, experiencia, edad, sexo, motivaciones, formación, actitudes y aptitudes.</p>
+        <p class="parrafo">Características de la empresa: tamaño, imagen social, ubicación, diseño del lugar de trabajo y actividades de la empresa.</p>
+        <p class="parrafo_2">Organización del tiempo de trabajo:</p>
+        <p class="parrafo_2">Introducción.</p>
+        <p class="parrafo">Horario flexible.</p>
+        <p class="parrafo">Trabajo a turnos y trabajo nocturno.</p>
+        <p class="parrafo">Intervención en el trabajo a turnos.</p>
+        <p class="parrafo">El ritmo de trabajo.</p>
+        <p class="parrafo_2">El análisis y la evaluación general de los factores psicosociales.</p>
+        <p class="parrafo">Metodología y técnicas de evaluación de los factores psicosociales y sus consecuencias.</p>
+        <p class="parrafo">Las consecuencias de los factores psicosociales. Consecuencias fisiológicas. Consecuencias psíquicas del estrés y de la insatisfacción. Alteraciones del comportamiento. Disfunciones de la vida social y laboral.</p>
+        <p class="parrafo">Técnicas de evaluación: encuesta. Entrevista. Observación. Escalas. Métodos de análisis de las Condiciones de trabajo: LEST, Renault. ANACT.</p>
+        <p class="parrafo">Intervención psicosocial: cambios en la organización del trabajo: rotación de tareas, ampliación de tareas, enriquecimiento de tareas y trabajo en grupos. Los círculos de calidad. Cambios en el estilo de dirección: la participación. La comunicación. El estilo de mando. Cambios en los individuos: información y formación.</p>
+        <p class="parrafo">Normativa: Estatuto de los Trabajadores. Ley de Prevención de Riesgos Laborales y legislación de desarrollo.</p>
+        <p class="parrafo_2">b) La organización del trabajo, concepción del puesto de trabajo.</p>
+        <p class="parrafo_2">Ergonomía y sus temas de estudio. Definición. Objetivos. Sistema hombremáquina. Ciencias relacionadas con la ergonomía.</p>
+        <p class="parrafo">Criterios ergonómicos. El diseño del centro de trabajo: configuración del espacio, mobiliario, mandos y controles: la ergonomía en el proyecto.</p>
+        <p class="parrafo_2">El emplazamiento.</p>
+        <p class="parrafo">La relación entre ambientes interiores y exteriores.</p>
+        <p class="parrafo">Los equipamientos sociales.</p>
+        <p class="parrafo">El diseño del puesto de trabajo: organización del puesto de trabajo.</p>
+        <p class="parrafo">Estudio dimensional del puesto de trabajo.</p>
+        <p class="parrafo_2">La selección y el diseño de las máquinas y las herramientas: las máquinas, el medio ambiente y el entorno físico. La automatización y los esfuerzos. La posición de trabajo en las máquinas. El diseño de las máquinas en relación con su manipulación. Las herramientas.</p>
+        <p class="parrafo">Puestos de trabajo con equipos que incluyen pantallas de visualización. El equipo informático. La pantalla. El teclado. Otros accesorios y periféricos.</p>
+        <p class="parrafo">Diseño físico del puesto de trabajo.</p>
+        <p class="parrafo">El diseño de las tareas de oficina con PVD.</p>
+        <p class="parrafo">Exigencias y características visuales y sonoras de la actividad:</p>
+        <p class="parrafo_2">Nociones elementales de iluminación.</p>
+        <p class="parrafo">El color: utilización y efecto de los colores.</p>
+        <p class="parrafo">La selección del color.</p>
+        <p class="parrafo">El sonido y el ruido: los efectos molestos del ruido; la música y el trabajo.</p>
+        <p class="parrafo_2">La calidad del aire en los espacios interiores: contaminantes del microclima de trabajo. Temperatura, ventilación y humedad. Dispositivos de medida.</p>
+        <p class="parrafo_2">Ventilación y climatización.</p>
+        <p class="parrafo">Tipos de contaminantes y fuentes de contaminación. Medidas de control de la calidad del aire interior. Valores límite de exposición.</p>
+        <p class="parrafo_2">Normativa: Ley de Prevención de Riesgos Laborales.</p>
+        <p class="parrafo_2">Normativa específica sobre manipulación de cargas.</p>
+        <p class="parrafo">Normativa específica sobre trabajo con equipos que incluyen PVD.</p>
+        <p class="parrafo">Normativa específica sobre utilización de equipos de trabajo.</p>
+        <p class="parrafo_2">c) Carga de trabajo.</p>
+        <p class="parrafo_2">Definición.</p>
+        <p class="parrafo">El trabajo físico y su problemática: los esfuerzos, las posturas y los movimientos.</p>
+        <p class="parrafo">Fatiga física: esfuerzos, trabajo de pie, trabajo sentado.</p>
+        <p class="parrafo">Los movimientos repetitivos.</p>
+        <p class="parrafo">Movimientos y manipulación de cargas.</p>
+        <p class="parrafo">Parámetros para la valoración y prevención de la carga física.</p>
+        <p class="parrafo">Vigilancia de la salud.</p>
+        <p class="parrafo">Definición de carga mental.</p>
+        <p class="parrafo_2">Factores que la determinan. Su valoración.</p>
+        <p class="parrafo">Fatiga mental. Su prevención.</p>
+        <p class="parrafo_2">d) El estrés.</p>
+        <p class="parrafo_2">Concepto.</p>
+        <p class="parrafo">Características y consecuencias fisiológicas y psíquicas.</p>
+        <p class="parrafo">Características y consecuencias sociales y laborales.</p>
+        <p class="parrafo">Las alteraciones del comportamiento. Disfunciones de la vida social y laboral.</p>
+        <p class="parrafo">Situaciones especiales de estrés: Bournot, Mobbing.</p>
+        <p class="parrafo_2">Medidas preventivas. Evaluación e intervención.</p>
+        <p class="centro_cursiva">Módulo profesional 6: Emergencias</p>
+        <p class="centro_redonda">Contenidos (duración 170 horas)</p>
+        <p class="parrafo_2">a) Planes de emergencia y evacuación.</p>
+        <p class="parrafo_2">Definición del plan de emergencia.</p>
+        <p class="parrafo">Clasificación de las emergencias.</p>
+        <p class="parrafo">Acciones a realizar ante las emergencias (alerta, alarma, intervención y apoyo).</p>
+        <p class="parrafo">Los equipos de emergencia:</p>
+        <p class="parrafo_2">El jefe de emergencia: funciones y competencias.</p>
+        <p class="parrafo">El jefe de intervención: funciones y competencia.</p>
+        <p class="parrafo">El equipo de alarma y evacuación: funciones y competencias.</p>
+        <p class="parrafo">El equipo de primera intervención: funciones y competencias.</p>
+        <p class="parrafo">El equipo de segunda intervención: funciones y competencias.</p>
+        <p class="parrafo">Formación teóricopráctica de los equipos de emergencia.</p>
+        <p class="parrafo_2">Acciones a realizar en el plan de alarma, plan de extinción y plan de evacuación.</p>
+        <p class="parrafo">Implantación del plan:</p>
+        <p class="parrafo_2">Responsabilidad.</p>
+        <p class="parrafo">Organización.</p>
+        <p class="parrafo">Medios técnicos.</p>
+        <p class="parrafo">Medios humanos.</p>
+        <p class="parrafo">Simulacros de emergencias.</p>
+        <p class="parrafo">Programa de implantación.</p>
+        <p class="parrafo">Investigación de siniestros.</p>
+        <p class="parrafo_2">Situaciones que requieren planes de emergencia: emisiones, fugas, vertidos, incendios, explosiones, aviso de bomba o presencia de paquetes sospechosos.</p>
+        <p class="parrafo">Sectores productivos con gran incidencia de situaciones de emergencia.</p>
+        <p class="parrafo">Consecuencia de accidentes graves y su propagación. Planes de emergencia interior.</p>
+        <p class="parrafo">Planes de emergencia exterior. Sectores a los que son aplicables.</p>
+        <p class="parrafo">Entes implicados en los planes de emergencia externos: Administraciones locales y autonómicas.</p>
+        <p class="parrafo">Gestión de planes de emergencia. Grupos de intervención.</p>
+        <p class="parrafo">Formación. Información. Simulacros.</p>
+        <p class="parrafo">Legislación vigente para el control de las emergencias.</p>
+        <p class="parrafo">Actuación ante situaciones de emergencia relativas a incendios, explosiones e intoxicaciones.</p>
+        <p class="parrafo_2">b) Lucha contra incendios.</p>
+        <p class="parrafo_2">Cadena del incendio.</p>
+        <p class="parrafo">Parámetros del fuego.</p>
+        <p class="parrafo">Medidas preventivas. Actuaciones sobre el combustible, comburente, energía de activación y reacción en cadena.</p>
+        <p class="parrafo">Reacción al fuego de los materiales de construcción:</p>
+        <p class="parrafo_2">Resistencia al fuego de los materiales.</p>
+        <p class="parrafo">La compartimentación y la sectorización.</p>
+        <p class="parrafo">La detección y alarma.</p>
+        <p class="parrafo">Sistemas de detección y adecuación según la evolución del fuego.</p>
+        <p class="parrafo_2">Técnicas de extinción según el tipo de fuego.</p>
+        <p class="parrafo">Agentes extintores.</p>
+        <p class="parrafo_2">Extintores portátiles.</p>
+        <p class="parrafo">Bocas de incendio equipadas.</p>
+        <p class="parrafo">Columnas secas.</p>
+        <p class="parrafo">Hidrantes.</p>
+        <p class="parrafo_2">Instalaciones y equipos de extinción de incendios.</p>
+        <p class="parrafo">Inspecciones y organización de la lucha contra incendios.</p>
+        <p class="parrafo_2">c) Primeros auxilios.</p>
+        <p class="parrafo_2">Activación del sistema de emergencia en primeros auxilios: proteger, avisar y socorrer.</p>
+        <p class="parrafo">Bases anatomo-fisiológicas y procedimientos de diagnóstico.</p>
+        <p class="parrafo">Consulta con servicios médicos.</p>
+        <p class="parrafo">Técnicas de socorrismo en:</p>
+        <p class="parrafo_2">Quemaduras de origen físico y químico.</p>
+        <p class="parrafo">Hemorragias, fracturas y heridas.</p>
+        <p class="parrafo">Intoxicaciones.</p>
+        <p class="parrafo_2">Mantenimiento de botiquines de primeros auxilios. Principios de administración de medicamentos. Rescate y transporte de heridos y enfermos graves. Técnicas de reanimación cardio-pulmonar.</p>
+        <p class="centro_cursiva">Módulo profesional 7: Relaciones en el entorno de trabajo</p>
+        <p class="centro_redonda">Contenidos (duración 65 horas)</p>
+        <p class="parrafo_2">a) La comunicación en la empresa.</p>
+        <p class="parrafo_2">Producción de documentos en los cuales se contengan las tareas asignadas a los miembros de un equipo.</p>
+        <p class="parrafo">Comunicación oral de instrucciones para la consecución de unos objetivos.</p>
+        <p class="parrafo">Tipos de comunicación:</p>
+        <p class="parrafo_2">Oral/escrita.</p>
+        <p class="parrafo">Formal/informal.</p>
+        <p class="parrafo">Ascendente/descendente/horizontal.</p>
+        <p class="parrafo_2">Etapas de un proceso de comunicación:</p>
+        <p class="parrafo_2">Emisores, transmisores.</p>
+        <p class="parrafo">Canales, mensajes.</p>
+        <p class="parrafo">Receptores, decodificadores.</p>
+        <p class="parrafo">«Feedback».</p>
+        <p class="parrafo">Redes de comunicación, canales y medios.</p>
+        <p class="parrafo">Dificultades/barreras en la comunicación:</p>
+        <p class="parrafo_2">El arco de distorsión.</p>
+        <p class="parrafo">Los filtros.</p>
+        <p class="parrafo">Las personas.</p>
+        <p class="parrafo">El código de racionalidad.</p>
+        <p class="parrafo_2">Recursos para manipular los datos de la percepción:</p>
+        <p class="parrafo_2">Estereotipos.</p>
+        <p class="parrafo">Efecto halo.</p>
+        <p class="parrafo">Proyección.</p>
+        <p class="parrafo">Expectativas.</p>
+        <p class="parrafo">Percepción selectiva.</p>
+        <p class="parrafo">Defensa perceptiva.</p>
+        <p class="parrafo_2">La comunicación generadora de comportamientos.</p>
+        <p class="parrafo">El control de la información. La información como función de dirección.</p>
+        <p class="parrafo_2">b) Negociación.</p>
+        <p class="parrafo_2">Concepto y elementos.</p>
+        <p class="parrafo">Estrategias de negociación.</p>
+        <p class="parrafo">Estilos de influencia.</p>
+        <p class="parrafo_2">c) Solución de problemas y toma de decisiones.</p>
+        <p class="parrafo_2">Resolución de situaciones conflictivas originadas como consecuencia de las relaciones en el entorno de trabajo.</p>
+        <p class="parrafo">Proceso para la resolución de problemas:</p>
+        <p class="parrafo_2">Enunciado.</p>
+        <p class="parrafo">Especificación.</p>
+        <p class="parrafo">Diferencias.</p>
+        <p class="parrafo">Cambios.</p>
+        <p class="parrafo">Hipótesis, posibles causas.</p>
+        <p class="parrafo">Causa más probable.</p>
+        <p class="parrafo_2">Factores que influyen en una decisión.</p>
+        <p class="parrafo_2">La dificultad del tema.</p>
+        <p class="parrafo">Las actitudes de las personas que intervienen en la decisión.</p>
+        <p class="parrafo_2">Métodos más usuales para la toma de decisiones en grupo.</p>
+        <p class="parrafo_2">Consenso.</p>
+        <p class="parrafo">Mayoría.</p>
+        <p class="parrafo_2">Fases en la toma de decisiones:</p>
+        <p class="parrafo_2">Enunciado.</p>
+        <p class="parrafo">Objetivos, clasificación.</p>
+        <p class="parrafo">Búsqueda de alternativas, evaluación.</p>
+        <p class="parrafo">Elección tentativa.</p>
+        <p class="parrafo">Consecuencias adversas, riesgos.</p>
+        <p class="parrafo">Probabilidad, gravedad.</p>
+        <p class="parrafo">Elección final.</p>
+        <p class="parrafo_2">d) Estilos de mando.</p>
+        <p class="parrafo_2">Dirección y/o liderazgo:</p>
+        <p class="parrafo_2">Definición.</p>
+        <p class="parrafo">Papel del mando.</p>
+        <p class="parrafo_2">Estilos de dirección:</p>
+        <p class="parrafo_2">Laissezfaire.</p>
+        <p class="parrafo">Paternalista.</p>
+        <p class="parrafo">Burocrático.</p>
+        <p class="parrafo">Autocrático.</p>
+        <p class="parrafo">Democrático.</p>
+        <p class="parrafo_2">Teorías, enfoques del liderazgo:</p>
+        <p class="parrafo_2">Teoría del «gran hombre».</p>
+        <p class="parrafo">Teoría de los rasgos.</p>
+        <p class="parrafo">Enfoque situacional.</p>
+        <p class="parrafo">Enfoque funcional.</p>
+        <p class="parrafo">Enfoque empírico.</p>
+        <p class="parrafo">La teoría del liderazgo situacional de Paul Hersay.</p>
+        <p class="parrafo_2">e) Conducción/dirección de equipos de trabajo.</p>
+        <p class="parrafo_2">Aplicación de las técnicas de dinamización y dirección de grupos.</p>
+        <p class="parrafo">Etapas de una reunión.</p>
+        <p class="parrafo">Tipos de reuniones.</p>
+        <p class="parrafo">Técnicas de dinámica y dirección de grupos.</p>
+        <p class="parrafo">Tipología de los participantes.</p>
+        <p class="parrafo">Preparación de la reunión.</p>
+        <p class="parrafo">Desarrollo de la reunión.</p>
+        <p class="parrafo">Los problemas de las reuniones.</p>
+        <p class="parrafo_2">f) La motivación en el entorno laboral.</p>
+        <p class="parrafo_2">Definición de la motivación.</p>
+        <p class="parrafo">Principales teorías de motivación:</p>
+        <p class="parrafo_2">McGregor.</p>
+        <p class="parrafo">Maslow.</p>
+        <p class="parrafo">Stogdell.</p>
+        <p class="parrafo">Herzberg.</p>
+        <p class="parrafo">McClelland.</p>
+        <p class="parrafo">Teoría de la equidad.</p>
+        <p class="parrafo_2">Diagnóstico de factores motivacionales:</p>
+        <p class="parrafo_2">Motivo de logro.</p>
+        <p class="parrafo">Locus control.</p>
+        <p class="centro_cursiva">Módulo profesional 8: Lengua extranjera</p>
+        <p class="centro_redonda">Contenidos (duración 160 horas)</p>
+        <p class="parrafo_2">a) Uso de la lengua oral:</p>
+        <p class="parrafo_2">Conversaciones, debates y exposiciones relativas a situaciones de la vida profesional y a situaciones derivadas del sector empresarial: Terminología específica en Prevención de Riesgos Profesionales. Fórmulas y estructuras hechas, utilizadas en la comunicación oral. Aspectos formales (actitud profesional adecuada al interlocutor de lengua extranjera)</p>
+        <p class="parrafo_2">b) Aspectos funcionales:</p>
+        <p class="parrafo_2">Intervención de forma espontánea y personal en diálogos dentro de un contexto.</p>
+        <p class="parrafo">Utilización de fórmulas pertinentes de conversación en una situación profesional.</p>
+        <p class="parrafo">Extracción de información específica propia del sector para construir una argumentación.</p>
+        <p class="parrafo_2">c) Uso de la lengua escrita:</p>
+        <p class="parrafo_2">Documentos visuales, orales y escritos relacionados con aspectos profesionales.</p>
+        <p class="parrafo">Terminología específica en Prevención de Riesgos Profesionales.</p>
+        <p class="parrafo">Elementos morfosintácticos (estructura de la oración, tiempos verbales, nexos y subordinación, formas impersonales, voz pasiva, etc.) de acuerdo con el documento que se pretende elaborar.</p>
+        <p class="parrafo">Fórmulas y estructuras hechas, utilizadas en la comunicación escrita.</p>
+        <p class="parrafo_2">d) Aspectos socioprofesionales:</p>
+        <p class="parrafo_2">Elementos socioprofesionales más significativos del país de la lengua extranjera.</p>
+        <p class="parrafo">Normas socioprofesionales y protocolarias en las relaciones internacionales.</p>
+        <p class="parrafo">Recursos formales y funcionales en situaciones que requieren un comportamiento socioprofesional para proyectar una buena imagen de empresa.</p>
+        <p class="centro_cursiva">Módulo profesional 9: Tecnologías de la información y la comunicación en la empresa</p>
+        <p class="centro_redonda">Contenidos (duración 130 horas).</p>
+        <p class="parrafo_2">a) Sistemas operativos.</p>
+        <p class="parrafo_2">Sistemas operativos: estructura. Servicios. Administración de recursos.</p>
+        <p class="parrafo">Instalación de sistemas operativos y de utilidades. Instalación de periféricos.</p>
+        <p class="parrafo">Procedimientos de operación con ficheros, carpetas y unidades del sistema.</p>
+        <p class="parrafo">Procedimientos de mantenimiento de la información del sistema: protección. Copias de seguridad. Procedimientos de gestión en red local de la cola de impresión.</p>
+        <p class="parrafo">Procedimientos de gestión y control de los procesos del sistema operativo.</p>
+        <p class="parrafo_2">b) Redes de área local:</p>
+        <p class="parrafo_2">Redes de área local: arquitecturas y topologías de red. Canales de transmisión. Protocolos.</p>
+        <p class="parrafo">Procedimientos de conexión a la red local. Adaptadores de red. Sistemas operativos en red. Software de cliente en red. Software de comunicación. Servicios de red. Control de accesos y recursos.</p>
+        <p class="parrafo_2">c) Almacenamiento de la información.</p>
+        <p class="parrafo_2">Soportes. Dispositivos. Ficheros.</p>
+        <p class="parrafo_2">d) Elaboración de documentos y plantillas mediante un editor de texto.</p>
+        <p class="parrafo_2">Técnicas de redacción y comunicación de documentos escritos. Tipos de letras, fuentes y formatos.</p>
+        <p class="parrafo">Procedimientos de estructuración de la información mediante tablas, columnas periodísticas, estilos, inclusión de gráficos, texto artístico, plantillas, etc.</p>
+        <p class="parrafo">Fusión de archivos con otros documentos de texto. Grabación de la información para documentos electrónicos.</p>
+        <p class="parrafo_2">e) Elaboración de documentos y plantillas de hojas de cálculo.</p>
+        <p class="parrafo_2">Expresiones y fórmulas. Series personalizadas. Búsqueda de objetivos. Tablas de una y dos variables.</p>
+        <p class="parrafo_2">f) Procedimiento de almacenamiento de información en una base de datos.</p>
+        <p class="parrafo_2">Procedimientos de definición y manipulación de los elementos de una base de datos, campos, registros, tablas, consultas, informes etc.</p>
+        <p class="parrafo">Propiedades, tipos y relaciones entre campos. Procedimientos de operaciones con registros.</p>
+        <p class="parrafo">Procedimientos de selección y organización de información mediante consultas: de selección, de acción, de parámetro, de referencias cruzadas.</p>
+        <p class="parrafo">Procedimientos de inclusión y protección de información mediante formularios.</p>
+        <p class="parrafo">Procedimientos de generación de listados y cálculos mediante informes. Generador de expresiones. Subinformes.</p>
+        <p class="parrafo">Procedimientos de intercambio de información en formato de otras aplicaciones.</p>
+        <p class="parrafo_2">g) Procedimientos de conexión a una red extensa.</p>
+        <p class="parrafo_2">Principios de teleinformática: transmisión de la información. Técnicas de transmisión. Modos de transmisión. Redes de transmisión.</p>
+        <p class="parrafo">Elementos de comunicación: ADSL, Cable, RDSI, RTC, etc. Controladores de los dispositivos de comunicación. Servicios clientes de acceso a Internet.</p>
+        <p class="parrafo">Procedimientos de configuración y parámetros elementales de una conexión TCP/IP.</p>
+        <p class="parrafo">Técnicas de búsqueda de información en Internet. Envío y recibo de correo electrónico. Configuración de cuentas. Elementos de seguridad.</p>
+        <p class="parrafo_2">h) Realización de presentaciones mediante aplicaciones ofimáticas de presentación.</p>
+        <p class="parrafo_2">Procedimientos de almacenamiento de las presentaciones en otros documentos con otros formatos.</p>
+        <p class="parrafo">Tratamiento de documentos HTML. Lenguajes de marcas. Herramientas de desarrollo web.</p>
+        <p class="parrafo">Procedimientos de edición de páginas web. Software de edición de páginas web.</p>
+        <p class="centro_cursiva">Módulo profesional 10: Formación y orientación laboral</p>
+        <p class="centro_redonda">Contenidos (duración 65 horas)</p>
+        <p class="parrafo_2">a) Salud laboral.</p>
+        <p class="parrafo_2">Condiciones de trabajo y seguridad. Salud laboral y calidad de vida. El medio ambiente y su conservación. Factores de riesgo: físicos, químicos, biológicos, organizativos. Medidas de prevención y protección.</p>
+        <p class="parrafo">Técnicas aplicadas de la organización «segura» del trabajo.</p>
+        <p class="parrafo">Técnicas generales de prevención/protección. Análisis, evaluación y propuesta de actuaciones.</p>
+        <p class="parrafo">Casos prácticos.</p>
+        <p class="parrafo">Prioridades y secuencias de actuación en caso de accidentes.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios:</p>
+        <p class="parrafo_2">Consciencia/inconsciencia.</p>
+        <p class="parrafo">Reanimación cardiopulmonar.</p>
+        <p class="parrafo">Traumatismos.</p>
+        <p class="parrafo">Salvamento y transporte de accidentados.</p>
+        <p class="parrafo_2">b) Legislación y relaciones laborales.</p>
+        <p class="parrafo_2">Derecho laboral: normas fundamentales nacionales y comunitarias.</p>
+        <p class="parrafo">La relación laboral. Modalidades de contratación, salarios e incentivos. Suspensión y extinción del contrato. Seguridad Social y otras prestaciones.</p>
+        <p class="parrafo">Órganos de representación.</p>
+        <p class="parrafo">Convenio colectivo. Negociación colectiva.</p>
+        <p class="parrafo_2">c) Orientación e inserción socio-laboral.</p>
+        <p class="parrafo_2">El mercado laboral. Estructura. Perspectivas del entorno.</p>
+        <p class="parrafo">El proceso de búsqueda de empleo: fuentes de información, mecanismos de oferta-demanda, procedimientos y técnicas.</p>
+        <p class="parrafo">Iniciativas para el trabajo por cuenta propia. Trámites y recursos de constitución de pequeñas empresas.</p>
+        <p class="parrafo">Recursos de auto-orientación profesional. Análisis y evaluación del propio potencial profesional y de los intereses personales. La superación de hábitos sociales discriminatorios. Elaboración de itinerarios formativos/profesionalizadores. La toma de decisiones.</p>
+        <p class="parrafo_2">d) Principios de economía.</p>
+        <p class="parrafo_2">Variables macroeconómicas. Indicadores socioeconómicos. Sus interrelaciones.</p>
+        <p class="parrafo_2">Economía de mercado:</p>
+        <p class="parrafo_2">Oferta y demanda.</p>
+        <p class="parrafo">Mercados competitivos.</p>
+        <p class="parrafo_2">Relaciones socioeconómicas internacionales.</p>
+        <p class="parrafo_2">e) Economía y organización de la empresa.</p>
+        <p class="parrafo_2">Actividad económica de la empresa: criterios de clasificación.</p>
+        <p class="parrafo">La empresa: tipos de modelos organizativos. Áreas funcionales. Organigramas.</p>
+        <p class="parrafo">Funcionamiento económico de la empresa:</p>
+        <p class="parrafo_2">Patrimonio de la empresa.</p>
+        <p class="parrafo">Obtención de recursos: financiación propia, financiación ajena.</p>
+        <p class="parrafo">Interpretación de estados de cuentas anuales.</p>
+        <p class="parrafo">Costes fijos y variables.</p>
+        <p class="centro_cursiva">Módulo profesional de Formación en centros de trabajo</p>
+        <p class="centro_redonda">Contenidos (duración 380 horas)</p>
+        <p class="parrafo_2">a) Información del centro de trabajo.</p>
+        <p class="parrafo_2">Organización del centro de trabajo: organigramas.</p>
+        <p class="parrafo">Línea de responsabilidad. Información de toda incidencia, necesidad y contingencia en el desarrollo de las actividades.</p>
+        <p class="parrafo">Información técnica del proceso productivo. Manuales de procedimientos.</p>
+        <p class="parrafo">Correcto comportamiento dentro del organigrama de la empresa y del equipo de trabajo.</p>
+        <p class="parrafo_2">b) Procesos de obtención de información en materia de prevención de riesgos.</p>
+        <p class="parrafo_2">Utilización de la terminología adecuada a los procedimientos y procesos a desarrollar.</p>
+        <p class="parrafo">Responsables de seguridad y salud y grupos con tareas específicas en situaciones de emergencia.</p>
+        <p class="parrafo">Identificación de fuentes de información en materia de prevención de riesgos.</p>
+        <p class="parrafo">Selección de fuentes de información.</p>
+        <p class="parrafo">Gestión para la obtención de información.</p>
+        <p class="parrafo">Gestión de comunicaciones/reclamaciones que afectan a la seguridad y salud en el centro de trabajo.</p>
+        <p class="parrafo">Solicitud de información aplicando las técnicas de comunicación.</p>
+        <p class="parrafo">Interpretación, cuantificación y procesamiento de la información recibida de los trabajadores.</p>
+        <p class="parrafo_2">c) Organización y tratamiento de la información.</p>
+        <p class="parrafo_2">Catalogación, clasificación y archivo de documentos relativos a distintas fases y aspectos en materia de prevención de riesgos y de impacto medioambiental.</p>
+        <p class="parrafo">Identificación del método de catalogación, archivos y clasificación aplicado en la organización.</p>
+        <p class="parrafo">Identificación del proceso y procedimiento de transmisión de la información dentro de la organización. Confección de estadísticas.</p>
+        <p class="parrafo">Utilización de programas informáticos de bases de datos.</p>
+        <p class="parrafo">Adecuación/no adecuación de la formación de los trabajadores en materia de seguridad. Acciones.</p>
+        <p class="parrafo">Adecuación/no adecuación de sistemas, equipos y dispositivos de seguridad. Acciones.</p>
+        <p class="parrafo_2">d) Documentación y protocolos.</p>
+        <p class="parrafo_2">Identificación de la normativa legal aplicable: fuente y rango.</p>
+        <p class="parrafo">Evaluación de riesgos. Planificación de la acción preventiva.</p>
+        <p class="parrafo">Medidas de protección y prevención y material de prevención a utilizar.</p>
+        <p class="parrafo">Controles de las condiciones de trabajo y de la actividad de los trabajadores.</p>
+        <p class="parrafo">Controles del estado de salud de los trabajadores.</p>
+        <p class="parrafo">Relación de accidentes de trabajo y enfermedades profesionales.</p>
+        <p class="parrafo_2">e) Planes informativos y/o formativos en materia de prevención de riesgos e impacto ambiental.</p>
+        <p class="parrafo_2">Identificación del tema objeto del plan.</p>
+        <p class="parrafo">Transmisión de información a ponentes/colaboradores.</p>
+        <p class="parrafo">Identificación y preparación de la documentación/material didáctico.</p>
+        <p class="parrafo">Gestión en medios de comunicación del plan formativo y/o informativo.</p>
+        <p class="parrafo">Control del cumplimiento de calendarios.</p>
+        <p class="parrafo">Análisis de cuestionarios de evaluación.</p>
+        <p class="parrafo_2">f) Formación e información en materia de prevención de riesgos e impacto ambiental.</p>
+        <p class="parrafo_2">Integración de la seguridad en el sistema productivo y en los planes de calidad.</p>
+        <p class="parrafo">El «no coste» de la seguridad.</p>
+        <p class="parrafo">La mejora continua en seguridad.</p>
+        <p class="parrafo">La comunicación en función de las características, condiciona m ientos y situaciones personales, sociales y laborales de los receptores.</p>
+        <p class="parrafo">Hitos en el entorno laboral para la motivación en materia de seguridad e impacto ambiental.</p>
+        <p class="parrafo_2">Los conceptos.</p>
+        <p class="parrafo">Las actitudes.</p>
+        <p class="parrafo">Los procedimientos.</p>
+        <p class="parrafo_2">g) Gestión medioambiental.</p>
+        <p class="parrafo_2">Documentación de partida.</p>
+        <p class="parrafo">Identificación de problemas.</p>
+        <p class="parrafo">Control.</p>
+        <p class="parrafo">Tratamiento y evacuación de residuos.</p>
+        <p class="parrafo">Auditorías medioambientales.</p>
+        <p class="parrafo">Documentación obtenida. Acciones.</p>
+        <h5 class="anexo">ANEXO III</h5>
+        <p class="parrafo_2">1. Especialidades del profesorado que debe impartir los módulos profesionales incorporados al currículo del ciclo formativo de Técnico superior en Prevención de Riesgos Profesionales.</p>
+        <table class="tabla">
+      <thead>
+        <tr>
+          <th>Módulo profesional</th>
+          <th>Especialidad del profesorado</th>
+          <th>Cuerpo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Lengua extranjera.</td>
+          <td class="cuerpo_tabla_izq">Alemán, francés, inglés, italiano o portugués, en función del idioma elegido.</td>
+          <td class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Tecnologías de la Información y la Comunicación en la Empresa.</td>
+          <td class="cuerpo_tabla_izq">Sistemas y aplicaciones informáticas.</td>
+          <td class="cuerpo_tabla_izq">Profesor Técnico de FP.</td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">2. Requisitos de espacios e instalaciones necesarios para poder impartir el currículo del ciclo formativo de Técnico superior en Prevención de Riesgos Profesionales.</p>
+        <p class="parrafo">De conformidad con la disposición adicional segunda del Real Decreto 1161/2001, de 26 de octubre, por</p>
+        <p class="parrafo">el que se establece el título de Técnico Superior en Prevención de Riesgos Profesionales, los requisitos de espacios e instalaciones de dicho ciclo formativo son:</p>
+        <table class="tabla">
+      <thead>
+        <tr>
+          <th>Espacio formativo</th>
+          <th>Superficie (30 alumnos)<br/>
+			–<br/>
+			m<sup>2</sup></th>
+          <th>Superficie (20 alumnos)<br/>
+			–<br/>
+			m<sup>2</sup></th>
+          <th>Grado de utilización<br/>
+			–<br/>
+			Porcentaje</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Taller de seguridad.</td>
+          <td class="cuerpo_tabla_centro">120</td>
+          <td class="cuerpo_tabla_centro">90</td>
+          <td class="cuerpo_tabla_centro">20</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Taller de procesos.</td>
+          <td class="cuerpo_tabla_centro">240</td>
+          <td class="cuerpo_tabla_centro">210</td>
+          <td class="cuerpo_tabla_centro">10</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Laboratorio de análisis.</td>
+          <td class="cuerpo_tabla_centro">90</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">20</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Aula polivalente.</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">40</td>
+          <td class="cuerpo_tabla_centro">40</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Aula de informática.</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">45</td>
+          <td class="cuerpo_tabla_centro">10</td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">El grado de utilización expresa en tanto por ciento la ocupación del espacio, por un grupo de alumnos, prevista para la impartición del ciclo formativo.</p>
+        <p class="parrafo">En el margen permitido por el grado de utilización, los espacios formativos establecidos pueden ser ocupados por otros grupos de alumnos que cursen el mismo u otros ciclos formativos, u otras etapas educativas.</p>
+        <p class="parrafo">En todo caso, las actividades de aprendizaje asociadas a los espacios formativos (con la ocupación expresada por el grado de utilización) podrán realizarse en superficies utilizadas también para otras actividades formativas afines.</p>
+        <p class="parrafo">No debe interpretarse que los diversos espacios formativos identificados deban diferenciarse necesariamente mediante cerramientos.</p>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 07/03/2003</li>
+  <li>Fecha de publicación: 27/03/2003</li>
+  <li>Fecha de entrada en vigor: 28/03/2003</li>
+  <li>Fecha de derogación: 01/01/2025</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA, con efectos desde el 1 de enero de 2025, por Real Decreto 958/2024, de 24 de septiembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-20842">BOE-A-2024-20842</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA, con efectos desde el 1 de enero de 2025, por Real Decreto 958/2024, de 24 de septiembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-20842">BOE-A-2024-20842</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>art. 8 de la Ley Orgánica 10/2002, de 23 de diciembre , (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-25037">BOE-A-2002-25037</a>).</li>
+      <li>Real Decreto 1161/2001, de 26 de octubre (Ref. <a href="/buscar/doc.php?id=BOE-A-2001-21714">BOE-A-2001-21714</a>).</li>
+      <li>Real Decreto 676/1993, de 7 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-1993-13322">BOE-A-1993-13322</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Seguridad e higiene en el trabajo</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

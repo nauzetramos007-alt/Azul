@@ -1,0 +1,2019 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2011-18196 Orden EDU/3152/2011, de 11 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Estética Integral y Bienestar." />
+    <title>BOE-A-2011-18196 Orden EDU/3152/2011, de 11 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Estética Integral y Bienestar.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-18196"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-18196" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#date_document" content="2011-11-11" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#number" content="edu3152" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4475"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4863"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-18196" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2011-11-11" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#number" content="edu3152" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4475"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4863"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/3152/2011, de 11 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Estética Integral y Bienestar." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2011-11-21" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/11/11/edu3152/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2011-18196" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2011-18196" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2011-18196" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2011-18196" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2011-18196" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2011-18196" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2011-18196" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2011-18196</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-18195"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-18197"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2011-18196</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/3152/2011, de 11 de noviembre, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Estética Integral y Bienestar.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 280, de 21 de noviembre de 2011, páginas 121741 a 121783 (43 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2011-18196</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2011/11/11/edu3152" title="Permalink ELI">https://www.boe.es/eli/es/o/2011/11/11/edu3152</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2011/11/21/pdfs/BOE-A-2011-18196.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2011-18196" href="/diario_boe/epub.php?id=BOE-A-2011-18196">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2011-18196">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 881/2011, de 24 de junio, establece el título de Técnico Superior en Estética Integral y Bienestar y sus enseñanzas mínimas, de conformidad con el Real Decreto 1147/2011, de 29 de julio, que sustituye al Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo, que define en el artículo 9 la estructura de los títulos de formación profesional y de los cursos de especialización, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone, en el artículo 6.4, que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía, tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece, en el artículo 10.2, que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 881/2011, de 24 de junio, en su disposición derogatoria única, deroga el Real Decreto 198/1996, de 9 de febrero<em>, </em>por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Estética, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior, y una vez que el Real Decreto 881/2011, de 24 de junio, ha fijado el perfil profesional del título de Técnico Superior en Estética Integral y Bienestar, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Estética Integral y Bienestar, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros, incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en lengua inglesa, dando respuesta a lo dispuesto en el Real Decreto 1147/2011, de 29 de julio, que sustituye al Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico superior en Estética Integral y Bienestar.</p>
+        <p class="parrafo">En el proceso de elaboración de esta orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Estética Integral y Bienestar establecido en el Real Decreto 881/2011, de 24 de junio.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Estética Integral y Bienestar, establecido en el Real Decreto 881/2011, de 24 de junio, queda determinado en los términos fijados en esta orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Estética Integral y Bienestar, referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Estética Integral y Bienestar, referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, señalados como tales en el anexo II.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 48.3 del Real Decreto 1147/2011, de 29 de julio, que sustituye al Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior, y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Estética Integral y Bienestar.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el profesorado que ejerce la tutoría de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el último periodo del ciclo formativo, compaginando la tutoría individual y la colectiva, de forma que, al menos, el 50% de la duración total se lleve a cabo de forma presencial y se complete con la tutoría a distancia en la que se emplearán las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">4. En todo caso, y antes del inicio del módulo profesional de Formación en centros de trabajo, el profesorado responsable deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo del módulo profesional de proyecto.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de Formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada al menos en dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada, se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas, en su horario individual, al menos tres horas semanales para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria hasta el año 2020, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales, compartirá un total de tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso con un profesor o una profesora de la especialidad de inglés. En este supuesto, la programación de dichos módulos incluirán, al menos, una unidad de trabajo o didáctica que se desarrollará exclusivamente en lengua inglesa y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos o de alumnas con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional, para permitir el desarrollo de las actividades de enseñanza, son los establecidos en el anexo IV de esta orden y deberán cumplir lo establecido en el artículo 11 del Real Decreto 881/2011, de 24 de junio, así como la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, prevención de riesgos laborales y seguridad y salud en el puesto de trabajo.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas, respectivamente, en los anexos III.A y III.B del Real Decreto 881/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Estética Integral y Bienestar.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.3 del Real Decreto 881/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Estética Integral y Bienestar, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III.C del Real Decreto 881/2011, de 24 de junio, citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">• Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">• Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">• Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">• En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo I del título IV del Real Decreto 1147/2011, de 29 de julio, que sustituye al Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas para cumplir lo dispuesto en el artículo 41 del Real Decreto 1147/2011, de 29 de julio, que sustituye al Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2012-2013 se implantará el primer curso del ciclo formativo al que hace referencia el artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al título de Técnico Superior en Estética.</p>
+        <p class="parrafo">2. En el curso 2013-2014 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al título de Técnico Superior en Estética.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos y actividades de formación en lengua inglesa destinados a todo el profesorado de formación profesional que vaya a impartir docencia en módulos profesionales susceptibles de ser impartidos en lengua inglesa, quienes tendrán la obligación de asistir a los mismos hasta que consigan la habilitación requerida. Estas medidas serán aplicables, al menos, hasta el año 2020.</p>
+        <p class="parrafo">La formación que se oferte será de tres tipos:</p>
+        <p class="parrafo_2">a)	Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b)	Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el periodo de realización del módulo profesional de Formación en centros de trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c)	Formación en país anglófono, mediante cursos, que a ser posible incluirán visitas culturales y a instituciones y asistencia a conferencias, y que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2011-2012, cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico Superior en Estética, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2014-2015 se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 881/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Estética Integral y Bienestar, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2011-2012, no cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico Superior en Estética, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 881/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Estética Integral y Bienestar, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2012-2013, no cumpla las condiciones requeridas para obtener el título de Técnico Superior en Estética, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de Formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 881/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Estética Integral y Bienestar, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 11 de noviembre de 2011.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo_2">1. Módulo Profesional: Aparatología estética.</p>
+        <p class="parrafo_2">Código: 0744.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Planificación de la organización de las instalaciones y los equipos electroestáticos:</p>
+        <p class="parrafo_2">Seguridad eléctrica:</p>
+        <p class="parrafo_2">Sistemas y normas de seguridad eléctrica.</p>
+        <p class="parrafo">Resistencia eléctrica del cuerpo humano.</p>
+        <p class="parrafo_2">Requisitos de instalación para aplicar técnicas de emisión de radiación electromagnética:</p>
+        <p class="parrafo_2">Materiales de revestimiento y superficies reflectantes.</p>
+        <p class="parrafo">Distribución de la cabina.</p>
+        <p class="parrafo_2">Requisitos de instalación para aplicar técnicas de bronceado.</p>
+        <p class="parrafo">Normativa europea, nacional y autonómica sobre aparatos mediante radiaciones ultravioleta.</p>
+        <p class="parrafo">Normas sobre aparatología estética:</p>
+        <p class="parrafo_2">Requisitos de los equipos utilizados en electroestética.</p>
+        <p class="parrafo">Requisitos de fabricación.</p>
+        <p class="parrafo_2">Medidas de higiene, desinfección y esterilización: aplicación de métodos de limpieza, higiene, desinfección y esterilización para los equipos, materiales y útiles empleados en los procesos de electroestética.</p>
+        <p class="parrafo">Criterios de almacenamiento de útiles y accesorios.</p>
+        <p class="parrafo">Utilización y almacenamiento del material esterilizado.</p>
+        <p class="parrafo_2">b) Caracterización de los equipos de electroestética:</p>
+        <p class="parrafo_2">Clasificación de las corrientes eléctricas con aplicación en estética: corriente galvánica y corrientes variables.</p>
+        <p class="parrafo">Técnicas basadas en la aplicación de corrientes eléctricas con aplicación en estética:</p>
+        <p class="parrafo_2">Corriente galvánica: definición, fundamento científico, efectos fisiológicos, equipos de CG, precauciones y contraindicaciones, aplicaciones en estética (ionización, desincrustación, galvanización y electrolisis).</p>
+        <p class="parrafo">Corrientes variables de baja frecuencia: definición, clasificación, efectos fisiológicos, aplicaciones en estética (electrolifting, electrolipolisis, corrientes excitomotrices, gimnasia pasiva isotónica e isométrica y corrientes TENS, entre otras), parámetros, precauciones y contraindicaciones.</p>
+        <p class="parrafo">Corrientes variables de media frecuencia: definición, clasificación, efectos fisiológicos, aplicaciones en estética (corrientes interferenciales y corrientes de Kotz, entre otras), indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo">Corrientes variables de alta frecuencia: definición, efectos fisiológicos, aplicaciones en estética (corrientes de D,Ansorval, corrientes de diatermia, de onda corta y de diatermia capacitiva), precauciones y contraindicaciones.</p>
+        <p class="parrafo_2">Técnicas basadas en la aplicación de calor y de frío:</p>
+        <p class="parrafo_2">Termoterapia: concepto, efectos fisiológicos, indicaciones, aplicaciones en estética (mantas eléctricas, termóforos y caporal, entre otros), precauciones y contraindicaciones.</p>
+        <p class="parrafo">Crioterapia: concepto, efectos fisiológicos, indicaciones, aplicaciones en estética (vendas frías, refrigerador de piedras y equipos de crioterapia, entre otros), precauciones y contraindicaciones.</p>
+        <p class="parrafo_2">Técnicas basadas en la aplicación de radiaciones electromagnéticas:</p>
+        <p class="parrafo_2">Introducción a las radiaciones electromagnéticas: fundamento físico, clasificación y radiaciones electromagnéticas con aplicación en estética.</p>
+        <p class="parrafo">Lámpara de Wood: descripción, normas de utilización, indicaciones y precauciones.</p>
+        <p class="parrafo">Lámparas solares UVA: radiación solar, equipos emisores de rayos UV, indicaciones, precauciones y contraindicaciones. Normativa legal.</p>
+        <p class="parrafo">Láser: características de la radiación láser, tipos de láser, efectos, indicaciones, técnicas de aplicación, dosimetrías, precauciones y contraindicaciones. Seguridad en la aplicación de láser.</p>
+        <p class="parrafo">Radiación infrarroja: tipos, aplicación en estética (lámparas y termolipolisis, entre otros), indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo_2">Técnicas de mecanoterapia:</p>
+        <p class="parrafo_2">Vibradores: descripción de los equipos, efectos e indicaciones, normas de aplicación y contraindicaciones.</p>
+        <p class="parrafo">Ultrasonidos: fundamento físico, equipos generadores de ultrasonidos, efectos e indicaciones, normas de aplicación, precauciones y contraindicaciones.</p>
+        <p class="parrafo">Microvibradores de alta frecuencia (peeling ultrasónico): fundamento físico, indicaciones, equipos utilizados, normas de seguridad, modo de empleo y contraindicaciones.</p>
+        <p class="parrafo">Brossage: equipos empleados, efectos, indicaciones, modo de empleo, normas de seguridad y contraindicaciones.</p>
+        <p class="parrafo">Compresor: descripción del equipo, pulverizaciones (efectos, indicaciones y modo de empleo) y ventosas (efectos, indicaciones, normas de utilización, precauciones y contraindicaciones).</p>
+        <p class="parrafo">Presoterapia: fundamento físico, efectos, indicaciones, técnica de aplicación y parámetros, precauciones y contraindicaciones.</p>
+        <p class="parrafo">Vacumterapia y dermoaspiración: fundamento científico, efectos, parámetros, indicaciones, precauciones, contraindicaciones y técnica de aplicación.</p>
+        <p class="parrafo_2">c) Preparación de equipos de electroestética:</p>
+        <p class="parrafo_2">Elección de la técnica de electroestética: criterios de selección.</p>
+        <p class="parrafo">Análisis de los equipos.</p>
+        <p class="parrafo">Revisión y mantenimiento de las condiciones de seguridad de los equipos.</p>
+        <p class="parrafo">Los accesorios.</p>
+        <p class="parrafo">Reconocimiento y selección de accesorios, útiles y cosméticos.</p>
+        <p class="parrafo">Regulación de parámetros.</p>
+        <p class="parrafo_2">d) Organización de aplicación de técnicas de electroestética:</p>
+        <p class="parrafo_2">La documentación técnica. Los manuales técnicos. Ficha técnica y consentimiento informado.</p>
+        <p class="parrafo">Obtención y gestión de datos del usuario.</p>
+        <p class="parrafo">Elaboración del protocolo de ejecución según la técnica electroestética seleccionada.</p>
+        <p class="parrafo">Preparación del área de trabajo: preparación del equipo, accesorios y cosméticos necesarios.</p>
+        <p class="parrafo">Ajuste de parámetros y dosimetrías.</p>
+        <p class="parrafo">Preparación del usuario: acomodación y realización de las operaciones previas.</p>
+        <p class="parrafo">Análisis del estado de la piel y posibles alteraciones.</p>
+        <p class="parrafo">Ejecución práctica: fases y precauciones:</p>
+        <p class="parrafo_2">Técnicas basadas en corrientes eléctricas.</p>
+        <p class="parrafo">Técnicas de aplicación de calor y frío.</p>
+        <p class="parrafo">Técnicas basadas en corrientes electromagnéticas.</p>
+        <p class="parrafo">Técnicas de mecanoterapia.</p>
+        <p class="parrafo">Aparatología combinada. Sinergismo y antagonismo entre las técnicas.</p>
+        <p class="parrafo_2">Retirada de equipos y accesorios.</p>
+        <p class="parrafo">Supervisión del proceso y recogida de incidencias.</p>
+        <p class="parrafo_2">e) Caracterización de la nueva aparatología estética:</p>
+        <p class="parrafo_2">Nuevos equipos en estética: técnicas de electroporación, radiofrecuencia y mesoterapia virtual, entre otras.</p>
+        <p class="parrafo_2">Análisis de las características:</p>
+        <p class="parrafo_2">Fundamento científico.</p>
+        <p class="parrafo">Descripción de los equipos.</p>
+        <p class="parrafo">Normas de aplicación y dosimetrías.</p>
+        <p class="parrafo">Efectos e indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos en la aplicación de técnicas de electroestética:</p>
+        <p class="parrafo_2">Principales accidentes en la cabina de electroestética.</p>
+        <p class="parrafo">Accidentes producidos por equipos basados en la aplicación de corrientes, por termoterapia y crioterapia, por radiaciones electromagnéticas y mecanoterapia.</p>
+        <p class="parrafo">Prevención de accidentes y forma de actuar frente a los mismos.</p>
+        <p class="parrafo_2">2. Módulo Profesional: Estética hidrotermal.</p>
+        <p class="parrafo_2">Código: 0745.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de las instalaciones, recursos técnicos y profesionales:</p>
+        <p class="parrafo_2">Centros de aplicación de técnicas hidroestéticas:</p>
+        <p class="parrafo_2">Balnearios: características, entorno balneario y cura balnearia.</p>
+        <p class="parrafo">Centros de talasoterapia.</p>
+        <p class="parrafo">Establecimientos spa: clasificación.</p>
+        <p class="parrafo_2">Instalaciones generales de los establecimientos hidrotermales:</p>
+        <p class="parrafo_2">Instalaciones profesionales (áreas individuales y colectivas).</p>
+        <p class="parrafo">Instalaciones complementarias (recepción, vestuarios y almacén, entre otros).</p>
+        <p class="parrafo_2">Diseño y distribución de las instalaciones y recursos técnicos.</p>
+        <p class="parrafo">Recursos profesionales de los centros hidrotermales:</p>
+        <p class="parrafo_2">Organigrama del centro.</p>
+        <p class="parrafo">Formación y funciones de los profesionales de centros hidrotermales.</p>
+        <p class="parrafo">Organización y distribución del trabajo.</p>
+        <p class="parrafo_2">b) Caracterización de los recursos hídricos:</p>
+        <p class="parrafo_2">El agua como fuente de salud y bienestar. Historia del termalismo y la hidroterapia. Actualidad del sector termal:</p>
+        <p class="parrafo_2">Termalismo: conceptos generales (hidroterapia, crenoterapia e hidrología médica, entre otros).</p>
+        <p class="parrafo_2">El agua: estructura y propiedades. Hidrogeología: ciclo del agua. Mecanismo de acción del agua: mecanismos hidroterápicos. Tipos de aguas.</p>
+        <p class="parrafo">El agua mineromedicinal:</p>
+        <p class="parrafo_2">Composición y clasificación según su origen, su temperatura, su mineralización global y la composición química del contenido mineral.</p>
+        <p class="parrafo">Mecanismo de acción del agua mineromedicinal: mecanismos crenoterápicos, indicaciones en función de su composición.</p>
+        <p class="parrafo">Formas de aplicación interna del agua mineromedicinal: vía oral (cura hidropínica), vía respiratoria y vías especiales.</p>
+        <p class="parrafo">Aplicaciones en estética.</p>
+        <p class="parrafo_2">Agua de mar:</p>
+        <p class="parrafo_2">Composición y características (caracteres organolépticos, salinidad, calor específico, punto de congelación, densidad, viscosidad y gases en solución).</p>
+        <p class="parrafo">Mecanismo de acción.</p>
+        <p class="parrafo">Aplicación en estética.</p>
+        <p class="parrafo_2">c) Identificación de las necesidades del usuario en el servicio de hidrotermales:</p>
+        <p class="parrafo_2">Importancia del análisis en tratamientos hidrotermales.</p>
+        <p class="parrafo">Reconocimiento de las indicaciones y alteraciones estéticas de interés en la aplicación de técnicas hidrotermales. Contraindicaciones.</p>
+        <p class="parrafo">Ejecución práctica de análisis estético:</p>
+        <p class="parrafo_2">Metodología para el diagnóstico: entrevista, exploración, recogida de datos, ficha técnica e información al cliente.</p>
+        <p class="parrafo">Técnicas de aplicación de equipos y medios.</p>
+        <p class="parrafo">Cumplimentación del consentimiento informado y de informes de derivación a otros profesionales.</p>
+        <p class="parrafo">Elaboración de documentos para la detección de necesidades de los usuarios.</p>
+        <p class="parrafo_2">Aplicación de normas deontológicas.</p>
+        <p class="parrafo_2">d) Selección de técnicas de aplicación de agua:</p>
+        <p class="parrafo_2">Técnicas de balneación:</p>
+        <p class="parrafo_2">Tipos: baños, baños con aditivos, baños con movilización del agua (baños de hidromasaje y baños de burbujas).</p>
+        <p class="parrafo">Mecanismo de acción, efectos, indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo">Instalaciones colectivas para el baño: piscina terapéutica y piscina de relax, entre otras.</p>
+        <p class="parrafo_2">Técnicas de aplicación de agua con presión:</p>
+        <p class="parrafo_2">Tipos: duchas, chorros a presión y técnicas combinadas (masaje subacuático y masaje bajo ducha).</p>
+        <p class="parrafo">Mecanismo de acción, efectos, indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo">Instalaciones colectivas con presión: jacuzzi y dispositivos para piscinas dinámicas.</p>
+        <p class="parrafo_2">Aplicaciones hidroterápicas parciales:</p>
+        <p class="parrafo_2">Tipos: abluciones y afusiones; envolturas, compresas y fomentos; baños parciales y cura de Kneipp.</p>
+        <p class="parrafo">Mecanismo de acción, efectos, indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo_2">Antroterapia:</p>
+        <p class="parrafo_2">Tipos: estufa seca o sauna, termas y estufa o baño de vapor.</p>
+        <p class="parrafo">Mecanismo de acción, efectos, indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo_2">Combinación de técnicas de hidroterapia: circuitos termales.</p>
+        <p class="parrafo">Talasoterapia y técnicas asociadas: clima marino, helioterapia y psamoterapia.</p>
+        <p class="parrafo_2">e) Selección de los cosméticos termales:</p>
+        <p class="parrafo_2">Arcillas:</p>
+        <p class="parrafo_2">Concepto, composición, tipos, propiedades, acciones, técnicas de aplicación, indicaciones y precauciones.</p>
+        <p class="parrafo_2">Peloides:</p>
+        <p class="parrafo_2">Definición, composición, propiedades, clasificación internacional, acciones, técnicas de aplicación, indicaciones y contraindicaciones.</p>
+        <p class="parrafo_2">Aguas termales como cosmético:</p>
+        <p class="parrafo_2">Concepto, acciones y aplicación en estética.</p>
+        <p class="parrafo_2">Parafinas y parafangos:</p>
+        <p class="parrafo_2">Composición, efectos, modo de aplicación, indicaciones, precauciones y contraindicaciones.</p>
+        <p class="parrafo_2">Vinoterapia, chocolaterapia y otros tratamientos (olivoterapia y cerezoterapia, entre otros):</p>
+        <p class="parrafo_2">Propiedades, efectos e indicaciones.</p>
+        <p class="parrafo_2">Algoterapia:</p>
+        <p class="parrafo_2">Algas: composición, tipos, obtención, efectos, indicaciones y técnicas de aplicación.</p>
+        <p class="parrafo_2">Otros productos marinos (plancton, cartílago de peces, huevas, ADN marino, polvo de perlas y sales, entre otros).</p>
+        <p class="parrafo">Masaje de sales.</p>
+        <p class="parrafo_2">Aromaterapia:</p>
+        <p class="parrafo_2">Concepto, aceites esenciales (composición, obtención, vías de penetración, efectos, forma de aplicación, precauciones y acciones cosméticas).</p>
+        <p class="parrafo_2">f) Aplicación de técnicas hidrotermales:</p>
+        <p class="parrafo_2">Procedimientos de aplicación de técnicas hidrotermales:</p>
+        <p class="parrafo_2">Procedimientos de aplicación de técnicas de balneación: objetivos, medios técnicos, indumentaria, parámetros (temperatura, tiempos y presión, entre otros), secuenciación de la técnica y manipulaciones. Ejecución práctica.</p>
+        <p class="parrafo">Procedimientos de aplicación de técnicas de aplicación de agua con presión: objetivos, medios técnicos, indumentaria, parámetros (temperatura, tiempos y presión, entre otros), secuenciación de la técnica y manipulaciones. Ejecución práctica.</p>
+        <p class="parrafo">Procedimientos de aplicación de técnicas hidroterápicas parciales: objetivos, medios técnicos, indumentaria, parámetros (temperatura, tiempos y presión, entre otros), secuenciación de la técnica y manipulaciones. Ejecución práctica.</p>
+        <p class="parrafo">Procedimientos de aplicación de técnicas de antroterapia: objetivos, medios técnicos, indumentaria, parámetros (temperatura, tiempos y presión, entre otros), secuenciación de la técnica y manipulaciones. Ejecución práctica.</p>
+        <p class="parrafo_2">Procedimientos de aplicación de cosmética termal: objetivos, técnicas de aplicación, secuenciación de la técnica y manipulaciones. Ejecución práctica.</p>
+        <p class="parrafo">Tratamientos combinados de técnicas de hidroterapia y cosmética termal. Tipos de tratamientos. Ejecución técnica.</p>
+        <p class="parrafo">Protocolos de aplicación de técnicas en circuitos termales: secuenciación y sistema de trabajo.</p>
+        <p class="parrafo_2">g) Organización de la ejecución de protocolos de seguridad e higiene:</p>
+        <p class="parrafo_2">Contaminación bacteriológica del agua. Análisis de las técnicas de tratamiento de aguas usadas en estos centros.</p>
+        <p class="parrafo">Higiene de las instalaciones: protocolo de limpieza. Normas de higiene para el usuario y los profesionales.</p>
+        <p class="parrafo">Conservación y manipulación de los productos cosméticos.</p>
+        <p class="parrafo">Organización del mantenimiento de instalaciones y equipos.</p>
+        <p class="parrafo">Gestión medioambiental: ahorro de energía y agua. Gestión de residuos.</p>
+        <p class="parrafo">Riesgos laborales en centros hidrotermales. Técnicas preventivas.</p>
+        <p class="parrafo">Señalización, emergencias y primeros auxilios.</p>
+        <p class="parrafo">Normativa de centros hidrotermales.</p>
+        <p class="parrafo_2">h) Evaluación de la calidad en los centros y servicios hidrotermales:</p>
+        <p class="parrafo_2">Concepto y principios de calidad.</p>
+        <p class="parrafo">La calidad en la prestación del servicio.</p>
+        <p class="parrafo">Normas de calidad para instalaciones, medios técnicos y productos. Parámetros que la definen.</p>
+        <p class="parrafo">Técnicas para medir el grado de satisfacción de la clientela.</p>
+        <p class="parrafo_2">3. Módulo Profesional: Depilación avanzada.</p>
+        <p class="parrafo_2">Código: 0746.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Preparación del entorno de trabajo. Medidas de prevención de riesgos:</p>
+        <p class="parrafo_2">La cabina de depilación:</p>
+        <p class="parrafo_2">Características y diseño. Los revestimientos.</p>
+        <p class="parrafo">Distribución, iluminación, ambientación y mobiliario.</p>
+        <p class="parrafo">Organización de tareas y recursos. El trabajo en equipo.</p>
+        <p class="parrafo_2">Los servicios de depilación: clasificación de los métodos de eliminación del vello por arrancamiento, por destrucción de la papila dérmica y otros. Estudio de las nuevas tendencias en depilación.</p>
+        <p class="parrafo">Gestión de la documentación. Antecedentes estéticos. Ficha técnica de depilación. Informe de derivación a otros profesionales. Consentimiento informado.</p>
+        <p class="parrafo">Medidas de prevención de riesgos en las técnicas de depilación mecánica y avanzada:</p>
+        <p class="parrafo_2">Técnicas de higiene postural en procesos de depilación.</p>
+        <p class="parrafo">Criterios de selección y utilización de las medidas de protección del usuario y del profesional: los EPI. El mantenimiento de equipos.</p>
+        <p class="parrafo">Aplicación de métodos de limpieza, higiene, desinfección y esterilización para los equipos, materiales y útiles empleados en los procesos de depilación. Utilización y almacenamiento del material.</p>
+        <p class="parrafo">Actuación frente accidentes: aplicación de protocolos en caso de accidente.</p>
+        <p class="parrafo_2">Gestión medioambiental: aplicación de las normas de gestión y almacenamiento de residuos.</p>
+        <p class="parrafo">Normativa legal europea, nacional y autonómica sobre aparatología de depilación.</p>
+        <p class="parrafo_2">b) Selección de métodos de depilación mecánica y avanzada:</p>
+        <p class="parrafo_2">Aplicación de protocolos de recepción y atención al cliente: las habilidades sociales para las entrevistas.</p>
+        <p class="parrafo">Análisis estético de la piel:</p>
+        <p class="parrafo_2">Reconocimiento de alteraciones de la piel y pilosas con repercusión en el proceso de depilación. Hirsutismo. Hipertricosis.</p>
+        <p class="parrafo">Determinación de fototipos y foto-etnotipos de piel para la aplicación de técnicas de fotodepilación.</p>
+        <p class="parrafo_2">Aplicación de técnicas de identificación de demandas y necesidades de los usuarios.</p>
+        <p class="parrafo">Criterios de selección del método depilatorio en función de la zona anatómica que se va a tratar, del análisis estético y de las necesidades y demandas del cliente. Indicaciones y contraindicaciones.</p>
+        <p class="parrafo">Diseño de procedimientos de trabajo de depilación mecánica, eléctrica por inserción folicular, fotodepilación láser y por luz pulsada.</p>
+        <p class="parrafo_2">c) Ejecución técnica de depilación mecánica:</p>
+        <p class="parrafo_2">Preparación de material y de la cabina:</p>
+        <p class="parrafo_2">Aparatos. Fusores de cera.</p>
+        <p class="parrafo">Útiles y lencería.</p>
+        <p class="parrafo">Criterios de selección y utilización de cosméticos para antes, durante y después de la depilación.</p>
+        <p class="parrafo_2">Preparación y acomodación del usuario.</p>
+        <p class="parrafo">Técnicas previas a la depilación mecánica: preparación de la zona que se va a tratar.</p>
+        <p class="parrafo">Ejecución de la técnica indicada: procedimiento de trabajo. Secuenciación específica en función de la técnica que se va a aplicar. Indicaciones. Parámetros.</p>
+        <p class="parrafo_2">Realización de depilación con pinzas.</p>
+        <p class="parrafo">Realización de depilación con ceras.</p>
+        <p class="parrafo_2">Cuidados post-depilación.</p>
+        <p class="parrafo">Asesoramiento profesional.</p>
+        <p class="parrafo_2">d) Ejecución técnica de depilación eléctrica:</p>
+        <p class="parrafo_2">Preparación de material y de la cabina:</p>
+        <p class="parrafo_2">Equipos empleados en depilación eléctrica: de corriente continua (electrolisis), de corriente variable (termólisis y flash), de corrientes combinadas (blend), anaforesis, de alta frecuencia d´Arsonval. Parámetros. Dosimetría.</p>
+        <p class="parrafo">Disposición del mobiliario e iluminación de la zona.</p>
+        <p class="parrafo">Material y agujas de depilación: tipos y características. Importancia del uso del material desechable y extracción de la aguja en condiciones de seguridad e higiene.</p>
+        <p class="parrafo">Cosméticos para antes, durante y después de la depilación: criterios de selección y utilización.</p>
+        <p class="parrafo_2">Preparación y acomodación del usuario. Material ergonómico.</p>
+        <p class="parrafo">Técnicas previas a la depilación eléctrica por inserción folicular:</p>
+        <p class="parrafo">Preparación de la zona que hay que tratar.</p>
+        <p class="parrafo">Criterios de selección de productos antisépticos.</p>
+        <p class="parrafo_2">Ejecución de la técnica indicada: selección de los parámetros y dosimetría. Secuenciación en función de la técnica que se va a aplicar. La canalización de la aguja: ángulo de inclinación y profundidad.</p>
+        <p class="parrafo">Cuidados post-depilación.</p>
+        <p class="parrafo_2">e) Ejecución técnica de fotodepilación:</p>
+        <p class="parrafo_2">Recomendaciones previas.</p>
+        <p class="parrafo_2">Preparación del material y de la cabina:</p>
+        <p class="parrafo_2">Equipos de foto depilación: láser y luz pulsada. Parámetros. Dosimetría. Aplicaciones bajo supervisión.</p>
+        <p class="parrafo">Cosméticos para antes, durante y después de la depilación: criterios de selección y utilización.</p>
+        <p class="parrafo_2">Preparación y acomodación del usuario. Cumplimentación de la documentación.</p>
+        <p class="parrafo">Técnicas previas a la fototermólisis selectiva:</p>
+        <p class="parrafo_2">Preparación de la zona que se va a tratar.</p>
+        <p class="parrafo">Criterios de selección de productos.</p>
+        <p class="parrafo">Aplicación de medidas de seguridad.</p>
+        <p class="parrafo_2">Ejecución de la técnica indicada: selección de los parámetros y dosimetría. Secuenciación específica en función de la técnica que se va a aplicar. Aplicación de métodos de refrigeración cutánea.</p>
+        <p class="parrafo">Cuidados post-depilación.</p>
+        <p class="parrafo_2">f) Evaluación del servicio de depilación:</p>
+        <p class="parrafo_2">Parámetros que influyen en la calidad del servicio de depilación.</p>
+        <p class="parrafo">Análisis de las desviaciones producidas en los tratamientos de depilación mecánica y avanzada.</p>
+        <p class="parrafo">Métodos de medida del grado de satisfacción del cliente.</p>
+        <p class="parrafo">Aplicación de técnicas de atención a quejas y reclamaciones.</p>
+        <p class="parrafo">Medidas correctoras en los procesos de depilación.</p>
+        <p class="parrafo">Asesoramiento post-servicio de depilación.</p>
+        <p class="parrafo_2">4. Módulo Profesional: Masaje estético.</p>
+        <p class="parrafo_2">Código: 0747.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Características de las técnicas de masaje:</p>
+        <p class="parrafo_2">Origen, evolución y concepto de masaje: escuelas de masaje y autores. Diferencias entre masaje estético y terapéutico.</p>
+        <p class="parrafo">Criterios de clasificación de los masajes en función de los medios utilizados, efectos, técnica, origen de procedencia, zona de aplicación y alteración, entre otros.</p>
+        <p class="parrafo">Tendencias actuales de masaje estético: sueco, quiromasaje, masaje sensitivo (sensorial, integral y californiano), Sambucy, Vogler, holístico con piedras volcánicas, metamórfico, ayur-veda, reiki, masaje gestáltico y otros masajes.</p>
+        <p class="parrafo">Maniobras básicas de masaje estético:</p>
+        <p class="parrafo_2">Clasificación de las maniobras: afloración, frotación, fricción, presiones, amasamientos, pellizqueos, percusiones y vibraciones.</p>
+        <p class="parrafo">Descripción.</p>
+        <p class="parrafo">Parámetros para la realización de las maniobras: dirección, intensidad, ritmo, número y tiempo.</p>
+        <p class="parrafo">Secuenciación.</p>
+        <p class="parrafo">Técnica de realización.</p>
+        <p class="parrafo_2">Efectos del masaje en el organismo. Indicaciones y contraindicaciones.</p>
+        <p class="parrafo_2">b) Diagnóstico estético en el masaje:</p>
+        <p class="parrafo_2">Análisis de la documentación técnica para masaje. Historial estético, ficha técnica y consentimiento informado.</p>
+        <p class="parrafo">Aplicación de técnicas de comunicación con los usuarios y otros profesionales:</p>
+        <p class="parrafo_2">Técnicas para detectar las demandas, necesidades y expectativas del usuario.</p>
+        <p class="parrafo">Comunicación con otros profesionales.</p>
+        <p class="parrafo_2">Aplicación del procedimiento de análisis estético en los procesos de masaje:</p>
+        <p class="parrafo_2">Aplicación de métodos de análisis estético previo al masaje.</p>
+        <p class="parrafo">Identificación de la zona que se va a tratar: identificación de alteraciones estéticas o patológicas que influyen en el masaje.</p>
+        <p class="parrafo_2">Precauciones.</p>
+        <p class="parrafo">Diseño y elaboración de procedimientos de trabajo de masaje: descripción del proceso. Materiales y medios. Secuenciación y temporalización. Asesoramiento profesional.</p>
+        <p class="parrafo_2">c) Preparación del espacio de trabajo:</p>
+        <p class="parrafo_2">Adecuación de la cabina de masaje:</p>
+        <p class="parrafo_2">Características básicas de la cabina de masaje: condiciones ambientales, temperatura, iluminación, mobiliario y equipamiento.</p>
+        <p class="parrafo">Higiene y mantenimiento.</p>
+        <p class="parrafo_2">Preparación del profesional:</p>
+        <p class="parrafo_2">Ejercicios preparatorios.</p>
+        <p class="parrafo">Ergonomía. Preparación de las manos.</p>
+        <p class="parrafo">Imagen del profesional. Higiene personal y vestuario.</p>
+        <p class="parrafo_2">Acomodación y preparación del usuario: posiciones anatómicas adecuadas al masaje.</p>
+        <p class="parrafo">Cosméticos: criterios de selección para la aplicación del masaje.</p>
+        <p class="parrafo_2">d) Realización de masaje estético manual:</p>
+        <p class="parrafo_2">Protocolo de masaje estético facial: adaptación del protocolo estándar al tipo de masaje (relajante, reafirmarte, circulatorio, preoperatorio, postoperatorio descongestivo y de penetración de productos, entre otros):</p>
+        <p class="parrafo_2">Finalidad.</p>
+        <p class="parrafo">Características de la técnica.</p>
+        <p class="parrafo">Criterios de selección de las maniobras.</p>
+        <p class="parrafo">Parámetros.</p>
+        <p class="parrafo">Secuenciación.</p>
+        <p class="parrafo">Efectos del masaje en cada zona (reflejos, inmediatos y retardados).</p>
+        <p class="parrafo">Precauciones en caso de alteraciones funcionales y estructurales (acné, alteraciones de las secreciones, cúmulo adiposo localizado, relajación cutánea o muscular y arrugas, entre otras).</p>
+        <p class="parrafo">Ejecución.</p>
+        <p class="parrafo_2">Protocolo de masaje estético corporal: adaptación del protocolo estándar al tipo de masaje (relajante, reafirmante, circulatorio, descongestivo, tonificante, reafirmante, modelador, preoperatorio, postoperatorio, embarazo y postparto, entre otros):</p>
+        <p class="parrafo_2">Finalidad.</p>
+        <p class="parrafo">Características de la técnica.</p>
+        <p class="parrafo">Criterios de selección de las maniobras.</p>
+        <p class="parrafo">Parámetros.</p>
+        <p class="parrafo">Secuenciación.</p>
+        <p class="parrafo">Efectos del masaje en cada zona (reflejos, inmediatos y retardados).</p>
+        <p class="parrafo">Precauciones en caso de alteraciones funcionales y estructurales (circulatorias, celulitis, obesidad, relajación cutánea o muscular y tensión muscular localizada, entre otras).</p>
+        <p class="parrafo">Ejecución.</p>
+        <p class="parrafo_2">Zonas corporales que requieren precaución.</p>
+        <p class="parrafo_2">e) Aplicación de técnicas asociadas al masaje:</p>
+        <p class="parrafo_2">Técnicas respiratorias: características, efectos, indicaciones y técnicas de aplicación. Clasificación:</p>
+        <p class="parrafo_2">Respiración diafragmática.</p>
+        <p class="parrafo">Respiración costal.</p>
+        <p class="parrafo">Respiración clavicular.</p>
+        <p class="parrafo">Respiración completa.</p>
+        <p class="parrafo">Respiración rítmica.</p>
+        <p class="parrafo_2">Estiramientos y movilizaciones: técnicas, beneficios, contraindicaciones y precauciones. La posición de las manos.</p>
+        <p class="parrafo">Descripción de las posiciones del cliente y del profesional.</p>
+        <p class="parrafo">Integración de estas técnicas en el masaje.</p>
+        <p class="parrafo_2">f) Aplicación de técnicas sensoriales:</p>
+        <p class="parrafo_2">Aplicación de aromaterapia en protocolos de tratamientos estéticos y actividades asociadas:</p>
+        <p class="parrafo_2">Criterios de selección de aceites esenciales y plantas aromáticas.</p>
+        <p class="parrafo">Métodos directos e indirectos de aplicación de productos de aromaterapia en tratamientos estéticos: manual, vaporizadores, soportes impregnados, baños y compresas, entre otros.</p>
+        <p class="parrafo_2">Musicoterapia: la música y la estética:</p>
+        <p class="parrafo_2">Influencia de la música sobre el organismo.</p>
+        <p class="parrafo">Importancia de la influencia de la música en la ambientación de cabinas profesionales.</p>
+        <p class="parrafo">Tipos de melodías: condicional, relajante, intermedia y estimulante, entre otros.</p>
+        <p class="parrafo">Criterios de selección musical.</p>
+        <p class="parrafo">Criterios y parámetros de aplicación de las melodías.</p>
+        <p class="parrafo">Aplicación en tratamientos estéticos y actividades asociadas.</p>
+        <p class="parrafo_2">Cromoterapia:</p>
+        <p class="parrafo_2">Utilización de color con fines estéticos. Efectos e indicaciones. Introducción en protocolos estéticos.</p>
+        <p class="parrafo">Aparatología de cromoterapia. Criterios de selección</p>
+        <p class="parrafo">Parámetros y técnicas de aplicación de la cromoterapia: ambiental, puntual, barrido y baño.</p>
+        <p class="parrafo">Productos cosméticos que asocian color.</p>
+        <p class="parrafo_2">Utilización de accesorios en el masaje:</p>
+        <p class="parrafo_2">Tipos: pindas, piedras y toallas calientes, entre otros.</p>
+        <p class="parrafo">Indicaciones.</p>
+        <p class="parrafo">Criterios de asociación a tratamientos estéticos.</p>
+        <p class="parrafo_2">g) Aplicación de normas de calidad:</p>
+        <p class="parrafo_2">Parámetros que definen la calidad de los procesos de masaje: calidad en los servicios de masaje estético. Evaluación y control de calidad. Cuestionarios de contraste.</p>
+        <p class="parrafo_2">Desviaciones en la prestación de los servicios de masaje estético.</p>
+        <p class="parrafo">Deontología profesional.</p>
+        <p class="parrafo">Técnicas de resolución de quejas y reclamaciones.</p>
+        <p class="parrafo">Asesoramiento profesional y propuestas de otros tratamientos. Tratamientos estéticos asociados al masaje: electroestética, técnicas cosmetológicas, técnicas hidrotermales, cromoterapia y musicoterapia.</p>
+        <p class="parrafo_2">5. Módulo Profesional: Drenaje estético y técnicas por presión.</p>
+        <p class="parrafo_2">Código: 0748.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Diseño de procedimientos de drenaje estético y técnicas por presión:</p>
+        <p class="parrafo_2">El drenaje estético:</p>
+        <p class="parrafo_2">Evolución histórica. Diferencias fundamentales con el masaje clásico. Terminología.</p>
+        <p class="parrafo">Líneas divisorias y cuadrantes linfáticos.</p>
+        <p class="parrafo">Efectos del drenaje linfático estético sobre los distintos órganos, aparatos y sistemas: inmediatos y retardados, locales y a distancia.</p>
+        <p class="parrafo">Indicaciones y contraindicaciones relativas y absolutas del drenaje estético.</p>
+        <p class="parrafo_2">Masajes por presión:</p>
+        <p class="parrafo_2">Clasificación: shiatsu, digitopuntura, reflexología, Lomi-Lomi (hawaiano), Thai (tailandés), balinés, zen y otros masajes. Principios básicos. Semejanzas y diferencias.</p>
+        <p class="parrafo">Los puntos de energía y zonas reflejas. Métodos de localización y exploración de los canales y puntos energéticos: localización de los puntos de energía o tsubos; las líneas energéticas o meridianos y órganos que le afectan. Métodos de localización y exploración de las diferentes zonas reflejas: rostro, manos, pies, orejas y columna vertebral, entre otras.</p>
+        <p class="parrafo">Efectos, indicaciones y contraindicaciones.</p>
+        <p class="parrafo_2">Diseño y elaboración de procedimientos de trabajo en el drenaje estético y técnicas por presión: descripción del proceso, materiales y medios, secuenciación, temporalización y asesoramiento profesional.</p>
+        <p class="parrafo_2">b) Realización del análisis estético:</p>
+        <p class="parrafo_2">Estudio estético en el proceso de masaje:</p>
+        <p class="parrafo_2">Aplicación de métodos de diagnóstico estético previos al masaje.</p>
+        <p class="parrafo">Identificación de la zona que hay que tratar: identificación de alteraciones estéticas o patológicas que influyen en los distintos masajes.</p>
+        <p class="parrafo_2">Toma de datos. Técnicas de comunicación:</p>
+        <p class="parrafo_2">Técnicas para detectar las demandas, necesidades y expectativas del usuario. La ficha técnica.</p>
+        <p class="parrafo">Comunicación con otros profesionales.</p>
+        <p class="parrafo_2">Cumplimentación de la documentación técnica.</p>
+        <p class="parrafo_2">c) Organización del espacio de trabajo:</p>
+        <p class="parrafo_2">Adecuación de la cabina de masaje:</p>
+        <p class="parrafo_2">Características básicas de la cabina de masaje y técnicas por presión: condiciones ambientales, temperatura, iluminación, mobiliario y equipamiento.</p>
+        <p class="parrafo">Higiene y mantenimiento.</p>
+        <p class="parrafo_2">Preparación del profesional:</p>
+        <p class="parrafo_2">Imagen del profesional. Higiene personal y vestuario.</p>
+        <p class="parrafo">Técnicas de concentración y relajación.</p>
+        <p class="parrafo">Preparación de las manos.</p>
+        <p class="parrafo">Ergonomía.</p>
+        <p class="parrafo">Higiene postural.</p>
+        <p class="parrafo_2">Acomodación y preparación del usuario. Posiciones anatómicas adecuadas al masaje.</p>
+        <p class="parrafo_2">d) Realización de drenaje estético manual:</p>
+        <p class="parrafo_2">Bases fundamentales de la técnica. Pautas de aplicación.</p>
+        <p class="parrafo">Maniobras. Características generales:</p>
+        <p class="parrafo_2">Tipos: afloraciones, círculos fijos, bombeos, rotatorios dadores, combinados, arrastre y vaciado ganglionar. Aplicación simultanea y alterna.</p>
+        <p class="parrafo">Criterios de selección.</p>
+        <p class="parrafo_2">Parámetros de las diferentes maniobras de DLM: dirección, intensidad de presión, ritmo y tiempo. Criterios de selección.</p>
+        <p class="parrafo">Organización de la ejecución:</p>
+        <p class="parrafo_2">Zonas de tratamientos previos de las diferentes partes del cuerpo en DLM.</p>
+        <p class="parrafo">Maniobras preparatorias y zonales de DLM.</p>
+        <p class="parrafo">Procedimiento y secuencia zonal del DLM: orden básico de las secuencias. Precauciones. Contraindicaciones.</p>
+        <p class="parrafo">Medidas de precaución en la aplicación.</p>
+        <p class="parrafo_2">Asesoramiento posterior al masaje.</p>
+        <p class="parrafo">Aplicación de técnicas de drenaje linfático para tratamientos estéticos post-medicina y cirugía estética:</p>
+        <p class="parrafo_2">Indicaciones estéticas y efectos del DLM en tratamientos medico-estéticos.</p>
+        <p class="parrafo">Alteraciones post-traumáticas relacionadas con la medicina y la cirugía estética que se pueden tratar con DLM.</p>
+        <p class="parrafo_2">Indicaciones, precauciones y contraindicaciones relativas o absolutas en la aplicación de estas técnicas.</p>
+        <p class="parrafo">Errores más frecuentes en la realización de DLM.</p>
+        <p class="parrafo_2">e) Ejecución de técnicas de masaje por presión:</p>
+        <p class="parrafo_2">Realización de masajes en zonas reflejas:</p>
+        <p class="parrafo_2">Maniobras. Características generales. Tipos (presión con pulimento, presión circular y presión puntual, entre otras). Criterios de selección de las maniobras.</p>
+        <p class="parrafo">Parámetros que definen los distintos tipos de presiones: dirección, intensidad, forma, tiempo, posiciones (de los dedos, las manos y los antebrazos) y dirección de las líneas.</p>
+        <p class="parrafo">Organización de la ejecución. Determinación de la zona de inicio. Determinación y localización de la zona refleja específica que hay que manipular tras el análisis.</p>
+        <p class="parrafo">Procedimiento y secuencia de repetición de las maniobras: orden básico de las secuencias.</p>
+        <p class="parrafo">Precauciones en la aplicación.</p>
+        <p class="parrafo">Asesoramiento posterior al masaje.</p>
+        <p class="parrafo_2">La reflexología podal en los procedimientos estéticos:</p>
+        <p class="parrafo_2">División zonal del pie: zonas verticales y horizontales, los puntos reflejos y los puntos cruzados.</p>
+        <p class="parrafo">Efectos inmediatos y retardados del masaje reflejo sobre distintas zonas del organismo.</p>
+        <p class="parrafo">Ejecución de la técnica de reflexología podal con fines estéticos según pautas del masaje reflejo por presión.</p>
+        <p class="parrafo_2">Realización de técnicas de masajes orientales:</p>
+        <p class="parrafo_2">Acomodación: criterios de selección del soporte adecuado (tatami y futón, entre otros).</p>
+        <p class="parrafo">Exploración de la zona mediante la observación de puntos clave.</p>
+        <p class="parrafo">Selección de las técnicas respiratorias para antes y durante el masaje.</p>
+        <p class="parrafo">Maniobras: características generales. Criterios de selección de las maniobras. Las posiciones de los dedos, las manos, los antebrazos y el cuerpo.</p>
+        <p class="parrafo">Parámetros que definen los distintos tipos de presiones: dirección, intensidad, tensión, ritmo, tiempo y dirección de las líneas.</p>
+        <p class="parrafo">Organización de la ejecución. Determinación y localización de la zona y puntos de tratamiento que hay que manipular tras el análisis. Procedimiento y secuencia de repetición de las maniobras. Precauciones en la aplicación.</p>
+        <p class="parrafo">Asesoramiento posterior al masaje. Frecuencia de las sesiones. Valoración de la inclusión de técnicas asociadas.</p>
+        <p class="parrafo_2">f) Control de resultados en los procesos de drenaje estético y técnicas por presión:</p>
+        <p class="parrafo_2">Parámetros que definen la calidad de los procesos de drenaje linfático manual y técnicas por presión:</p>
+        <p class="parrafo_2">Satisfacción del cliente.</p>
+        <p class="parrafo">Evaluación y control de calidad.</p>
+        <p class="parrafo">Cuestionarios de contraste.</p>
+        <p class="parrafo_2">Desviaciones en la prestación de los servicios de drenaje estético y técnicas por presión.</p>
+        <p class="parrafo">Deontología profesional.</p>
+        <p class="parrafo">Resolución de quejas.</p>
+        <p class="parrafo_2">6. Módulo Profesional: Micropigmentación.</p>
+        <p class="parrafo_2">Código: 0749.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Elaboración de documentación:</p>
+        <p class="parrafo_2">Normativa legal vigente: europea, nacional, autonómica y municipal que afecta a los procedimientos de micropigmentación.</p>
+        <p class="parrafo">Documentación técnica, legal y comercial.</p>
+        <p class="parrafo">Análisis del modelo de consentimiento informado:</p>
+        <p class="parrafo_2">Datos de identificación.</p>
+        <p class="parrafo">Denominación genérica de la técnica y localización anatómica.</p>
+        <p class="parrafo">Descripción de la técnica.</p>
+        <p class="parrafo">Duración en el tiempo.</p>
+        <p class="parrafo">Información sobre posibilidades de eliminación.</p>
+        <p class="parrafo">Medidas higiénicas.</p>
+        <p class="parrafo">Medidas previas y posteriores a la realización de la técnica.</p>
+        <p class="parrafo">Posibles complicaciones y precauciones. Contraindicaciones.</p>
+        <p class="parrafo">Presupuesto.</p>
+        <p class="parrafo">Acreditación del grado de madurez.</p>
+        <p class="parrafo_2">La ficha técnica:</p>
+        <p class="parrafo_2">Documentos fotográficos.</p>
+        <p class="parrafo">Información comercial del cliente.</p>
+        <p class="parrafo">Registro diligenciado.</p>
+        <p class="parrafo">Documentación de gestión de residuos.</p>
+        <p class="parrafo">Acreditaciones mediante certificaciones por organismos homologados: programas de esterilización por servicio técnico competente, programas de desinfección, desinsectación y desratización.</p>
+        <p class="parrafo">Gestión de archivos.</p>
+        <p class="parrafo_2">b) Organización de la cabina de micropigmentación:</p>
+        <p class="parrafo_2">Características de las instalaciones:</p>
+        <p class="parrafo_2">Características generales, diseño, materiales de paredes y suelos, iluminación, ambientación y mobiliario.</p>
+        <p class="parrafo">Distribución de instalaciones: las áreas de trabajo, recepción y espera.</p>
+        <p class="parrafo">Limpieza, desinfección, esterilización y almacenamiento.</p>
+        <p class="parrafo">Aseos.</p>
+        <p class="parrafo_2">Equipos e instrumental de uso en micropigmentación.</p>
+        <p class="parrafo_2">Máquina dermográfica: características y parámetros (potencia y velocidad).</p>
+        <p class="parrafo">Agujas: tipos y características.</p>
+        <p class="parrafo">Complementos y accesorios auxiliares.</p>
+        <p class="parrafo_2">Seguridad e higiene de instalaciones y equipos:</p>
+        <p class="parrafo_2">Procedimiento de actuación para el mantenimiento e higiene.</p>
+        <p class="parrafo">Pautas especificas para la desinfección de lencería y material no desechable.</p>
+        <p class="parrafo">Medidas de protección contra riesgos relacionados con la exposición a agentes biológicos del personal aplicador.</p>
+        <p class="parrafo">Criterios de selección de métodos de higiene y desinfección antes, durante y después de la aplicación.</p>
+        <p class="parrafo">El botiquín.</p>
+        <p class="parrafo_2">Almacenamiento de productos específicos y gestión de residuos.</p>
+        <p class="parrafo_2">c) Diseño de maquillajes correctivos:</p>
+        <p class="parrafo_2">Estudio de la morfología del rostro. Visajismo: análisis y estudio del rostro y técnica de diseño de las correcciones del mismo:</p>
+        <p class="parrafo_2">Teorías de la verticalidad y la horizontalidad.</p>
+        <p class="parrafo">El óvalo: geometría, proporciones y líneas. Clasificación y tipos de óvalos.</p>
+        <p class="parrafo">Estudio de las facciones del rostro: cejas, ojos, labios, frente, nariz y mentón.</p>
+        <p class="parrafo_2">Estudio de otras zonas corporales susceptibles de ser micropigmentadas:</p>
+        <p class="parrafo_2">Proporciones y simetrías de los senos y areolas mamarias.</p>
+        <p class="parrafo">Estudio de la implantación natural del cabello y de las zonas alopécicas.</p>
+        <p class="parrafo_2">El color: teoría del color. Teoría de la luz.</p>
+        <p class="parrafo">Identificación de las alteraciones cutáneas relacionadas con la micropigmentación.</p>
+        <p class="parrafo">Diseño de correcciones:</p>
+        <p class="parrafo_2">Técnicas de dibujo para las correcciones: línea, forma, volumen y color, pelo a pelo, cejas compactas, técnicas en dos colores y degradados.</p>
+        <p class="parrafo">Diseños en plantillas de las distintas zonas faciales y corporales.</p>
+        <p class="parrafo_2">Aplicación de maquillaje correctivo en la piel: criterios de selección de utensilios y cosméticos. Preparación previa de la piel. Selección de la técnica de dibujo.</p>
+        <p class="parrafo_2">d) Preparación del usuario:</p>
+        <p class="parrafo_2">Información al usuario sobre la técnica de micropigmentación:</p>
+        <p class="parrafo_2">Medidas de atención y comunicación al cliente.</p>
+        <p class="parrafo">Datos generales: características de la aplicación y materiales usados.</p>
+        <p class="parrafo">Medidas higiénicas.</p>
+        <p class="parrafo_2">Contraindicaciones, advertencias sobre posibles riesgos, alteraciones que no permiten la realización de la micropigmentación, reacciones de la piel a la implantación del pigmento.</p>
+        <p class="parrafo">Técnicas de despigmentación: láser y cirugía, entre otras.</p>
+        <p class="parrafo">Técnicas previas a la microimplantación de pigmentos. Determinación y secuenciación: análisis, fotografía previa y diseño de maquillaje correctivo.</p>
+        <p class="parrafo">Preparación de la cabina, el material y el equipo.</p>
+        <p class="parrafo">Medidas de preparación y protección del usuario. Ergonomía.</p>
+        <p class="parrafo">Criterios de elección del color según el análisis previo.</p>
+        <p class="parrafo_2">e) Realización de la micropigmentación:</p>
+        <p class="parrafo_2">Indicaciones y precauciones.</p>
+        <p class="parrafo">Pigmentos y colorantes:</p>
+        <p class="parrafo_2">Características, usos, excipientes, envase y etiquetado.</p>
+        <p class="parrafo">Criterios de selección. Colorimetría adaptada a pigmentos para micropigmentación.</p>
+        <p class="parrafo">Reacciones del pigmento frente a diversos agentes externos (láser, radiaciones solares, interacción con cosméticos y medicamentos, entre otros).</p>
+        <p class="parrafo_2">Preparación de mezclas. Criterios de manipulación de pigmentos. Aplicación de la prueba de color pigmento.</p>
+        <p class="parrafo">Criterio de selección de agujas.</p>
+        <p class="parrafo">Técnicas de micropigmentación. Trazados: rallado, punteado y relleno.</p>
+        <p class="parrafo">Parámetros que definen los distintos tipos de trazados: dirección, técnica de movimiento y presión.</p>
+        <p class="parrafo">Organización de la ejecución:</p>
+        <p class="parrafo_2">Determinación de la zona de inicio.</p>
+        <p class="parrafo">Desinfección y anestesia tópica de la zona. Ventajas e inconvenientes.</p>
+        <p class="parrafo">Procedimiento y secuencia de repetición de las maniobras. Precauciones en la aplicación. La técnica del retoque.</p>
+        <p class="parrafo">Cumplimentación de la documentación y anexos fotográficos iniciales y finales.</p>
+        <p class="parrafo_2">Asesoramiento post-microimplantación.</p>
+        <p class="parrafo_2">f) Calidad del proceso:</p>
+        <p class="parrafo_2">Parámetros que definen la calidad de los procesos de micropigmentación:</p>
+        <p class="parrafo_2">Satisfacción del cliente.</p>
+        <p class="parrafo">Evaluación y control de calidad.</p>
+        <p class="parrafo">Cuestionarios de contraste.</p>
+        <p class="parrafo_2">Desviaciones en la prestación de los servicios de micropigmentación.</p>
+        <p class="parrafo">Técnicas para medir el grado de satisfacción y detección de desviaciones en la prestación de los servicios.</p>
+        <p class="parrafo">Técnicas de resolución de quejas y reclamaciones.</p>
+        <p class="parrafo">Protocolos establecidos y utilización de lenguaje técnico.</p>
+        <p class="parrafo_2">7. Módulo Profesional: Procesos fisiológicos y de higiene en imagen personal.</p>
+        <p class="parrafo_2">Código: 0750.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Determinación de las normas higiénicas y sanitarias en procesos de estética:</p>
+        <p class="parrafo_2">Niveles de desinfección:</p>
+        <p class="parrafo_2">Métodos de desinfección y esterilización.</p>
+        <p class="parrafo">El área de desinfección de la cabina.</p>
+        <p class="parrafo">Protocolos de actuación en la limpieza, desinfección y esterilización de instalaciones, mobiliario, lencería, útiles y accesorios. Condiciones higiénico-sanitarias de los establecimientos de imagen personal.</p>
+        <p class="parrafo">Pautas que hay que seguir para la prevención de la contaminación.</p>
+        <p class="parrafo_2">Control de calidad de estos procesos. Cuidados y conservación del material estéril.</p>
+        <p class="parrafo">Agentes contaminantes:</p>
+        <p class="parrafo_2">Clasificación de los microorganismos.</p>
+        <p class="parrafo">Mecanismos de transmisión.</p>
+        <p class="parrafo">Infecciones e infestaciones.</p>
+        <p class="parrafo_2">Sistema de defensa e inmunitario:</p>
+        <p class="parrafo_2">Barreras: defensas externas e internas.</p>
+        <p class="parrafo">Tipos de inmunidad.</p>
+        <p class="parrafo">Organización del sistema inmune. Respuesta inmunitaria e inmunidad. Trastornos del sistema inmunitario con repercusión en los procesos de imagen personal: las alergias.</p>
+        <p class="parrafo">Las vacunas.</p>
+        <p class="parrafo">La inflamación.</p>
+        <p class="parrafo_2">Programas de vacunación obligatorios en estética.</p>
+        <p class="parrafo">Normativa relacionada con el ámbito de la estética. Legislación higiénico-sanitaria relacionada con estos procesos. Prevención de legionelosis. Condiciones higiénicos-sanitarias de los establecimientos de aplicación de tatuajes, micropigmentación y piercing.</p>
+        <p class="parrafo">Gestión de los residuos: concepto, tipología y control de residuos.</p>
+        <p class="parrafo">EPI específicos de estética.</p>
+        <p class="parrafo_2">b) Caracterización de la estructura anatómica general del cuerpo humano:</p>
+        <p class="parrafo_2">Estructura general del cuerpo humano. Regiones y zonas corporales. Posiciones anatómicas. Planos y ejes anatómicos. Términos de relación o direcciones en el espacio. Términos de movimiento.</p>
+        <p class="parrafo">Antropometría. Forma, aspecto general y proporciones corporales. Constitución del cuerpo: factores que lo determinan (hereditarios y medioambientales).</p>
+        <p class="parrafo">Somatotipos o tipos constitucionales. Variables antropométricas: peso, talla, perímetros, pliegues cutáneos y envergadura. Antropometría e imagen personal.</p>
+        <p class="parrafo_2">c) Identificación de pautas nutricionales saludables:</p>
+        <p class="parrafo_2">Los alimentos y sus nutrientes:</p>
+        <p class="parrafo_2">Tipos y función de nutrientes.</p>
+        <p class="parrafo">Necesidades y recomendaciones nutricionales e hídricas.</p>
+        <p class="parrafo">Tabla de composición de alimentos.</p>
+        <p class="parrafo_2">Procesos bioquímicos de la nutrición.</p>
+        <p class="parrafo">La dieta:</p>
+        <p class="parrafo_2">La alimentación equilibrada. Dietas alternativas.</p>
+        <p class="parrafo">La dieta y su relación con la estética.</p>
+        <p class="parrafo">Los alimentos funcionales.</p>
+        <p class="parrafo_2">Fisiopatología estética relacionada con la alimentación:</p>
+        <p class="parrafo_2">Obesidad y delgadez.</p>
+        <p class="parrafo">Lipodistrofias.</p>
+        <p class="parrafo">Modificaciones en la conducta alimentaria: anorexia y bulimia.</p>
+        <p class="parrafo">Desequilibrio de nutrientes y su relación con la piel y sus anexos.</p>
+        <p class="parrafo_2">Anatomía y fisiología del aparato digestivo. Estructura. Análisis del proceso de la digestión. Influencia de las alteraciones del aparato digestivo en los procesos de imagen personal.</p>
+        <p class="parrafo">Anatomía y fisiología del aparato respiratorio. Estructura. La respiración: bases fisiológicas. Influencia del aparato respiratorio en los procesos de estética. Técnicas respiratorias y masaje. Alteraciones respiratorias con repercusión en los procesos de estética.</p>
+        <p class="parrafo">Anatomía y fisiología del aparato excretor. Estructura. Análisis del proceso de formación de orina. Influencia de las alteraciones del aparato renal y urinario en los procesos de estética.</p>
+        <p class="parrafo_2">d) Relación de los procesos estéticos con el aparato locomotor:</p>
+        <p class="parrafo_2">Ergonomía aplicada a la estética:</p>
+        <p class="parrafo_2">La higiene postural.</p>
+        <p class="parrafo">Patología relacionada con la postura corporal en las prácticas estéticas.</p>
+        <p class="parrafo">Correcciones posturales.</p>
+        <p class="parrafo_2">Sistema óseo:</p>
+        <p class="parrafo_2">El esqueleto: composición y estructura. El tejido óseo. Funciones de los huesos. Las articulaciones. Clasificación de los huesos.</p>
+        <p class="parrafo">La osificación. Control hormonal. Metabolismo del calcio.</p>
+        <p class="parrafo_2">Sistema muscular:</p>
+        <p class="parrafo_2">Los músculos: composición y estructura. Criterios de clasificación de los músculos. Acciones y movimientos musculares. El origen e inserción de los músculos. Tejido muscular. Las fibras musculares.</p>
+        <p class="parrafo">Localización de músculos en el cuerpo humano.</p>
+        <p class="parrafo">Fisiología muscular: mecanismo de la contracción. Fisiología del movimiento.</p>
+        <p class="parrafo_2">Procesos estéticos relacionados con el aparato locomotor.</p>
+        <p class="parrafo">Patología del aparato locomotor relacionada con la estética.</p>
+        <p class="parrafo_2">e) Caracterización del medio interno y del aparato circulatorio en relación con los procesos estéticos:</p>
+        <p class="parrafo_2">Anatomo-fisiología del aparato circulatorio:</p>
+        <p class="parrafo_2">Ciclo cardíaco.</p>
+        <p class="parrafo">Principios fundamentales de la circulación.</p>
+        <p class="parrafo">El retorno venoso.</p>
+        <p class="parrafo">Parámetros cardíacos.</p>
+        <p class="parrafo">Influencia de las patologías en los tratamientos estéticos.</p>
+        <p class="parrafo_2">La sangre:</p>
+        <p class="parrafo_2">El tejido sanguíneo: células y plasma. La hematopoyesis.</p>
+        <p class="parrafo">Parámetros sanguíneos.</p>
+        <p class="parrafo">Funciones de la sangre.</p>
+        <p class="parrafo">La coagulación.</p>
+        <p class="parrafo">Influencia de las patologías en los tratamientos estéticos.</p>
+        <p class="parrafo_2">Sistema linfático: anatomía y fisiología:</p>
+        <p class="parrafo_2">Vasos, ganglios, cadenas ganglionares y órganos linfáticos.</p>
+        <p class="parrafo">La linfa.</p>
+        <p class="parrafo">Factores que intervienen en la circulación linfática.</p>
+        <p class="parrafo">Influencia del sistema linfático en los procesos estéticos.</p>
+        <p class="parrafo_2">Medio interno:</p>
+        <p class="parrafo_2">Los líquidos corporales: regulación y composición en los distintos espacios. Intercambio capilar.</p>
+        <p class="parrafo">Hemodinámica: factores que influyen en la dinámica de los líquidos corporales.</p>
+        <p class="parrafo_2">Influencia de los tratamientos estéticos en el aparato circulatorio:</p>
+        <p class="parrafo_2">Acciones de las técnicas mecánicas, electroestéticas y cosmetológicas. Clasificación de los efectos.</p>
+        <p class="parrafo">Influencia de la presión y la temperatura en el sistema vascular.</p>
+        <p class="parrafo_2">f) Reconocimiento de la estructura y función de los sistemas de control e integración:</p>
+        <p class="parrafo_2">Sistema nervioso: organización y estructura:</p>
+        <p class="parrafo_2">Células del sistema nervioso. Los nervios.</p>
+        <p class="parrafo">La transmisión neuronal. Los neurotransmisores. Análisis de inhibidores de la transmisión nerviosa en estética (toxina botulínica y pentapéptidos).</p>
+        <p class="parrafo">Sistema nervioso autónomo. Concepto de metámera-dermatoma y su relación con los procesos de estética.</p>
+        <p class="parrafo_2">Órganos de los sentidos:</p>
+        <p class="parrafo_2">Los receptores sensoriales: clasificación y mecanismo de respuesta.</p>
+        <p class="parrafo">Los sentidos: tipos, anatomía y fisiología. Su influencia en las terapias sensoriales.</p>
+        <p class="parrafo_2">Sistema endocrino:</p>
+        <p class="parrafo_2">Organización glandular.</p>
+        <p class="parrafo">Las hormonas. Fisiología hormonal.</p>
+        <p class="parrafo">Regulación de la secreción. Influencia de las hormonas en la piel y anexos.</p>
+        <p class="parrafo_2">g) Establecimiento de pautas de asesoramiento en hábitos saludables:</p>
+        <p class="parrafo_2">Concepto de salud.</p>
+        <p class="parrafo">Influencia de los hábitos de vida en la imagen personal.</p>
+        <p class="parrafo">La prevención primaria como método de promoción de la salud:</p>
+        <p class="parrafo_2">Medidas colectivas: las campañas de promoción de la salud y sus implicaciones en la imagen personal.</p>
+        <p class="parrafo">Medidas individuales.</p>
+        <p class="parrafo_2">La repercusión del cáncer y los tratamientos oncológicos en la imagen personal. Etiología. Factores facilitadores y desencadenantes en la aparición del cáncer. El cáncer y los hábitos de vida. Medidas de prevención.</p>
+        <p class="parrafo_2">El envejecimiento corporal:</p>
+        <p class="parrafo_2">Cambios de la figura corporal a lo largo de la vida.</p>
+        <p class="parrafo">Fisiología del envejecimiento. Modificaciones en las distintas estructuras corporales. Causas.</p>
+        <p class="parrafo">Relación entre el envejecimiento y los estilos de vida.</p>
+        <p class="parrafo_2">El asesoramiento en hábitos saludables:</p>
+        <p class="parrafo_2">Evaluación de los hábitos saludables.</p>
+        <p class="parrafo">Recomendaciones sobre alimentación, ejercicio físico, sueño, higiene personal y otros elementos que repercuten en la imagen estética.</p>
+        <p class="parrafo_2">8. Módulo Profesional: Dermoestética.</p>
+        <p class="parrafo_2">Código: 0751.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Gestión de la documentación:</p>
+        <p class="parrafo_2">Documentación utilizada:</p>
+        <p class="parrafo_2">Ficha técnica y comercial del cliente.</p>
+        <p class="parrafo">Información técnica de equipos, aparatos y cosméticos utilizados.</p>
+        <p class="parrafo">Revistas y libros especializados.</p>
+        <p class="parrafo">Documentación on-line.</p>
+        <p class="parrafo">Protocolos estandarizados.</p>
+        <p class="parrafo">Informes emitidos o recibidos de otros profesionales.</p>
+        <p class="parrafo">Manual de técnicas de higiene, desinfección y esterilización.</p>
+        <p class="parrafo">Normas deontológicas.</p>
+        <p class="parrafo_2">Documentación generada:</p>
+        <p class="parrafo_2">Antecedentes estéticos, ficha técnica, artística y comercial del cliente.</p>
+        <p class="parrafo">Protocolos personalizados.</p>
+        <p class="parrafo">Consentimiento informado.</p>
+        <p class="parrafo">Informes emitidos a otros profesionales.</p>
+        <p class="parrafo">Fichas de evaluación del servicio.</p>
+        <p class="parrafo">Documentación suministrada al cliente.</p>
+        <p class="parrafo">Sistemas de archivo.</p>
+        <p class="parrafo_2">Normativa legal vigente del sector:</p>
+        <p class="parrafo_2">Protección medioambiental.</p>
+        <p class="parrafo">Prevención de legionelosis.</p>
+        <p class="parrafo">Control de efluente, residuos y emisiones.</p>
+        <p class="parrafo">Condiciones higiénico-sanitarias de los establecimientos donde se realizan prácticas de tatuaje, micropigmentación, perforación cutánea y otras técnicas similares de arte corporal.</p>
+        <p class="parrafo">Bronceado artificial.</p>
+        <p class="parrafo">Legislación sobre cosméticos, útiles y aparatos.</p>
+        <p class="parrafo">Acreditaciones de cumplimiento de la normativa vigente.</p>
+        <p class="parrafo_2">Protocolo de calidad:</p>
+        <p class="parrafo_2">Elaboración del plan de calidad.</p>
+        <p class="parrafo">Aplicación de los criterios en todas las fases del proceso.</p>
+        <p class="parrafo">Técnicas de corrección de las desviaciones.</p>
+        <p class="parrafo">Tratamiento de quejas, sugerencias y reclamaciones.</p>
+        <p class="parrafo_2">b) Selección de medios y equipos para el análisis facial y corporal:</p>
+        <p class="parrafo_2">Medios y equipos para el análisis facial:</p>
+        <p class="parrafo_2">Descripción, características, normas de utilización, indicaciones, precauciones y criterios de selección.</p>
+        <p class="parrafo">Tipos. Lupa. Luz de wood. Medidor del grado de hidratación. Sebómetro. Peachímetro. Analizador facial. Microcámara.</p>
+        <p class="parrafo_2">Medios y equipos para el análisis corporal:</p>
+        <p class="parrafo_2">Descripción, características, normas de utilización, indicaciones, precauciones y criterios de selección.</p>
+        <p class="parrafo">Tipos. Cinta métrica. Tallímetro. Báscula. Báscula analizadora. Termografía. Medidor del panículo adiposo. Analizador corporal. Equipos informáticos y otras técnicas no invasivas.</p>
+        <p class="parrafo_2">Mantenimiento, seguridad e higiene en los equipos de análisis.</p>
+        <p class="parrafo_2">c) Caracterización de la piel y sus alteraciones:</p>
+        <p class="parrafo_2">Microscopía del órgano cutáneo:</p>
+        <p class="parrafo_2">Estructura anatómica de la piel: epidermis, dermis e hipodermis.</p>
+        <p class="parrafo">Anexos cutáneos: córneos, vasculares, nerviosos y glandulares.</p>
+        <p class="parrafo">Fisiología del órgano cutáneo. Queratinización y melanogénesis. Crecimiento y reparación de la piel y anexos. La cicatrización.</p>
+        <p class="parrafo">Funciones de la piel: protectora, inmunitaria, termorreguladora, sensorial, metabólica y estética.</p>
+        <p class="parrafo">La flora cutánea.</p>
+        <p class="parrafo_2">Aspecto macroscópico de la superficie cutánea. Características externas. El microrrelieve. Propiedades mecánicas.</p>
+        <p class="parrafo">Permeabilidad cutánea. Manto hidrolipídico: composición y funciones. Hidratación de la piel.</p>
+        <p class="parrafo">Tipología cutánea. Criterios de clasificación. Características fisiológicas y propiedades de los tipos de piel. Estados evolutivos de la piel.</p>
+        <p class="parrafo">Alteraciones de la piel:</p>
+        <p class="parrafo_2">Forma y configuración de las lesiones.</p>
+        <p class="parrafo">Lesiones elementales: máculas, eritemas, discromías, lesiones eritematosas, pápulas, tubérculos, nódulos, tumores, vesículas, ampollas, pústulas, erosiones, ulceraciones, queratosis y esclerosis, entre otras.</p>
+        <p class="parrafo">Criterios de clasificación de alteraciones.</p>
+        <p class="parrafo_2">Alteraciones estructurales y funcionales:</p>
+        <p class="parrafo_2">Alteraciones de la queratinización, de la pigmentación, pilosas, de las uñas, vasculares y de la microcirculación.</p>
+        <p class="parrafo">Alteraciones de la dermis e hipodermis.</p>
+        <p class="parrafo">Alteraciones de las glándulas sudoríparas y sebáceas.</p>
+        <p class="parrafo">Los nevos.</p>
+        <p class="parrafo">Reacciones irritativas y alergias.</p>
+        <p class="parrafo">Infecciones e infestaciones.</p>
+        <p class="parrafo">Alteraciones de manos y pies.</p>
+        <p class="parrafo_2">El envejecimiento. Signos externos. Fases. Cambios anatómicos y fisiológicos corporales y cutáneos. Factores que causan el envejecimiento.</p>
+        <p class="parrafo">Las radiaciones solares y piel.</p>
+        <p class="parrafo">Los senos. Anatomía y fisiología de las glándulas mamarias. Cambios fisiológicos. Aspectos estéticos de las mamas. Cuidados.</p>
+        <p class="parrafo_2">d) Aplicación del procedimiento de análisis estético:</p>
+        <p class="parrafo_2">Concepto de análisis estético.</p>
+        <p class="parrafo">Fases del análisis:</p>
+        <p class="parrafo_2">Entrevista.</p>
+        <p class="parrafo">Examen visual por observación directa o indirecta.</p>
+        <p class="parrafo">La exploración: métodos de exploración. Exploraciones complementarias.</p>
+        <p class="parrafo">Relación de las características cutáneas con las alteraciones estéticas.</p>
+        <p class="parrafo_2">Diseño de protocolos de análisis facial.</p>
+        <p class="parrafo">Diseño de protocolos de análisis corporal. Estudio por zonas, toma de medidas y valoración global.</p>
+        <p class="parrafo">Ejecución del diagnóstico: preparación del área de trabajo, selección de medios y productos, interpretación y toma de datos, cumplimentación de documentación e informe valorativo.</p>
+        <p class="parrafo_2">e) Diseño de procedimientos estéticos de tratamientos faciales y corporales:</p>
+        <p class="parrafo_2">Bases para el diseño de los protocolos de tratamiento estético:</p>
+        <p class="parrafo_2">Elementos: proceso, secuenciación, temporalización, medios técnicos, cosmetológicos y manuales.</p>
+        <p class="parrafo">Criterios de evaluación de resultados.</p>
+        <p class="parrafo_2">Fases del protocolo del tratamiento: estudio de la zona, selección y preparación de los medios técnicos, preparación de la piel, núcleo del tratamiento, finalización del tratamiento y asesoramiento profesional.</p>
+        <p class="parrafo">Protocolos de los tratamientos faciales:</p>
+        <p class="parrafo_2">Concepto del tratamiento estético facial.</p>
+        <p class="parrafo">Fundamentos.</p>
+        <p class="parrafo">Fases del tratamiento facial.</p>
+        <p class="parrafo">Criterios de clasificación de tratamientos.</p>
+        <p class="parrafo">Diseño de los distintos protocolos de tratamientos faciales.</p>
+        <p class="parrafo_2">Protocolos de los tratamientos corporales:</p>
+        <p class="parrafo_2">Concepto del tratamiento estético corporal.</p>
+        <p class="parrafo">Fundamentos.</p>
+        <p class="parrafo">Fases del tratamiento.</p>
+        <p class="parrafo">Criterios de clasificación de tratamientos.</p>
+        <p class="parrafo">Diseño de los distintos protocolos de tratamientos corporales.</p>
+        <p class="parrafo_2">f) Determinación de los cuidados estéticos anteriores y posteriores a los tratamientos de medicina y cirugía estética:</p>
+        <p class="parrafo_2">Técnicas faciales médico-estéticas con o sin intervenciones quirúrgicas:</p>
+        <p class="parrafo_2">Tipos. Peeling químico. Dermoabrasión. Bótox. Técnicas de relleno. Otras.</p>
+        <p class="parrafo">Descripción.</p>
+        <p class="parrafo">Sustancias, materiales y aparatología.</p>
+        <p class="parrafo">Relación con los tratamientos estéticos: indicaciones, contraindicaciones y precauciones.</p>
+        <p class="parrafo_2">Técnicas corporales médico-estéticas con o sin intervenciones quirúrgicas:</p>
+        <p class="parrafo_2">Tipos. Lipoescultura. Mesoterapia.</p>
+        <p class="parrafo">Descripción.</p>
+        <p class="parrafo">Sustancias, materiales y aparatología.</p>
+        <p class="parrafo">Relación con los tratamientos estéticos: indicaciones, contraindicaciones y precauciones.</p>
+        <p class="parrafo_2">Diseño de procedimientos de trabajo de cuidados estéticos anteriores y posteriores a los tratamientos de medicina y cirugía estética.</p>
+        <p class="parrafo_2">g) Diseño de tratamientos estéticos innovadores:</p>
+        <p class="parrafo_2">Análisis del mercado. Medios de información (revistas, Internet). Utilización de las TIC y programas actualizados.</p>
+        <p class="parrafo">Innovaciones técnicas, manuales y cosmetológicas en el campo de la estética.</p>
+        <p class="parrafo">Análisis de materiales, aparatología y principios activos. Características novedosas.</p>
+        <p class="parrafo">Ventajas e inconvenientes de la introducción de nuevos tratamientos.</p>
+        <p class="parrafo">Diseño de tratamientos novedosos.</p>
+        <p class="parrafo">Valoración de la viabilidad en el campo de la estética.</p>
+        <p class="parrafo_2">9. Módulo Profesional: Cosmética aplicada a estética y bienestar.</p>
+        <p class="parrafo_2">Código: 0752.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Selección de los componentes de un cosmético:</p>
+        <p class="parrafo_2">Concepto de cosmético.</p>
+        <p class="parrafo">Composición general: principios activos, excipientes y aditivos.</p>
+        <p class="parrafo">Composición cualitativa y cuantitativa.</p>
+        <p class="parrafo">Parte externa del cosmético. Elementos: recipientes, envase exterior o embalaje, prospecto y etiqueta. Importancia del diseño para la venta. Etiquetado.</p>
+        <p class="parrafo">Sustancias empleadas frecuentemente en los cosméticos: agua, grasas, tensoactivos, extractos vegetales, modificadores del pH, humectantes y modificadores de la viscosidad, entre otros.</p>
+        <p class="parrafo">Actuación de los cosméticos sobre la piel: penetrabilidad.</p>
+        <p class="parrafo_2">b) Preparación de cosméticos:</p>
+        <p class="parrafo_2">Sistemas dispersos:</p>
+        <p class="parrafo_2">Homogéneos: disoluciones.</p>
+        <p class="parrafo">Heterogéneos: suspensiones, suspensiones coloidales, geles, emulsiones, microemulsiones, emulsiones múltiples, aerosoles y espumas.</p>
+        <p class="parrafo_2">Las formas cosméticas: tipos y características. Relación de la forma de presentación con el envase.</p>
+        <p class="parrafo">El laboratorio cosmético:</p>
+        <p class="parrafo_2">Equipos y material de laboratorio.</p>
+        <p class="parrafo">Técnicas empleadas en la preparación de cosméticos.</p>
+        <p class="parrafo">Fórmula cosmética: ingredientes y composición cuantitativa. (Código INCI).</p>
+        <p class="parrafo">Ejemplos de preparación de cosméticos: emulsiones y geles, entre otros.</p>
+        <p class="parrafo_2">c) Identificación de las líneas cosméticas del mercado:</p>
+        <p class="parrafo_2">Clasificación de los cosméticos: criterios de clasificación.</p>
+        <p class="parrafo">Cosméticos de higiene:</p>
+        <p class="parrafo_2">Concepto de higiene.</p>
+        <p class="parrafo">Sustancias limpiadoras: composición, mecanismo de acción y formas de presentación.</p>
+        <p class="parrafo">Clasificación: cosméticos limpiadores, tonificantes, exfoliantes y complementarios.</p>
+        <p class="parrafo_2">Cosméticos de hidratación, mantenimiento y protección de la piel. Concepto de hidratación cutánea Principios activos: clasificación, composición, mecanismo de acción y formas de presentación. Los cosméticos solares.</p>
+        <p class="parrafo">Cosméticos de tratamiento estético: composición, mecanismo de acción, criterios de clasificación y formas de presentación:</p>
+        <p class="parrafo_2">Cosméticos para el envejecimiento: anticelulíticos, reafirmantes y regenerantes.</p>
+        <p class="parrafo">Adelgazantes tópicos.</p>
+        <p class="parrafo">Antiestrías, cosméticos para alteraciones circulatorias y cosméticos despigmentantes.</p>
+        <p class="parrafo_2">Cosméticos para la eliminación y el camuflaje del vello.</p>
+        <p class="parrafo">Cosméticos para el maquillaje y bronceadores exógenos.</p>
+        <p class="parrafo">Pigmentos y colorantes para micropigmentación.</p>
+        <p class="parrafo_2">d) Cosméticos especiales y componentes innovadores:</p>
+        <p class="parrafo_2">Perfumes: concepto, composición, esencias empleadas en perfumería y tipos. Conservación y manipulación.</p>
+        <p class="parrafo">Cosmética de aplicación en electroestética: composición, mecanismo de acción y formas de presentación. Clasificación:</p>
+        <p class="parrafo_2">Cosméticos para técnicas de efecto mecánico: cepillos rotatorios, presoterapia, ultrasonidos y fototerapia, entre otros.</p>
+        <p class="parrafo">Cosméticos para técnicas de aplicación de corrientes eléctricas: corriente galvánica, corrientes excitomotrices, alta frecuencia diatermia y depilación eléctrica.</p>
+        <p class="parrafo">Cosméticos para técnicas que utilicen radiación electromagnética.</p>
+        <p class="parrafo_2">Cosmética específica para medicina estética: materiales de relleno, bótox y mesoterapia.</p>
+        <p class="parrafo">Nutricosmética: componentes principales, efectos e indicaciones, criterios de clasificación y formas de presentación.</p>
+        <p class="parrafo">Componentes especiales e innovaciones en cosmética. Principios activos de nueva generación. Vectores cosméticos. Liposomas, nanosomas, ciclodextrinas, microcápsulas y microesponjas.</p>
+        <p class="parrafo_2">e) Organización de los cosméticos en los establecimientos:</p>
+        <p class="parrafo_2">Los establecimientos de venta de cosméticos:</p>
+        <p class="parrafo_2">Tipos de minoristas y características: comercio tradicional (salones de imagen personal, droguerías, perfumerías, distribuidoras, herboristerías, farmacias y parafarmacias), comercio de libre servicio, comercio mixto y detallistas sin tienda.</p>
+        <p class="parrafo">El espacio de venta de los cosméticos: criterios de distribución, soportes y mobiliario. La disposición del producto en el lineal.</p>
+        <p class="parrafo">Políticas comerciales: marketing mix.</p>
+        <p class="parrafo">El espacio de venta de los cosméticos. Concepto y elementos de merchandising. Publicidad.</p>
+        <p class="parrafo_2">Seguridad e higiene de productos cosméticos:</p>
+        <p class="parrafo_2">La rotación del producto.</p>
+        <p class="parrafo">Conservación de productos cosméticos: estabilidad y alteraciones de los mismos.</p>
+        <p class="parrafo">Normas de almacenamiento y manipulación.</p>
+        <p class="parrafo">Normativa sobre almacenaje y recogida de productos cosméticos contaminados y alterados.</p>
+        <p class="parrafo_2">Aprovisionamiento.</p>
+        <p class="parrafo">Las marcas: profesionales y no profesionales. Gamas de cosméticos.</p>
+        <p class="parrafo">Legislación sobre productos cosméticos. La reglamentación técnico-sanitaria de productos cosméticos: partes, definiciones, etiquetado, condiciones técnico-sanitarias, prohibiciones, requisitos de información, actuaciones de las administraciones públicas, publicidad, confidencialidad, actividades de fabricación, infracciones y sanciones.</p>
+        <p class="parrafo_2">f) Planificación del asesoramiento cosmético:</p>
+        <p class="parrafo_2">Elementos del plan del asesoramiento: elaboración de protocolos estandarizados:</p>
+        <p class="parrafo_2">Análisis previo de la zona, detección de las necesidades y demandas del usuario.</p>
+        <p class="parrafo">Criterios de selección de cosméticos y sus marcas.</p>
+        <p class="parrafo">Conocimientos técnicos y profesionales del producto.</p>
+        <p class="parrafo">Análisis de las tendencias.</p>
+        <p class="parrafo_2">Técnicas de asesoramiento de productos cosméticos:</p>
+        <p class="parrafo_2">Asesoramiento directo.</p>
+        <p class="parrafo">Asesoramiento a través de medios internos y externos.</p>
+        <p class="parrafo">Promoción de venta: objetivos y campañas promocionales.</p>
+        <p class="parrafo">Las demostraciones técnicas de cosméticos y las ferias de muestra profesionales.</p>
+        <p class="parrafo">Revistas profesionales. Estructura y elaboración de artículos profesionales.</p>
+        <p class="parrafo_2">El asesor de venta:</p>
+        <p class="parrafo_2">Fases y técnicas de venta, resolución de quejas y reclamaciones.</p>
+        <p class="parrafo">Características del asesor de venta: tipos de vendedores, imagen y profesionalidad.</p>
+        <p class="parrafo_2">10. Módulo Profesional: Tratamientos estéticos integrales.</p>
+        <p class="parrafo_2">Código: 0753.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Implementación de pautas de atención al cliente:</p>
+        <p class="parrafo_2">La atención al cliente. El cliente como centro del negocio. Protocolo de atención en las distintas fases del proceso.</p>
+        <p class="parrafo">Imagen y profesionalidad: la imagen personal del profesional como imagen de empresa (higiene, maquillaje, peinados, indumentaria y accesorios, entre otros).</p>
+        <p class="parrafo">Los tratamientos integrales como servicios estéticos. Características de los servicios. Tipos de servicios. Pautas de creación de nuevos servicios.</p>
+        <p class="parrafo">Aplicación de técnicas de publicidad y promoción de ventas.</p>
+        <p class="parrafo">Estrategias comerciales en la venta de tratamientos integrales: fases. Aplicación de técnicas de venta.</p>
+        <p class="parrafo_2">b) Gestión de instalaciones, medios técnicos y materiales:</p>
+        <p class="parrafo_2">La cabina de estética para tratamientos de estética integral:</p>
+        <p class="parrafo_2">Características generales, diseño, materiales, equipos técnicos, iluminación, ambientación y mobiliario. Orden y limpieza.</p>
+        <p class="parrafo_2">La programación de actividades. Control de agenda.</p>
+        <p class="parrafo">Logística y almacenamiento. Control de existencias. Criterios para el almacenamiento de cosméticos, útiles y materiales. Ubicación. Condiciones de conservación. Las compras: selección de proveedores. Planificación de las compras.</p>
+        <p class="parrafo">Gestión del mantenimiento de equipos técnicos empleados en tratamientos de estética.</p>
+        <p class="parrafo">Criterios de selección y aplicación de técnicas para la higiene, desinfección y esterilización de equipos y útiles usados en los tratamientos de estética integral. El área de desinfección.</p>
+        <p class="parrafo_2">c) Realización del análisis estético:</p>
+        <p class="parrafo_2">Documentación técnica:</p>
+        <p class="parrafo_2">Cumplimentación de ficha técnica del cliente. Datos. Confidencialidad. Protección de datos.</p>
+        <p class="parrafo">Interpretación de la documentación profesional.</p>
+        <p class="parrafo">Archivo o fichero de la documentación. Actualización de la información. Aplicación de tecnologías de la información y comunicación.</p>
+        <p class="parrafo_2">Aplicación de protocolos de acomodación del usuario: recepción, atención y despedida. Actitud profesional.</p>
+        <p class="parrafo">Aplicación de técnicas de comunicación. La entrevista. Cuestionarios orales y escritos. Captación de la información del cliente.</p>
+        <p class="parrafo">Aplicación de protocolos de técnicas de análisis de alteraciones estéticas: medios técnicos de diagnóstico.</p>
+        <p class="parrafo">Análisis estético personalizado para tratamientos de estética integral. Análisis de demandas y expectativas del cliente.</p>
+        <p class="parrafo_2">d) Diseño de tratamientos estéticos personalizados:</p>
+        <p class="parrafo_2">Clasificación de tratamientos: según zona corporal (facial, corporal y senos, entre otras), alteración (deshidratación, flacidez, obesidad, celulitis y acné, entre otras), tipo de piel (seca y grasa, entre otros), efecto deseado (reafirmante, antiestrés y despigmentante, entre otros), situación fisiológica (embarazo, post-parto y envejecimiento, entre otras); aparatología empleada, sexo y marketing (efecto lifting, satén), entre otros.</p>
+        <p class="parrafo">Criterios de selección de aparatología empleada en tratamientos estéticos faciales y corporales. Selección de accesorios. Programación.</p>
+        <p class="parrafo">Criterios de selección de técnicas manuales empleadas en tratamientos estéticos faciales y corporales.</p>
+        <p class="parrafo">Criterios de selección de cosméticos indicados para tratamientos integrales: pautas de preparación y manipulación. Métodos de aplicación.</p>
+        <p class="parrafo">Criterios de integración de los medios técnicos, manuales y cosmetológicos. Efectos sumativos: la sinergia. Efectos antagónicos: incompatibilidades entre ellos.</p>
+        <p class="parrafo">Protocolos personalizados de tratamientos de estética integral: interpretación de los datos obtenidos del análisis estético y de los informes profesionales. Adecuación las necesidades/demandas y características del cliente. Elementos del protocolo personalizado. Secuenciación de técnicas, número de sesiones, frecuencia y temporalización.</p>
+        <p class="parrafo_2">e) Ejecución de tratamientos estéticos integrales:</p>
+        <p class="parrafo_2">Información técnica al cliente sobre el proceso.</p>
+        <p class="parrafo">Técnicas previas: preparación de la zona.</p>
+        <p class="parrafo">Organización de la ejecución de tratamientos faciales y corporales personalizados. Particularidades del protocolo personalizado: secuenciación de técnicas, regulación de parámetros y, temporalización.</p>
+        <p class="parrafo">Asesoramiento post-tratamiento: pautas de vida saludable, posibles efectos secundarios y precauciones. Pautas de aplicación de cosméticos de uso personal. Recomendaciones.</p>
+        <p class="parrafo_2">f) Planificación de la aplicación de cuidados estéticos anteriores y posteriores a los tratamientos de cirugía y medicina estética:</p>
+        <p class="parrafo_2">Interpretación de informes y prescripción médica.</p>
+        <p class="parrafo">Tratamientos y técnicas específicas en cuidados estéticos premedicina estética. Tipos (exfoliación, hidratación, regeneración, técnicas para mejorar la elasticidad cutánea y técnicas para mejorar la vascularización, entre otros). Diseño del protocolo personalizado. Indicaciones y contraindicaciones.</p>
+        <p class="parrafo">Tratamientos y técnicas específicas en cuidados estéticos postmedicina estética. Diseño del protocolo personalizado. Indicaciones y contraindicaciones.</p>
+        <p class="parrafo">Procesos de ejecución de tratamientos y técnicas específicas en cuidados estéticos premedicina estética. Combinación de técnicas manuales, cosmetológicas y electroestéticas. Fases del proceso. Precauciones.</p>
+        <p class="parrafo">Procesos de ejecución de tratamientos y técnicas específicas en cuidado postmedicina estética. Combinación de técnicas manuales, cosmetológicas y electroestéticas. Fases del proceso. Precauciones.</p>
+        <p class="parrafo">Coordinación con los profesionales del ámbito sanitario.</p>
+        <p class="parrafo_2">g) Valoración de la calidad de los servicios de estética y belleza:</p>
+        <p class="parrafo_2">Principales causas de deficiencias en los servicios estéticos básicos.</p>
+        <p class="parrafo">Técnicas para detectar el grado de satisfacción del cliente.</p>
+        <p class="parrafo">Técnicas para corregir las desviaciones producidas en los diferentes servicios de estética y belleza.</p>
+        <p class="parrafo">Técnicas de resolución de quejas y reclamaciones.</p>
+        <p class="parrafo_2">11. Módulo Profesional: Proyecto de estética integral y bienestar.</p>
+        <p class="parrafo_2">Código: 0754.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guion de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad del proyecto.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="parrafo_2">12. Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo_2">Código: 0755.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Estética Integral y Bienestar.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico superior en Estética Integral y Bienestar.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico Superior en Estética Integral y Bienestar.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la estética y el bienestar según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en Estética Integral y Bienestar.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la estética y el bienestar.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">13. Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo_2">Código: 0756.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de la estética y el bienestar (materiales, tecnología y organización de la producción, entre otras).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la estética y el bienestar.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la estética y el bienestar.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la estética y el bienestar.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de la estética y el bienestar, en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la estética y el bienestar.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con la estética y el bienestar.</p>
+        <p class="parrafo">Relaciones de una empresa de estética y bienestar con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de estética y bienestar con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la estética y el bienestar.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la estética y el bienestar.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la estética y el bienestar.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con la estética y el bienestar.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la estética y el bienestar.</p>
+        <p class="parrafo_2">14. Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo_2">Código: 0757.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la imagen personal.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la imagen personal.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Organización de las actividades relacionadas con los servicios estéticos:</p>
+        <p class="parrafo_2">Interpretación de los procedimientos e instrucciones de la empresa.</p>
+        <p class="parrafo">La imagen personal como imagen de empresa.</p>
+        <p class="parrafo">Manejo de información y documentación utilizada y generada en el proceso comercial.</p>
+        <p class="parrafo">Logística y aprovisionamiento de productos y materiales.</p>
+        <p class="parrafo">Gestión de ficheros de clientes, productos y proveedores.</p>
+        <p class="parrafo">Interpretación de los protocolos de comunicación en todas las fases del proceso.</p>
+        <p class="parrafo">Organización de la atención al cliente.</p>
+        <p class="parrafo">Interpretación y diseño de protocolos de análisis y tratamiento de la empresa.</p>
+        <p class="parrafo">Gestión del mantenimiento de las instalaciones y los equipos utilizados en el establecimiento.</p>
+        <p class="parrafo">El trabajo en equipo en los planes de la empresa.</p>
+        <p class="parrafo_2">d) Ejecución de protocolos de tratamientos faciales y corporales:</p>
+        <p class="parrafo_2">Preparación de las instalaciones, equipos y material: los requisitos de seguridad e higiene.</p>
+        <p class="parrafo">La acomodación del cliente.</p>
+        <p class="parrafo">Establecimiento del tratamiento personalizado. Análisis estético.</p>
+        <p class="parrafo">Selección de medios y técnicas según protocolo de tratamiento. Operaciones previas.</p>
+        <p class="parrafo">Realización de tratamientos faciales o corporales.</p>
+        <p class="parrafo">Aplicación de técnicas manuales de masaje o drenaje linfático.</p>
+        <p class="parrafo">Aplicación de tratamientos decorativos: las técnicas correctoras.</p>
+        <p class="parrafo">Interpretación de los procedimientos estéticos antes y después de tratamientos de cirugía y medicina estética.</p>
+        <p class="parrafo">Cumplimentación de la documentación técnica.</p>
+        <p class="parrafo_2">e) Aplicación de técnicas de depilación mecánica y avanzada:</p>
+        <p class="parrafo_2">Higiene y organización del lugar de trabajo antes, durante y después del servicio de depilación.</p>
+        <p class="parrafo">Reconocimiento de las características pilosas y de la piel.</p>
+        <p class="parrafo">Identificación de la técnica de depilación.</p>
+        <p class="parrafo">Selección de los equipos, medios y cosméticos.</p>
+        <p class="parrafo">Adopción de medidas de protección del profesional y del cliente.</p>
+        <p class="parrafo">Cálculo y ajuste de parámetros en depilación eléctrica y en fotodepilación.</p>
+        <p class="parrafo">Aplicación de operaciones de acondicionamiento y de procedimientos de depilación mecánica y de depilación avanzada según instrucciones recibidas.</p>
+        <p class="parrafo">Pautas de asesoramiento en los procesos de depilación mecánica y/o avanzada.</p>
+        <p class="parrafo">Adopción de las medidas de higiene, seguridad, prevención de riesgos laborales y de protección ambiental.</p>
+        <p class="parrafo_2">f) Desarrollo y aplicación de procesos de estética hidrotermal y de cosmética termal:</p>
+        <p class="parrafo_2">Identificación de las contraindicaciones a los procesos hidrotermales. Procedimiento de recogida de datos. Análisis previo. Interpretación de informes de otros profesionales.</p>
+        <p class="parrafo">Reconocimiento del proceso y de la secuencia de actuaciones.</p>
+        <p class="parrafo">Preparación y acondicionamiento de las instalaciones. Selección de medios, técnicas, parámetros y cosméticos termales. Información al cliente.</p>
+        <p class="parrafo">Técnicas hidroestéticas y cosmética termal.</p>
+        <p class="parrafo">Control de los procesos de estética hidrotermal. Parámetros de calidad.</p>
+        <p class="parrafo">Planes de higiene y limpieza del área, equipos y lencería. Normativa higiénico-sanitaria y de protección ambiental aplicable.</p>
+        <p class="parrafo_2">g) Asesoramiento y venta de productos y servicios estéticos:</p>
+        <p class="parrafo_2">Los productos y servicios de la empresa.</p>
+        <p class="parrafo">Identificación de las características del cliente de la empresa.</p>
+        <p class="parrafo">El comportamiento profesional: características de un asesor de venta en una empresa de servicio estético.</p>
+        <p class="parrafo">Aplicación de las técnicas de venta.</p>
+        <p class="parrafo">Identificación de las técnicas de merchandising utilizadas en el local.</p>
+        <p class="parrafo">El asesoramiento profesional.</p>
+        <p class="parrafo">Resolución de reclamaciones y quejas según el protocolo de la empresa.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Superior: Estética Integral y Bienestar</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla"><em>Módulo profesional</em></p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0744. Aparatología estética</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">125</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0747. Masaje estético</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">185</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0749. Micropigmentación</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">105</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0750. Procesos fisiológicos y de higiene en imagen personal (1) (2)<sup> 	</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">105</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0751. Dermoestética .</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">105</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0752. Cosmética aplicada a estética y bienestar</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">155</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0755. Formación y orientación laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0745. Estética hidrotermal</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">125</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0746. Depilación avanzada</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">125</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0748. Drenaje estético y técnicas por presión</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">115</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0753. Tratamientos estéticos integrales</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">135</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0756. Empresa e iniciativa emprendedora</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0754. Proyecto de estética integral y bienestar</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0757. Formación en centros de trabajo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1) Módulos profesionales soporte.</p>
+        <p class="cita">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa.</h5>
+        <p class="parrafo_2">0745. Estética hidrotermal.</p>
+        <p class="parrafo">0746. Depilación avanzada.</p>
+        <p class="parrafo">0747. Masaje estético.</p>
+        <p class="parrafo">0748. Drenaje estético y técnicas por presión.</p>
+        <p class="parrafo">0752. Cosmética aplicada a estética y bienestar.</p>
+        <p class="parrafo">0753. Tratamientos estéticos integrales.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller/es de estética</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">90</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de cosmetología y perfumería</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula taller de estética hidrotermal</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">90</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. </p>
+          <p class="cuerpo_tabla_izq">Cañón de proyección. </p>
+          <p class="cuerpo_tabla_izq">PCs instalados en red, con impresoras y escáner. </p>
+          <p class="cuerpo_tabla_izq">Internet. </p>
+          <p class="cuerpo_tabla_izq">Equipamiento aula.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller/es de estética.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicios auxiliares de agua y energía eléctrica. </p>
+          <p class="cuerpo_tabla_izq">Suelos, paredes, techos, protección de ventanas y desagües según la normativa técnico-sanitaria vigente. </p>
+          <p class="cuerpo_tabla_izq">Mesa y sillón ergonómico para el profesor. </p>
+          <p class="cuerpo_tabla_izq">Pizarra. </p>
+          <p class="cuerpo_tabla_izq">Tocadores con balda y espejos con luz alrededor. </p>
+          <p class="cuerpo_tabla_izq">Sillones específicos de maquillaje modificables en altura y con reposacabezas. </p>
+          <p class="cuerpo_tabla_izq">Camillas de masaje regulables en altura. </p>
+          <p class="cuerpo_tabla_izq">Sillas. </p>
+          <p class="cuerpo_tabla_izq">Taburetes con respaldo de altura modificable. </p>
+          <p class="cuerpo_tabla_izq">Carritos auxiliares con ruedas. </p>
+          <p class="cuerpo_tabla_izq">Bandejas auxiliares. </p>
+          <p class="cuerpo_tabla_izq">Reposapiés. </p>
+          <p class="cuerpo_tabla_izq">Parabán separador de espacios. </p>
+          <p class="cuerpo_tabla_izq">Equipos para el análisis cutáneo: lupas, luz de wood, medidor de hidratación, sebómetro, microcámara y otros. </p>
+          <p class="cuerpo_tabla_izq">Equipos eléctricos y electroestéticos: aparatos de vapor ozono, pulverizador y ventosas; cepillos rotatorios; calentador de parafina; equipos de corrientes continuas y variables, peeling ultrasónico; equipos de ultrasonidos, vacunterapia y presoterapia; aparatos de termoterapia; aparatos de radiación infrarroja. </p>
+          <p class="cuerpo_tabla_izq">Equipamiento específico para la depilación: equipos de depilación definitiva (eléctricos, radioeléctricos y otros); gafas de protección; agujas de depilación eléctrica; fusores de cera caliente y templada. </p>
+          <p class="cuerpo_tabla_izq">Equipamiento específico para micropigmentación y bronceado: máquinas de micropigmentar y repuesto de todas las piezas; agujas de micropigmentación; recipientes para los pigmentos; aerógrafo con distintas boquillas y depósitos; cámara de vídeo y cámara fotográfica. </p>
+          <p class="cuerpo_tabla_izq">Equipamiento específico para masaje: accesorios complementarios (pindas, piedras y otros); quemadores y difusores de esencias; aparatología específica para cromoterapia; equipos de audición de música. </p>
+          <p class="cuerpo_tabla_izq">Equipamiento específico para drenaje estético: futón/tatami. </p>
+          <p class="cuerpo_tabla_izq">Equipos para la limpieza y desinfección de útiles, materiales y equipos: esterilizador por radiaciones UVC de calor seco y autoclave. </p>
+          <p class="cuerpo_tabla_izq">Vitrinas y armarios para los equipos y materiales. </p>
+          <p class="cuerpo_tabla_izq">Contenedores para material reciclable y contaminante. </p>
+          <p class="cuerpo_tabla_izq">Botiquín. </p>
+          <p class="cuerpo_tabla_izq">Almacén. </p>
+          <p class="cuerpo_tabla_izq">Vestuarios. </p>
+          <p class="cuerpo_tabla_izq">Sanitarios.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de cosmetología y perfumería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicios auxiliares de agua y energía eléctrica. </p>
+          <p class="cuerpo_tabla_izq">Mesa y sillón ergonómico para el profesor. </p>
+          <p class="cuerpo_tabla_izq">Pizarra. </p>
+          <p class="cuerpo_tabla_izq">Puestos individuales con corriente y mobiliario de laboratorio. </p>
+          <p class="cuerpo_tabla_izq">Equipos de laboratorio: baño María, balanza, agitador magnético, medidor de pH y otros. </p>
+          <p class="cuerpo_tabla_izq">Material de laboratorio: vasos de precipitados, pipetas, espátulas, varillas de vidrio y otros. </p>
+          <p class="cuerpo_tabla_izq">Microscopios y su material auxiliar. </p>
+          <p class="cuerpo_tabla_izq">Vitrinas y armarios para material y equipos. </p>
+          <p class="cuerpo_tabla_izq">Hombre clástico y modelos anatómicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula taller de estética hidrotermal.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicios auxiliares de agua y energía eléctrica. </p>
+          <p class="cuerpo_tabla_izq">Suelos, paredes, techos, protección de ventanas y desagües según la normativa técnico-sanitaria vigente. </p>
+          <p class="cuerpo_tabla_izq">Mesa y sillón ergonómico para el docente. </p>
+          <p class="cuerpo_tabla_izq">Pizarra. </p>
+          <p class="cuerpo_tabla_izq">Camillas de masaje regulables en altura. </p>
+          <p class="cuerpo_tabla_izq">Sillas. </p>
+          <p class="cuerpo_tabla_izq">Taburetes con respaldo de altura modificable. </p>
+          <p class="cuerpo_tabla_izq">Carritos auxiliares con ruedas. </p>
+          <p class="cuerpo_tabla_izq">Bandejas auxiliares. </p>
+          <p class="cuerpo_tabla_izq">Equipos para el análisis cutáneo: lupas, luz de wood, medidor de hidratación, sebómetro, microcámara y otros. </p>
+          <p class="cuerpo_tabla_izq">Tribuna de chorros a presión. </p>
+          <p class="cuerpo_tabla_izq">Sauna/baño de vapor. </p>
+          <p class="cuerpo_tabla_izq">Ducha masaje. </p>
+          <p class="cuerpo_tabla_izq">Bañera de hidromasaje y masaje subacuático. </p>
+          <p class="cuerpo_tabla_izq">Fundidor de parafangos. </p>
+          <p class="cuerpo_tabla_izq">Calentador de agua. </p>
+          <p class="cuerpo_tabla_izq">Equipos para la limpieza y desinfección de útiles, materiales y equipos: esterilizador por radiaciones UVC de calor seco y autoclave. </p>
+          <p class="cuerpo_tabla_izq">Vitrinas y armarios para los equipos y materiales. </p>
+          <p class="cuerpo_tabla_izq">Contenedores para el material reciclable y contaminante. </p>
+          <p class="cuerpo_tabla_izq">Botiquín. </p>
+          <p class="cuerpo_tabla_izq">Almacén. </p>
+          <p class="cuerpo_tabla_izq">Vestuarios. </p>
+          <p class="cuerpo_tabla_izq">Sanitarios.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 11/11/2011</li>
+  <li>Fecha de publicación: 21/11/2011</li>
+  <li>Fecha de entrada en vigor: 22/11/2011</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 881/2011, de 24 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-12722">BOE-A-2011-12722</a>).</li>
+  <li>CITA Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Electrónica</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Institutos de belleza</li>
+  <li>Maquinaria</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

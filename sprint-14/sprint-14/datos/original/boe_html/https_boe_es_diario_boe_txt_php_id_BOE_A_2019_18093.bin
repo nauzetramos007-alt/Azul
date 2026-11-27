@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2019-18093 Orden EFP/1212/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo." />
+    <title>BOE-A-2019-18093 Orden EFP/1212/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-18093"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2019-18093" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#date_document" content="2019-12-11" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#number" content="efp1212" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1620"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3149"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5064"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2019-18093" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2019-12-11" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#number" content="efp1212" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1620"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3149"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5064"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EFP/1212/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2019-12-18" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1212/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2019-18093" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2019-18093" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2019-18093" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2019-18093" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2019-18093" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2019-18093" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2019-18093" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2019-18093</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2019-18092"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2019-18094"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2019-18093</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EFP/1212/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 303, de 18 de diciembre de 2019, páginas 136338 a 136362 (25 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Formación Profesional</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2019-18093</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2019/12/11/efp1212" title="Permalink ELI">https://www.boe.es/eli/es/o/2019/12/11/efp1212</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2019/12/18/pdfs/BOE-A-2019-18093.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2019-18093" href="/diario_boe/epub.php?id=BOE-A-2019-18093">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2019-18093">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 90/2018, de 2 de marzo, por el que se establece el título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo<em> </em>y se fijan los aspectos básicos del currículo, actúa de conformidad con el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, y define en el artículo 9 la estructura de los títulos de formación profesional y de los cursos de especialización, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social e implanta el mencionado título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece que las administraciones educativas desarrollarán el currículo de los títulos de formación profesional, a partir del currículo básico y en las condiciones establecidas en su artículo 6 bis.4. Los centros docentes desarrollarán y completarán, en su caso y según lo establecido por las administraciones educativas, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 90/2018, de 2 de marzo, ha fijado el perfil profesional del título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo, los aspectos básicos del currículo y aquellos otros aspectos de la ordenación académica que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación y Formación Profesional, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico en mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo.</p>
+        <p class="parrafo">Asimismo, cabe mencionar que esta orden se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, entre ellos los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que la misma persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En el proceso de elaboración de esta orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">
+          <strong>Disposiciones generales</strong>
+        </h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta orden tiene por objeto determinar el currículo correspondiente al título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo a partir del currículo básico establecido en el Real Decreto 90/2018, de 2 de marzo por el que se establece el título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo y se fijan los aspectos básicos del currículo..</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta orden será de aplicación en el ámbito de gestión del Ministerio de Educación y Formación Profesional.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">
+          <strong>Currículo</strong>
+        </h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo establecido en el Real Decreto 90/2018, de 2 de marzo, queda determinado en los términos fijados en esta orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, será el incluido en el título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo establecido en el apartado anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación serán los incluidos en el título de Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo referido en el apartado 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman este currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, serán los establecidos en el anexo I de esta orden.</p>
+        <h5 class="articulo">Artículo 4. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta orden se implantará teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el «diseño para todas las personas» y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 5. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación y Formación Profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="articulo">Artículo 6. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra comunidad autónoma en los términos establecidos en el artículo 48.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas u organizaciones, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">
+          <strong>Profesorado, espacios y equipamientos</strong>
+        </h5>
+        <h5 class="articulo">Artículo 7. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los anexos III A y III B del Real Decreto 90/2018, de 2 de marzo.</p>
+        <p class="parrafo">2. Para el profesorado de los centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios, para la impartición de los módulos profesionales que conforman el título, son las incluidas en el anexo III C) del Real Decreto 90/2018, de 2 de marzo.</p>
+        <p class="parrafo">3. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los objetivos de los módulos profesionales, expresados en resultados de aprendizaje, criterios de evaluación y contenidos, y, si dichos objetivos no estuvieran incluidos, además de la titulación deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.</p>
+        <p class="parrafo">La certificación de la experiencia laboral deberá ser justificada en los términos del artículo 12 del Real Decreto 1224/2009, de 17 de julio, de reconocimiento de las competencias profesionales adquiridas por experiencia laboral.</p>
+        <p class="parrafo">4. Con objeto de garantizar el cumplimiento del artículo 12.6 del Real Decreto 90/2018, de 2 de marzo, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C) del Real Decreto 90/2018, de 2 de marzo citado.</p>
+        <p class="parrafo">b) Al objeto de justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">1.º Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas y las calificaciones.</p>
+        <p class="parrafo">2.º Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo">Cuando las enseñanzas conducentes a las titulaciones incluidas en el anexo III C), citado en el apartado a), no engloben los objetivos del módulo profesional que se desea impartir, además de la titulación se aportarán los documentos indicados en el apartado c).</p>
+        <p class="parrafo_2">c) Al objeto de justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante la Certificación de la Tesorería General de la Seguridad Social, del Instituto Social de la Marina o de la mutualidad a la que estuvieran afiliadas, al que se le añadirá:</p>
+        <p class="parrafo_2">1.º Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada o contrato de trabajo. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">2.º En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="articulo">Artículo 8. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional, para permitir el desarrollo de las actividades de enseñanza, son los establecidos en el anexo III de esta orden y deberán cumplir lo establecido en el artículo 11 del Real Decreto 90/2018, de 2 de marzo, así como la normativa sobre igualdad de oportunidades, «diseño para todas las personas» y accesibilidad universal, prevención de riesgos laborales y seguridad y salud en el puesto de trabajo.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">
+          <strong>Otras ofertas y modalidad de estas enseñanzas</strong>
+        </h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <p class="parrafo">A tal efecto, se considerarán circunstancias especiales aquellas a las que se refieren los artículos 3.9 y 67.1 de la Ley Orgánica 2/2006, de 3 de mayo, u otras que determine la IVA en el ámbito de sus competencias.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo I del título IV del Real Decreto 1147/2011, de 29 de julio. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas para cumplir lo dispuesto en el artículo 41 del Real Decreto 1147/2011, de 29 de julio, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación y Formación Profesional podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional única. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la orden.</h5>
+        <p class="parrafo">Se autoriza a la persona titular de la Secretaría de Estado de Educación y Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 11 de diciembre de 2019.–La Ministra de Educación y Formación Profesional, María Isabel Celaá Diéguez.</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO I</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>M</strong>
+          <strong>ódulos </strong>
+          <strong>profesionales</strong>
+        </h5>
+        <p class="body_text">
+          <strong>1. Módulo profesional: Materiales en carpintería y mueble.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 0538.</strong>
+        </p>
+        <p class="body_text">Contenidos:</p>
+        <p class="body_text">a)	Identificación de tipos de madera:</p>
+        <p class="normal">–	La madera. El árbol. Partes. Alimentación. Apeo.</p>
+        <p class="normal">–	Estructura macroscópica y microscópica. Composición química.</p>
+        <p class="normal">–	Maderas nacionales y de importación. Coníferas y frondosas.</p>
+        <p class="normal">–	Clasificación. Normas españolas. Normas Europeas. Maderas aserradas en Finlandia y Suecia.</p>
+        <p class="normal">–	Maderas de sierra. Medidas comerciales. Identificación. Aplicación industrial.</p>
+        <p class="normal">–	Enfermedades y defectos de las maderas. Defectos de crecimiento. Agentes bióticos y abióticos.</p>
+        <p class="normal">–	Sistemas de protección de la madera. Tipos de protectores. Tratamientos superficiales y en profundidad.</p>
+        <p class="normal">–	El corcho. Procesos de extracción. Primera transformación. Elaboración de productos. Aplicación industrial.</p>
+        <p class="normal">–	Aparatos de medición y control. Esfuerzos mecánicos. Normas de calidad y ensayos.</p>
+        <p class="body_text">b)	Criterios para la selección de productos derivados de la madera y materiales complementarios:</p>
+        <p class="normal">–	Tableros de virutas, fibras y compuestos. Características físicas y mecánicas. Patología de tableros.</p>
+        <p class="normal">–	Chapas de madera. Clases. Chapeado.</p>
+        <p class="normal">–	Adhesivos. Tipos y sistemas de junta. Adhesivos naturales. Adhesivos sintéticos.</p>
+        <p class="normal">–	Vidrios. Tipos y obtención.</p>
+        <p class="normal">–	Plásticos. Tipos (termoplásticos, termoestables, elastómeros, entre otros). Sistemas de obtención. Aplicaciones.</p>
+        <p class="normal">–	Metales. Sistemas de obtención. Aplicaciones.</p>
+        <p class="normal">–	Nuevos materiales.</p>
+        <p class="body_text">c)	Caracterización de los procesos de transformación de la madera:</p>
+        <p class="normal">–	Sistemas de despiece y troceado de la madera.</p>
+        <p class="normal">–	Sistemas de obtención de chapas.</p>
+        <p class="normal">–	Sistemas de secado. Tratamiento de las maderas.</p>
+        <p class="normal">–	Fabricación de tableros.</p>
+        <p class="normal">–	Fabricación de laminados decorativos.</p>
+        <p class="normal">–	Fabricación elementos de carpintería (puertas, ventanas, barandillas, entre otros).</p>
+        <p class="normal">–	Fabricación mobiliario.</p>
+        <p class="normal">–	Configuración de talleres de carpintería y ebanistería.</p>
+        <p class="body_text">d)	Caracterización de los procesos de fabricación de carpintería y mueble:</p>
+        <p class="normal">–	Fabricación de puertas, ventanas y marcos de madera.</p>
+        <p class="normal">–	Fabricación de escaleras, ventanas, barandillas y estructuras simples de madera.</p>
+        <p class="normal">–	Revestimientos de madera en suelos, techos y paredes. Sistemas de fabricación e instalación.</p>
+        <p class="normal">–	Componentes principales de muebles. Función.</p>
+        <p class="body_text">e)	Reconocimiento de los principales sistemas constructivos:</p>
+        <p class="normal">–	Tipos de mobiliario y sistemas constructivos.</p>
+        <p class="normal">–	Estilos de muebles. Breve historia y elementos identificadores.</p>
+        <p class="normal">–	Herrajes. Programas informáticos colocación de herrajes.</p>
+        <p class="normal">–	Sitios Web de Internet.</p>
+        <p class="normal">–	Puertas y Ventanas. Sistemas industriales de fabricación. Nomenclatura</p>
+        <p class="normal">–		Estructuras simples. Entramado ligero, pesado y troncos.</p>
+        <p class="normal">–	Pérgolas. Cerchas marquesinas y buhardas.</p>
+        <p class="body_text">f)	Aplicación de la normativa ambiental referente al uso de la madera:</p>
+        <p class="normal">–	Bosques. Especies de maderas. Distribución geográfica.</p>
+        <p class="normal">–	Sistemas de certificación. PEFC. FSC. Normas y estándares internacionales.</p>
+        <p class="normal">–	Repoblación del bosque. Sistemas.</p>
+        <p class="normal">–	La explotación de los recursos forestales y medio ambientales.</p>
+        <p class="body_text">
+          <strong>2. Módulo profesional: Soluciones constructivas.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 0539.</strong>
+        </p>
+        <p class="normal">Contenidos:</p>
+        <p class="normal">a)	Elaboración de bocetos y croquis de productos de carpintería y mueble:</p>
+        <p class="normal">–	Sistemas de representación gráfica.</p>
+        <p class="normal">–	Instrumentos de dibujo a mano alzada.</p>
+        <p class="normal">–	Normas de acotación.</p>
+        <p class="normal">–	Sistemas de proporcionalidad.</p>
+        <p class="normal">–	Simbología.</p>
+        <p class="normal">b)	Definición de soluciones de fabricación en instalación de carpintería y mueble:</p>
+        <p class="normal">–	Sistemas constructivos.</p>
+        <p class="normal">–	Definición de muebles y elementos de carpintería.</p>
+        <p class="normal">–	Determinación de materiales y componentes.</p>
+        <p class="normal">–	Factores estético funcionales, ergonómicos y resistentes.</p>
+        <p class="normal">–	Espacios disponibles y accesibilidad.</p>
+        <p class="normal">–	Lugar de construcción/instalación y transporte.</p>
+        <p class="normal">–	Materiales y componentes requeridos.</p>
+        <p class="normal">–	Medios de fabricación e instalación necesarios.</p>
+        <p class="normal">–	Recursos humanos necesarios.</p>
+        <p class="normal">–	Dimensionado del conjunto y sus componentes.</p>
+        <p class="normal">–	Determinación del sistema de construcción y montaje.</p>
+        <p class="normal">–	Coste del producto y presupuesto disponible.</p>
+        <p class="normal">c)	Dibujo de elementos de carpintería y mueble:</p>
+        <p class="normal">–	Normas de representación de dibujo técnico.</p>
+        <p class="normal">–	Representación gráfica de elementos de carpintería y mueble.</p>
+        <p class="normal">–	Útiles y soportes para el dibujo técnico.</p>
+        <p class="normal">–	Técnicas de representación (polígonos regulares, tangencias, elipses, óvalos, ovoides, entre otros).</p>
+        <p class="normal">–	Diseño asistido por ordenador 2D.</p>
+        <p class="normal">d)	Elaboración de listas de materiales:</p>
+        <p class="normal">–	Diferenciación entre materia prima, pieza, subconjunto y conjunto.</p>
+        <p class="normal">–	Referenciación de materiales. Sistemas.</p>
+        <p class="normal">–	Clasificación de referencias.</p>
+        <p class="normal">–	Cálculo de necesidades para la fabricación.</p>
+        <p class="normal">–	Herramientas de informática aplicada.</p>
+        <p class="normal">e)	Representación de plantillas:</p>
+        <p class="normal">–	Piezas complejas (curvas y dobles ángulos, entre otras).</p>
+        <p class="normal">–	Toma de datos (coordenadas y ángulos, entre otros).</p>
+        <p class="normal">–	Sistemas de elaboración de plantillas.</p>
+        <p class="normal">–	Materiales para plantillas (cartón, contrachapado, entre otros de carpintería y mueble).</p>
+        <p class="normal">–	Referenciación y almacenamiento de plantillas.</p>
+        <p class="body_text">
+          <strong>3. Módulo profesional: Operaciones básicas de carpintería.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 0540.</strong>
+        </p>
+        <p class="normal">Contenidos:</p>
+        <p class="body_text">a)	Identificación de sistemas de ensamblado y unión:</p>
+        <p class="normal">–	Características. Tipos. Aplicaciones.</p>
+        <p class="normal">–	Simbología empleada en el dibujo de piezas.</p>
+        <p class="normal">–	Interpretación de vistas, secciones y perspectivas de piezas y conjuntos simples.</p>
+        <p class="normal">–	Sistemas de unión. Ensambles. Empalmes. Acoplamientos. Descripción.</p>
+        <p class="body_text">b)	Selección de la madera para la fabricación de elementos de carpintería:</p>
+        <p class="normal">–	Identificación de la madera. Tipos.</p>
+        <p class="normal">–	Despiezos. Escuadrías. Cubicación.</p>
+        <p class="body_text">c)	Realización de marcado, trazado y medición:</p>
+        <p class="normal">–	Herramientas para medir, marcar y trazar. Manejo.</p>
+        <p class="normal">–	Útiles de trazado.</p>
+        <p class="normal">–	Operaciones de trazado y marcado con útiles.</p>
+        <p class="body_text">d)	Elaboración de piezas de carpintería con herramientas manuales:</p>
+        <p class="normal">–	Herramientas manuales. Tipos y características. Aplicaciones.</p>
+        <p class="normal">–	Mecanizado manual. Aplicaciones. Características de las piezas obtenidas.</p>
+        <p class="normal">–	Medios auxiliares para el mecanizado. Banco de trabajo. Prensas. Soportes.</p>
+        <p class="normal">–	Operaciones de mecanizado con herramientas. Secuencias. Procedimientos.</p>
+        <p class="normal">–	Seguridad en las operaciones con herramientas manuales. Riesgos. Medidas de prevención.</p>
+        <p class="body_text">e)	Elaboración de piezas de carpintería con máquinas convencionales:</p>
+        <p class="normal">–	Máquinas convencionales. Tipos. Características. Funcionamiento. Aplicaciones.</p>
+        <p class="normal">–	Preparación de las máquinas. Colocación de herramientas y útiles. Regulación de parámetros.</p>
+        <p class="normal">–	Operaciones de mecanizado. Secuencias.</p>
+        <p class="normal">–	Seguridad en el mecanizado con máquinas convencionales. Riesgos. Medidas de protección.</p>
+        <p class="body_text">f)	Composición de conjuntos de carpintería:</p>
+        <p class="normal">–	Útiles de montaje. Tipos.</p>
+        <p class="normal">–	Adhesivos. Encolado.</p>
+        <p class="normal">–	Ensamblado. Comprobación de conjuntos. Ajuste.</p>
+        <p class="normal">–	Prensado. Disposición/situación de los elementos de apriete.</p>
+        <p class="body_text">g)	Mantenimiento de herramientas y máquinas:</p>
+        <p class="normal">–	Manuales mantenimiento.</p>
+        <p class="normal">–	Operaciones de mantenimiento.</p>
+        <p class="normal">–	Mantenimiento operativo y preventivo.</p>
+        <p class="normal">–	Instrucciones de mantenimiento. Interpretación.</p>
+        <p class="normal">–	Histórico de incidencias.</p>
+        <p class="body_text">h)	Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="normal">–	Identificación de riesgos.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en las operaciones de mecanizado.</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las máquinas de mecanizado.</p>
+        <p class="normal">–	Equipos de protección individual.</p>
+        <p class="normal">–	Normativa de prevención de riesgos laborales.</p>
+        <p class="normal">–	Normativa de protección ambiental.</p>
+        <p class="normal">–	Gestión de residuos.</p>
+        <p class="body_text">
+          <strong>4. Módulo profesional: Operaciones básicas de mobiliario.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 0541.</strong>
+        </p>
+        <p class="normal">Contenidos:</p>
+        <p class="normal">a)	Selección de materiales para fabricación de mobiliario:</p>
+        <p class="normal">–	Madera. Identificación. Clases. Propiedades.</p>
+        <p class="normal">–	Chapas y laminados. Clases. Manipulado.</p>
+        <p class="normal">–	Adhesivos. Clases. Características. Manipulado. Aplicaciones.</p>
+        <p class="normal">–	Encolado de chapas. Técnicas y procedimientos.</p>
+        <p class="normal">–	Tableros. Características. Tipos.</p>
+        <p class="normal">–	Herrajes. Colocación y aplicaciones.</p>
+        <p class="normal">–	Otros materiales que intervienen en el mueble.</p>
+        <p class="normal">b)	Elaboración de plantillas:</p>
+        <p class="normal">–	Materiales. Características. Aplicaciones.</p>
+        <p class="normal">–	Medición. Trazado. Marcado.</p>
+        <p class="normal">–	Trazado y marcado.</p>
+        <p class="normal">–	Herramientas. </p>
+        <p class="normal">–	Útiles manuales. </p>
+        <p class="normal">–	Máquinas.</p>
+        <p class="normal">c)	Mecanizado mediante máquinas portátiles:</p>
+        <p class="normal">–	Máquinas portátiles. Tipos. Características. Aplicaciones y manipulación.</p>
+        <p class="normal">–	Preparación de las máquinas portátiles. Regulación de parámetros.</p>
+        <p class="normal">–	Operaciones de mecanizado. Secuencias.</p>
+        <p class="normal">–	Seguridad en el mecanizado con máquinas portátiles. Riesgos. Medidas de protección.</p>
+        <p class="normal">d)	Mecanizado mediante máquinas convencionales:</p>
+        <p class="normal">–	Máquinas convencionales. Tipos.</p>
+        <p class="normal">–	Herramientas y útiles. Tipos.</p>
+        <p class="normal">–	Preparación de las máquinas. Colocación de herramientas y útiles. Regulación de parámetros.</p>
+        <p class="normal">–	Operaciones de mecanizado. Secuencias.</p>
+        <p class="normal">–	Seguridad en el mecanizado con máquinas convencionales. Riesgos. Medidas de protección.</p>
+        <p class="normal">e)	Montaje de elementos de mobiliario:</p>
+        <p class="normal">–	Útiles de montaje. Tipos. Aplicaciones. Manejo.</p>
+        <p class="normal">–	Adhesivos. Encolado.</p>
+        <p class="normal">–	Ensamblado. Comprobación de piezas. Ajuste.</p>
+        <p class="normal">–	Prensado. Disposición/situación de las los elementos de apriete.</p>
+        <p class="normal">–	Fijación de piezas mediante herraje. Clavado. Atornillado.</p>
+        <p class="normal">f)	Mantenimiento operativo de máquinas convencionales y herramientas portátiles:</p>
+        <p class="normal">–	Manuales mantenimiento.</p>
+        <p class="normal">–	Operaciones de mantenimiento.</p>
+        <p class="normal">–	Mantenimiento operativo y preventivo.</p>
+        <p class="normal">–	Instrucciones de mantenimiento. Interpretación.</p>
+        <p class="normal">–	Histórico de incidencias.</p>
+        <p class="normal">g)	Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="normal">–	Identificación de riesgos.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en las operaciones de mecanizado</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las máquinas de mecanizado</p>
+        <p class="normal">–	Equipos de protección individual.</p>
+        <p class="normal">–	Normativa de prevención de riesgos laborales.</p>
+        <p class="normal">–	Normativa de protección ambiental.</p>
+        <p class="normal">–	Gestión de residuos.</p>
+        <p class="body_text">
+          <strong>5. Módulo profesional: Control de almacén.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 0542.</strong>
+        </p>
+        <p class="western">Contenidos:</p>
+        <p class="western">a)	Recepción de materias primas, componentes y productos de madera y mueble:</p>
+        <p class="normal">–	Manipulación y manejo de materiales en recepción.</p>
+        <p class="normal">–	Control de calidad visual en la recepción de suministros.</p>
+        <p class="normal">–	Técnicas de recepción. Fases. Protocolos. Documentación.</p>
+        <p class="normal">–	Recepción de artículos para técnicas de producción Justo a Tiempo.</p>
+        <p class="normal">–	Conformidad de la recepción. Casos de no conformidad. Actuaciones.</p>
+        <p class="normal">–	Programas informáticos de recepción y almacén.</p>
+        <p class="normal">–	Identificación de productos por códigos de barras.</p>
+        <p class="normal">–	Recepción de maderas, tableros y materiales para construcciones de madera.</p>
+        <p class="normal">–	Mercancía mínima y máxima establecida en componentes y accesorios</p>
+        <p class="normal">–	Riesgos físicos en la recepción y manipulación de materiales.</p>
+        <p class="western">b)	Almacenaje de materias primas, componentes y productos de madera y mueble:</p>
+        <p class="normal">–	Clasificación de materiales y productos según destino.</p>
+        <p class="normal">–	Codificación y marcado-etiquetado de los materiales recibidos, sistemas.</p>
+        <p class="normal">–	Sistemas de paletización de productos (según volumen, peso, artículos y destino).</p>
+        <p class="normal">–	Almacenaje y ubicación de elementos según parámetros establecidos (frecuencia de uso, peso, volumen, peligrosidad, inflamabilidad, toxicidad, caducidad y destino, entre otros).</p>
+        <p class="normal">–	Tipos, aplicaciones y características de materias primas componentes y accesorios.</p>
+        <p class="normal">–	Apilado y colocación de materiales.</p>
+        <p class="normal">–	Elementos de seguridad: personales, máquinas e instalaciones.</p>
+        <p class="normal">–	Sistemas de prevención-extinción de incendios en almacén de materiales y productos.</p>
+        <p class="western">c)	Selección de medios de transporte:</p>
+        <p class="normal">–	Medios de manipulación para el traslado de materias primas, componentes y accesorios.</p>
+        <p class="normal">–	Transpaletas: clases, manejo y mantenimiento.</p>
+        <p class="normal">–	Carros manuales.</p>
+        <p class="normal">–	Medidas de prevención de riesgos laborales y salud laboral en el traslado de materias primas, componentes y accesorios.</p>
+        <p class="western">d)	Preparación de pedidos:</p>
+        <p class="normal">–	Técnicas de preparación de pedidos.</p>
+        <p class="normal">–	Unidades de carga. Características.</p>
+        <p class="normal">–	Medidas de prevención de riesgos laborales y salud laboral en la preparación de pedidos.</p>
+        <p class="normal">–	Paletización de pedidos.</p>
+        <p class="normal">–	Protección de los elementos preparados.</p>
+        <p class="western">e)	Expedición de materias primas, componentes y productos de madera y mueble:</p>
+        <p class="normal">–	Medios de carga.</p>
+        <p class="normal">–	Técnicas de ubicación de productos en los medios de transporte.</p>
+        <p class="normal">–	Inmovilizado de cargas.</p>
+        <p class="normal">–	Control de los productos expedidos.</p>
+        <p class="normal">–	Medidas de prevención de riesgos laborales y salud laboral en la manipulación y carga de productos acabados.</p>
+        <p class="body_text">
+          <strong>6. Módulo profesional: Preparación de embarcaciones de recreo para trabajos de mantenimiento. </strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1618</strong>
+          <strong>.</strong>
+        </p>
+        <p class="normal">Contenidos:</p>
+        <p class="normal">a)	Caracterización de las zonas de puertos deportivos:</p>
+        <p class="normal">–	Tipos de puertos deportivos. Características generales.</p>
+        <p class="normal">–	Zonas de mantenimiento de embarcaciones y otras zonas asociadas.</p>
+        <p class="normal">–	Personas que trabajan en el puerto: Capitán de puerto, contramaestre y personal vario. Funciones.</p>
+        <p class="normal">–	Sistemas de gestión medioambiental. Reglamento de explotación y policía de puerto.</p>
+        <p class="normal">–	Varadero. Sistemas de varada.</p>
+        <p class="normal">b)	Relación de elementos constructivos de las embarcaciones de recreo: </p>
+        <p class="normal">–	Características principales de las embarcaciones de recreo. </p>
+        <p class="normal">–	Elementos estructurales longitudinales (Vagras, Palmejares, Esloras, entre otros) y transversales (Varengas, Bulárcamas, Mamparos). </p>
+        <p class="normal">–	Partes del casco. Obra viva, carena, obra muerta. Forro exterior. </p>
+        <p class="normal">–	Esfuerzos mecánicos en embarcaciones.</p>
+        <p class="normal">–	Zonas principales de embarcación: Sala de máquinas. Puente de mando. Habilitación.</p>
+        <p class="normal">–	Documentación técnica de la embarcación. Interpretación y uso.</p>
+        <p class="normal">c)	Preparación de embarcaciones de recreo en puerto:</p>
+        <p class="normal">–	Comportamiento de la embarcación: Centro Gravedad, Flotabilidad, Estabilidad.</p>
+        <p class="normal">–	Maniobra de amarre de punta, abarloarse, atracar a un muelle o a pantalán, amarrar a una boya. Elementos de amarre. </p>
+        <p class="normal">–	Fondeo.</p>
+        <p class="normal">–	Agentes que influyen en la maniobra.</p>
+        <p class="normal">–	Extracción de una embarcación al varadero. </p>
+        <p class="normal">–	Ubicación de una embarcación en el carro autoportante. </p>
+        <p class="normal">–	Precauciones y seguridades a observar en el amarre y sujeción de las embarcaciones.</p>
+        <p class="normal">d)	Preparación de la zona de trabajo asociada a la embarcación de recreo en “seco”, y el amarre en puerto: </p>
+        <p class="normal">–	Normas, usos y costumbres comunes o reconocidas empleadas en el sector de mantenimiento de embarcaciones deportivas y de recreo en los puertos deportivos.</p>
+        <p class="normal">–	Principales operaciones asociadas a la preparación de la zona de trabajo en puerto para efectuar operaciones de mantenimiento de embarcaciones. </p>
+        <p class="normal">–	Principales medios empleados para en la protección de las zonas adyacentes al área de trabajo. </p>
+        <p class="normal">–	Sistemas básicos de amarre y acceso de una embarcación. </p>
+        <p class="normal">–	Nudos básicos. Procedimiento de elaboración. </p>
+        <p class="normal">–	Métodos de apuntalamiento y sujeción de la embarcación. </p>
+        <p class="normal">–	Posibles residuos generados en el mantenimiento de embarcaciones. </p>
+        <p class="normal">–	Normas generales de seguridad y comportamiento a observar durante los trabajos en las zonas de mantenimiento y reparación. </p>
+        <p class="normal">e)	Identificación de riesgos laborales y medioambientales que conllevan las operaciones de preparación, amarre y sujeción de las embarcaciones de recreo:</p>
+        <p class="normal">–	Situaciones de riesgo laboral más habituales en los diferentes procesos de preparación de la embarcación.</p>
+        <p class="normal">–	Riesgos que conllevan los trabajos en altura más habituales. </p>
+        <p class="normal">–	Prevención de riesgos laborales y medioambientales que conllevan las operaciones de mantenimiento en las embarcaciones de recreo.</p>
+        <p class="normal">–	Residuos que se generan en las operaciones de mantenimiento.</p>
+        <p class="normal">–	Especificaciones de prevención de riesgos laborales aplicables a las distintas actividades de mantenimiento de la embarcación. </p>
+        <p class="body_text">
+          <strong>7. Módulo profesional: Mecanizado de elementos de carpintería de ribera.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1630.</strong>
+        </p>
+        <p class="normal">Contenidos:</p>
+        <p class="normal">a)	Identificación de maderas y ensambles utilizados en carpintería de ribera:</p>
+        <p class="normal">–	Características físicas y estéticas de las maderas empleadas en la construcción de embarcaciones de madera. </p>
+        <p class="normal">–	Características físicas y estéticas de los tableros y otros materiales derivados de la madera utilizados en la construcción de embarcaciones.</p>
+        <p class="normal">–	Sistemas de unión y ensamblaje de madera-madera utilizados en la construcción de embarcaciones: Nomenclatura, descripción, tipos, y técnicas. Soluciones constructivas.</p>
+        <p class="normal">–	Maderas empleadas en los ensambles. </p>
+        <p class="normal">–	Tipos de ensambles, fases de elaboración, medios y materiales empleados. </p>
+        <p class="normal">–	Ensambles de unión entre las piezas que componen elementos de conjuntos significativos en embarcaciones.</p>
+        <p class="normal">–	Especificaciones de seguridad aplicables.</p>
+        <p class="normal">b)	Selección de maderas para elaboración de elementos de carpintería de ribera:</p>
+        <p class="normal">–	Tipos de maderas empleadas en embarcaciones. </p>
+        <p class="normal">–	Control del grado de humedad de la madera. Métodos e instrumentos empleados.</p>
+        <p class="normal">–	Saneado de posibles defectos de la madera. </p>
+        <p class="normal">–	Dimensiones y formas de los elementos de la embarcación. </p>
+        <p class="normal">–	Aspecto estético (tonalidad, veteado, entre otros) y de estructura (nudos y repelos, entre otros) de las piezas.</p>
+        <p class="normal">–	Riesgos que se presentan en la manipulación de elementos.</p>
+        <p class="normal">c)	 Operaciones de marcado y trazado sobre elementos de carpintería de ribera:</p>
+        <p class="normal">–	Embarcaciones de madera: Tipos. Usos. Características.</p>
+        <p class="normal">–	Estructura de la embarcación de recreo: elementos de quilla/ sobrequilla/ roda de proa/ codaste de popa/ cuadernas y los elementos que la componen (varenga, genol, ligazones). Elementos aparaduras, cintas, pantoques, durmientes, palmejares, forro exterior, solera, baos, durmiente, trancanil, esloras, contradurmientes, sotadurmientes, forro interior, barraganetes, regala, tapa regala, utilizando un casco de embarcación y planos asociados.</p>
+        <p class="normal">–	Interpretación de la documentación técnica y gráfica asociada. Identificación de medidas y formas.</p>
+        <p class="normal">–	Croquizado de elementos de la embarcación: normalización, conceptos, usos, técnicas de dibujo. Útiles.</p>
+        <p class="normal">–	Técnicas de marcado y trazado. Características. Signos convencionales de marcado y trazado Uso en función del trabajo a realizar.</p>
+        <p class="normal">–	Plantillas: Finalidad, concepto, técnicas, equipos y utensilios.</p>
+        <p class="normal">d)	Elaboración de piezas de carpintería de ribera con herramientas manuales:</p>
+        <p class="normal">–	Herramientas manuales empleadas en carpintería. </p>
+        <p class="normal">–	Importancia del posicionado del material según las características de la pieza a mecanizar (veta, posición de trabajo, acometida de la herramienta, entre otros).</p>
+        <p class="normal">–	Útiles de apriete (gatos y prensas, entre otros). </p>
+        <p class="normal">–	Proceso de mecanizado de elementos utilizando medios manuales. Especificaciones de seguridad.</p>
+        <p class="normal">–	Acabado de piezas. Mantenimiento herramientas manuales.</p>
+        <p class="normal">e)	Elaboración de piezas de carpintería de ribera con máquinas convencionales:</p>
+        <p class="normal">–	Máquinas convencionales empleadas en los procesos de mecanizado. </p>
+        <p class="normal">–	Operaciones de mecanizado. Uso protecciones en las máquinas y útiles en función del mecanizado a realizar. </p>
+        <p class="normal">–	Fresas, taladros, cuchillas, cadenas y cabezales de los equipos de mecanizado de uniones. Constitución y funcionamiento. Proceso de mecanizado.</p>
+        <p class="normal">–	Mecanizado de ensambles de unión entre las piezas de los componentes que conforman el conjunto principal. </p>
+        <p class="normal">–	Cepilladoras y regruesadoras.</p>
+        <p class="normal">–	Cepillado y regruesado: Proceso. Técnicas. Ajuste de parámetros.</p>
+        <p class="normal">–	Tupí, copiadora y moldurera (Tipos, descripción, funcionamiento y mantenimiento básico), ajuste de parámetros.</p>
+        <p class="normal">–	Importancia de las características del material (caras de referencia, veta y entrada de pieza, entre otros) en el proceso de mecanizado y producto a obtener.</p>
+        <p class="normal">–	Especificaciones de seguridad. Especificaciones de prevención de riesgos laborales y medioambientales.</p>
+        <p class="normal">–	Mantenimiento de equipos y herramientas. Rendimiento del proceso. Influencia en la calidad del producto.</p>
+        <p class="body_text">
+          <strong>8. Módulo profesional: Mantenimiento de cubiertas y cascos de madera en embarcaciones de recreo.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1631.</strong>
+        </p>
+        <p class="normal">Contenidos:</p>
+        <p class="normal">a)	Preparación de la zona afectada de la embarcación. Desmontaje y montaje de elementos del casco de embarcaciones:</p>
+        <p class="normal">–	Interpretación de planos de formas y fabricación de embarcaciones. </p>
+        <p class="normal">–	Elementos estructurales y no estructurales de una embarcación de recreo de madera “tipo”.</p>
+        <p class="normal">–	Averías en los cascos de madera. Delimitación de las zonas averiadas. Precauciones a observar de las zonas dañadas del casco para sustituirlas por obra nueva. </p>
+        <p class="normal">–	Proceso de reparación del forro, Secuenciación de operaciones de desmontaje/montaje.</p>
+        <p class="normal">–	Obtención de elementos con diferentes curvaturas. Tipos de cascos. Preparación de la embarcación. Comprobaciones a realizar.</p>
+        <p class="normal">–	Elementos estructurales. Importancia de la protección. </p>
+        <p class="normal">Mantenimiento básico de equipos y herramientas.</p>
+        <p class="normal">–	Especificaciones de seguridad y prevención de riesgos laborales y medioambientales. </p>
+        <p class="normal">b)	Calafateado de la tablazón del casco de una embarcación:</p>
+        <p class="normal">–	Calafateo: Importancia del sellado de juntas. </p>
+        <p class="normal">–	Deficiencias que pueden producirse en calafateado y sellado de juntas. </p>
+        <p class="normal">–	Preparación de la embarcación. Comprobaciones a realizar.</p>
+        <p class="normal">–	Procedimiento de Calafatear y sellar tablas de una tablazón. Características. Fases. Herramientas y materiales. Precauciones. Importancia de la selección de materiales y productos en el calafeteado. Repique de la estopada, cubrimiento de la junta y espacio necesario para el posterior sellado de la misma. </p>
+        <p class="normal">–	Preparación de las mezclas. </p>
+        <p class="normal">–	Procedimiento de aplicación de productos específicos. </p>
+        <p class="normal">–	Especificaciones de seguridad y prevención de riesgos laborales y medioambientales. </p>
+        <p class="normal">c)	Reparación de cubiertas de madera de embarcaciones:</p>
+        <p class="normal">–	Elementos de cubierta y sus tipos en una embarcación “tipo”.</p>
+        <p class="normal">–	Útiles y máquinas empleadas en la reparación de cubiertas. Características y uso. Modo operativo de herramientas y equipos en función de la naturaleza de las operaciones a realizar en la reparación de cubiertas. </p>
+        <p class="normal">–	Preparación de la embarcación. Comprobaciones a realizar.</p>
+        <p class="normal">–	Accesorios (cornamusas, molinetes, manguerotes, entre otros) que pueden impedir el desmontaje posterior de la tablazón en la cubierta deteriorada.</p>
+        <p class="normal">–	Proceso reparación de zonas de cubierta:</p>
+        <p class="normal">○	Confección de plantillas de las tablas de trancanil y de la espiga central. </p>
+        <p class="normal">○	Comprobación de la superficie base (cubierta) de la tablazón retirada de apoyo. </p>
+        <p class="normal">○	Preparación de la superficie base (cubierta) de la tablazón retirada.</p>
+        <p class="normal">○	Maderas necesarias para la reparación o sustitución. </p>
+        <p class="normal">○	Mecanizado las tablas. Cortes, engalzados y ajustes requeridos por medida patrón.</p>
+        <p class="normal">○	Ajuste de las tablas de la cubierta, (espiga central o partes de ella en su caso) tras el corte de cada pieza.</p>
+        <p class="normal">○	Fijación de las tablas en la cubierta con imprimaciones y adhesivos. Solidez y simetría en su caso.</p>
+        <p class="normal">○	Mantenimiento de herramientas y equipos empleados.</p>
+        <p class="normal">–	Especificaciones de seguridad y prevención de riesgos laborales y medioambientales.</p>
+        <p class="normal">d)	Sellado de cubiertas:</p>
+        <p class="normal">–	Técnicas de sellado de cubiertas de madera. Características de materiales y productos empleados.</p>
+        <p class="normal">–	Deficiencias en los procesos de sellado de juntas de cubierta. Efectos.</p>
+        <p class="normal">–	Preparación de la embarcación. Comprobaciones a realizar.</p>
+        <p class="normal">–	Fases del sellado. Herramientas, y materiales a emplear.</p>
+        <p class="normal">–	Imprimación de protección de las juntas de la cubierta. Características.</p>
+        <p class="normal">–	Sellado de juntas en el interior. </p>
+        <p class="normal">–	Mantenimiento básico de herramientas y equipos empleados.</p>
+        <p class="normal">–	Especificaciones de seguridad y prevención de riesgos laborales y medioambientales.</p>
+        <p class="body_text">
+          <strong>9. Módulo profesional: Mantenimiento de elementos interiores de madera y mobiliario de embarcaciones de recreo. </strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1633.</strong>
+        </p>
+        <p class="normal">Contenidos<strong>:</strong></p>
+        <p class="normal">a)	Montaje de piezas (o elementos) de madera de interiores de embarcaciones:</p>
+        <p class="normal">–	Maderas utilizadas en la fabricación de elementos del mobiliario y revestimiento de superficies interiores de embarcaciones. Características, propiedades y defectos tipo.</p>
+        <p class="normal">–	Criterios aplicables para la selección de maderas para la fabricación de elementos de muebles.</p>
+        <p class="normal">–	Importancia del aspecto estético (tonalidad y veteado, entre otros) y estructura (nudos y repelos, entre otros) de la madera.</p>
+        <p class="normal">–	Equipos y herramientas que se utilizan en las operaciones de conformado, y mecanizado de elementos del mobiliario. Constitución, funcionamiento y uso.</p>
+        <p class="normal">–	Fijación de elementos de mobiliario y de revestimiento de superficies interiores de embarcaciones.</p>
+        <p class="normal">–	Tipos de juntas de unión asociadas al ensamble de los elementos interiores. Características.</p>
+        <p class="normal">–	Marcado y trazado de piezas.</p>
+        <p class="normal">–	Sustitución de piezas dañadas del mobiliario interior de una embarcación:</p>
+        <p class="normal">○	Tomando las medidas. </p>
+        <p class="normal">○	Croquizando la pieza.</p>
+        <p class="normal">○	Seleccionando los materiales, equipos y herramientas.</p>
+        <p class="normal">○	Mecanizando los elementos y efectuando el ensamblaje y ajuste de las piezas.</p>
+        <p class="normal">○	Fijando y reforzando los elementos a bordo.</p>
+        <p class="normal">○	Mantenimiento básico de instalaciones, herramientas y equipos.</p>
+        <p class="normal">○	Cumpliendo las especificaciones de prevención de riesgos laborales y medioambientales.</p>
+        <p class="normal">b)	Montaje y adaptación de mobiliario en embarcaciones:</p>
+        <p class="normal">–	Documentación técnica de montaje. Características. Interpretación </p>
+        <p class="normal">–	Operaciones de montaje y posicionados de piezas. Secuencias.</p>
+        <p class="normal">–	Deformaciones durante el montaje y prensado (alabeos y descuadrado, entre otros). Correcciones.</p>
+        <p class="normal">–	Criterios de calidad que debe cumplir el conjunto compuesto.</p>
+        <p class="normal">–	Limpieza y orden en la zona de trabajo.</p>
+        <p class="normal">–	Especificaciones de seguridad.</p>
+        <p class="normal">c)	Instalación de mobiliario modular para embarcaciones: </p>
+        <p class="normal">–	Recepción de elementos de instalación. Manipulación.</p>
+        <p class="normal">–	Montaje de elementos de muebles.</p>
+        <p class="normal">–	Herrajes. Características. Precaución en su montaje. Ajustes de montaje, para un buen funcionamiento.</p>
+        <p class="normal">–	Uso de elementos complementarios y de remate en la instalación.</p>
+        <p class="normal">–	Calidad de montaje.</p>
+        <p class="normal">–	Especificaciones de seguridad.</p>
+        <p class="normal">d)	Instalación de conjuntos de muebles en embarcaciones<strong>:</strong></p>
+        <p class="normal">–	Planos de montaje. Características. Interpretación.</p>
+        <p class="normal">–	Replanteo de la instalación. </p>
+        <p class="normal">–	Panelado de paredes soporte.</p>
+        <p class="normal">–	Planificación del montaje. Fases. Herramientas y materiales.</p>
+        <p class="normal">–	Instalaciones complementarias (eléctricas y de audio-tv, entre otras), Material, herramienta. Precauciones y comprobación de su funcionamiento.</p>
+        <p class="normal">–	Criterios de calidad aplicables al montaje.</p>
+        <p class="normal">–	Especificaciones de seguridad.</p>
+        <p class="normal">e)	Preparación/reparación de superficies de madera en el interior de embarcaciones:</p>
+        <p class="normal">–	Tratamiento de protección y de embellecimiento posterior de las maderas. Herramientas y máquinas utilizadas en la preparación de superficies y revestimientos de interiores. </p>
+        <p class="normal">–	Preparación de superficie de mobiliarios del interior de una embarcación para a su posterior barnizado o lacado: Selección de útiles y herramientas (orbital y lija); Mantenimiento básico de instalaciones, herramientas y equipos.</p>
+        <p class="normal">–	Especificaciones de prevención de riesgos laborales y medioambientales.</p>
+        <p class="normal">f)	Mantenimiento y sustitución de herrajes y complementos del mobiliario de madera del interior de embarcaciones:</p>
+        <p class="normal">–	Herrajes comúnmente utilizados en el mobiliario de interior de embarcaciones. </p>
+        <p class="normal">–	Agentes protectores aplicados a los herrajes y complementos. </p>
+        <p class="normal">–	Propiedades de los materiales lubricantes y protectores utilizados en los herrajes y complementos.</p>
+        <p class="normal">–	Proceso de mantenimiento y sustitución herrajes: Criterios aplicables para seleccionar herramientas y materiales. </p>
+        <p class="normal">–	Criterios aplicables en la construcción y reforzamientos del marco.</p>
+        <p class="normal">–	Aserrado de tableros. Precauciones. </p>
+        <p class="normal">–	Instalación de herrajes y complementos. </p>
+        <p class="normal">–	Rectificaciones posibles deficiencias en el mantenimiento de herrajes.</p>
+        <p class="normal">–	Mantenimiento básico de instalaciones, herramientas y equipos.</p>
+        <p class="normal">–	Especificaciones de prevención de riesgos laborales y medioambientales.</p>
+        <p class="normal">g)	Detección de defectos “tipo” en los “acabados” de mobiliario:</p>
+        <p class="normal">–	Criterios aplicables para identificar los elementos sin terminación o con terminación defectuosa.</p>
+        <p class="normal">–	Productos de retoque existentes en el mercado (maletín o equipo de retoque y masillas, entre otros). </p>
+        <p class="normal">–	Técnicas de acabado que hay que utilizar para corregir defectos de acabado tipo.</p>
+        <p class="normal">–	Aplicación de productos de acabado (barnices, rotuladores y ceras, entre otros) utilizando útiles de aplicación requeridos. Precauciones.</p>
+        <p class="normal">–	Limpieza requerida en el uso de útiles de repaso y zona a corregir.</p>
+        <p class="normal">–	Especificaciones de prevención de riesgos laborales y medioambientales.</p>
+        <p class="body_text">
+          <strong>10. Módulo profesional: Mantenimiento de elementos estructurales de madera de embarcaciones de recreo.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1632.</strong>
+        </p>
+        <p class="western">Contenidos:</p>
+        <p class="western">a)	Restitución total o parcial de elementos estructurales de madera de embarcaciones:</p>
+        <p class="normal">–	Planos y documentación técnica.</p>
+        <p class="normal">–	Propiedades y características de las maderas utilizadas en la construcción de elementos estructurales y parches.</p>
+        <p class="normal">–	Operaciones de conformado y mecanizado de elementos estructurales y parches de embarcaciones de madera. Medios y herramientas empleadas.</p>
+        <p class="normal">–	Manejo de equipos en las operaciones de conformado, y mecanizado de elementos estructurales y parches.</p>
+        <p class="normal">–	Especificaciones de seguridad.</p>
+        <p class="normal">–	Tipos de juntas de unión asociadas al ensamble de los elementos estructurales. Características y propiedades.</p>
+        <p class="western">b)	Operaciones de sustitución de elementos estructurales (quilla, roda, codaste, cuaderna, roda, codaste, cintas, entre otros) de una embarcación:</p>
+        <p class="normal">–	Elementos estructurales: quilla, roda, codaste, cuaderna, roda, codaste, cintas, baos, solera, esloras, trancanil, barraganetes, sotadurmientes, contradurmientes, regala, tapa regala, entre otros. Características constructivas.</p>
+        <p class="normal">–	Desmontaje/Montaje de elementos estructurales de una a embarcación.</p>
+        <p class="normal">–	Desmontaje de elementos. Eliminación de tornillos, calvos y/o pernos pasantes.</p>
+        <p class="normal">–	Preparación y ensamblaje de juntas.</p>
+        <p class="normal">–	Fijación de elementos (uso de clavos y tornillos).</p>
+        <p class="normal">–	Proceso de sellado con masilla o enrasado con tapines.</p>
+        <p class="normal">–	Operaciones de mantenimiento básico de instalaciones, herramientas y equipos.</p>
+        <p class="normal">–	Especificaciones de prevención de riesgos laborales y medioambientales.</p>
+        <p class="western">c)	Conformado de parches para una cuaderna averiada de una embarcación a partir de una plantilla:</p>
+        <p class="normal">–	Características y propiedades de la madera empleada para el parcheado.</p>
+        <p class="normal">–	Útiles y herramientas. Características y uso.</p>
+        <p class="normal">–	Operaciones de aserrado, cepillado y regruesado de maderas. Uso de materiales y equipos.</p>
+        <p class="normal">–	Montaje y ajuste de parches.</p>
+        <p class="normal">–	Técnicas de fijación en varadero con clavos, tornillos o pernos pasantes del exterior al interior.</p>
+        <p class="normal">–	Operaciones mantenimiento básico de instalaciones, herramientas y equipos.</p>
+        <p class="normal">–	Especificaciones de prevención de riesgos laborales y medioambientales.</p>
+        <p class="western">d)	Preparación de la zona de trabajo para la reparación de los elementos estructurales de madera de embarcaciones:</p>
+        <p class="normal">–	Características de los elementos estructurales de madera de una embarcación.</p>
+        <p class="normal">–	Planos de formas. </p>
+        <p class="normal">–	Esfuerzos que soporta la estructura de una embarcación navegando y la función de los elementos estructurales. Elementos estructurales y tipo de refuerzo que realizan.</p>
+        <p class="normal">–	Herramientas y materiales utilizados en las operaciones de reparación de elementos estructurales, características y uso.</p>
+        <p class="body_text">
+          <strong>11. Módulo profesional: Formación y orientación laboral.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1634.</strong>
+        </p>
+        <p class="western">Contenidos:</p>
+        <p class="x_blo">a) Búsqueda activa de empleo:</p>
+        <p class="normal">–	Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional.</p>
+        <p class="normal">–	Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="normal">–	Identificación de los itinerarios formativos.</p>
+        <p class="normal">–	Definición y análisis del sector profesional </p>
+        <p class="normal">–	Planificación de la propia carrera:</p>
+        <p class="x__vi_etas">○	Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="x__vi_etas">○	Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="normal">–	Proceso de búsqueda de empleo en empresas del sector.</p>
+        <p class="normal">–	Oportunidades de aprendizaje y empleo en Europa.</p>
+        <p class="normal">–	Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="normal">–	Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="normal">–	El proceso de toma de decisiones.</p>
+        <p class="normal">–	Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="x_blo">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="normal">–	Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="normal">–	Clases de equipos en el sector de la madera y el mueble según las funciones que desempeñan.</p>
+        <p class="normal">–	Análisis de la formación de los equipos de trabajo.</p>
+        <p class="normal">–	Equipos en negocios de mantenimiento de embarcaciones de recreo. </p>
+        <p class="normal">–	Características de un equipo de trabajo eficaz.</p>
+        <p class="normal">–	La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="normal">–	Conflicto: características, fuentes y etapas.</p>
+        <p class="normal">–	Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="x_blo">c) Contrato de trabajo:</p>
+        <p class="normal">–	El derecho del trabajo.</p>
+        <p class="normal">–	Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="normal">–	Análisis de la relación laboral individual.</p>
+        <p class="normal">–	Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="normal">–	Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="normal">–	Derechos y deberes derivados de la relación laboral.</p>
+        <p class="normal">–	Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="normal">–	Modificación, suspensión y extinción del contrato de trabajo. </p>
+        <p class="normal">–	Representación de los trabajadores y trabajadoras.</p>
+        <p class="normal">–	Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios. </p>
+        <p class="normal">–	Análisis de un convenio colectivo aplicable al ámbito profesional del técnico en carpintería y mueble.</p>
+        <p class="normal">–	Conflictos colectivos de trabajo.</p>
+        <p class="normal">–	Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="normal">–	Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="x_blo">d)	Seguridad Social, Empleo y Desempleo:</p>
+        <p class="normal">–	El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="normal">–	Estructura del Sistema de la Seguridad Social.</p>
+        <p class="normal">–	Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social, afiliación, altas, bajas y cotización.</p>
+        <p class="normal">–	La acción protectora de la Seguridad Social. </p>
+        <p class="normal">–	Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="normal">–	Concepto y situaciones protegibles en la protección por desempleo. </p>
+        <p class="normal">–	Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="x_blo">e)	Evaluación de riesgos profesionales:</p>
+        <p class="normal">–	Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="normal">–	Valoración de la relación entre trabajo y salud.</p>
+        <p class="normal">–	Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="normal">–	El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="normal">–	La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="normal">–	Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="normal">–	Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="normal">–	Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.</p>
+        <p class="normal">–	Riesgos específicos en el sector de la madera y el mueble.</p>
+        <p class="normal">–	Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="x_blo">f)	Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="normal">–	Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="normal">–	Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="normal">–	Gestión de la prevención en la empresa.</p>
+        <p class="normal">–	Representación de los trabajadores en materia preventiva.</p>
+        <p class="normal">–	Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="normal">–	Planificación de la prevención en la empresa.</p>
+        <p class="normal">–	Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="normal">–	Elaboración de un plan de emergencia en una empresa del sector.</p>
+        <p class="x_blo">g)	Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="normal">–	Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="normal">–	Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="normal">–	Primeros auxilios. Urgencia médica. Conceptos básicos. Aplicación de técnicas de primeros auxilios.</p>
+        <p class="normal">–	Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="normal">–	Vigilancia de la salud de los trabajadores.</p>
+        <p class="body_text">
+          <strong>12. Módulo profesional: Empresa e iniciativa emprendedora.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1635.</strong>
+        </p>
+        <p class="x_blo">Contenidos:</p>
+        <p class="x_blo">a)	Iniciativa emprendedora:</p>
+        <p class="normal">–	Innovación y desarrollo económico. Principales características de la innovación en la carpintería y el mueble (materiales, tecnología, organización de la producción, entre otros).</p>
+        <p class="normal">–	La cultura emprendedora como necesidad social.</p>
+        <p class="normal">–	El carácter emprendedor.</p>
+        <p class="normal">–	Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="normal">–	La colaboración entre emprendedores.</p>
+        <p class="normal">–	La actuación de los emprendedores como empleados de una pyme relacionada con la carpintería y mueble.</p>
+        <p class="normal">–	La actuación de los emprendedores como empresarios en el sector de la madera y el mueble.</p>
+        <p class="normal">–	El riesgo de la actividad emprendedora.</p>
+        <p class="normal">–	El empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="normal">–	Objetivos personales versus objetivos empresariales.</p>
+        <p class="normal">–	Plan de empresa: la idea de negocio en el ámbito de la carpintería y el mueble.</p>
+        <p class="normal">–	Buenas prácticas de cultura emprendedora en la actividad de servicios de gestión de agua en el ámbito local.</p>
+        <p class="x_blo">b)	La empresa y su entorno:</p>
+        <p class="normal">–	Funciones básicas de la empresa.</p>
+        <p class="normal">–	La empresa como sistema.</p>
+        <p class="normal">–	El entorno general de la empresa.</p>
+        <p class="normal">–	Análisis del entorno general de una pyme relacionada con la carpintería y el mueble.</p>
+        <p class="normal">–	Análisis del entorno específico de una pyme relacionada con la carpintería y el mueble.</p>
+        <p class="normal">–	Relaciones de una pyme de carpintería y mueble con su entorno.</p>
+        <p class="normal">–	Relaciones de una pyme de carpintería y mueble con el conjunto de la sociedad.</p>
+        <p class="normal">–	La cultura de la empresa: imagen corporativa.</p>
+        <p class="normal">–	La responsabilidad social.</p>
+        <p class="normal">–	El balance social. </p>
+        <p class="normal">–	La ética empresarial.</p>
+        <p class="normal">–	Responsabilidad social y ética de las empresas del sector de la madera y el mueble.</p>
+        <p class="x_blo">c)	Creación y puesta en marcha de una empresa:</p>
+        <p class="normal">–	Concepto de empresa.</p>
+        <p class="normal">–	Tipos de empresa.</p>
+        <p class="normal">–	La responsabilidad de los propietarios de la empresa.</p>
+        <p class="normal">–	La fiscalidad en las empresas.</p>
+        <p class="normal">–	Elección de la forma jurídica.</p>
+        <p class="normal">–	Trámites administrativos para la constitución de una empresa.</p>
+        <p class="normal">–	Viabilidad económica y viabilidad financiera de una pyme relacionada con la carpintería y mueble.</p>
+        <p class="normal">–	Análisis de las fuentes de financiación y elaboración de presupuestos de una empresa relacionada con el sector de la madera y el mueble.</p>
+        <p class="normal">–	Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con el sector de la madera y el mueble.</p>
+        <p class="normal">–	Plan de empresa: elección de la forma jurídica, estudio de la viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="x_blo">d)	Función administrativa:</p>
+        <p class="normal">–	Concepto de contabilidad y nociones básicas. </p>
+        <p class="normal">–	Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="normal">–	La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="normal">–	Análisis de la información contable.</p>
+        <p class="normal">–	Obligaciones fiscales de las empresas.</p>
+        <p class="normal">–	Requisitos y plazos para la presentación de documentos fiscales.</p>
+        <p class="normal">–	Gestión administrativa de una empresa de carpintería y mueble.</p>
+        <p class="body_text">
+          <strong>13. Módulo profesional: Formación en centros de trabajo.</strong>
+        </p>
+        <p class="body_text">
+          <strong>Código: 1636.</strong>
+        </p>
+        <p class="normal__web_">Contenidos:</p>
+        <p class="x_blo">a)	Identificación de la estructura y organización empresarial:</p>
+        <p class="normal">–	Estructura y organización empresarial del sector de la madera y el mueble.</p>
+        <p class="normal">–	Actividad de la empresa y su ubicación en el sector de la madera y el mueble.</p>
+        <p class="normal">–	Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="normal">–	Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="normal">–	Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="normal">–	Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="normal">–	Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="normal">–	Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="x_blo">b)	Aplicación de hábitos éticos y laborales: </p>
+        <p class="normal">–	Actitudes personales: empatía, puntualidad.</p>
+        <p class="normal">–	Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="normal">–	Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="normal">–	Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="normal">–	Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="normal">–	Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="x_blo">c)	Realización de operaciones de recepción, almacenamiento y expedición de materiales:</p>
+        <p class="normal">–	Interpretación, cumplimentación y tramitación de la documentación de gestión de existencias.</p>
+        <p class="normal">–	Inspección y medición de los materiales y productos.</p>
+        <p class="normal">–	Comunicación a la persona responsable de las deficiencias detectadas.</p>
+        <p class="normal">–	Clasificación de materiales y productos en almacén.</p>
+        <p class="normal">–	Control de existencias, con atención a sus niveles mínimos y máximos.</p>
+        <p class="normal">–	Cumplimiento de las instrucciones de seguridad, caducidad, temperatura, toxicidad, inflamabilidad y humedad.</p>
+        <p class="normal">–	Aplicación de los criterios establecidos por la empresa.</p>
+        <p class="normal">–	Verificación de la carga y colocación de los productos.</p>
+        <p class="normal">–	Manipulación de materiales y productos.</p>
+        <p class="x_blo">d)	Elaboración de documentación para el mantenimiento de estructuras y casco:</p>
+        <p class="normal">–	Interpretación de las instrucciones de trabajo.</p>
+        <p class="normal">–	Recopilación de datos para la fabricación de carpintería y mueble.</p>
+        <p class="normal">–	Aplicación de soluciones constructivas en fabricación a medida.</p>
+        <p class="normal">–	Manejo de útiles, instrumentos de medida, soportes y formatos con los que cuenta la empresa.</p>
+        <p class="normal">–	Utilización de programas básicos de diseño por ordenador.</p>
+        <p class="normal">–	Elaboración de presupuestos.</p>
+        <p class="normal">–	Elaboración de memorias, detallando las características básicas y calidades de los materiales.</p>
+        <p class="normal">–	Integración en el equipo de trabajo.</p>
+        <p class="x_blo">e)	Preparación de materiales, componentes, máquinas y equipos:</p>
+        <p class="normal">–	Dimensionado de las piezas en bruto.</p>
+        <p class="normal">–	Interpretación del procedimiento de fabricación.</p>
+        <p class="normal">–	Montaje de herramientas, accesorios y sistemas de seguridad.</p>
+        <p class="normal">–	Apriete y ajuste de herramientas.</p>
+        <p class="normal">–	Ajuste de parámetros de velocidad de giro, avance y medidas.</p>
+        <p class="normal">–	Verificación del funcionamiento y parámetros de máquinas y equipos.</p>
+        <p class="normal">–	Comprobación de las características técnicas y la calidad de las piezas obtenidas.</p>
+        <p class="normal">–	Aplicación de las normas de seguridad, calidad y respeto al medio ambiente en las operaciones de puesta a punto.</p>
+        <p class="normal">–	Identificación de los riesgos asociados al mecanizado y adopción de medidas de seguridad.</p>
+        <p class="normal">–	Integración en el equipo de trabajo.</p>
+        <p class="normal">–	Colaboración en la optimización del proceso de fabricación.</p>
+        <p class="x_blo">f)	Mecanización de maderas y sus derivados e interpretación de la documentación técnica:</p>
+        <p class="normal">–	Disposición del material y garantía del abastecimiento.</p>
+        <p class="normal">–	Verificación del funcionamiento de la máquina y sus accesorios, y del equipo de protección.</p>
+        <p class="normal">–	Control de la alimentación de máquinas y equipos.</p>
+        <p class="normal">–	Realización del mecanizado de piezas, adecuado a sus formas y características dimensionales.</p>
+        <p class="normal">–	Realización de operaciones de control de calidad y aplicación del manual de la empresa.</p>
+        <p class="normal">–	Desechado de las piezas que no cumplen las características de calidad.</p>
+        <p class="normal">–	Colaboración activa con el equipo de trabajo.</p>
+        <p class="normal">–	Limpieza y mantenimiento de primer nivel de las herramientas, maquinaria y equipos de mecanizado.</p>
+        <p class="normal">–	Equipos de Protección Individual (EPI): su utilización durante el mecanizado y manipulado de piezas.</p>
+        <p class="x_blo">g)	Participación en las tareas de montaje y acabado:</p>
+        <p class="normal">–	Establecimiento de la secuencia de montaje atendiendo a las especificaciones técnicas y los medios disponibles.</p>
+        <p class="normal">–	Mecanización de materiales y colocación de elementos de unión.</p>
+        <p class="normal">–	Fabricación a medida: Premontaje de subconjuntos y conjuntos.</p>
+        <p class="normal">–	Comprobación de dimensiones y tolerancias de conjuntos.</p>
+        <p class="normal">–	Herrajes y accesorios: montaje según especificaciones técnicas.</p>
+        <p class="normal">–	Componentes de productos de acabado. Mezclado según instrucciones del fabricante y necesidades de producción.</p>
+        <p class="normal">–	Acabados especiales y decorativos.</p>
+        <p class="normal">–	Control del proceso de secado-curado de las piezas y tiempos establecidos.</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO II</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>Secuenciación y distribución horaria semanal de los módulos profesionales</strong>
+        </h5>
+        <p class="centro_cursiva">Ciclo formativo de grado medio: Técnico en Mantenimiento de estructuras de madera y mobiliario de embarcaciones de recreo</p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Módulo profesional</strong></p>
+          </th>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Duración</strong></p>
+            <p class="cabeza_tabla"><strong>(Horas)</strong></p>
+          </th>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Primer curso</strong></p>
+            <p class="cabeza_tabla"><strong>(H/semana)</strong></p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla"><strong>Segundo curso</strong></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>2 trimestres</strong></p>
+            <p class="cabeza_tabla"><strong>(H/semana)</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>1 trimestre</strong></p>
+            <p class="cabeza_tabla"><strong>(Horas)</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">0538. Materiales de carpintería y mueble.<sup>(2)</sup></p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">130</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">4</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">0539. Soluciones constructivas.<sup>(2)</sup></p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">190</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">6</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">0540. Operaciones básicas de carpintería.<sup>(2)</sup></p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">255</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">8</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">0541. Operaciones básicas de mobiliario.<sup>(2)</sup></p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">230</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">7</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">0542. Control de almacén.<sup>(2)</sup></p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">65</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">2</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1618. Preparación de embarcaciones de recreo para trabajos de mantenimiento.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">80</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">3</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1630. Mecanizado de elementos de carpintería de ribera.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">125</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">6</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1631. Mantenimiento de cubiertas y cascos de madera en embarcaciones de recreo.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">125</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">6</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1632. Mantenimiento de elementos estructurales de madera de embarcaciones de recreo.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">125</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">6</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1633. Mantenimiento de elementos interiores de madera y mobiliario de embarcaciones de recreo.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">125</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">6</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1634. Formación y orientación laboral.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">90</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">4</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1635. Empresa e iniciativa emprendedora.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">60</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">2</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1636. Formación en centros de trabajo.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">400</p>
+          </td>
+          <td/>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">400</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Total en el ciclo formativo.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">2.000</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">30</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">30</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">400</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="cita"><sup>(2)</sup> Módulos profesionales idénticos (mismo código) en otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO III</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>Espacios y equipamientos mínimos</strong>
+        </h5>
+        <p class="centro_cursiva">
+          <em>Espacios</em>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Espacio formativo</strong></p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla"><strong>Superficie m²</strong></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>30 alumnos</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>20 alumnos</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">60</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">40</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller mecanizado y de estructuras.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">210</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">160</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller mecanizado y de mobiliario.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">210</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">160</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Almacén</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">60</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">60</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="centro_cursiva">
+          <em>Equipamientos mínimos</em>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>Espacio formativo</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>Equipamiento</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">– Ordenadores e impresoras instalados en red.</p>
+            <p class="cuerpo_tabla_izq">– Conexión a internet.</p>
+            <p class="cuerpo_tabla_izq">– Medios audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">– Programas informáticos específicos del ciclo formativo.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller mecanizado y de estructuras.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">– Bancos de trabajo.</p>
+            <p class="cuerpo_tabla_izq">– Equipos de herramientas manuales.</p>
+            <p class="cuerpo_tabla_izq">– Sierras (de cinta, escuadradora, tronzadora-ingletadora).</p>
+            <p class="cuerpo_tabla_izq">– Cepilladora.</p>
+            <p class="cuerpo_tabla_izq">– Regruesadora.</p>
+            <p class="cuerpo_tabla_izq">– Fresadora-tupí.</p>
+            <p class="cuerpo_tabla_izq">– Taladro horizontal múltiple.</p>
+            <p class="cuerpo_tabla_izq">– Escopleadora.</p>
+            <p class="cuerpo_tabla_izq">– Chapadora de cantos.</p>
+            <p class="cuerpo_tabla_izq">– Prensa de platos.</p>
+            <p class="cuerpo_tabla_izq">– Lijadora-calibradora.</p>
+            <p class="cuerpo_tabla_izq">– Útiles y accesorios.</p>
+            <p class="cuerpo_tabla_izq">– Equipos de aspiración.</p>
+            <p class="cuerpo_tabla_izq">– Compresor insonorizado.</p>
+            <p class="cuerpo_tabla_izq">– Instalación de aire comprimido.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller mecanizado y de mobiliario.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">– Bancos de trabajo.</p>
+            <p class="cuerpo_tabla_izq">– Equipos de herramientas manuales.</p>
+            <p class="cuerpo_tabla_izq">– Compresor e instalación de aire comprimido con tomas en bancos de trabajo y máquinas.</p>
+            <p class="cuerpo_tabla_izq">– Prensas de montaje.</p>
+            <p class="cuerpo_tabla_izq">– Utillaje de montaje.</p>
+            <p class="cuerpo_tabla_izq">– Maquinaria portátil (fresadora electroportátil con juego de fresas y colocación de bisagras, taladro-atornillador portátil con inversión de sentido de giro y con batería de repuesto y cargador, grapadora y atornillador neumáticos, lijadora-enrasadora electroportátil con lijas de banda, clavijadora automática o manual, máquina insertadora-taladradora de bisagras).</p>
+            <p class="cuerpo_tabla_izq">– Mesa de lijado.</p>
+            <p class="cuerpo_tabla_izq">– Cabina presurizada y atemperada de acabados.</p>
+            <p class="cuerpo_tabla_izq">– Pistolas (aerográficas, airless, airmix, electrostáticas, entre otras.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Almacén</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">– Equipos de movimiento de material (traspaleta, carros, entre otros).</p>
+            <p class="cuerpo_tabla_izq">– Estanterías.</p>
+            <p class="cuerpo_tabla_izq">– Equipo informático con programa de control de existencias (impresora de etiquetas, lector de código de barras, entre otros).</p>
+            <p class="cuerpo_tabla_izq">– Soportes para tableros.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 11/12/2019</li>
+  <li>Fecha de publicación: 18/12/2019</li>
+  <li>Fecha de entrada en vigor: 19/12/2019</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 90/2018, de 2 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2018-2998">BOE-A-2018-2998</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Construcciones navales</li>
+  <li>Currículo</li>
+  <li>Embarcaciones deportivas y de recreo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Muebles</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

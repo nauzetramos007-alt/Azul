@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2009-13337 Orden EDU/2216/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Servicios en Restauración." />
+    <title>BOE-A-2009-13337 Orden EDU/2216/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Servicios en Restauración.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-13337"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13337" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#number" content="edu2216" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4038"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13337" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#number" content="edu2216" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4038"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/2216/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Servicios en Restauración." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2009-08-12" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2216/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2009-13337" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2009-13337" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2009-13337" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2009-13337" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2009-13337" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2009-13337" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2009-13337" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2009-13337</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2009-13336"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2009-13338"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2009-13337</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/2216/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Servicios en Restauración.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 194, de 12 de agosto de 2009, páginas 68451 a 68473 (23 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2009-13337</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2009/07/03/edu2216" title="Permalink ELI">https://www.boe.es/eli/es/o/2009/07/03/edu2216</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2009/08/12/pdfs/BOE-A-2009-13337.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2009-13337">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1690/2007, de 14 de diciembre, establece el título de Técnico en Servicios en Restauración y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 954/2008, de 6 de junio, en su Disposición derogatoria primera, deroga el Real Decreto 148/1994, de 4 de febrero, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Servicios de Restaurante y Bar, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1690/2007, de 14 de diciembre, ha fijado el perfil profesional del título de Técnico en Servicios en Restauración, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Servicios en Restauración, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico en Servicios en Restauración.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">   </p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Servicios en Restauración establecido en el Real Decreto 1690/2007, de 14 de diciembre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Servicios en Restauración establecido en el Real Decreto 1690/2007, de 14 de diciembre, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico en Servicios en Restauración referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico en Servicios en Restauración referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo señalados como tales en el anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo III de esta Orden.</p>
+        <h5 class="articulo">Artículo 6. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 1690/2007, de 14 de diciembre, por el que se establece el título de Técnico en Servicios en Restauración.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 3 del Real Decreto 1690/2007, de 14 de diciembre, por el que se establece el título de Técnico en Servicios en Restauración, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 1690/2007, de 14 de diciembre citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por el interesado, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral de que, al menos tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por el interesado. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de trabajadores por cuenta propia, declaración del interesado de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 7. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 8. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación, desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2009-2010 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico en Servicios de Restaurante y Bar.</p>
+        <p class="parrafo">2. En el curso 2010-2011 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico en Servicios de Restaurante y Bar.</p>
+        <h5 class="articulo">Disposición transitoria. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumno que, al finalizar el curso escolar 2008-2009, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico en Servicios de Restaurante y Bar amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2011-2012, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1690/2007, de 14 de diciembre, por el que se establece el Título de Técnico en Servicios en Restauración, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumno que, al finalizar el curso escolar 2008-2009, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico en Servicios de Restaurante y Bar amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 1690/2007, de 14 de diciembre, por el que se establece el Título de Técnico en Servicios en Restauración, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumno que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para obtener el Título de Técnico en Servicios de Restaurante y Bar amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumno que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1690/2007, de 14 de diciembre, por el que se establece el Título de Técnico en Servicios en Restauración, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 3 de julio de 2009.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="capitulo_num">ANEXO I</h5>
+        <p class="parrafo">Módulos Profesionales</p>
+        <p class="parrafo">Módulo Profesional: Operaciones básicas en bar-cafetería.</p>
+        <p class="parrafo">Código: 0150</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">Recepción de materias primas:</p>
+        <p class="parrafo_2">Materias primas. Descripción, variedades, características, clasificaciones y aplicaciones.</p>
+        <p class="parrafo">Categorías comerciales y etiquetados.</p>
+        <p class="parrafo">Presentaciones comerciales.</p>
+        <p class="parrafo">Descripción y características del economato y bodega.</p>
+        <p class="parrafo">Operaciones en la recepción de géneros.</p>
+        <p class="parrafo">Clasificación y distribución de mercancías en función de su almacenamiento y consumo.</p>
+        <p class="parrafo">Documentos relacionados con las operaciones de recepción.</p>
+        <p class="parrafo">Aplicaciones informáticas.</p>
+        <p class="parrafo">Relaciones interdepartamentales.</p>
+        <p class="parrafo_2">Acopio de materias primas:</p>
+        <p class="parrafo_2">Aprovisionamiento interno. Descripción y características de las operaciones de aprovisionamiento y distribución interna de materias primas.</p>
+        <p class="parrafo">Documentos relacionados con el aprovisionamiento interno. Formalización de formularios.</p>
+        <p class="parrafo">Procedimientos de aprovisionamiento interno y distribución de materias primas.</p>
+        <p class="parrafo_2">Preparación de equipos, útiles y materiales:</p>
+        <p class="parrafo_2">Maquinaria, material y mobiliario propio de las áreas de bar. Descripción, clasificación y características.</p>
+        <p class="parrafo">Ubicación y distribución.</p>
+        <p class="parrafo">Puesta a punto, uso, limpieza, mantenimiento y control de la maquinaria.</p>
+        <p class="parrafo_2">Realización de actividades de montaje:</p>
+        <p class="parrafo_2">Tipología de servicios en las áreas de bar-cafetería. Descripción y características.</p>
+        <p class="parrafo">Tipos de montaje. Características.</p>
+        <p class="parrafo">Operaciones de preservicio. Características. Fases y técnicas asociadas.</p>
+        <p class="parrafo">Ejecución de las operaciones de montaje. Control y valoración de resultados.</p>
+        <p class="parrafo_2">Preparación de bebidas calientes sencillas:</p>
+        <p class="parrafo_2">Cafés, chocolates, infusiones y otros. Definiciones, clasificaciones, tipos y características. Ubicación y conservación.</p>
+        <p class="parrafo">Presentaciones comerciales y etiquetados.</p>
+        <p class="parrafo">Fases y técnicas de preparación, presentación y servicio.</p>
+        <p class="parrafo">Procedimientos de ejecución y servicio. Control y valoración de resultados.</p>
+        <p class="parrafo_2">Preparación de batidos, zumos, refrescos, aguas y otros:</p>
+        <p class="parrafo_2">Batidos, zumos, refrescos, aguas y otros. Características y tipos.</p>
+        <p class="parrafo">Presentaciones comerciales y etiquetados.</p>
+        <p class="parrafo">Ubicación y conservación.</p>
+        <p class="parrafo">Técnicas de preparación y presentación de zumos y batidos. Conservación.</p>
+        <p class="parrafo">Procedimientos de ejecución y servicio. Control y valoración de resultados.</p>
+        <p class="parrafo_2">Servicio de bebidas alcohólicas simples:</p>
+        <p class="parrafo_2">Aperitivos y cervezas. Clasificación, tipología y características.</p>
+        <p class="parrafo">Presentaciones comerciales y etiquetados.</p>
+        <p class="parrafo">Ubicación y conservación.</p>
+        <p class="parrafo">Técnicas de servicio de aperitivos y cervezas. Procedimientos de ejecución, control y valoración de resultados.</p>
+        <p class="parrafo">Vinos. Operaciones elementales de servicio.</p>
+        <p class="parrafo_2">Realización de las operaciones de post-servicio en bar-cafetería:</p>
+        <p class="parrafo_2">Operaciones de post-servicio en áreas de bar-cafetería. Descripción y caracterización.</p>
+        <p class="parrafo">Secuenciación de fases y aplicación de técnicas.</p>
+        <p class="parrafo">Control y reposición de materiales y materias primas. Documentos asociados.</p>
+        <p class="parrafo">Análisis y detección de necesidades. Procedimientos de control.</p>
+        <p class="parrafo">Procedimientos de ejecución de las operaciones de post-servicio.</p>
+        <p class="parrafo">Control y valoración de resultados.</p>
+        <p class="parrafo_2">Módulo Profesional: Operaciones básicas en restaurante.</p>
+        <p class="parrafo">Código: 0151</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Preparación de material, equipos y mobiliario:</p>
+        <p class="parrafo_2">Material, equipos y mobiliario propios del área de restaurante. Descripción, clasificación y características. Control de existencias. Documentación asociada.</p>
+        <p class="parrafo">Ubicación, distribución y funcionalidades de los materiales, equipos y mobiliario.</p>
+        <p class="parrafo">Operaciones de puesta a punto y adecuación de material, equipos y mobiliario. Secuenciación de tareas, control y valoración de resultados.</p>
+        <p class="parrafo_2">Realización del montaje de mesas:</p>
+        <p class="parrafo_2">Tipología de servicios en el área de restaurante. Descripción y características.</p>
+        <p class="parrafo">Montaje de mesas y otros elementos. Caracterización y adecuación al tipo de servicio. Secuenciación de fases y técnicas asociadas.</p>
+        <p class="parrafo">Decoración de mesas. Características, formas y materiales empleados.</p>
+        <p class="parrafo">Ejecución secuenciada de operaciones de montaje y presentación de mesas. Control y valoración de resultados</p>
+        <p class="parrafo_2">Ejecución de operaciones de apoyo en el servicio de alimentos en sala:</p>
+        <p class="parrafo_2">Tipos y métodos de servicio de alimentos. Descripción y caracterización.</p>
+        <p class="parrafo">Procedimientos para el transporte de platos, fuentes, bandejas, desbarasados y otros. Fases de ejecución, control y valoración de resultados.</p>
+        <p class="parrafo">Normas básicas del servicio de alimentos. Funcionalidad y aplicación.</p>
+        <p class="parrafo">Aplicación de las normas básicas de protocolo.</p>
+        <p class="parrafo">Documentos asociados al servicio. Caracterización y usos de la comanda. Formalización, tipos y flujo de movimientos.</p>
+        <p class="parrafo">Operaciones de apoyo al servicio de alimentos en sala. Secuenciación de fases, procedimientos y aplicación de técnicas. Control y valoración de resultados.</p>
+        <p class="parrafo_2">Ejecución de operaciones de apoyo en el servicio de bebidas en sala:</p>
+        <p class="parrafo_2">Material de uso específico en el servicio de bebidas en sala. Caracterización, usos y aplicaciones.</p>
+        <p class="parrafo">Normas básicas del servicio de bebidas. Funcionalidad y aplicación.</p>
+        <p class="parrafo">Aplicación de las normas básicas de protocolo.</p>
+        <p class="parrafo">Documentos asociados al servicio. Caracterización y usos de la comanda. Formalización, tipos y flujo de movimientos.</p>
+        <p class="parrafo">Operaciones de apoyo al servicio de bebidas en sala. Procedimientos y aplicación de técnicas específicas a los diversos tipos de bebidas. Control y valoración de resultados.</p>
+        <p class="parrafo_2">Ejecución de las operaciones de post-servicio y cierre de las áreas de sala:</p>
+        <p class="parrafo_2">Operaciones de post-servicio en áreas de sala. Descripción y caracterización.</p>
+        <p class="parrafo">Secuenciación de fases y aplicación de técnicas.</p>
+        <p class="parrafo">Control y reposición de materiales y materias primas. Documentos asociados.</p>
+        <p class="parrafo">Análisis y detección de necesidades. Procedimientos de control.</p>
+        <p class="parrafo">Procedimientos de ejecución de las operaciones de post-servicio. Adecuación de las áreas al siguiente servicio. Control y valoración de resultados.</p>
+        <p class="parrafo_2">Módulo Profesional: Servicios en bar-cafetería.</p>
+        <p class="parrafo">Código: 0152</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Atención al cliente en bar-cafetería:</p>
+        <p class="parrafo_2">Procedimientos de acogida, estancia y despedida al cliente en bar-cafetería.</p>
+        <p class="parrafo">Presentación de la oferta en bar-cafetería. Exposición de productos y servicios, atención a las demandas y expectativas de los clientes. Sugerencias y adecuación de la oferta.</p>
+        <p class="parrafo">Sugerencias, quejas y/o reclamaciones. Protocolos habituales de actuación.</p>
+        <p class="parrafo_2">Servicio de bebidas alcohólicas, excepto vino:</p>
+        <p class="parrafo_2">Fermentación y destilación. Descripción y características.</p>
+        <p class="parrafo">Aguardientes y licores. Descripción, clasificación, características y tipología. Caracterización de los procesos habituales de elaboración.</p>
+        <p class="parrafo">Presentación comercial. Identificación y características. Análisis sensorial.</p>
+        <p class="parrafo">Normas básicas de preparación.</p>
+        <p class="parrafo">Procedimientos de ejecución. Fases y técnicas de preparación, decoración/presentación y servicio.</p>
+        <p class="parrafo_2">Elaboración de cócteles y combinaciones alcohólicas:</p>
+        <p class="parrafo_2">Coctelería. Origen y evolución. Tendencias actuales.</p>
+        <p class="parrafo">Cócteles y combinados. Definición, características, tipos, series y clasificaciones.</p>
+        <p class="parrafo">Normas básicas para la elaboración de cócteles y combinados. Materiales y utillaje de uso específico en coctelería. Descripción, características, usos y aplicaciones.</p>
+        <p class="parrafo">Preservicio en coctelería. Montaje y puesta a punto de la estación central.</p>
+        <p class="parrafo">Procedimientos de preparación. Elementos habituales para la decoración/presentación. Características, usos y aplicaciones posteriores.</p>
+        <p class="parrafo">Decoración/presentación y servicio de cócteles y combinados. Fases y técnicas. Control y valoración de resultados. Análisis sensorial.</p>
+        <p class="parrafo_2">Elaboración de platos y aperitivos propios del bar-cafetería:</p>
+        <p class="parrafo_2">Maquinaria, batería, útiles y herramientas específicos en las áreas de preparación de alimentos en el bar-cafetería. Descripción, características y clasificación. Procedimientos de uso, limpieza y mantenimiento.</p>
+        <p class="parrafo">Materias primas de uso habitual en estas áreas. Descripción, características y posibles aplicaciones. Categorías comerciales, presentaciones y etiquetados.</p>
+        <p class="parrafo">Procedimientos de conservación y regeneración de alimentos.</p>
+        <p class="parrafo">Documentación relacionada. Fichas técnicas, escandallos, órdenes de trabajo, comanda y otros.</p>
+        <p class="parrafo">Puesta a punto de las áreas de preparación de alimentos en el ámbito del bar-cafetería. Caracterización y secuenciación de tareas.</p>
+        <p class="parrafo">Operaciones de preelaboración de materias primas. Fases, técnicas y procedimientos básicos.</p>
+        <p class="parrafo">Elaboración y servicio de productos culinarios propios del bar-cafetería. Descripción y aplicación de técnicas y procedimientos culinarios. Acabados y presentaciones de las elaboraciones. Normas básicas.</p>
+        <p class="parrafo">Control y valoración de resultados.</p>
+        <p class="parrafo_2">Realización de la facturación y el cobro de los servicios:</p>
+        <p class="parrafo_2">Factura. Tipos, características y elementos que la componen.</p>
+        <p class="parrafo">Procesos de facturación. Descripción, tipos y características.</p>
+        <p class="parrafo">Sistemas de cobro. Tipos y características.</p>
+        <p class="parrafo">Procedimientos de facturación y cobro. Fases.</p>
+        <p class="parrafo">Cierres de caja. Caracterización de las operaciones habituales, modos de operar y formalización de documentación relacionada.</p>
+        <p class="parrafo">Aplicaciones informáticas relacionadas. Caracterización y desarrollo de operaciones.</p>
+        <p class="parrafo_2">Módulo profesional: Servicios en restaurante y eventos especiales.</p>
+        <p class="parrafo">Código: 0153</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Atención al cliente en mesa y servicios especiales:</p>
+        <p class="parrafo_2">Procedimientos de acogida, estancia y despedida al cliente en mesas y servicios especiales. Fases y factores a tener en cuenta. Tratamiento y consideración al cliente.</p>
+        <p class="parrafo">Presentación de cartas y minutas. Exposición de productos/servicios, atención a las demandas y expectativas de los clientes, sugerencias y adecuación de la oferta.</p>
+        <p class="parrafo">Comandas. Procedimientos para la formalización, control y distribución de la misma. Nuevas tecnologías asociadas a estos procesos.</p>
+        <p class="parrafo">Sugerencias, quejas y/o reclamaciones. Documentación asociada y protocolos habituales de actuación.</p>
+        <p class="parrafo_2">Servicio de elaboraciones culinarias:</p>
+        <p class="parrafo_2">Servicio en restaurante. Tipos y métodos de servicio. Descripción y análisis. Fases y técnicas para su desarrollo.</p>
+        <p class="parrafo">Ejecución de los procedimientos de servicio en mesa, desarrollo, control y valoración de resultados.</p>
+        <p class="parrafo">Servicios especiales. Descripción y tipología. Caracterización y especificidades de cada uno. Documentación relacionada. Operaciones de montaje y decoraciones específicas. Fases y técnicas asociadas.</p>
+        <p class="parrafo">Ejecución de las operaciones de preservicio, servicio y post-servicio de servicios especiales, desarrollo, control y valoración de resultados.</p>
+        <p class="parrafo_2">Elaboración de platos a la vista del cliente:</p>
+        <p class="parrafo_2">Maquinaria, útiles y herramientas específicos para la elaboración de platos a la vista del cliente. Descripción, características, usos, aplicaciones y mantenimiento.</p>
+        <p class="parrafo">Operaciones de puesta a punto. Ubicación de materiales y adecuación de espacios.</p>
+        <p class="parrafo">Técnicas en la elaboración de platos a la vista del cliente. Descripción y análisis. Caracterización de elaboraciones culinarias habituales a la vista del cliente. Procedimientos de elaboración, presentación/decoración y servicio. Control y valoración de resultados.</p>
+        <p class="parrafo_2">Realización de trinchados, racionados y desespinados de productos y elaboraciones culinarias:</p>
+        <p class="parrafo_2">Terminología profesional relacionada.</p>
+        <p class="parrafo">Útiles y herramientas específicos y/o habituales en estos procesos.</p>
+        <p class="parrafo">Operaciones de puesta a punto de materiales y espacio ante el comensal.</p>
+        <p class="parrafo">Productos culinarios y materias primas relacionadas. Características, presentaciones y otros aspectos relacionados.</p>
+        <p class="parrafo">Técnicas de trinchado, desespinado y racionado. Ejecución de procedimientos con carnes, aves, pescados, mariscos, frutas y otros alimentos posibles. Valoración y control de resultados.</p>
+        <p class="parrafo_2">Módulo Profesional: El vino y su servicio.</p>
+        <p class="parrafo">Código: 0154</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Recepción de vinos:</p>
+        <p class="parrafo_2">Recepción y almacenaje del vino.</p>
+        <p class="parrafo">Condiciones de conservación.</p>
+        <p class="parrafo">Tipos de bodegas y cavas.</p>
+        <p class="parrafo">Equipos de conservación.</p>
+        <p class="parrafo">Condiciones de espacios.</p>
+        <p class="parrafo">El libro de bodega.</p>
+        <p class="parrafo">Bodega de día.</p>
+        <p class="parrafo">Previsiones de consumo, reposición.</p>
+        <p class="parrafo">Rotación de stock.</p>
+        <p class="parrafo">Reserva de vinos. Instrumentos de identificación.</p>
+        <p class="parrafo">Vales de pedido.</p>
+        <p class="parrafo_2">Identificación de vinos:</p>
+        <p class="parrafo_2">Introducción a la cultura del vino. Historia, Factores culturales y sociales.</p>
+        <p class="parrafo">Caracterización de los vinos. Definición y composición. Tipos.</p>
+        <p class="parrafo">Factores que influyen en el perfil del vino.</p>
+        <p class="parrafo">Vinificación.</p>
+        <p class="parrafo">Variedades de uva.</p>
+        <p class="parrafo">Denominaciones de origen.</p>
+        <p class="parrafo">Vinos internacionales.</p>
+        <p class="parrafo_2">Realización de catas sencillas:</p>
+        <p class="parrafo_2">La cata.</p>
+        <p class="parrafo">Metodología de la cata.</p>
+        <p class="parrafo">Herramientas.</p>
+        <p class="parrafo">Análisis sensorial.</p>
+        <p class="parrafo">Vocabulario.</p>
+        <p class="parrafo_2">Definición de cartas sencillas de vinos:</p>
+        <p class="parrafo_2">La carta de vinos.</p>
+        <p class="parrafo">Estructura de las cartas.</p>
+        <p class="parrafo">Nuevas tendencias: vinos por copa, descorche y otros.</p>
+        <p class="parrafo">Maridaje de vinos y platos.</p>
+        <p class="parrafo_2">Servicio de vinos:</p>
+        <p class="parrafo_2">Herramientas de servicio. Sacacorchos, decantadores, copas, termómetros y otros.</p>
+        <p class="parrafo">Temperatura de servicio.</p>
+        <p class="parrafo">La decantación y la oxigenación.</p>
+        <p class="parrafo">Servicio del vino. Fases y procedimientos habituales. Aplicación de las normas básicas de protocolo.</p>
+        <p class="parrafo">Procesos de servicio especiales. Espumosos y otros.</p>
+        <p class="parrafo_2">Módulo Profesional: Ofertas gastronómicas.</p>
+        <p class="parrafo">Código: 0045</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Organización de las empresas de restauración.</p>
+        <p class="parrafo_2">Descripción y caracterización.</p>
+        <p class="parrafo">Clasificación de las empresas de restauración.</p>
+        <p class="parrafo">Tipos de establecimientos y fórmulas de restauración.</p>
+        <p class="parrafo">Áreas o departamentos.</p>
+        <p class="parrafo">Funciones y distribución de tareas.</p>
+        <p class="parrafo">Relaciones interdepartamentales. Circuitos documentales.</p>
+        <p class="parrafo">Valoración de las aptitudes y actitudes de los miembros del equipo.</p>
+        <p class="parrafo">Tendencias en restauración.</p>
+        <p class="parrafo_2">Concepto de gastronomía.</p>
+        <p class="parrafo">Historia de la Cocina. Movimientos culinarios. Personajes, acontecimientos y publicaciones de referencia.</p>
+        <p class="parrafo">Tendencias actuales: Cocina de autor, molecular, fusión y otras.</p>
+        <p class="parrafo">Cocinas territoriales españolas.</p>
+        <p class="parrafo_2">Interpretación de las propiedades dietéticas y nutricionales básicas de los alimentos:</p>
+        <p class="parrafo_2">Alimentos. Definición. Composición de los alimentos. Clasificación y grupos. Rueda de los alimentos.</p>
+        <p class="parrafo">Nutrientes. Definición y clases. Funciones. Degradación de nutrientes.</p>
+        <p class="parrafo">Necesidades nutricionales. Pirámide de los alimentos.</p>
+        <p class="parrafo">Dietas tipo. Dieta mediterránea.</p>
+        <p class="parrafo">Caracterización de dietas para personas con necesidades alimenticias específicas.</p>
+        <p class="parrafo_2">Determinación de ofertas gastronómicas:</p>
+        <p class="parrafo_2">Descripción, caracterización y clases de ofertas.</p>
+        <p class="parrafo">Elementos y variables de las ofertas.</p>
+        <p class="parrafo">Ofertas básicas: menús, cartas y buffet y otros. Descripción y análisis.</p>
+        <p class="parrafo">Realización de ofertas básicas y valoración de resultados.</p>
+        <p class="parrafo_2">Cálculo de los costes globales de la oferta:</p>
+        <p class="parrafo_2">Costes. Descripción y clases.</p>
+        <p class="parrafo">Cálculo de coste de ofertas gastronómicas. Documentos relacionados. Métodos.</p>
+        <p class="parrafo">Precio de venta. Componentes. Métodos de fijación del precio de venta.</p>
+        <p class="parrafo">Posibilidades de ahorro energético.</p>
+        <p class="parrafo_2">Módulo Profesional: Técnicas de comunicación en restauración.</p>
+        <p class="parrafo">Código: 0155</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Información al cliente:</p>
+        <p class="parrafo_2">El proceso de comunicación. Agentes y elementos que intervienen.</p>
+        <p class="parrafo">Comunicación verbal en la restauración: emisión y recepción de mensajes orales y escritos.</p>
+        <p class="parrafo">Documentación básica vinculada a la prestación de servicios.</p>
+        <p class="parrafo">Comunicación no verbal. Imagen personal.</p>
+        <p class="parrafo">Empatía, receptividad y asertividad.</p>
+        <p class="parrafo">Roles, objetivos y relación cliente – profesional.</p>
+        <p class="parrafo">Atención personalizada como base de la fidelización del cliente.</p>
+        <p class="parrafo">Importancia de la atención al cliente en los procesos de calidad en restauración.</p>
+        <p class="parrafo_2">Venta de productos y servicios:</p>
+        <p class="parrafo_2">El cliente. Tipología de clientes.</p>
+        <p class="parrafo">Tratamiento y normas de cortesía.</p>
+        <p class="parrafo">Técnicas de venta en restauración. Concepto y Componentes.</p>
+        <p class="parrafo">El vendedor. Características, funciones y actitudes.</p>
+        <p class="parrafo">Cualidades y aptitudes para la venta y su desarrollo.</p>
+        <p class="parrafo">Exposición de las cualidades de los productos y servicios.</p>
+        <p class="parrafo">Modelo de actuación en el proceso de venta en restauración.</p>
+        <p class="parrafo">Relaciones con los clientes.</p>
+        <p class="parrafo_2">Aplicación del protocolo en restauración:</p>
+        <p class="parrafo_2">Definición y elementos de protocolo en restauración.</p>
+        <p class="parrafo">Tipos y objetivos de los actos protocolarios.</p>
+        <p class="parrafo">Tipos de presidencias en actos protocolarios.</p>
+        <p class="parrafo">Sistemas de organización de invitados.</p>
+        <p class="parrafo">Documentación del acto a organizar.</p>
+        <p class="parrafo">Valoración de la imagen corporativa.</p>
+        <p class="parrafo_2">Atención de reclamaciones, quejas o sugerencias:</p>
+        <p class="parrafo_2">Objeciones de los clientes y su tratamiento. Diferencias entre reclamaciones, quejas y sugerencias.</p>
+        <p class="parrafo">Técnicas y procedimientos utilizados en la actuación ante reclamaciones.</p>
+        <p class="parrafo">Gestión de reclamaciones.</p>
+        <p class="parrafo">Documentos necesarios o pruebas en una reclamación.</p>
+        <p class="parrafo">Utilización de herramientas informáticas de gestión de reclamaciones.</p>
+        <p class="parrafo">La protección del consumidor y el usuario en España y en la Unión Europea.</p>
+        <p class="parrafo_2">Módulo Profesional: Seguridad e higiene en la manipulación de alimentos.</p>
+        <p class="parrafo">Código: 0031</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Limpieza y desinfección de equipos e instalaciones:</p>
+        <p class="parrafo_2">Conceptos y niveles de limpieza.</p>
+        <p class="parrafo">Legislación y requisitos de limpieza generales de utillaje, equipos e instalaciones.</p>
+        <p class="parrafo">Tratamientos DDD. Características. Productos utilizados y condiciones de empleo.</p>
+        <p class="parrafo">Peligros sanitarios asociados a aplicaciones de limpieza y desinfección o desratización y desinsectación inadecuados.</p>
+        <p class="parrafo">Procesos y productos de limpieza. Características y parámetros de control del nivel de limpieza y desinfección asociados.</p>
+        <p class="parrafo">Peligros asociados a la manipulación de productos de limpieza y desinfección.</p>
+        <p class="parrafo">Procedimientos para la recogida y retirada de residuos.</p>
+        <p class="parrafo_2">Mantenimiento de Buenas Prácticas Higiénicas:</p>
+        <p class="parrafo_2">Normativa general de higiene aplicable a la actividad.</p>
+        <p class="parrafo">Alteración y contaminación de los alimentos debido a hábitos inadecuados de los manipuladores.</p>
+        <p class="parrafo">Guías de Prácticas Correctas de Higiene (GPCH).</p>
+        <p class="parrafo">Enfermedades de obligada declaración.</p>
+        <p class="parrafo">Medios de protección de cortes, quemaduras y heridas en el manipulador.</p>
+        <p class="parrafo">Vestimenta de trabajo y sus requisitos de limpieza.</p>
+        <p class="parrafo_2">Aplicación de las Buenas Prácticas de Manipulación de alimentos:</p>
+        <p class="parrafo_2">Normativa general de manipulación de alimentos.</p>
+        <p class="parrafo">Alteración y contaminación de los alimentos debido a prácticas de manipulación inadecuadas.</p>
+        <p class="parrafo">Peligros sanitarios asociados a prácticas de manipulación inadecuadas.</p>
+        <p class="parrafo">Métodos de conservación de los alimentos.</p>
+        <p class="parrafo">Alergias e intolerancias alimentarias. Procedimientos de eliminación de los alérgenos. Implicaciones.</p>
+        <p class="parrafo">Procedimientos de actuación frente alertas alimentarias.</p>
+        <p class="parrafo_2">Aplicación de sistemas de autocontrol:</p>
+        <p class="parrafo_2">Gestión de la calidad. Conceptos. Plan de calidad. Manual de calidad. Documentación.</p>
+        <p class="parrafo">Medidas de control relacionadas con los peligros sanitarios en la manipulación de los alimentos.</p>
+        <p class="parrafo">Pasos previos a los siete principios del sistema de autocontrol APPCC.</p>
+        <p class="parrafo">Los siete principios del sistema de autocontrol APPCC.</p>
+        <p class="parrafo">Trazabilidad. Seguridad alimentaria. Características, relación y procedimientos de aplicación.</p>
+        <p class="parrafo">Puntos críticos de control, límite crítico, medidas de control y medidas correctivas. Concepto y supuestos prácticos de aplicación.</p>
+        <p class="parrafo">Principales normas voluntarias en el sector alimentario (BRC, IFS, UNE-EN ISO 9001:2000, UNE-EN ISO 22000:2005 y otras). Análisis e interpretación.</p>
+        <p class="parrafo_2">Utilización de recursos eficazmente:</p>
+        <p class="parrafo_2">Impacto ambiental provocado por el uso.</p>
+        <p class="parrafo">Concepto de las 3 R-s: Reducción, Reutilización y Reciclado.</p>
+        <p class="parrafo">Metodologías para la reducción del consumo de los recursos.</p>
+        <p class="parrafo">No conformidades y acciones relacionadas con el consumo de los recursos. Concepto y aplicaciones prácticas.</p>
+        <p class="parrafo_2">Recogida selectiva de residuos:</p>
+        <p class="parrafo_2">Legislación ambiental. Normativa europea, nacional y autonómica.</p>
+        <p class="parrafo">Descripción de los residuos generados y sus efectos ambientales.</p>
+        <p class="parrafo">Técnicas de recogida, clasificación y eliminación o vertido de residuos.</p>
+        <p class="parrafo">Parámetros para el control ambiental en los procesos de producción de los alimentos.</p>
+        <p class="parrafo">No conformidades y acciones correctivas relacionadas con la gestión de residuos. Concepto y aplicaciones prácticas.</p>
+        <p class="parrafo_2">Módulo Profesional: Inglés.</p>
+        <p class="parrafo">Código: 0156</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Análisis de mensajes orales:</p>
+        <p class="parrafo_2">Comprensión de mensajes profesionales y cotidianos.</p>
+        <p class="parrafo_2">Mensajes directos, telefónicos, radiofónicos, grabados.</p>
+        <p class="parrafo">Terminología específica del sector de la restauración.</p>
+        <p class="parrafo">Ideas principales y secundarias.</p>
+        <p class="parrafo">Recursos gramaticales: Tiempos verbales, preposiciones, locuciones, expresión de la condición y duda, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos preposicionales, verbos modales y otros.</p>
+        <p class="parrafo">Otros recursos lingüísticos. Funciones: gustos y preferencias, sugerencias, argumentaciones, instrucciones acuerdos y desacuerdos, hipótesis y especulaciones, opiniones y consejos, persuasión y advertencia.</p>
+        <p class="parrafo">Diferentes acentos de lengua oral.</p>
+        <p class="parrafo">Identificación de registros con mayor o menor grado de formalidad en función de la intención comunicativa y del contexto de comunicación.</p>
+        <p class="parrafo">Utilización de estrategias para comprender e inferir significados por el contexto de palabras, expresiones desconocidas e información implícita en textos orales sobre temas profesionales.</p>
+        <p class="parrafo_2">Interpretación de mensajes escritos:</p>
+        <p class="parrafo_2">Predicción de información a partir de elementos textuales y no textuales en textos escritos sobre temas diversos.</p>
+        <p class="parrafo">Recursos digitales, informáticos y bibliográficos, para solucionar problemas de comprensión o para buscar información específica necesaria para la realización de una tarea.</p>
+        <p class="parrafo">Comprensión de mensajes, textos, artículos básicos profesionales y cotidianos.</p>
+        <p class="parrafo_2">Soportes telemáticos: fax, e-mail, burofax.</p>
+        <p class="parrafo">Terminología específica del sector de la restauración. Análisis de los errores más frecuentes.</p>
+        <p class="parrafo">Idea principal y secundarias. Identificación del propósito comunicativo, de los elementos textuales y de la forma de organizar la información distinguiendo las partes del texto.</p>
+        <p class="parrafo">Recursos gramaticales: Tiempos verbales, preposiciones, verbos preposicionales, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos modales y otros.</p>
+        <p class="parrafo_2">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad, resultado</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad, simultaneidad.</p>
+        <p class="parrafo_2">Producción de mensajes orales:</p>
+        <p class="parrafo_2">Registros utilizados en la emisión de mensajes orales según el grado de formalidad.</p>
+        <p class="parrafo">Terminología específica del sector de la restauración.</p>
+        <p class="parrafo">Recursos gramaticales: Tiempos verbales, preposiciones, verbos preposicionales, locuciones, expresión de la condición y duda, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos modales y otros.</p>
+        <p class="parrafo">Otros recursos lingüísticos. Finalidad: gustos y preferencias, sugerencias, argumentaciones, instrucciones, acuerdos y desacuerdos, hipótesis y especulaciones, opiniones y consejos, persuasión y advertencia.</p>
+        <p class="parrafo">Fonética. Sonidos y fonemas vocálicos y sus combinaciones y sonidos y fonemas consonánticos y sus agrupaciones.</p>
+        <p class="parrafo">Marcadores lingüísticos de relaciones sociales, normas de cortesía y diferencias de registro.</p>
+        <p class="parrafo_2">Mantenimiento y seguimiento del discurso oral:</p>
+        <p class="parrafo_2">Conversaciones informales improvisadas sobre temas cotidianos y de su ámbito profesional. Participación. Opiniones personales. Intercambio de información de interés personal.</p>
+        <p class="parrafo">Recursos utilizados en la planificación elemental del mensaje oral para facilitar la comunicación. Secuenciación del discurso oral.</p>
+        <p class="parrafo">Toma, mantenimiento y cesión del turno de palabra.</p>
+        <p class="parrafo">Apoyo, demostración de entendimiento, petición de aclaración, etc.</p>
+        <p class="parrafo">Entonación como recurso de cohesión del texto oral: uso de los patrones de entonación.</p>
+        <p class="parrafo_2">Emisión de textos escritos:</p>
+        <p class="parrafo_2">Elaboración de un texto. Planificación. Uso de las estrategias necesarias: ideas, párrafos cohesionados y revisión de borradores.</p>
+        <p class="parrafo">Expresión y cumplimentación de mensajes y textos profesionales y cotidianos.</p>
+        <p class="parrafo_2">Currículo vitae y soportes telemáticos: fax, e-mail, burofax.</p>
+        <p class="parrafo">Terminología específica del sector de la restauración.</p>
+        <p class="parrafo">Idea principal y secundarias. Propósito comunicativo de los elementos textuales y de la forma de organizar la información distinguiendo las partes del texto.</p>
+        <p class="parrafo">Recursos gramaticales: Tiempos verbales, preposiciones, verbos preposicionales, verbos modales, locuciones, uso de la voz pasiva, oraciones de relativo, estilo indirecto. Nexos: «because of», «since», «although», «even if», «in spite of», «despite», «however», «in contrast» y otros.</p>
+        <p class="parrafo">Secuenciación del discurso escrito: «first», «after», «then», «finally».</p>
+        <p class="parrafo">Derivación: sufijos para formar adjetivos y sustantivos.</p>
+        <p class="parrafo_2">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad, resultado, consecuencia.</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad, simultaneidad.</p>
+        <p class="parrafo">Coherencia textual:</p>
+        <p class="parrafo_2">Adecuación del texto al contexto comunicativo.</p>
+        <p class="parrafo">Tipo y formato de texto.</p>
+        <p class="parrafo">Variedad de lengua. Registro.</p>
+        <p class="parrafo">Selección léxica, de estructuras sintácticas y de contenido relevante.</p>
+        <p class="parrafo">Inicio del discurso e introducción del tema. Desarrollo y expansión.</p>
+        <p class="parrafo">Ejemplificación.</p>
+        <p class="parrafo">Conclusión y/o resumen del discurso.</p>
+        <p class="parrafo">Uso de los signos de puntuación.</p>
+        <p class="parrafo_2">Escritura, en soporte papel y digital, de descripciones de experiencias profesionales y acontecimientos, narración de hechos reales o imaginados, correspondencia, informes, resúmenes, noticias o instrucciones, con claridad, lenguaje sencillo y suficiente adecuación gramatical y léxica.</p>
+        <p class="parrafo">Elementos gráficos para facilitar la comprensión: ilustraciones, tablas, gráficos o tipografía, en soporte papel y digital.</p>
+        <p class="parrafo_2">Identificación e interpretación de los elementos culturales más significativos de los países de lengua extranjera (inglesa):</p>
+        <p class="parrafo_2">Valoración de las normas socioculturales y protocolarias en las relaciones internacionales.</p>
+        <p class="parrafo">Uso de los recursos formales y funcionales en situaciones que requieren un comportamiento socioprofesional con el fin de proyectar una buena imagen de la empresa.</p>
+        <p class="parrafo">Reconocimiento de la lengua extranjera para profundizar en conocimientos que resulten de interés a lo largo de la vida personal y profesional.</p>
+        <p class="parrafo">Uso de registros adecuados según el contexto de la comunicación, el interlocutor y la intención de los interlocutores.</p>
+        <p class="parrafo">Interés por la buena presentación de los textos escritos tanto en soporte papel como digital, con respeto a las normas gramaticales, ortográficas y tipográficas.</p>
+        <p class="parrafo_2">Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo">Código: 0157</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico en Servicios de Restauración.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico en Servicios de Restauración.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico en Servicios de Restauración.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en la industria de la restauración según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del Técnico en Servicios de Restauración.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales entre otros.</p>
+        <p class="parrafo_2">Seguridad Social, Empleo y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.</p>
+        <p class="parrafo">Riesgos específicos en la industria de la restauración.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">Aplicación de medidas de prevención y protección en la empresa.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo">Código: 0158</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de restauración (materiales, tecnología, organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa de restauración.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios, de una pequeña empresa en el sector de la restauración.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la restauración.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de restauración y en el ámbito local.</p>
+        <p class="parrafo_2">La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa de restauración.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa de restauración.</p>
+        <p class="parrafo">Relaciones de una empresa de restauración con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de restauración con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social corporativa.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la restauración.</p>
+        <p class="parrafo">Respeto por la igualdad de género.</p>
+        <p class="parrafo_2">Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa de restauración.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa de restauración.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las empresas de restauración.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo">Respeto por el cumplimiento de los trámites administrativos y legales.</p>
+        <p class="parrafo_2">Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa de restauración.</p>
+        <p class="parrafo">Valoración de la organización y orden en relación con la documentación administrativa generada.</p>
+        <p class="parrafo_2">Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo">Código: 0159.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la restauración.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la restauración.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">Realización de operaciones de recepción de materias primas y preparación y montaje de equipos en bar-cafetería y restaurante:</p>
+        <p class="parrafo_2">Documentación asociada a los procesos de recepción de materias primas en bar-cafetería y restaurante.</p>
+        <p class="parrafo">Operaciones de control de recepción y almacenamiento.</p>
+        <p class="parrafo">El almacén de la empresa. Tipos y espacios.</p>
+        <p class="parrafo">Preparación y montaje de materiales, equipos y espacios de restauración.</p>
+        <p class="parrafo">Prevención de riesgos y protección ambiental de las fases de almacenaje de materias primas y montaje de equipos.</p>
+        <p class="parrafo_2">Ejecución de operaciones de servicio en restauración:</p>
+        <p class="parrafo_2">Preparación y servicio de todo tipo de bebidas.</p>
+        <p class="parrafo">Preparación de platos propios del bar-cafetería.</p>
+        <p class="parrafo">Procedimientos de servicio de todo tipo de alimentos en bar-cafetería, restaurante y eventos.</p>
+        <p class="parrafo">Operaciones de postservicio y cierre en áreas de restauración.</p>
+        <p class="parrafo">Limpieza y organización del lugar de trabajo durante la ejecución.</p>
+        <p class="parrafo">Normativa higiénico sanitaria y de protección ambiental aplicable.</p>
+        <p class="parrafo_2">Comunicación con el cliente.</p>
+        <p class="parrafo_2">Información al cliente sobre los productos y/o servicios de la empresa.</p>
+        <p class="parrafo">Venta de productos o servicios propios de la empresa de restauración</p>
+        <p class="parrafo">Facturación y cobro.</p>
+        <p class="parrafo">Atención de sugerencias, quejas o reclamaciones según los protocolos de la empresa.</p>
+        <p class="parrafo_2">Cumplimiento de la normativa de seguridad e higiene y de protección ambiental.</p>
+        <p class="parrafo_2">Comportamientos susceptibles de producir contaminación en el área de restauración de la empresa.</p>
+        <p class="parrafo">Vestimenta de trabajo. Procedimientos de limpieza en la empresa.</p>
+        <p class="parrafo">Buenas prácticas realizadas en la empresa.</p>
+        <p class="parrafo">Medios de protección para los accidentes más habituales en la manipulación y el servicio de alimentos.</p>
+        <p class="parrafo">Sistemas de gestión de residuos y protección ambiental en la manipulación y el servicio de alimentos y áreas relacionadas en la empresa.</p>
+        <p class="parrafo">Energía y eficiencia energética en la restauración.</p>
+        <h5 class="capitulo_num">ANEXO II</h5>
+        <h5 class="capitulo">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <h5 class="seccion">Ciclo Formativo de Grado Medio: Servicios en restauración</h5>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Duración <br/>(horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Primer curso <br/>(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="t_cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">2 trimestres <br/>(h/semana)</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">1 trimestre <br/>(horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0150. Operaciones básicas en bar-cafetería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">280</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0151. Operaciones básicas en restaurante.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">280</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0155. Técnicas de comunicación en restauración (1).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">65</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0031. Seguridad e higiene en la manipulación de alimentos (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">65</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0156. Inglés.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0157. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0152. Servicios en bar-cafetería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0153. Servicios en restaurante y eventos especiales.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">215</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">10</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0154. El vino y su servicio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0045. Ofertas gastronómicas (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">95</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0158. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0159. Formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">420</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">420</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">420</p>
+        </td>
+      </tr>
+    </table>
+        <p class="citas">(1) Módulos profesionales soporte.</p>
+        <p class="citas">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="capitulo_num">ANEXO III</h5>
+        <h5 class="capitulo">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="t_cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula de Catas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de Bar-Cafetería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de Restaurante.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">180</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>PCs instalados en red. <br/>Cañón de proyección. <br/>Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula de Catas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicios auxiliares de agua y energía eléctrica. <br/>Paredes y suelos, barra y desagües según normativa técnico-sanitaria vigente. <br/>Equipos de frío (eurocave, armarios y cámaras de frío). <br/>Puestos individuales con pila y grifo de agua corriente y mobiliario de cata. <br/>Utillaje de cata. <br/>Copas de cata Normalizadas. <br/>Pizarra. <br/>Estanterías. <br/>Armarios de custodia de material. <br/>Kit degüelle de oportos. <br/>Kit aromas del vino. <br/>Kit aromas de defectos del vino. <br/>Luz blanca artificial. <br/>Fichas normalizadas de cata. <br/>Impresos. <br/>Cpu con conexión a Internet. <br/>Cañón y pantalla.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de Bar-Cafetería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicios auxiliares de agua y energía eléctrica. <br/>Paredes y suelos, barra y desagües según normativa técnico-sanitaria vigente. <br/>Mobiliario de Bar-Cafetería (mesas, sillas, muebles auxiliares). <br/>Generadores de frío (cámaras de refrigeración, de congelación, fuente de soda). <br/>Mobiliario de apoyo de acero inoxidable (mueble cafetero, para la plancha, estanterías para la barra y almacenillo). <br/>Fregadero acero inoxidable con escurridor. <br/>Maquinaria de Bar-Cafetería (cafetera de al menos dos grupos, molinillos de café, termos, chocolatera, batidoras de sobremesa, trituradoras, exprimidoras, picadora de hielo, fabricadora de hielo, lavavajillas de barra, envasadora al vacío). <br/>Generadores de calor (Plancha de cafetería eléctrica con un fogón y campana extractora, tostadora con estantes, microondas, freidora).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Vitrinas expositoras de cafetería con sistemas de mantenimiento de temperatura e iluminación. <br/>Utensilios para la plancha con pequeña batería de cocción. <br/>Utensilios para coctelería (cocteleras, vasos mezcladores con accesorios, biteros, rallador de nuez moscada,...). <br/>Cristalería para Bar-Cafetería. <br/>Vajilla para Bar-Cafetería. <br/>Cubertería para Bar-Cafetería. <br/>Útiles para Bar-Cafetería (lecheras, cafeteras, teteras, tablas de corte, cuchillos, exprimidores manuales, bandejas de limonada, portapajas, cubiteras, pinzas, servilleteros, coladores, boles, azucareros).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Taquillas para vestuarios. <br/>Equipo de facturación (tpv táctil, con comanderos electrónicos). <br/>Cubos basura seleccionada. <br/>Ropa de Bar-Cafetería (tiras, paños y otros). <br/>Deberán estar físicamente delimitados: <br/>Almacenillo de Bar-Cafetería. <br/>Vestuarios. <br/>Sanitarios. <br/>Office.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de Restaurante.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicio de energía eléctrica. <br/>Paredes y suelos según normativa técnico-sanitaria vigente. <br/>Mobiliario de Restaurante (mesas, tableros plegables, sillas, muebles auxiliares, otros). <br/>Generadores de frío. <br/>Eurocave. <br/>Carros de Restaurante (caliente, infiernillo, de entremeses, de postres, de quesos, de bebidas,...). <br/>Útiles de Restaurante (prensa de jugos para Restaurante, racheaud con bombonas de gas, sauteuse, fondues, calientafuentes, calientaplatos, baños maría, cepo jamonero, tabla de salmón). <br/>Útiles de trinchaje. <br/>Vajilla de Restaurante. <br/>Cristalería de Restaurante. <br/>Cubertería de Restaurante. <br/>Utillaje de Restaurante (cubertería especial, platos decorativos, cestillas paneras y fruteras, cestillas para vinos reserva, objetos para decantar, cubiteras, pinzas hielo, jarras, saleros y pimenteros, números de mesa, ceniceros, palilleros, convoyes, molinillos de pimienta, carpetas y cartas, decoración mesas). <br/>Equipo de facturación (tpv con comanderos electrónicos). <br/>Ropa de Restaurante (muletones, manteles, cubremanteles, servilletas, tiras, paños). <br/>Deberán estar físicamente delimitados: <br/>Almacenillo de restaurante. <br/>Oficies. <br/>Vestuarios. <br/>Sanitarios.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 03/07/2009</li>
+  <li>Fecha de publicación: 12/08/2009</li>
+  <li>Fecha de entrada en vigor: 13/08/2009</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1690/2007, de 14 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-901">BOE-A-2008-901</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Hostelería</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

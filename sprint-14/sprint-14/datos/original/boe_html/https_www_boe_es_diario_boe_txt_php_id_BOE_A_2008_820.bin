@@ -1,0 +1,3360 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2008-820 Real Decreto 1692/2007, de 14 de diciembre, por el que se establece el título de Técnico en Soldadura y Calderería y se fijan sus enseñanzas mínimas." />
+    <title>BOE-A-2008-820 Real Decreto 1692/2007, de 14 de diciembre, por el que se establece el título de Técnico en Soldadura y Calderería y se fijan sus enseñanzas mínimas.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-820"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2008-820" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#date_document" content="2007-12-14" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#number" content="1692" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4944"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2008-820" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2007-12-14" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#number" content="1692" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4944"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 1692/2007, de 14 de diciembre, por el que se establece el título de Técnico en Soldadura y Calderería y se fijan sus enseñanzas mínimas." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2008-01-17" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/12/14/1692/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2008-820" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2008-820" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2008-820" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2008-820" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2008-820" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2008-820" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2008-820" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2008-820</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2008-819"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2008-821"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2008-820</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 1692/2007, de 14 de diciembre, por el que se establece el título de Técnico en Soldadura y Calderería y se fijan sus enseñanzas mínimas.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 15, de 17 de enero de 2008, páginas 3471 a 3496 (26 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Ciencia</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2008-820</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2007/12/14/1692" title="Permalink ELI">https://www.boe.es/eli/es/rd/2007/12/14/1692</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF2">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2008/01/17/pdfs/A03471-03496.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2008-820">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">
+La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 39.6 que el Gobierno, previa consulta a las Comunidades Autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.
+La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.1 que la Administración General del Estado, de conformidad con lo dispuesto en el artículo 149.1.30.ª y 7.ª de la Constitución y previa consulta al Consejo General de la Formación Profesional, determinará los títulos y los certificados de profesionalidad, que constituirán las ofertas de formación profesional referidas al Catálogo Nacional de las Cualificaciones Profesionales.
+El Real Decreto 1538/2006, de 15 de diciembre, ha establecido la ordenación general de la formación profesional del sistema educativo y, define en el artículo 6 la estructura de los títulos de formación profesional tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.
+Por otra parte, del mismo modo, concreta en el artícu</p>
+        <p class="parrafo">
+-lo 7 el perfil profesional de dichos títulos, que incluirá la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y, en su caso, las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en los títulos, de modo que cada título incorporará, al menos, una cualificación profesional completa, con el fin de lograr que, en efecto, los títulos de formación profesional respondan a las necesidades demandadas por el sistema productivo y a los valores personales y sociales para ejercer una ciudadanía democrática.
+Este marco normativo hace necesario que, ahora, el Gobierno, previa consulta a las Comunidades Autónomas, establezca cada uno de los títulos que formarán el Catálogo de títulos de la formación profesional del sistema educativo, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que, sin perjuicio de las competencias atribuidas a las Administraciones educativas en esta materia, constituyan los aspectos básicos del currículo que aseguren una formación común y garanticen la validez de los títulos, en cumplimiento con lo dispuesto en el artículo 6.2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+A estos efectos, procede determinar para cada título su identificación, su perfil profesional, el entorno profesional, la prospectiva del título en el sector o sectores, las enseñanzas del ciclo formativo, la correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención, los parámetros básicos de contexto formativo para cada módulo profesional: espacios, equipamientos necesarios, las titulaciones y especialidades del profesorado y sus equivalencias a efectos de docencia, previa consulta a las Comunidades Autónomas, según lo previsto en el artículo 95 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+Asimismo, en cada título también se determinarán los accesos a otros estudios, las convalidaciones, exenciones y equivalencias, y la información sobre los requisitos necesarios según la legislación vigente, en su caso, para el ejercicio profesional.
+Así, el presente real decreto conforme a lo previsto en el Real Decreto 1538/2006, de 15 de diciembre, establece y regula, en los aspectos y elementos básicos antes indicados, el título de formación profesional del sistema educativo de Técnico en Soldadura y Calderería.
+En el proceso de elaboración de este real decreto han sido consultadas las Comunidades Autónomas y han emitido informe el Consejo General de la Formación Profesional, el Consejo Escolar del Estado, el Consejo de Coordinación Universitaria y el Ministerio de Administraciones Públicas.
+En su virtud, a propuesta de la Ministra de Educación y Ciencia y previa deliberación del Consejo de Ministros en su reunión del día 14 de diciembre de 2007,
+</p>
+        <h5 class="seccion">
+D I S P O N G O :
+</h5>
+        <h5 class="capitulo_num">
+CAPÍTULO I
+</h5>
+        <h5 class="capitulo_tit">
+Disposiciones generales
+</h5>
+        <h5 class="articulo">
+Artículo 1. Objeto.
+</h5>
+        <p class="parrafo">
+1. El presente real decreto tiene por objeto el establecimiento del título de Técnico en Soldadura y Calderería, con carácter oficial y validez en todo el territorio nacional, así como de sus correspondientes enseñanzas mínimas.
+</p>
+        <p class="parrafo">
+2. Lo dispuesto en este real decreto sustituye a la regulación del título de la misma denominación contenido en el Real Decreto 1657/1994, de 22 de julio.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO II
+</h5>
+        <h5 class="capitulo_tit">
+Identificación del título, perfil profesional, entorno profesional y prospectiva del título en el sector o sectores
+</h5>
+        <h5 class="articulo">
+Artículo 2. Identificación.
+</h5>
+        <p class="parrafo">
+El título de Técnico en Soldadura y Calderería queda identificado por los siguientes elementos:
+1. Denominación: Soldadura y Calderería.
+</p>
+        <p class="parrafo">
+2. Nivel: Formación Profesional de Grado Medio.
+3. Duración: 2000 horas.
+4. Familia Profesional: Fabricación Mecánica.
+5. Referente europeo: CINE-3 (Clasificación Internacional Normalizada de la Educación).
+</p>
+        <h5 class="articulo">
+Artículo 3. Perfil profesional del título.
+</h5>
+        <p class="parrafo">
+El perfil profesional del título de Técnico en Soldadura y Calderería queda determinado por su competencia general, sus competencias profesionales, personales y sociales, y por la relación de cualificaciones y, en su caso, unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.
+</p>
+        <h5 class="articulo">
+Artículo 4. Competencia general.
+</h5>
+        <p class="parrafo">
+La competencia general de este título consiste en ejecutar los procesos de fabricación, montaje y reparación de elementos de calderería, tuberías, estructuras metálicas y carpintería metálica aplicando las técnicas de soldeo, mecanizado y conformado, y cumpliendo con las especificaciones de calidad, prevención de riesgos laborales y protección ambiental.
+</p>
+        <h5 class="articulo">
+Artículo 5. Competencias profesionales, personales y sociales.
+</h5>
+        <p class="parrafo">
+Las competencias profesionales, personales y sociales de este título son las que se relacionan a continuación:
+a) Determinar procesos de fabricación de construcciones metálicas partiendo de la información técnica incluida en los planos de fabricación, normas y catálogos.
+</p>
+        <p class="parrafo">
+b) Acondicionar el área de trabajo, preparando y seleccionando materiales, herramientas, instrumentos, equipos, elementos de montaje y protección, partiendo de la información técnica del proceso que se va a desarrollar.
+c) Preparar los sistemas automáticos de máquinas y útiles de corte, mecanizado y conformado de chapas, perfiles y tubería, en función de las fases del proceso y de las operaciones que se van a realizar.
+d) Construir plantillas, útiles, camas y soportes partiendo de las especificaciones técnicas de fabricación.
+e) Obtener elementos de construcciones metálicas trazando, cortando, mecanizando y conformando chapas, perfiles y tubería, según las especificaciones técnicas y los procedimientos de fabricación.
+f) Verificar los productos fabricados, operando los instrumentos de medida, utilizando procedimientos definidos y según las especificaciones establecidas.
+g) Montar y posicionar estructuras y tuberías, según los procedimientos de montaje y cumpliendo especificaciones técnicas.
+h) Unir componentes de construcciones metálicas, mediante soldadura oxiacetilénica, eléctrica por arco y resistencia, de acuerdo con las especificaciones del producto y proceso.
+i) Cortar por oxigás componentes y elementos de construcciones metálicas siguiendo los requerimientos del proceso.
+j) Proteger las tuberías realizando el tratamiento de protección requerido según las especificaciones y órdenes de trabajo.
+k) Realizar el mantenimiento de primer nivel en máquinas y equipos de Soldadura y Calderería, de acuerdo con la ficha de mantenimiento.
+l) Aplicar procedimientos de calidad, prevención de riesgos laborales y medioambientales, de acuerdo con lo establecido en los procesos de Soldadura y Calderería.
+m) Verificar que las estructuras o tuberías se ajustan a las especificaciones establecidas, mediante la realización de las pruebas de resistencia estructural y de estanqueidad requeridas.
+n) Reparar elementos de construcciones metálicas consiguiendo la calidad requerida.
+o) Resolver las incidencias relativas a su actividad, identificando las causas que los provocan y tomando decisiones de forma responsable.
+p) Adaptarse a diferentes puestos de trabajo y nuevas situaciones laborales, originados por cambios tecnológicos y organizativos en los procesos productivos.
+q) Cumplir con los objetivos de la producción, colaborando con el equipo de trabajo y actuando conforme a los principios de responsabilidad y tolerancia.
+r) Ejercer sus derechos y cumplir con sus obligaciones que se derivan de las relaciones laborales, de acuerdo con lo establecido en la legislación vigente.
+s) Gestionar su carrera profesional, analizando oportunidades de empleo, autoempleo y aprendizaje.
+t) Crear y gestionar una pequeña empresa, realizando estudio de viabilidad de productos, de planificación de la producción y de comercialización.
+u) Participar de forma activa en la vida económica, social y cultural, con una actitud crítica y responsable.
+</p>
+        <h5 class="articulo">
+Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.
+</h5>
+        <p class="parrafo">
+1) Cualificaciones profesionales completas:
+a) Soldadura FME035_2. (Real Decreto 295/2004, de 20 de febrero) que comprende las siguientes unidades de competencia:
+UC0098_2: Realizar soldaduras y proyecciones térmicas por oxigás.
+</p>
+        <p class="parrafo">
+UC0099_2: Realizar soldaduras con arco eléctrico con electrodo revestido.
+UC0100_2: Realizar soldaduras con arco bajo gas protector con electrodo no consumible (TIG).
+UC0101_2: Realizar soldaduras con arco bajo gas protector con electrodo consumible (MIG, MAG) y proyecciones térmicas con arco.
+</p>
+        <p class="parrafo_2">
+b) Calderería, carpintería y montaje de construcciones metálicas FME350_2. (Real Decreto 1699/2007, de 14 de diciembre) que comprende las siguientes unidades de competencia:
+</p>
+        <p class="parrafo">
+UC1139_2: Trazar y cortar chapas y perfiles.
+</p>
+        <p class="parrafo">
+UC1140_2: Mecanizar y conformar chapas y perfiles.
+UC1141_2: Montar e instalar elementos y estructuras de construcciones y carpintería metálica.
+</p>
+        <p class="parrafo_2">
+c) Fabricación y montaje de instalaciones de tubería industrial FME351_2. (Real Decreto 1699/2007, de 14 de diciembre), que comprende las siguientes unidades de competencia:
+</p>
+        <p class="parrafo">
+UC1142_2: Trazar y mecanizar tuberías.
+</p>
+        <p class="parrafo">
+UC1143_2: Conformar y armar tuberías.
+UC1144_2: Montar instalaciones de tubería.
+</p>
+        <h5 class="articulo">
+Artículo 7. Entorno profesional.
+</h5>
+        <p class="parrafo">
+1. Esta figura profesional ejerce su actividad en las industrias de fabricación, reparación y montaje de productos de calderería, carpintería y estructura, relacionadas con los subsectores de construcciones metálicas, navales, y de fabricación de vehículos de transporte encuadradas en el sector industrial.
+</p>
+        <p class="parrafo">
+2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:
+</p>
+        <p class="parrafo">
+a) Soldadores y oxicortadores.
+</p>
+        <p class="parrafo">
+b) Operadores de proyección térmica.
+c) Chapistas y caldereros.
+d) Montadores de estructuras metálicas.
+e) Carpintero metálico.
+f) Tubero industrial de industria pesada.
+</p>
+        <h5 class="articulo">
+Artículo 8. Prospectiva del título en el sector o sectores.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas tendrán en cuenta, al desarrollar el currículo correspondiente, las siguientes consideraciones:
+a) Este perfil profesional, señala una evolución ascendente en la capacidad para tomar decisiones propias acerca de los procesos bajo su control, así como en asumir las funciones de planificación, calidad, mantenimiento de forma general y de prevención de riesgos laborales en la pequeña empresa. En esta última, se producirán mejoras en las condiciones de trabajo respecto a seguridad, y una mayor utilización de equipos de protección individual (EPI).
+</p>
+        <p class="parrafo">
+b) Al aumento de la automatización y robotización en general, seguirá el desarrollo de sistemas informáticos para el control de las máquinas de corte y conformado. Las cizallas, plegadoras y curvadoras de rodillos también incorporan control numérico (CNC), se generalizará el uso de las máquinas de corte por plasma con control numérico (CNC). Aumentarán las máquinas de corte por láser y, en menor medida, las de corte por agua.
+c) En determinados sectores como el de construcción de material de transporte ferroviario, aeronáutica y nuclear se requieren soldadores homologados bajo las normas de fabricación.
+d) En soldadura, los equipos son cada vez más sofisticados, lo que permite mayor control de los parámetros de trabajo [equipos de arco pulsado, sinérgicos (autómatas), arco sumergido (SAW), etc.]</p>
+        <p class="parrafo">
+) y por consiguiente menor variabilidad en los resultados. Los robots de soldadura se generalizarán en trabajos repetitivos,
+e) Se incrementará el uso de la soldadura por arco sumergido, así como la MIG, MAG y Láser, en detrimento de la eléctrica convencional y la soldadura autógena. Nuevas técnicas permitirán mejorar las soldaduras de materiales de difícil soldabilidad: titanio, fundición de grafito nodular, entre otras.
+f) La recuperación y clasificación de residuos y chatarras y el tratamiento adecuado de residuos tóxicos y peligrosos, se hacen totalmente imprescindibles.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO III
+</h5>
+        <h5 class="capitulo_tit">
+Enseñanzas del ciclo formativo y parámetros básicos de contexto
+</h5>
+        <h5 class="articulo">
+Artículo 9. Objetivos generales.
+</h5>
+        <p class="parrafo">
+Los objetivos generales de este ciclo formativo son los siguientes:
+a) Identificar y analizar las fases de fabricación de construcciones metálicas, interpretando las especificaciones técnicas y caracterizando cada una de las fases, para establecer el proceso más adecuado.
+</p>
+        <p class="parrafo">
+b) Seleccionar herramientas y equipos, relacionando sus características tecnológicas y el funcionamiento de los equipos con las necesidades del proceso, para acondicionar el área de trabajo.
+c) Reconocer las características de los programas de control numérico, robots y manipuladores, relacionando los lenguajes de programación con sus aplicaciones para preparar máquinas y sistemas.
+d) Analizar las técnicas de trazar, cortar, mecanizar y conformar, y manipular los controles de las máquinas, justificando la secuencia operativa para obtener productos de construcciones metálicas.
+e) Identificar las fases y operaciones que hay que realizar, analizando los procedimientos de trabajo y la normativa para montar estructuras metálicas y tuberías.
+f) Identificar los valores de los parámetros de trabajo, analizando el proceso de soldeo o de corte, para preparar y poner a punto los equipos de soldadura o de corte.
+g) Reconocer y manejar los equipos de soldadura o corte, describiendo la secuencia operativa para unir, cortar o reparar componentes de construcciones metálicas.
+h) Reconocer las técnicas de ensayos, relacionándolas con las prescripciones de resistencia estructural y de estanquidad que hay que cumplir, para verificar la conformidad de productos e instalaciones.
+i) Medir parámetros de componentes de construcciones metálicas, calculando su valor y comparándolo con las especificaciones técnicas para verificar su conformidad.
+j) Identificar los tratamientos de protección, relacionándolos con las características del producto final, para proteger tuberías.
+k) Identificar las necesidades de mantenimiento de máquinas y equipos, justificando su importancia para asegurar su funcionalidad.
+l) Reconocer y valorar contingencias, determinando las causas que las provocan y describiendo las acciones correctoras, para resolver las incidencias asociadas a su actividad profesional.
+m) Analizar y describir los procedimientos de calidad, prevención de riesgos laborales y ambientales, señalando las acciones a realizar en los casos definidos para actuar de acuerdo a normas estandarizadas.
+n) Valorar las actividades de trabajo en un proceso productivo, identificando su aportación al proceso global para conseguir los objetivos de la producción.
+o) Identificar y valorar las oportunidades de aprendizaje y empleo, analizando las ofertas y demandas del mercado laboral para gestionar su carrera profesional.
+p) Reconocer las oportunidades de negocio, identificando y analizando demandas del mercado para crear y gestionar una pequeña empresa.
+q) Reconocer sus derechos y deberes como agente activo en la sociedad, analizando el marco legal que regula las condiciones sociales y laborales para participar como ciudadano democrático.
+</p>
+        <h5 class="articulo">
+Artículo 10. Módulos profesionales.
+</h5>
+        <p class="parrafo">
+1. Los módulos profesionales de este ciclo formativo:
+a) Quedan desarrollados en el Anexo I del presente real decreto, cumpliendo lo previsto en el artículo 14 del Real Decreto 1538/2006, de 15 de diciembre.
+</p>
+        <p class="parrafo">
+b) Son los que a continuación se relacionan:
+</p>
+        <p class="parrafo">
+0007 Interpretación gráfica.
+</p>
+        <p class="parrafo">
+0091 Trazado, corte y conformado.
+0092 Mecanizado.
+0093 Soldadura en atmósfera natural.
+0094 Soldadura en atmósfera protegida.
+0095 Montaje.
+0006 Metrología y ensayos.
+0096 Formación y orientación laboral.
+0097 Empresa e iniciativa emprendedora.
+0098 Formación en centros de trabajo.
+</p>
+        <p class="parrafo_2">
+2. Las Administraciones educativas establecerán los currículos correspondientes respetando lo establecido en este real decreto y de acuerdo con lo dispuesto en el Artículo 17 del Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.
+</p>
+        <h5 class="articulo">
+Artículo 11. Espacios y equipamientos.
+</h5>
+        <p class="parrafo">
+1. Los espacios necesarios para el desarrollo de las enseñanzas de este ciclo formativo son los establecidos en el Anexo II de este real decreto.
+</p>
+        <p class="parrafo">
+2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios, además deberán cumplir las siguientes condiciones:
+</p>
+        <p class="parrafo">
+a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza-aprendizaje con la «ergonomía» y la movilidad requerida dentro del mismo.
+</p>
+        <p class="parrafo">
+b) Cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo, así como la observación de los espacios o superficies de seguridad de la máquinas y equipos en su funcionamiento.
+c) Cumplir con la normativa referida a la prevención de riesgos laborales, la seguridad y salud en el puesto de trabajo y cuantas otras normas les sean de aplicación.
+</p>
+        <p class="parrafo_2">
+3. Los espacios formativos establecidos pueden ser ocupados por diferentes grupos de alumnos que cursen el mismo u otros ciclos formativos, o etapas educativas.
+</p>
+        <p class="parrafo">
+4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.
+5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar la adquisición de los resultados de aprendizaje y la calidad de la enseñanza a los alumnos según el sistema de calidad adoptado, además deberán cumplir las siguientes condiciones:
+</p>
+        <p class="parrafo">
+a) El equipamiento (equipos, máquinas, etc.) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y prevención de riesgos y con cuantas otras sean de aplicación.
+</p>
+        <p class="parrafo">
+b) La cantidad y características del equipamiento deberá estar en función del número de alumnos y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.
+</p>
+        <p class="parrafo_2">
+6. Las Administraciones competentes velarán para que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.
+</p>
+        <h5 class="articulo">
+Artículo 12. Profesorado.
+</h5>
+        <p class="parrafo">
+1. La atribución docente de los módulos profesionales que constituyen las enseñanzas de este ciclo formativo corresponde al profesorado del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el Anexo III A) de este real decreto.
+</p>
+        <p class="parrafo">
+2. Las titulaciones requeridas al profesorado de los cuerpos docentes son, con carácter general, las establecidas en el artículo 13 del Real Decreto 276/2007, de 23 de febrero. Las titulaciones equivalentes, a efectos de docencia, a las anteriores son, para las distintas especialidades del profesorado, las recogidas en el Anexo III B) del presente real decreto.
+3. Los profesores especialistas tendrán atribuida la competencia docente de los módulos profesionales especificados en el Anexo III A) del presente real decreto.
+4. Los profesores especialistas deberán cumplir los requisitos generales exigidos para el ingreso en la función pública docente establecidos en el artículo 12 del Real Decreto 276/2007, de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley.
+5. Además, con el fin de garantizar que responden a las necesidades de los procesos involucrados en el módulo profesional, es necesario que el profesorado especialista acredite al inicio de cada nombramiento una experiencia profesional reconocida en el campo laboral correspondiente, debidamente actualizada, con al menos dos años de ejercicio profesional en los cuatro años inmediatamente anteriores al nombramiento.
+6. Las titulaciones requeridas y los requisitos necesarios para la impartición de los módulos profesionales que conforman el título para el profesorado de los centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas se concretan en el Anexo III C) del presente real decreto, siempre que las enseñanzas conducentes a la titulación engloben los objetivos de los módulos profesionales o se acredite, mediante «certificación», una experiencia laboral de, al menos tres años, en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.
+7. Las Administraciones competentes velarán para que los profesores que imparten los módulos profesionales cumplan con los requisitos especificados y garantizar así la calidad de estas enseñanzas.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO IV
+</h5>
+        <h5 class="capitulo_tit">
+Accesos y vinculación a otros estudios, y correspondencia de módulos profesionales con las unidades de competencia
+</h5>
+        <h5 class="articulo">
+Artículo 13. Acceso a otros estudios.
+</h5>
+        <p class="parrafo">
+1. El título de Técnico en Soldadura y Calderería permite el acceso directo para cursar cualquier otro ciclo formativo de grado medio, en las condiciones de acceso que se establezcan.
+</p>
+        <p class="parrafo">
+2. El título de Técnico en Soldadura y Calderería permitirá acceder mediante prueba, con dieciocho años cumplidos, y sin perjuicio de la correspondiente exención, a todos los ciclos formativos de grado superior de la misma familia profesional y a otros ciclos formativos en los que coincida la modalidad de Bachillerato que facilite la conexión con los ciclos solicitados.
+3. El título de Técnico en Soldadura y Calderería permitirá el acceso a cualquiera de las modalidades de Bachillerato de acuerdo con lo dispuesto en el artículo 44.1 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y en el artículo 16.3 del Real Decreto 1538/2006, de 15 de diciembre.
+</p>
+        <h5 class="articulo">
+Artículo 14. Convalidaciones y exenciones.
+</h5>
+        <p class="parrafo">
+1. Las convalidaciones de módulos profesionales de los títulos de formación profesional establecidos al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, con los módulos profesionales de los títulos establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se establecen en el Anexo IV del presente real decreto.
+</p>
+        <p class="parrafo">
+2. Serán objeto de convalidación los módulos profesionales de igual denominación, contenidos, objetivos expresados como resultados de aprendizaje, criterios de evaluación y similar duración existentes. No obstante lo anterior, y de acuerdo con el artículo 45.2 del Real Decreto 1538/2006, de 15 de diciembre, quienes hubieran superado el módulo profesional de Formación y orientación laboral o el módulo profesional de Empresa e Iniciativa Emprendedora en cualquiera de los ciclos formativos correspondientes a los títulos establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación tendrán convalidados dichos módulos en cualquier otro ciclo formativo establecido al amparo de la misma ley.
+3. El módulo profesional de Formación y orientación laboral de cualquier Título de formación profesional podrá ser objeto de convalidación siempre que se cumplan los requisitos establecidos en el artículo 45 punto 3 del real decreto 1538/2006, de 15 de diciembre, que se acredite, al menos, un año de experiencia laboral, y se posea el certificado de Técnico en Prevención de Riesgos Laborales, Nivel Básico, expedido de acuerdo con lo dispuesto en el Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención de Riesgos Laborales.
+4. De acuerdo con lo establecido en el artículo 49 del Real Decreto 1538/2006, de 15 de diciembre, podrá determinarse la exención total o parcial del módulo profesional de formación en centros de trabajo por su correspondencia con la experiencia laboral, siempre que se acredite una experiencia relacionada con este ciclo formativo en los términos previstos en dicho artículo.
+</p>
+        <h5 class="articulo">
+Artículo 15. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.
+</h5>
+        <p class="parrafo">
+1. La correspondencia de las unidades de competencia con los módulos profesionales que forman las enseñanzas del título de Técnico en Soldadura y Calderería para su convalidación o exención queda determinada en el Anexo V A) de este real decreto.
+</p>
+        <p class="parrafo">
+2. La correspondencia de los módulos profesionales que forman las enseñanzas del título de Técnico en Soldadura y Calderería con las unidades de competencia para su acreditación, queda determinada en el Anexo V B) de este real decreto.
+</p>
+        <h5 class="articulo">
+Disposición adicional primera. Referencia del título en el marco europeo.
+</h5>
+        <p class="parrafo">
+Una vez establecido el marco nacional de cualificaciones, de acuerdo con las recomendaciones europeas, se determinará el nivel correspondiente de esta titulación en el marco nacional y su equivalente en el europeo.
+</p>
+        <h5 class="articulo">
+Disposición adicional segunda. Oferta a distancia del presente título.
+</h5>
+        <p class="parrafo">
+Los módulos profesionales que forman las enseñanzas de este ciclo formativo podrán ofertarse a distancia, siempre que se garantice que el alumno puede conseguir los resultados de aprendizaje de los mismos, de acuerdo con lo dispuesto en el presente real decreto. Para ello, las Administraciones educativas, en el ámbito de sus respectivas competencias, adoptarán las medidas que estimen necesarias y dictarán las instrucciones precisas.
+</p>
+        <h5 class="articulo">
+Disposición adicional tercera. Titulaciones equivalentes y vinculación con capacitaciones profesionales.
+</h5>
+        <p class="parrafo">
+1. De acuerdo con lo establecido en la disposición adicional trigesimoprimera de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, el título de Técnico Auxiliar de la Ley 14/1970, de 4 de agosto, General de Educación y Financiamiento de la Reforma Educativa, que a continuación se relaciona, tendrá los mismos efectos profesionales que el título de Técnico en Soldadura y Calderería establecido en el presente real decreto:
+Técnico Auxiliar en Construcciones Metálicas (Metal).
+</p>
+        <p class="parrafo_2">
+2. El título de Técnico en Soldadura y Calderería, establecido por el Real Decreto 1657/1994, de 22 de julio, tendrá los mismos efectos profesionales y académicos que el título de Técnico en Soldadura y Calderería establecido en el presente real decreto.
+</p>
+        <p class="parrafo">
+3. La formación establecida en este real decreto en el módulo profesional de Formación y orientación laboral capacita para llevar a cabo responsabilidades profesionales equivalentes a las que precisan las actividades de nivel básico en prevención de riesgos laborales establecidas en el Real Decreto 39/1997, de 17 de enero, por el que se aprueba el reglamento de los servicios de prevención, siempre que tenga, al menos, 45 horas lectivas.
+</p>
+        <h5 class="articulo">
+Disposición adicional cuarta. Regulación del ejercicio de la profesión.
+</h5>
+        <p class="parrafo">
+1. De conformidad con lo establecido en el Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo, los elementos recogidos en el presente real decreto no constituyen una regulación del ejercicio de profesión titulada alguna.
+</p>
+        <p class="parrafo">
+2. Asimismo, las equivalencias de titulaciones académicas establecidas en el apartado 1 de la disposición adicional tercera de este real decreto, se entenderán sin perjuicio del cumplimiento de las disposiciones que habilitan para el ejercicio de las profesiones reguladas.
+</p>
+        <h5 class="articulo">
+Disposición adicional quinta. Equivalencias a efectos de docencia en los procedimientos selectivos de ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional.
+</h5>
+        <p class="parrafo">
+Se declaran equivalentes a efectos de docencia, las titulaciones de Técnico Especialista y Técnico Superior en una especialidad de formación profesional, siempre que se acredite una experiencia docente en la misma de, al menos dos años en centros educativos públicos dependientes de la Administración educativa convocante, cumplidos a 31 de agosto de 2007.
+</p>
+        <h5 class="articulo">
+Disposición adicional sexta. Accesibilidad universal en las enseñanzas de este título.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este ciclo formativo los elementos necesarios para garantizar que las personas con discapacidad que lo cursen desarrollen las competencias incluidas en el currículo en diseño para todos.
+</p>
+        <p class="parrafo">
+Asimismo, dichas Administraciones adoptarán las medidas que estimen necesarias para que este alumnado pueda acceder y cursar dicho ciclo formativo en las condiciones establecidas en la disposición final décima de la Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.
+</p>
+        <h5 class="articulo">
+Disposición derogatoria única. Derogación de normas.
+</h5>
+        <p class="parrafo">
+Quedan derogadas todas y cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en este real decreto.
+</p>
+        <h5 class="articulo">
+Disposición final primera. Título competencial.
+</h5>
+        <p class="parrafo">
+El presente real decreto tiene carácter de norma básica al amparo de las competencias que atribuye al Estado el artículo 149.1.1.ª y 30.ª de la Constitución. Se exceptúa del carácter de norma básica el artículo 13.2.
+</p>
+        <h5 class="articulo">
+Disposición final segunda. Implantación del Título.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2009/2010. No obstante, podrán anticipar al año académico 2008/2009 la implantación de este ciclo formativo.
+</p>
+        <h5 class="articulo">
+Disposición final tercera. Entrada en vigor.
+</h5>
+        <p class="parrafo">
+El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».
+</p>
+        <p class="parrafo_2">
+Dado en Madrid, el 14 de diciembre de 2007.
+</p>
+        <p class="firma_rey">
+JUAN CARLOS R.
+</p>
+        <p class="firma_ministro">
+La Ministra de Educación y Ciencia,
+MERCEDES CABRERA CALVO-SOTELO
+</p>
+        <p class="firma_ministro">
+La Ministra de Educación y Ciencia,
+MERCEDES CABRERA CALVO-SOTELO
+Anexo I
+</p>
+        <h5 class="seccion">
+MÓDULOS PROFESIONALES
+Módulo Profesional: Interpretación gráfica
+Código: 0007
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Determina la forma y dimensiones de productos a construir, interpretando la simbología representada en los planos de fabricación.
+Criterios de evaluación:
+a) Se han reconocido los diferentes sistemas de representación gráfica.
+</p>
+        <p class="parrafo">
+b) Se han descrito los diferentes formatos de planos empleados en fabricación mecánica.
+c) Se ha interpretado el significado de las líneas representadas en el plano (aristas, ejes, auxiliares, etc.).
+d) Se ha interpretado la forma del objeto representado en las vistas o sistemas de representación gráfica.
+e) Se han identificado los cortes y secciones representados en los planos.
+f) Se han interpretado las diferentes vistas, secciones y detalles de los planos, determinando la información contenida en éstos.
+g) Se han caracterizado las formas normalizadas del objeto representado (roscas, soldaduras, entalladuras, y otros).
+</p>
+        <p class="parrafo">
+2. Identifica tolerancias de formas y dimensiones y otras características de los productos que se quieren fabricar, analizando e interpretando la información técnica contenida en los planos de fabricación.
+Criterios de evaluación:
+a) Se han identificado los elementos normalizados que formaran parte del conjunto.
+</p>
+        <p class="parrafo">
+b) Se han interpretado las dimensiones y tolerancias (dimensionales, geométricas y superficiales) de fabricación de los objetos representados.
+c) Se han identificado los materiales del objeto representado.
+d) Se han identificado los tratamientos térmicos y superficiales del objeto representado.
+e) Se han determinado los elementos de unión.
+f) Se ha valorado la influencia de los datos determinados en la calidad del producto final.
+</p>
+        <p class="parrafo">
+3. Realiza croquis de utillajes y herramientas para la ejecución de los procesos, definiendo las soluciones constructivas en cada caso.
+Criterios de evaluación:
+a) Se ha seleccionado el sistema de representación gráfica más adecuado para representar la solución constructiva.
+</p>
+        <p class="parrafo">
+b) Se han preparado los instrumentos de representación y soportes necesarios.
+c) Se ha realizado el croquis de la solución constructiva del utillaje o herramienta según las normas de representación gráfica.
+d) Se ha representado en el croquis la forma, dimensiones (cotas, tolerancias dimensionales, geométricas y superficiales), tratamientos, elementos normalizados y materiales.
+e) Se ha realizado un croquis completo de forma que permita el desarrollo y construcción del utillaje.
+f) Se han propuesto posibles mejoras de los útiles y herramientas disponibles.
+</p>
+        <p class="parrafo">
+4. Interpreta esquemas de automatización de máquinas y equipos, identificando los elementos representados en instalaciones neumáticas, hidráulicas, eléctricas, programables y no programables.
+Criterios de evaluación:
+a) Se ha interpretado la simbología utilizada para representar elementos electrónicos, eléctricos, hidráulicos y neumáticos.
+</p>
+        <p class="parrafo">
+b) Se han relacionado los componentes utilizados en automatización con los símbolos del esquema de la instalación.
+c) Se han identificado las referencias comerciales de los componentes de la instalación.
+d) Se han identificado los valores de funcionamiento de la instalación y sus tolerancias.
+e) Se han identificado las conexiones y etiquetas de conexionado de la instalación.
+f) Se han identificado los mandos de regulación del sistema.
+</p>
+        <p class="parrafo">
+Duración: 70 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Determinación de formas y dimensiones representadas en planos de fabricación:
+Interpretación de planos de fabricación.
+</p>
+        <p class="parrafo">
+Normas de dibujo industrial.
+Planos de conjunto y despiece.
+Vistas.
+Cortes y secciones.
+</p>
+        <p class="parrafo_2">
+Identificación de tolerancias de dimensiones y formas:
+</p>
+        <p class="parrafo">
+Interpretación de los símbolos utilizados en planos de fabricación.
+</p>
+        <p class="parrafo">
+Acotación.
+Representación de tolerancias dimensionales, geométricas y superficiales.
+Representación de elementos de unión.
+Representación de materiales.
+Representación de tratamientos térmicos, termoquímicos, electroquímicos.
+Representación de formas normalizadas (chavetas, roscas, guías, soldaduras y otros).
+</p>
+        <p class="parrafo_2">
+Croquización de utillajes y herramientas:
+</p>
+        <p class="parrafo">
+Técnicas de croquización a mano alzada.
+</p>
+        <p class="parrafo">
+Croquización a mano alzada de soluciones constructivas de herramientas y utillajes para procesos de fabricación.
+</p>
+        <p class="parrafo_2">
+Interpretación de esquemas de automatización:
+</p>
+        <p class="parrafo">
+Identificación de componentes en esquemas neumáticos, hidráulicos, eléctricos y programables.
+</p>
+        <p class="parrafo">
+Simbología de elementos neumáticos, hidráulicos, eléctricos, electrónicos y programables.
+Simbología de conexiones entre componentes.
+Etiquetas de conexiones.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar las funciones de la producción de construcciones metálicas.
+</p>
+        <p class="parrafo">
+La formación del módulo contribuye a alcanzar el objetivo general a) y la competencia a) del título.
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La interpretación de información gráfica y técnica incluida en los planos de conjunto o fabricación, esquemas de automatización, catálogos comerciales y cualquier otro soporte que incluya representaciones gráficas.
+</p>
+        <p class="parrafo">
+La propuesta de soluciones constructivas de elementos de sujeción y pequeños utillajes representados mediante croquis.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Trazado, corte y conformado
+Código: 0091
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Organiza su trabajo en la ejecución del trazado, corte y conformado, describiendo la secuencia de las operaciones a realizar.
+Criterios de evaluación:
+a) Se ha secuenciado de operaciones de preparación de las máquinas en función de las características del proceso a realizar.
+</p>
+        <p class="parrafo">
+b) Se han identificado las herramientas, útiles y soportes de fijación de piezas.
+c) Se han relacionado las necesidades de materiales y recursos necesarios en cada etapa.
+d) Se han explicado las medidas de seguridad exigibles en el uso de los diferentes equipos de mecanizado.
+e) Se ha determinado la recogida selectiva de residuos.
+f) Se han identificado los equipos de protección individual para cada actividad.
+g) Se han obtenido los indicadores de calidad a tener en cuenta en cada operación.
+</p>
+        <p class="parrafo_2">
+2. Prepara materiales, equipos y máquinas para trazar, cortar y conformar chapas, perfiles y tuberías, definiendo sus funciones y relacionándolas con las formas o piezas a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha identificado el material en función de sus dimensiones y calidad según las instrucciones de trabajo.
+</p>
+        <p class="parrafo">
+b) Se han identificado las máquinas, equipos, herramientas, plantillas y útiles necesarios para el trazado, corte o conformado a realizar.
+c) Se han definido los materiales, formas y dimensiones de las plantillas y útiles en función del proceso de fabricación que se vaya a emplear.
+d) Se han definido las funciones especificas de cada máquina o equipo.
+e) Se ha programado máquinas de CNC según las especificaciones del proceso, para obtener las formas o la pieza requerida.
+f) Se ha verificado por simulación en vacío la correcta ejecución del programa CNC.
+g) Se han montado y ajustado los útiles de corte según especificaciones del proceso.
+h) Se han interpretado las pautas de control a tener en cuenta en cada operación.
+i) Se ha mantenido el área de trabajo con el grado apropiado de orden y limpieza.
+j) Se ha actuado con rapidez en situaciones problemáticas.
+</p>
+        <p class="parrafo_2">
+3. Traza desarrollos de formas geométricas e intersecciones sobre chapas, perfiles comerciales y tubos, determinando las formas que se pueden construir y aplicando las técnicas de trazado.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha seleccionado el procedimiento gráfico en función de las formas y dimensiones de los desarrollos geométricos a obtener.
+</p>
+        <p class="parrafo">
+b) Se han aplicado los procedimientos gráficos para obtener desarrollos de formas geométricas (chapas, perfiles comerciales, tubos y plantillas).
+c) Se han seleccionado los instrumentos de trazar y marcar requeridos en cada caso.
+d) Se han deducido las correcciones necesarias en el trazado en función de las deformaciones que pueden sufrir los elementos en su proceso constructivo.
+e) Se ha trazado teniendo en cuenta las variables del proceso constructivo, preparación de bordes, tipo de corte, sangría del corte y criterios de máximo aprovechamiento del material.
+f) Se ha verificado que los trazados y marcados realizados cumplen con las especificaciones definidas.
+</p>
+        <p class="parrafo_2">
+4. Opera equipos y máquinas de corte térmico, tanto convencionales como de control numérico (CNC), identificando los parámetros a controlar y relacionándolos con el producto a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado los diferentes procedimientos de corte térmico en función de los resultados que se pretenden obtener.
+</p>
+        <p class="parrafo">
+b) Se han introducido los parámetros del proceso en las máquinas.
+c) Se han operado los equipos y los medios para cortar elementos de construcciones metálicas y tubería, obteniendo las distintas formas y dimensiones con la calidad requerida y cumpliendo las normas de uso.
+d) Se han aplicado las técnicas de corte térmico de elementos de construcciones metálicas y de tubería industrial.
+e) Se han corregido las desviaciones del proceso manual o, en su caso, automático, actuando sobre la máquina, herramienta o programa de CNC.
+f) Se ha verificado que las características del elemento obtenido se ajustan a las especificaciones técnicas.
+g) Se han descrito las deformaciones que se producen al aplicar técnicas de corte a distintos elementos.
+h) Se han identificado posibles defectos y, en su caso, relacionado éstos con las causas que los provocan.
+i) Se ha despejado la zona de trabajo y recogido el material y equipo empleado.
+</p>
+        <p class="parrafo_2">
+5. Opera equipos y máquinas de conformado térmico, tanto convencionales como de CNC, reconociendo los parámetros a controlar y relacionándolos con el producto a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado los diferentes procedimientos de enderezado y conformado térmico en función de los resultados que se pretenden obtener.
+</p>
+        <p class="parrafo">
+b) Se han operado los equipos y los medios para conformar térmicamente elementos de construcciones metálicas y tubería, obteniendo las distintas formas y dimensiones con la calidad requerida y cumpliendo las normas de uso.
+c) Se han introducido los parámetros del proceso en las máquinas.
+d) Se han aplicado las técnicas de conformado térmico de elementos de construcciones metálicas y de tubería industrial.
+e) Se han corregido las desviaciones del proceso manual o en su caso automático, actuando sobre la máquina, herramienta o programa de CNC:
+f) Se ha verificado que las características del elemento obtenido se ajustan a las especificaciones técnicas.
+g) Se han descrito las deformaciones que se producen al aplicar técnicas de líneas y puntos de calor a distintos elementos.
+h) Se han identificado posibles defectos y, en su caso, relacionado éstos con las causas que los provocan.
+i) Se ha despejado la zona de trabajo y recogido el material y equipo empleados.
+</p>
+        <p class="parrafo_2">
+6. Opera equipos y máquinas de conformado mecánico, tanto convencionales como CNC, identificando los parámetros a controlar y relacionándolos con el producto a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado los diferentes procedimientos de enderezado y conformado mecánico en función de los resultados que se pretenden obtener.
+</p>
+        <p class="parrafo">
+b) Se han operado los equipos y los medios para conformar mecánicamente elementos de construcciones metálicas y tubería, obteniendo las distintas formas y dimensiones con la calidad requerida y cumpliendo las normas de uso.
+c) Se han introducido los parámetros del proceso en las máquinas.
+d) Se han aplicado las técnicas de conformado mecánico de elementos de construcciones metálicas y de tubería industrial.
+e) Se han corregido las desviaciones del proceso manual o en su caso automático, actuando sobre la máquina, herramienta o programa de CNC.
+f) Se ha verificado que las características del elemento obtenido se ajustan a las especificaciones técnicas.
+g) Se han identificado posibles defectos y, en su caso, relacionado éstos con las causas que los provocan.
+h) Se ha despejado la zona de trabajo y recogido el material y equipo empleado.
+</p>
+        <p class="parrafo_2">
+7. Realiza el mantenimiento de primer nivel de las máquinas herramientas y su utillaje relacionándolo con su funcionalidad.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito las operaciones de mantenimiento de primer nivel de herramientas, máquinas y equipos.
+</p>
+        <p class="parrafo">
+b) Se han localizado los elementos sobre los que hay que actuar.
+c) Se han realizado desmontajes y montajes de elementos simples de acuerdo con el procedimiento.
+d) Se han verificado y mantenido los niveles de los lubricantes.
+e) Se han recogido residuos de acuerdo con las normas de protección ambiental.
+f) Se han registrado los controles y revisiones efectuadas para asegurar la trazabilidad de las operaciones de mantenimiento.
+g) Se ha valorado la importancia de realizar el mantenimiento de primer nivel en los tiempos establecidos.
+</p>
+        <p class="parrafo_2">
+8. Cumple las normas de prevención de riesgos laborales y de protección ambiental, identificando los riesgos asociados y las medidas y equipos para prevenirlos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han identificado los riesgos y el nivel de peligrosidad que suponen la manipulación de los distintos materiales, herramientas, útiles, máquinas y medios de transporte.
+</p>
+        <p class="parrafo">
+b) Se ha operado con las máquinas respetando las normas de seguridad.
+c) Se han identificado las causas más frecuentes de accidentes en la manipulación de materiales, herramientas, máquinas de corte y conformado.
+d) Se han descrito los elementos de seguridad (protecciones, alarmas, pasos de emergencia, entre otros) de las máquinas y los equipos de protección individual (calzado, protección ocular, indumentaria, entre otros) que se deben emplear en las distintas operaciones de trazado, corte y conformado.
+e) Se ha relacionado la manipulación de materiales, herramientas y máquinas con las medidas de seguridad y protección personal requeridos.
+f) Se han determinado las medidas de seguridad y de protección personal que se deben adoptar en la preparación y ejecución de las operaciones de trazado, corte y conformado.
+g) Se han identificado las posibles fuentes de contaminación del entorno ambiental.
+h) Se ha valorado el orden y la limpieza de instalaciones y equipos como primer factor de prevención de riesgos.
+</p>
+        <p class="parrafo_2">
+Duración: 115 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Organización del trabajo:
+Distribución de cargas de trabajo.
+</p>
+        <p class="parrafo">
+Medidas de prevención y de tratamiento de residuos.
+Calidad, normativas y catálogos.
+Planificación de las tareas.
+Valoración del orden y limpieza durante las fases del proceso.
+</p>
+        <p class="parrafo_2">
+Preparación de materiales, equipos y máquinas:
+</p>
+        <p class="parrafo">
+Interpretación de los documentos de trabajo.
+</p>
+        <p class="parrafo">
+Equipos, herramientas y útiles de trazado, corte térmico y conformado.
+Valoración de los tiempos de las distintas fases y operaciones del trabajo.
+Montaje y ajuste de las máquinas y útiles.
+Plantillas y útiles para trazado y conformado.
+Plantillas y útiles para fabricación, transporte y montaje.
+Trazado y conformado de las plantillas y útiles.
+Programación CNC.
+Manejo y uso del control numérico.
+Autoaprendizaje. Búsqueda de información. Identificación y resolución de problemas.
+</p>
+        <p class="parrafo_2">
+Trazado de desarrollos de formas geométricas:
+</p>
+        <p class="parrafo">
+Dibujo de desarrollos e intersecciones de calderería, tubería, plantillas, útiles y perfiles por los distintos procedimientos.
+</p>
+        <p class="parrafo">
+Marcado para la identificación de chapas, perfiles, tubería y elementos.
+Variables del proceso de fabricación a tener en cuenta en el trazado.
+Deformaciones producidas en el proceso constructivo y su consideración en el trazado.
+Autonomía e iniciativa personal. Propuesta de alternativas y mejoras.
+</p>
+        <p class="parrafo_2">
+Corte térmico:
+</p>
+        <p class="parrafo">
+Interpretación del proceso de trabajo y de los documentos de los equipos y máquinas.
+</p>
+        <p class="parrafo">
+Montaje y fijación de las piezas, útiles y accesorios.
+Aplicación de técnicas de corte térmico.
+Verificación de las piezas.
+Actitud ordenada y metódica en la realización de las tareas.
+</p>
+        <p class="parrafo_2">
+Conformado térmico:
+</p>
+        <p class="parrafo">
+Interpretación del proceso de trabajo y de los documentos de los equipos y máquinas.
+</p>
+        <p class="parrafo">
+Montaje y fijación de las piezas, útiles y accesorios.
+Aplicación de técnicas de conformado térmico.
+Verificación de las piezas.
+Actitud ordenada y metódica en la realización de las tareas.
+</p>
+        <p class="parrafo_2">
+Conformado mecánico:
+</p>
+        <p class="parrafo">
+Interpretación del proceso de trabajo y de los documentos de los equipos y máquinas.
+</p>
+        <p class="parrafo">
+Montaje y fijación de las piezas, útiles y accesorios.
+Aplicación de técnicas de conformado mecánico.
+Verificación de las piezas.
+Actitud ordenada y metódica en la realización de las tareas.
+</p>
+        <p class="parrafo_2">
+Mantenimiento de máquinas de mecanizado:
+</p>
+        <p class="parrafo">
+Engrases, niveles de líquido y liberación de residuos.
+</p>
+        <p class="parrafo">
+Técnicas y procedimientos para la sustitución de elementos simples.
+Plan de mantenimiento y documentos de registro.
+Planificación de la actividad.
+</p>
+        <p class="parrafo_2">
+Prevención de riesgos laborales y protección ambiental:
+</p>
+        <p class="parrafo">
+Determinación de las medidas de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+Prevención de riesgos laborales en las operaciones de trazado, corte y conformado.
+Factores físicos del entorno de trabajo.
+Factores químicos del entorno de trabajo.
+Sistemas de seguridad aplicados a las máquinas de trazado, corte y conformado.
+Equipos de protección individual.
+Cumplimiento de la normativa de prevención de riesgos laborales.
+Cumplimiento de la normativa de protección ambiental.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar la función de producción.
+</p>
+        <p class="parrafo">
+La función de producción incluye aspectos como:
+</p>
+        <p class="parrafo">
+La preparación de materiales, máquinas, equipos y herramientas.
+</p>
+        <p class="parrafo">
+El trazado en chapas, perfiles y tubería.
+La ejecución del corte térmico y el conformado con equipos y herramientas manuales, máquinas convencionales y máquinas con control numérico.
+La fabricación de plantillas y útiles para construcciones metálicas.
+El mantenimiento de usuario o de primer nivel.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Las fases previas a la ejecución del corte y conformado analizando los sistemas de sujeción en función del tipo de piezas y mecanizado, y realizando operaciones de mantenimiento.
+</p>
+        <p class="parrafo">
+El trazado de referencias para el corte o conformado desarrollando las figuras geométricas e intersecciones.
+</p>
+        <p class="parrafo">
+La elaboración de plantillas analizando el proceso de fabricación y proponiendo soluciones constructivas.
+</p>
+        <p class="parrafo">
+La ejecución de operaciones de corte y conformado, analizando el proceso a realizar y la calidad del producto a obtener y en las que se deben observar actuaciones relativas a:
+</p>
+        <p class="parrafo">
+La aplicación de las medidas de seguridad y la utilización de los equipos de protección individual en la ejecución operativa.
+</p>
+        <p class="parrafo">
+La aplicación de criterios de calidad en cada fase del proceso.
+La aplicación de la normativa de Protección Ambiental relacionadas con los residuos, aspectos contaminantes, tratamiento de los mismos.
+La detección de fallos o desajustes en la ejecución de las fases del proceso mediante la verificación y valoración del producto obtenido y reparación de útiles cuando proceda.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales b), c), d), k) y las competencias a), b), c), d), e), k).
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+Operaciones de fabricación y reparación de elementos de calderería, carpintería y estructuras metálicas, plantillas y utillajes.
+</p>
+        <p class="parrafo">
+Operaciones de elaboración de tuberías y accesorios.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Mecanizado
+Código: 0092
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Organiza su trabajo en la ejecución del mecanizado, describiendo la secuencia de las operaciones a realizar.
+Criterios de evaluación:
+a) Se ha identificado la secuencia de operaciones de preparación de las máquinas en función de las características del proceso a realizar.
+</p>
+        <p class="parrafo">
+b) Se han identificado las herramientas, útiles y soportes de fijación de piezas.
+c) Se han relacionado las necesidades de materiales y recursos necesarios en cada etapa.
+</p>
+        <p class="firma_rey">
+%La Ministra de Educación y Ciencia, MERCEDES CABRERA CALVO-SOTELO
+d) Se han explicado las medidas de seguridad exigibles en el uso de los diferentes equipos de mecanizado.
+e) Se ha determinado la recogida selectiva de residuos.
+f) Se han enumerado los equipos de protección individual para cada actividad.
+g) Se han obtenido los indicadores de calidad a tener en cuenta en cada operación.
+</p>
+        <p class="parrafo_2">
+2.  Prepara materiales, equipos, herramientas y elementos de protección, identificando los parámetros que se han de ajustar y su relación con las características del producto a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado las herramientas o los utillajes en función de las características de la operación.
+</p>
+        <p class="parrafo">
+b) Se han descrito los distintos componentes que forman un equipo de mecanizado, así como los útiles y accesorios, la función de cada uno de ellos y la interrelación de los mismos.
+c) Se han montado las herramientas, útiles y accesorios de las máquinas.
+d) Se han introducido los parámetros del proceso de mecanizado en la máquina.
+e) Se ha montado la pieza sobre el utillaje con la precisión exigida.
+f) Se ha preparado el área de trabajo con el grado apropiado de orden y limpieza.
+g) Se ha actuado con rapidez en situaciones problemáticas.
+</p>
+        <p class="parrafo_2">
+3. Realiza operaciones manuales de mecanizado, relacionando los procedimientos con el producto a obtener y aplicando las técnicas operativas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito los procedimientos para obtener piezas por mecanizado.
+</p>
+        <p class="parrafo">
+b) Se ha elegido el equipo de acuerdo con las características del material y exigencias requeridas.
+c) Se ha aplicado la técnica operativa necesaria para ejecutar el proceso, obteniendo la pieza definida, con la calidad requerida.
+d) Se han comprobado las características de las piezas mecanizadas.
+e) Se han analizado las diferencias entre el proceso definido y el realizado.
+f) Se han identificado las deficiencias debidas a las herramientas, a las condiciones de corte y al material.
+g) Se ha mantenido una actitud de atención, interés, meticulosidad, orden y responsabilidad durante la realización de las tareas.
+</p>
+        <p class="parrafo_2">
+4. Opera máquinas convencionales y de control numérico para el mecanizado, relacionando su funcionamiento y las instrucciones de programación con las condiciones del proceso y las características del producto a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han introducido los datos de las herramientas y los traslados de origen.
+</p>
+        <p class="parrafo">
+b) Se han distribuido los desarrollos sobre el material siguiendo el criterio de máximo aprovechamiento de éste.
+c) Se han introducido los diferentes parámetros de corte (velocidad, espesor, avance, entre otros).
+d) Se ha verificado el programa simulando el mecanizado en el ordenador.
+e) Se ha verificado por simulación en vacío la correcta ejecución del programa.
+f) Se han ajustado las desviaciones.
+g) Se ha guardado el programa en la estructura de archivos generada.
+h) Se ha mostrado una actitud responsable e interés por la mejora del proceso.
+i) Se ha operado con equipos de mecanizado, utilizando las protecciones personales y de entorno requeridas.
+</p>
+        <p class="parrafo_2">
+5. Realiza el mantenimiento de primer nivel de las máquinas, equipos y herramientas, relacionándolo con su funcionalidad.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito las operaciones de mantenimiento de primer nivel de herramientas, máquinas y equipos.
+</p>
+        <p class="parrafo">
+b) Se han localizado los elementos sobre los que hay que actuar.
+c) Se han realizado desmontajes y montajes de elementos simples de acuerdo con el procedimiento.
+d) Se han verificado y mantenido los niveles de los lubricantes.
+e) Se han recogido residuos de acuerdo con las normas de protección ambiental.
+f) Se han registrado los controles y revisiones efectuadas para asegurar la trazabilidad de las operaciones de mantenimiento.
+g) Se ha valorado la importancia de realizar el mantenimiento de primer nivel en los tiempos establecidos.
+</p>
+        <p class="parrafo_2">
+6. Cumple las normas de prevención de riesgos laborales y de protección ambiental, identificando los riesgos asociados y las medidas y equipos para prevenirlos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han identificado los riesgos y el nivel de peligrosidad que suponen la manipulación de los distintos materiales, herramientas, útiles, máquinas y medios de transporte.
+</p>
+        <p class="parrafo">
+b) Se ha operado con las máquinas respetando las normas de seguridad.
+c) Se han identificado las causas más frecuentes de accidentes en la manipulación de materiales, herramientas, y máquinas de mecanizado.
+d) Se han descrito los elementos de seguridad (protecciones, alarmas, pasos de emergencia, entre otros) de las máquinas y los equipos de protección individual (calzado, protección ocular, indumentaria, entre otros) que se deben emplear en las distintas operaciones de mecanizado.
+e) Se ha relacionado la manipulación de materiales, herramientas y máquinas con las medidas de seguridad y protección personal requeridos.
+f) Se han determinado las medidas de seguridad y de protección personal que se deben adoptar en la preparación y ejecución de las operaciones de mecanizado.
+g) Se han identificado las posibles fuentes de contaminación del entorno ambiental.
+h) Se ha valorado el orden y la limpieza de instalaciones y equipos como primer factor de prevención de riesgos.
+</p>
+        <p class="parrafo_2">
+Duración: 145 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Organización del trabajo:
+Relación del proceso con los medios y máquinas.
+</p>
+        <p class="parrafo">
+Distribución de cargas de trabajo.
+Medidas de prevención y de tratamiento de residuos.
+Calidad, normativas y catálogos.
+Planificación de las tareas.
+Reconocimiento y valoración de las técnicas de organización.
+</p>
+        <p class="parrafo_2">
+Preparación de materiales, equipos y máquinas:
+</p>
+        <p class="parrafo">
+Materiales normalizados: clasificación y codificación y sus condiciones de mecanizado.
+</p>
+        <p class="parrafo">
+Interpretación de los documentos de trabajo.
+Características de las máquinas utilizadas en mecanizado.
+Equipos, herramientas y útiles de mecanizado.
+Montaje y ajuste de las máquinas y útiles.
+Valoración del orden y limpieza durante las fases del proceso.
+Identificación y resolución de problemas.
+Autoaprendizaje.
+</p>
+        <p class="parrafo_2">
+Mecanizado con herramientas manuales:
+</p>
+        <p class="parrafo">
+Características y tipos de herramientas.
+</p>
+        <p class="parrafo">
+Valoración de las normas de utilización.
+Identificación de los útiles y herramientas más empleados en el taller.
+Operaciones de mecanizado manual:
+</p>
+        <p class="parrafo">
+Limado.
+</p>
+        <p class="parrafo">
+Cincelado.
+Taladrado.
+Escariado.
+Roscado.
+Remachado.
+Punzonado.
+Chaflanado.
+</p>
+        <p class="parrafo_2">
+Mecanizado con máquinas herramientas:
+</p>
+        <p class="parrafo">
+Equipos y medios empleados en operaciones de corte mecánico.
+</p>
+        <p class="parrafo">
+Aplicación de diferentes técnicas operativas de corte mecánico.
+Seguridad de uso y aplicable a las distintas operaciones de corte.
+Análisis de los defectos típicos del corte mecánico y sus causas.
+Realización de ajustes y reglajes de la maquinaria.
+Hábitos de orden y limpieza en el uso de los materiales, herramientas y equipos, atendiendo a los criterios de economía, eficacia y seguridad.
+Corte de línea recta, circular de todas las formas comerciales.
+Programación CNC.
+Lenguajes de programación de control numérico.
+Simulación de programas.
+Manejo y uso del control numérico.
+Actitud ordenada y metódica en la realización de las tareas.
+</p>
+        <p class="parrafo_2">
+Mantenimiento de primer nivel de los equipos y medios empleados en operaciones de mecanizado:
+</p>
+        <p class="parrafo">
+Engrases, niveles de líquido y liberación de residuos.
+</p>
+        <p class="parrafo">
+Técnicas y procedimientos para la sustitución de elementos simples.
+Plan de mantenimiento y documentos de registro.
+Valoración del orden y limpieza en la ejecución de tareas.
+Planificación de la actividad.
+Participación solidaria en los trabajos de equipo.
+</p>
+        <p class="parrafo_2">
+Prevención de riesgos laborales y protección ambiental:
+</p>
+        <p class="parrafo">
+Identificación de riesgos.
+</p>
+        <p class="parrafo">
+Determinación de las medidas de prevención de riesgos laborales.
+Prevención de riesgos laborales en las operaciones de mecanizado.
+Factores físicos del entorno de trabajo.
+Factores químicos del entorno de trabajo.
+Sistemas de seguridad aplicados a las máquinas de mecanizado.
+Equipos de protección individual.
+Cumplimiento de la normativa de prevención de riesgos laborales.
+Cumplimiento de la normativa de protección ambiental.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar la función de producción.
+</p>
+        <p class="parrafo">
+La función de producción incluye aspectos como:
+</p>
+        <p class="parrafo">
+La preparación de materiales, equipos, herramientas y medios auxiliares de producción.
+</p>
+        <p class="parrafo">
+La ejecución del mecanizado de elementos en las instalaciones de tuberías y de construcciones y carpintería metálica:
+</p>
+        <p class="parrafo">
+M</p>
+        <p class="parrafo">
+mediante operaciones manuales de mecanizado;
+</p>
+        <p class="parrafo">
+O</p>
+        <p class="parrafo">
+operando máquinas convencionales y de control numérico.
+</p>
+        <p class="parrafo_2">
+La realización del mantenimiento de usuario de primer nivel.
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+La preparación de materiales, equipos, herramientas y medios auxiliares de producción.
+</p>
+        <p class="parrafo">
+La ejecución del mecanizado de elementos en las instalaciones de tuberías y de construcciones y carpintería metálica:
+</p>
+        <p class="parrafo">
+M</p>
+        <p class="parrafo">
+mediante operaciones básicas de mecanizado;
+</p>
+        <p class="parrafo">
+P</p>
+        <p class="parrafo">
+programando y operando máquinas de control numérico.
+</p>
+        <p class="parrafo_2">
+La realización del mantenimiento de usuario de primer nivel.
+La formación del módulo contribuye a alcanzar los objetivos generales b), c), d), e), k), l) y las competencias a), b), c), e), j), k) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+Las fases previas a la ejecución del mecanizado analizando medios y materiales en función del tipo de piezas a mecanizar y realizando operaciones de mantenimiento.
+</p>
+        <p class="parrafo">
+La ejecución de operaciones básicas de mecanizado y corte mecánico analizando el proceso a realizar y la calidad del producto a obtener, en las que se deben observar actuaciones relativas a:
+</p>
+        <p class="parrafo">
+La aplicación de las medidas de seguridad y la utilización de los EPI`s en la ejecución operativa.
+</p>
+        <p class="parrafo_2">
+La aplicación de criterios de calidad en cada fase del proceso, detectando fallos o desajustes en la ejecución de las fases del proceso mediante la verificación y valoración del producto obtenido.
+</p>
+        <p class="parrafo">
+La aplicación de la normativa de Protección Ambiental, relacionada con los residuos, aspectos contaminantes y tratamientos de los mismos.
+El manejo de herramientas manuales para el mecanizado.
+Operar con máquinas automáticas de control numérico, modificando sus parámetros.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Soldadura en atmósfera natural
+Código: 0093
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Organiza su trabajo en la ejecución de la soldadura, recargue y proyección analizando la hoja de procesos o el procedimiento correspondiente y elaborando la documentación necesaria.
+Criterios de evaluación:
+a) Se ha identificado la secuencia de operaciones de preparación de los equipos.
+</p>
+        <p class="parrafo">
+b) Se han identificado las herramientas, útiles y soportes de fijación de piezas.
+c) Se han relacionado las necesidades de materiales y recursos necesarios.
+d) Se han establecido las medidas de seguridad para cada fase.
+e) Se ha determinado la recogida selectiva de residuos.
+f) Se han enumerado los equipos de protección individual para cada actividad.
+g) Se han obtenido los indicadores de calidad a tener en cuenta en cada operación.
+</p>
+        <p class="parrafo_2">
+2. Prepara los equipos de soldeo por oxigás, electrodo y resistencia así como los de proyección por oxigás, identificando los parámetros, gases y combustibles que se han de regular y su relación con las características del producto a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado y preparado los equipos y accesorios en función de las características de la operación.
+</p>
+        <p class="parrafo">
+b) Se han seleccionado y regulado los gases teniendo en cuenta los materiales sobre los que se va a proyectar.
+c) Se han seleccionado y mantenido los consumibles según sus funciones y materiales a soldar, recargar y proyectar.
+d) Se han preparado los bordes y superficies según las características y dimensiones de los materiales y el procedimiento de soldeo.
+e) Se ha identificado el comportamiento de los metales frente al soldeo, recargue o proyección.
+f) Se ha aplicado o calculado la temperatura de precalentamiento considerando las características del material o las especificaciones técnicas.
+g) Se ha realizado el punteado de los materiales teniendo en cuenta sus características físicas.
+h) Se ha montado la pieza sobre soportes garantizando un apoyo y sujeción correcto y evitando deformaciones posteriores.
+i) Se ha actuado con rapidez en situaciones problemáticas.
+j) Se ha mantenido el área de trabajo con el grado apropiado de orden y limpieza.
+</p>
+        <p class="parrafo_2">
+3. Opera con equipos de soldeo por oxigás, electrodo y resistencia así como los de proyección por oxigás de forma manual, relacionando su funcionamiento con las condiciones del proceso y las características del producto final.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha descrito los procedimientos característicos de soldeo, recargue y proyección.
+</p>
+        <p class="parrafo">
+b) Se han introducido los parámetros de soldeo, recargue o proyección en los equipos.
+c) Se ha aplicado la técnica operatoria así como la secuencia de soldeo necesaria para ejecutar el proceso, teniendo en cuenta temperatura entre pasadas, velocidad de enfriamiento y tratamientos postsoldeo.
+d) Se ha comprobado que las soldaduras, recargues y proyecciones y la pieza obtenida se ajustan a lo especificado en la documentación técnica.
+e) Se han identificado los defectos de la soldadura.
+f) Se han corregido los defectos de soldadura aplicando las técnicas correspondientes.
+g) Se han identificado las deficiencias debidas a la preparación, equipo, condiciones, parámetros de soldeo o proyección o al material de aporte como base.
+h) Se han corregido las desviaciones del proceso actuando sobre los equipos, parámetros y técnica operatoria.
+i) Se ha mantenido una actitud ordenada y metódica.
+</p>
+        <p class="parrafo_2">
+4. Realiza el mantenimiento de primer nivel de los equipos de soldeo, recargue y sus accesorios, relacionándolo con su funcionalidad.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito las operaciones de mantenimiento de primer nivel de herramientas, máquinas y equipos de soldadura y proyección.
+</p>
+        <p class="parrafo">
+b) Se han localizado los elementos sobre los que hay que actuar.
+c) Se han realizado desmontajes y montajes de elementos simples de acuerdo con los procedimientos.
+d) Se han recogido residuos de acuerdo con las normas de protección ambiental.
+e) Se han registrado los controles y revisiones efectuadas para asegurar la trazabilidad de las operaciones de mantenimiento.
+f) Se ha valorado la importancia de realizar el mantenimiento de primer nivel en los tiempos establecidos.
+</p>
+        <p class="parrafo_2">
+5. Cumple las normas de prevención de riesgos laborales y de protección ambiental, identificando los riesgos asociados y las medidas y equipos para prevenirlos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han identificado los riesgos y el nivel de peligrosidad que supone la manipulación de los distintos materiales, herramientas, útiles, máquinas y medios de transporte.
+</p>
+        <p class="parrafo">
+b) Se ha operado con las máquinas y equipos respetando las normas de seguridad.
+c) Se han identificado las causas más frecuentes de accidentes en la manipulación de materiales, herramientas, máquinas de soldadura y proyección.
+d) Se han descrito los elementos de seguridad (protecciones, alarmas, pasos de emergencia, entre otros) de las máquinas y los equipos de protección individual (calzado, protección ocular, indumentaria, entre otros) que se deben emplear en las distintas operaciones de soldadura y proyección.
+e) Se ha relacionado la manipulación de materiales, herramientas y máquinas con las medidas de seguridad y protección personal requeridos.
+f) Se han determinado las medidas de seguridad y de protección personal que se deben adoptar en la preparación y ejecución de las operaciones de soldadura y proyección.
+g) Se han identificado las posibles fuentes de contaminación del entorno ambiental.
+h) Se han valorado el orden y la limpieza de instalaciones y equipos como primer factor de prevención de riesgos.
+</p>
+        <p class="parrafo_2">
+Duración: 155 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Organización del trabajo:
+Distribución de cargas de trabajo.
+</p>
+        <p class="parrafo">
+Medidas de prevención y de tratamiento de residuos.
+Calidad, normativas y catálogos.
+Planificación de las tareas.
+Reconocimiento y valoración de las técnicas de organización.
+</p>
+        <p class="parrafo_2">
+Preparación de máquinas, equipos, utillajes y herramientas:
+</p>
+        <p class="parrafo">
+Gases, materiales base, de aporte y equipos de soldeo y proyección.
+</p>
+        <p class="parrafo">
+Elementos y mandos de los equipos de soldeo y proyección.
+Preparación de los equipos de soldeo y proyección.
+Preparación de borde, limpieza y punteado de piezas.
+Temperaturas de precalentamiento. Cálculo.
+Montaje de piezas, herramientas, utillajes y accesorios de mecanizado.
+Valoración del orden y limpieza durante las fases del proceso.
+</p>
+        <p class="parrafo_2">
+Soldadura en atmósfera natural y proyección:
+</p>
+        <p class="parrafo">
+Funcionamiento de las máquinas de soldadura y proyección.
+</p>
+        <p class="parrafo">
+Técnicas de soldeo y proyección.
+Parámetros de soldeo y proyección.
+Útiles de verificación y medición en función de la medida o aspecto a comprobar.
+Técnicas operativas de soldadura y proyección.
+Verificación de piezas.
+Corrección de las desviaciones.
+Actitud ordenada y metódica en la realización de las tareas.
+</p>
+        <p class="parrafo_2">
+Mantenimiento de máquinas de soldadura y proyección:
+</p>
+        <p class="parrafo">
+Limpieza, presión de gases y liberación de residuos.
+</p>
+        <p class="parrafo">
+Revisión de conexiones eléctricas y de gases.
+Comprobación de sistemas de seguridad.
+Plan de mantenimiento y documentos de registro.
+Técnicas y procedimientos para la sustitución de elementos simples.
+Valoración del orden y limpieza en la ejecución de tareas.
+Participación solidaria en los trabajos de equipo.
+</p>
+        <p class="parrafo_2">
+Prevención de Riesgos Laborales y Protección Ambiental:
+</p>
+        <p class="parrafo">
+Determinación de las medidas de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+Prevención de Riesgos Laborales en las operaciones soldadura y proyección.
+Factores físicos del entorno de trabajo.
+Factores químicos del entorno de trabajo.
+Sistemas de seguridad aplicados a las máquinas de soldadura y proyección.
+Equipos de protección individual.
+Cumplimiento de la normativa de prevención de riesgos laborales.
+Cumplimiento de la normativa de protección ambiental.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar la función de producción.
+</p>
+        <p class="parrafo">
+La función de producción incluye aspectos como:
+</p>
+        <p class="parrafo">
+La preparación de equipos de soldeo y recargue.
+</p>
+        <p class="parrafo">
+La puesta a punto de máquinas.
+La ejecución de procesos de soldadura, recargue y proyección por arco y llama.
+El mantenimiento de usuario o de primer nivel.
+</p>
+        <p class="parrafo">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+%La Ministra de Educación y Ciencia,$ME%La Ministra de Educación y Ciencia,$ME%La Ministra de Educación y Ciencia,$ME%La Ministra de Educación y Ciencia,$MERCEDES CABRERA CALVO-SOTELOEl montaje de uniones fijas.
+La formación del módulo contribuye a alcanzar los objetivos generales b), f), g), k), l), m) y las competencias a), b), f), h), i), k) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La organización y secuenciación de las actividades de trabajo a realizar a partir del análisis de la hoja de procesos.
+</p>
+        <p class="parrafo">
+La ejecución de operaciones de soldaduras, recargues y proyecciones de productos analizando el proceso a realizar y la calidad del producto a obtener, en las que se deben observar actuaciones relativas a:
+</p>
+        <p class="parrafo">
+La aplicación de las medidas de seguridad y aplicación de los equipos de protección individual en la ejecución operativa.
+</p>
+        <p class="parrafo">
+La aplicación de criterios de calidad en cada fase del proceso.
+La aplicación de la normativa de Protección Ambiental relacionadas con los residuos, aspectos contaminantes, tratamiento de los mismos.
+La detección de fallos o desajustes en la ejecución de las fases del proceso mediante la verificación y valoración del producto obtenido.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Soldadura en atmósfera protegida
+Código: 0094
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Organiza su trabajo en la ejecución de la soldadura, recargue y proyección analizando la hoja de procesos o el procedimiento correspondiente y elaborando la documentación necesaria.
+Criterios de evaluación:
+a) Se ha identificado la secuencia de operaciones de preparación de los equipos.
+</p>
+        <p class="parrafo">
+b) Se han identificado las herramientas, útiles y soportes de fijación de piezas.
+c) Se han relacionado las necesidades de materiales y recursos necesarios.
+d) Se han establecido las medidas de seguridad para cada fase.
+e) Se ha determinado la recogida selectiva de residuos.
+f) Se han enumerado los equipos de protección individual para cada actividad.
+g) Se han obtenido los indicadores de calidad a tener en cuenta en cada operación.
+</p>
+        <p class="parrafo_2">
+2. Prepara los equipos de soldeo por TIG, MAG/MIG, así como los de proyección por arco, identificando los parámetros y gases que se han de regular y su relación con las características del producto a obtener.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado y preparado los equipos y accesorios en función de las características de la operación.
+</p>
+        <p class="parrafo">
+b) Se han seleccionado y regulado los gases teniendo en cuenta los materiales a soldar y proyectar.
+c) Se han seleccionado y mantenido los consumibles según sus funciones y materiales a soldar, recargar y proyectar.
+d) Se ha preparado los bordes y superficies según las características y dimensiones de los materiales y el procedimiento de soldeo.
+e) Se ha seleccionado el soporte en el reverso teniendo en cuenta la preparación de bordes.
+f) Se ha identificado el comportamiento de los metales frente al soldeo y recargue.
+g) Se han seleccionado los fluxes teniendo en cuenta los materiales a soldar.
+h) Se ha aplicado o calculado la temperatura de precalentamiento considerando las características del material o las especificaciones técnicas.
+i) Se ha realizado el punteado de los materiales teniendo en cuenta sus características físicas.
+j) Se ha montado la pieza sobre soportes garantizando un apoyo y sujeción correcto y evitando deformaciones posteriores.
+k) Se ha actuado con rapidez en situaciones problemáticas.
+l) Se ha mantenido el área de trabajo con el grado apropiado de orden y limpieza.
+</p>
+        <p class="parrafo_2">
+3. Programa robots de soldadura, analizando las especificaciones del proceso y los requerimientos del producto.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado, preparado y montado las herramientas, útiles y soportes de fijación de piezas.
+</p>
+        <p class="parrafo">
+b) Se ha seleccionado la forma de trabajo del robot en función del proceso de trabajo.
+c) Se ha programado e introducido los programas en función del tipo de soldadura, material base y consumible.
+d) Se ha manipulado el robot en los distintos modo de funcionamiento.
+e) Se ha simulado un ciclo de vacío comprobando la posición de la pieza y la trayectoria prefijada del electrodo.
+f) Se han analizado los errores del robot así como las anomalías.
+g) Se ha comprobado que las trayectorias del robot no generan colisiones con la pieza.
+h) Se ha mantenido el área de trabajo con el grado apropiado de orden y limpieza.
+</p>
+        <p class="parrafo_2">
+4. Opera con equipos de soldeo por TIG, MAG/MIG, así como con los de proyección por arco de forma manual, relacionando su funcionamiento con las condiciones del proceso y las características del producto final.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han introducido los parámetros de soldeo, recargue y proyección en los equipos.
+</p>
+        <p class="parrafo">
+b) Se ha aplicado la técnica operatoria así como la secuencia de soldeo necesaria para ejecutar el proceso, teniendo en cuenta temperatura entre pasadas, velocidad de enfriamiento y tratamientos postsoldeo.
+c) Se ha controlado la ejecución del soldeo con robot o carros automáticos.
+d) Se ha comprobado si las soldaduras efectuadas cumplen las normas de calidad especificadas en su campo, en cuanto a calidad superficial, dimensión, mordeduras y limpieza.
+e) Se han identificado los defectos de soldeo y reparado para conseguir lo indicado en la documentación técnica.
+f) Se ha comprobado que las soldaduras, recargues, proyecciones y piezas se ajustan a lo especificado en la documentación técnica.
+g) Se ha comprobado si las deformaciones producidas por el soldeo una vez aplicado el tratamiento se ajustan a lo especificado en la documentación técnica.
+h) Se han identificado las deficiencias debidas a la preparación, equipo, condiciones, parámetros de soldeo.
+i) Se han corregido las desviaciones del proceso actuando sobre los equipos, parámetros y técnicas operativas.
+j) Se ha mantenido una actitud de respecto a las normas y procedimientos de seguridad y calidad.
+</p>
+        <p class="parrafo_2">
+5. Opera con equipos de soldeo por arco sumergido (SAW) relacionando su funcionamiento con las condiciones del proceso y las características del producto final.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito los procedimientos característicos de soldeo.
+</p>
+        <p class="parrafo">
+b) Se ha aplicado la técnica operatoria así como la secuencia de soldeo necesaria para ejecutar el proceso, teniendo en cuenta temperatura entre pasadas, velocidad de enfriamiento y tratamientos postsoldeo.
+c) Se ha controlado la ejecución del soldeo con carro automático.
+d) Se ha obtenido la pieza soldada definida en el proceso.
+e) Se ha comprobado si las soldaduras efectuadas cumplen las normas de calidad especificadas en su campo, en cuanto a calidad superficial, dimensión, mordeduras y limpieza.
+f) Se han identificado los defectos de soldeo y reparado para conseguir lo indicado en la documentación técnica.
+g) Se ha comprobado si las deformaciones producidas por el soldeo una vez aplicado el tratamiento se ajustan a lo especificado en la documentación técnica.
+h) Se ha discernido si las deficiencias son debidas a la preparación, equipo, condiciones, parámetros de soldeo o al material de aporte como base.
+i) Se han corregido las desviaciones del proceso actuando sobre los equipos y parámetros.
+j) Se ha mantenido una actitud de respecto a las normas y procedimientos de seguridad y calidad.
+</p>
+        <p class="parrafo_2">
+6. Realiza el mantenimiento de primer nivel de los equipos de soldeo, robot, recargue, proyección y sus accesorios, relacionándolo con su funcionalidad.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito las operaciones de mantenimiento de primer nivel de herramientas, máquinas y equipos de soldadura y proyección.
+</p>
+        <p class="parrafo">
+b) Se han localizado los elementos sobre los que hay que actuar.
+c) Se han realizado desmontajes y montajes de elementos simples de acuerdo con el procedimiento.
+d) Se han recogido residuos de acuerdo a las normas de protección ambiental.
+e) Se han registrado los controles y revisiones efectuadas para asegurar la trazabilidad de las operaciones de mantenimiento.
+f) Se ha valorado la importancia de realizar el mantenimiento de primer nivel en los tiempos establecidos.
+</p>
+        <p class="parrafo_2">
+7. Cumple las normas de prevención de riesgos laborales y de protección ambiental, identificando los riesgos asociados y las medidas y equipos para prevenirlos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han identificado los riesgos y el nivel de peligrosidad que supone la manipulación de los distintos materiales, herramientas, útiles, máquinas y medios de transporte.
+</p>
+        <p class="parrafo">
+b) Se han operado las máquinas y equipos respetando las normas de seguridad.
+c) Se han identificado las causas más frecuentes de accidentes en la manipulación de materiales, herramientas, máquinas de soldadura y proyección.
+d) Se han descrito los elementos de seguridad (protecciones, alarmas, pasos de emergencia, entre otros) de las máquinas y los equipos de protección individual (calzado, protección ocular, indumentaria, entre otras) que se deben emplear en las distintas operaciones de soldadura y proyección.
+e) Se ha relacionado la manipulación de materiales, herramientas y máquinas con las medidas de seguridad y protección personal requeridos.
+f) Se han determinado las medidas de seguridad y de protección personal que se deben adoptar en la preparación y ejecución de las operaciones de soldadura y proyección.
+g) Se han identificado las posibles fuentes de contaminación del entorno ambiental.
+h) Se han valorado el orden y la limpieza de instalaciones y equipos como primer factor de prevención de riesgos.
+</p>
+        <p class="parrafo_2">
+Duración: 125 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Organización del trabajo:
+Relación del proceso con los medios y máquinas.
+</p>
+        <p class="parrafo">
+Distribución de cargas de trabajo.
+Medidas de prevención y de tratamiento de residuos.
+Calidad, normativas y catálogos.
+</p>
+        <p class="parrafo_2">
+Preparación de máquinas, equipos, utillajes y herramientas:
+</p>
+        <p class="parrafo">
+Gases, materiales base, aporte, fluxes y equipos de soldeo y proyección.
+</p>
+        <p class="parrafo">
+Elementos y mandos de los equipos de soldeo y proyección.
+Preparación de los equipos de soldeo y proyección.
+Preparación de borde, limpieza y punteado de piezas.
+Temperaturas de Precalentamiento. Cálculo.
+Montaje de piezas, herramientas, utillajes y accesorios de mecanizado.
+Homologación.
+</p>
+        <p class="parrafo_2">
+Programación de robot para soldadura:
+</p>
+        <p class="parrafo">
+Funcionamiento de los robots de soldadura.
+</p>
+        <p class="parrafo">
+Formas de trabajo.
+Lenguajes de programación.
+Técnicas de programación.
+Técnicas de soldeo.
+Parámetros de soldeo.
+Útiles de verificación y medición en función de la medida o aspecto a comprobar.
+Técnicas operativas de soldadura.
+Verificación de piezas.
+Corrección de las desviaciones del proceso.
+</p>
+        <p class="parrafo_2">
+Soldadura en atmósfera protegida y proyección (TIG, MAG/MIG, Proyección por arco):
+</p>
+        <p class="parrafo">
+Funcionamiento de las máquinas de soldadura y proyección.
+</p>
+        <p class="parrafo">
+Métodos de transferencia de materiales en soldadura y proyección.
+Parámetros de soldeo y proyección.
+Útiles de verificación y medición en función de la medida o aspecto a comprobar.
+Técnicas operativas de soldadura y proyección.
+Verificación de piezas.
+Corrección de las desviaciones del proceso.
+</p>
+        <p class="parrafo_2">
+Soldadura por arco sumergido (SAW):
+</p>
+        <p class="parrafo">
+Equipos de soldeo.
+</p>
+        <p class="parrafo">
+Parámetros de soldeo.
+Productos de aporte.
+Fluxes.
+Técnicas operativas de soldadura.
+Verificación de piezas.
+Corrección de las desviaciones del proceso.
+</p>
+        <p class="parrafo_2">
+Mantenimiento de máquinas de soldadura y proyección:
+</p>
+        <p class="parrafo">
+Limpieza, presión de gases y liberación de residuos.
+</p>
+        <p class="parrafo">
+Revisión de conexiones eléctricas y de gases.
+Comprobación de sistemas de seguridad.
+Plan de mantenimiento y documentos de registro.
+Técnicas y procedimientos para la sustitución de elementos simples.
+Valoración del orden y limpieza en la ejecución de tareas.
+Planificación de la actividad.
+Participación solidaria en los trabajos de equipo.
+</p>
+        <p class="parrafo_2">
+Prevención de Riesgos Laborales y Protección Ambiental:
+</p>
+        <p class="parrafo">
+Determinación de las medidas de Prevención de Riesgos Laborales.
+</p>
+        <p class="parrafo">
+Prevención de Riesgos Laborales en las operaciones soldadura y proyección.
+Factores físicos del entorno de trabajo.
+Factores químicos del entorno de trabajo.
+Sistemas de seguridad aplicados a las máquinas de soldadura y proyección.
+Equipos de protección individual.
+Cumplimiento de la normativa de prevención de riesgos laborales.
+Cumplimiento de la normativa de protección ambiental.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar la función de producción.
+</p>
+        <p class="parrafo">
+La función de producción incluye aspectos como:
+</p>
+        <p class="parrafo">
+La preparación de equipos de soldeo y recargue.
+</p>
+        <p class="parrafo">
+La puesta a punto de máquinas.
+La ejecución de procesos de soldadura, recargue y proyección por arco.
+El mantenimiento de usuario o de primer nivel.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+El montaje de uniones fijas.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales b), c), f), g), k), l), m) y las competencias b), h), k), l), n) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La organización y secuenciación de las actividades de trabajo a realizar a partir del análisis de la hoja de procesos.
+</p>
+        <p class="parrafo">
+La ejecución de operaciones de soldaduras, recargues y proyecciones de productos analizando el proceso a realizar y la calidad del producto a obtener, en las que se deben observar actuaciones relativas a:
+</p>
+        <p class="parrafo">
+La aplicación de las medidas de seguridad y aplicación de los equipos de protección individual en la ejecución operativa.
+</p>
+        <p class="parrafo">
+La aplicación de criterios de calidad en cada fase del proceso.
+La aplicación de la normativa de Protección Ambiental relacionadas con los residuos, aspectos contaminantes, tratamiento de los mismos.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Montaje
+Código: 0095
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Acondiciona el área trabajo, analizando el proceso de montaje y seleccionando los materiales, equipos, herramientas, medios auxiliares y de protección.
+Criterios de evaluación:
+a) Se han descrito las máquinas, equipos, accesorios y elementos auxiliares necesarios para realizar el trabajo.
+</p>
+        <p class="parrafo">
+b) Se han elegido los medios y equipos que hay que utilizar deducidos del plano de montaje, comprobando su buen funcionamiento.
+c) Se han identificado los materiales necesarios para el trabajo de montaje.
+d) Se han marcado los elementos que se van a montar.
+e) Se han ubicado los elementos de montaje en las zonas definidas.
+f) Se han caracterizado las áreas de trabajo en función del tipo de montaje a realizar.
+g) Se ha elaborado la cama en función de su dimensión, los medios auxiliares, su posición y orientación en la zona de trabajo.
+h) Se han montado los andamios y gradas necesarios para acceder a la zona de montaje en condiciones de seguridad.
+</p>
+        <p class="parrafo_2">
+2. Elabora el plan de montaje, identificando y caracterizando las distintas fases del mismo.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han definido los medios humanos y materiales necesarios.
+</p>
+        <p class="parrafo">
+b) Se ha determinado la secuencia idónea de montaje.
+c) Se han identificado las normas de seguridad que intervienen durante el proceso de montaje.
+d) Se han explicado los diferentes procesos de montaje en construcciones metálicas tipo: estructuras, calderería, carpintería metálica, tuberías.
+e) Se han relacionado las incompatibilidades de contacto entre diferentes materiales.
+f) Se han descrito las consecuencias y soluciones que producen las dilataciones de los diferentes materiales.
+g) Se han definido los accesos y andamiaje necesarios.
+</p>
+        <p class="parrafo_2">
+3. Monta instalaciones de tuberías, construcciones y carpintería metálicas, analizando los procedimientos de montaje y aplicando las técnicas operativas de posicionado, alineación y unión.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han utilizado los medios y equipos de medida y nivelación empleados en montaje de construcciones metálicas según procedimientos y técnicas operativas específicas.
+</p>
+        <p class="parrafo">
+b) Se han aplicado las diferentes técnicas de armado de tubos, bridas, injertos, etc.
+c) Se han aplomado y nivelado los elementos y estructuras, dejándolos presentados según especificaciones.
+d) Se han aplicado las técnicas de unión para elementos de instalaciones de tuberías, estructuras, calderería y carpintería metálica y PVC, según el plan establecido.
+e) Se ha rigidizado el conjunto de forma apropiada, manteniendo tolerancias.
+f) Se han operado las máquinas, herramientas y medios auxiliares empleadas en el montaje de tuberías según los modos operativos prescritos y de forma segura.
+g) Se han realizado las pruebas de resistencia estructural y de estanqueidad según el procedimiento establecido.
+</p>
+        <p class="parrafo_2">
+4. Aplica tratamientos de acabado, relacionando las características de los mismos, con los requerimientos de la instalación.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha seleccionado el procedimiento de tratamiento de acabado a aplicar teniendo en cuenta las características del material base y su solicitud en servicio.
+</p>
+        <p class="parrafo">
+b) Se ha relacionado los distintos equipos, herramientas y medios auxiliares con el tratamiento a realizar.
+c) Se ha utilizado el método de preparación adecuado según el estado de la superficie.
+d) Se ha realizado correctamente la técnica de pintado atendiendo a criterios de calidad y económicos.
+e) Se ha realizado el revestimiento con materiales plásticos atendiendo a criterios de calidad y económicos.
+f) Se ha verificado que el espesor del recubrimiento es el especificado.
+g) Se han identificado los defectos producidos en el tratamiento.
+h) Se han corregido los defectos del tratamiento aplicando las técnicas establecidas.
+</p>
+        <p class="parrafo_2">
+5. Realiza el mantenimiento de primer nivel de los equipos y herramientas, relacionándolo con su funcionalidad.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito las operaciones de mantenimiento de primer nivel de herramientas, máquinas y equipos.
+</p>
+        <p class="parrafo">
+b) Se han localizado los elementos sobre los que hay que actuar.
+c) Se han realizado desmontajes y montajes de elementos simples de acuerdo con el procedimiento.
+d) Se han verificado y mantenido los niveles de los lubricantes.
+e) Se han recogido residuos de acuerdo con las normas de protección ambiental.
+f) Se han registrado los controles y revisiones efectuadas para asegurar la trazabilidad de las operaciones de mantenimiento.
+g) Se ha valorado la importancia de realizar el mantenimiento de primer nivel en los tiempos establecidos.
+</p>
+        <p class="parrafo_2">
+6. Cumple las normas de Prevención de riesgos laborales y de protección ambiental, identificando los riesgos asociados y las medidas y equipos para prevenirlos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han identificado los riesgos y el nivel de peligrosidad que supone la manipulación de los distintos materiales, herramientas, útiles, máquinas y medios de transporte.
+</p>
+        <p class="parrafo">
+b) Se ha operado con máquinas y equipos respetando las normas de seguridad.
+c) Se han identificado las causas más frecuentes de accidentes en la manipulación de materiales, herramientas, máquinas, equipos y medios.
+d) Se han descrito los elementos de seguridad (protecciones, alarmas, pasos de emergencia, entre otras) de las máquinas y los equipos de protección individual (calzado, protección ocular, indumentaria, entre otras) que se deben emplear en las distintas operaciones de montaje.
+e) Se ha relacionado la manipulación de materiales, herramientas y máquinas con las medidas de seguridad y protección personal requeridos.
+f) Se han determinado las medidas de seguridad y de protección personal que se deben adoptar en la preparación y ejecución de las operaciones de montaje.
+g) Se han identificado las posibles fuentes de contaminación del entorno ambiental.
+h) Se ha valorado el orden y limpieza de instalaciones y equipos como primer factor de prevención de riesgos.
+</p>
+        <p class="parrafo_2">
+Duración: 115 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Acondicionamiento del área de trabajo:
+Interpretación de los documentos de trabajo.
+</p>
+        <p class="parrafo">
+Identificación de los materiales por sus referencias normalizadas y su aspecto.
+Características de las máquinas, herramientas, útiles, accesorios y elementos auxiliares utilizados en el montaje.
+Acondicionado de camas.
+Preparación, montaje y ajuste de las máquinas, equipos y elementos auxiliares.
+Valoración del orden y limpieza en el área de trabajo.
+</p>
+        <p class="parrafo_2">
+Elaboración de planes de montaje:
+</p>
+        <p class="parrafo">
+Productos de calderería y estructuras metálicas.
+</p>
+        <p class="parrafo">
+Productos de Carpintería Metálica.
+Tuberías.
+Nivelado y aplomado de elementos y subconjuntos.
+Distinguir los diferentes útiles de montaje y trazado en taller.
+Herramientas para el atornillado, remachado y roblonado.
+Elementos auxiliares de montaje. Maquinaria de elevación y transporte. Andamios.
+Valoración y respeto de las normas de seguridad e higiene en el taller así como el uso adecuado de los elementos de protección.
+Elementos de posicionado. Utillaje y herramientas. Gatos, tensores.
+Proceso de armado. Soportado de tuberías.
+Secuencias de armado de conjuntos.
+Alineado y ensamblado de elementos y subconjuntos.
+Control, con el fin de poder seguir una secuencia establecida en el proceso de construcción de los proyectos.
+</p>
+        <p class="parrafo_2">
+Montaje de instalaciones de tuberías, construcciones y carpintería metálicas:
+</p>
+        <p class="parrafo">
+Montaje sobre útil.
+</p>
+        <p class="parrafo">
+Montaje sobre grada.
+Montaje de estructuras metálicas.
+Montaje de productos de calderería.
+Montaje de tuberías.
+Montaje de productos de carpintería metálica.
+Mediciones para el armado y montaje.
+Comprobación de medidas en montaje de piezas (escuadras, niveles, etc.).
+Precaución en el uso y manejo de útiles, herramientas y equipos.
+</p>
+        <p class="parrafo_2">
+Aplicación de tratamientos de acabado:
+</p>
+        <p class="parrafo">
+Limpieza, pintado y tratamientos superficiales.
+</p>
+        <p class="parrafo">
+Herramientas, equipos y medios auxiliares.
+Corrosión y ataque químico de los metales.
+Clasificación de los métodos de protección de los metales.
+ Normativa y documentación técnica.
+Instalaciones manuales, semiautomáticas y automáticas.
+Descripción de los diferentes sistemas de preparación del substrato y aplicación de pinturas y revestimientos con materiales plásticos relacionándolos con la protección deseada en el material base.
+Implicaciones medioambientales: tecnologías de vertido cero.
+Elección del procedimiento en función del material base y los requerimientos.
+Selección del equipo de tratamiento.
+Preparación de las superficies, aplicación de la pintura o el revestimiento plástico.
+Valoración y respeto de las normas de seguridad e higiene en el tratamiento así como la utilización de los EPI´s.
+Precaución en el almacenaje y utilización de los productos químicos, medios y equipos.
+</p>
+        <p class="parrafo_2">
+Mantenimiento de máquinas, equipos e instalaciones auxiliares:
+</p>
+        <p class="parrafo">
+Engrases, niveles de líquido y liberación de residuos.
+</p>
+        <p class="parrafo">
+Técnicas y procedimientos para la sustitución de elementos simples.
+Plan de mantenimiento y documentos de registro.
+Valoración del orden y limpieza en la ejecución de tareas.
+Planificación de la actividad.
+Participación solidaria en los trabajos de equipo.
+</p>
+        <p class="parrafo_2">
+Prevención de Riesgos Laborales y Protección Ambiental:
+</p>
+        <p class="parrafo">
+Determinación de las medidas de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+Prevención de riesgos laborales y de protección ambiental en las operaciones de montaje de construcciones metálicas y montaje de tubería industrial.
+Factores físicos del entorno de trabajo.
+Factores químicos del entorno de trabajo.
+Técnicas y elementos de protección Sistemas de seguridad aplicados en montaje.
+Equipos de protección individual.
+Cumplimiento de la normativa de prevención de riesgos laborales.
+Cumplimiento de la normativa de protección ambiental.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar la función de ejecución del montaje de tuberías y de construcciones y carpintería metálica.
+</p>
+        <p class="parrafo">
+La función de montaje incluye aspectos como:
+</p>
+        <p class="parrafo">
+La preparación de materiales, equipos, herramientas y medios auxiliares de producción.
+</p>
+        <p class="parrafo">
+La elaboración del plan de montaje.
+La ejecución del montaje de las instalaciones de tuberías y de construcciones y carpintería metálica.
+La reparación de equipos y herramientas y mantenimiento de usuario de primer nivel.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+El montaje de construcciones y carpintería metálica.
+</p>
+        <p class="parrafo">
+El montaje, ensamblado y verificación de tuberías.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales b), e), h), j), k) y l) las competencias b), d), g), h), j), k), l), m) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+Las fases previas a la ejecución del montaje analizando los sistemas de montaje en función del tipo de piezas a montar y realizando operaciones de mantenimiento.
+</p>
+        <p class="parrafo">
+La organización y secuenciación de las actividades de trabajo a realizar a partir del plan de montaje.
+La ejecución de operaciones de montaje y acabado analizando el proceso a realizar y la calidad del producto a obtener, en las que se deben observar actuaciones relativas a:
+</p>
+        <p class="parrafo">
+La aplicación de las medidas de seguridad y la utilización de los EPIs en la ejecución operativa.
+</p>
+        <p class="parrafo">
+La aplicación de criterios de calidad en cada fase del proceso.
+La aplicación de la normativa de Protección Ambiental relacionada con los residuos, aspectos contaminantes y tratamientos de los mismos (tecnologías limpias y vertido cero).
+La detección de fallos o desajustes en la ejecución de las fases del proceso mediante la verificación y valoración del producto obtenido.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Metrología y ensayos
+Código: 0006
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Prepara instrumentos y equipos de verificación y de ensayos destructivos y no destructivos, seleccionando los útiles y aplicando las técnicas o procedimientos requeridos.
+Criterios de evaluación:
+a) Se han descrito las condiciones de temperatura, humedad y limpieza que deben cumplir las piezas a medir y los equipos de medición para proceder a su control.
+</p>
+        <p class="parrafo">
+b) Se ha comprobado que la temperatura, humedad y limpieza de los equipos, instalaciones y piezas cumplen con los requerimientos establecidos en el procedimiento de verificación.
+c) Se ha comprobado que el instrumento de medida está calibrado.
+d) Se han descrito las características constructivas y los principios de funcionamiento de los equipos.
+e) Se ha valorado la necesidad de un trabajo ordenado y metódico en la preparación de los equipos.
+f) Se han realizado las operaciones de limpieza y mantenimiento necesarias para su correcto funcionamiento.
+</p>
+        <p class="parrafo_2">
+2. Controla dimensiones, geometrías y superficies de productos, calculando las medidas y comparándolas con las especificaciones del producto.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han identificado los instrumentos de medida, indicando la magnitud que controlan, su campo de aplicación y precisión.
+</p>
+        <p class="parrafo">
+b) Se ha seleccionado el instrumento de medición o verificación en función de la comprobación a realizar.
+c) Se han descrito las técnicas de medición utilizadas en mediciones dimensionales, geométricas y superficiales.
+d) Se han descrito el funcionamiento de los útiles de medición.
+e) Se han identificado los tipos de errores que influyen en una medida.
+f) Se han montado las piezas a verificar según procedimiento establecido.
+g) Se han aplicado técnicas y procedimientos de medición de parámetros dimensionales geométricos y superficiales.
+h) Se han registrado en las fichas de toma de datos o gráfico de control las medidas obtenidas.
+i) Se han identificado los valores de referencia y sus tolerancias.
+</p>
+        <p class="parrafo_2">
+3. Detecta desviaciones en procesos automáticos, analizando e interpretando los gráficos de control de procesos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han relacionado el concepto de capacidad de proceso y los índices que lo evalúan con las intervenciones de ajuste del proceso.
+</p>
+        <p class="parrafo">
+b) Se han realizado gráficos o histogramas representativos de las variaciones dimensionales de cotas críticas verificadas.
+c) Se han interpretado las alarmas o criterios de valoración de los gráficos de control empleados.
+d) Se han calculado, según procedimiento establecido, distintos índices de capacidad de proceso de una serie de muestras medidas cuyos valores y especificaciones técnicas se conocen.
+e) Se han diferenciado los distintos tipos de gráficos en función de su aplicación.
+f) Se ha explicado el valor de límite de control.
+</p>
+        <p class="parrafo_2">
+4. Controla características y propiedades del producto fabricado, calculando el valor del parámetro y comparando los resultados con las especificaciones del producto.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito los instrumentos y máquinas empleados en los ensayos destructivos y no destructivos y el procedimiento de empleo.
+</p>
+        <p class="parrafo">
+b) Se han relacionado los diferentes ensayos destructivos y no destructivos con las características que controlan.
+c) Se han explicado los errores más característicos que se dan en los equipos y máquinas empleados en los ensayos y la manera de corregirlos.
+d) Se han preparado y acondicionamiento las materias o probetas necesarias para la ejecución de los ensayos.
+e) Se han ejecutado los ensayos, obteniendo los resultados con la precisión requerida.
+f) Se han interpretado los resultados obtenidos registrándolos en los documentos de calidad.
+g) Se han aplicado las normas de Prevención de Riesgos Laborales y Protección Ambiental.
+</p>
+        <p class="parrafo_2">
+5. Actúa de acuerdo con procedimientos y normas de calidad asociadas a las competencias del perfil profesional, relacionándoles con los sistemas y modelos de calidad.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han explicado las características de los sistemas y modelos de calidad que afectan al proceso tecnológico de este perfil profesional.
+</p>
+        <p class="parrafo">
+b) Se han identificado las normas y procedimientos afines al proceso de fabricación o control.
+c) Se han descrito las actividades a realizar para mantener los sistemas o modelos de calidad, en los procesos de fabricación asociados a las competencias de esta figura profesional.
+d) Se ha cumplimentado los documentos asociados al proceso.
+e) Se ha valorado la influencia de las normas de calidad en el conjunto del proceso.
+</p>
+        <p class="parrafo_2">
+Duración: 70 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Preparación de piezas y medios para la verificación:
+Preparación de piezas para su medición, verificación o ensayo.
+</p>
+        <p class="parrafo">
+Condiciones para realizar las mediciones y ensayos.
+Calibración.
+Rigor en la preparación.
+</p>
+        <p class="parrafo_2">
+Verificación dimensional:
+</p>
+        <p class="parrafo">
+Medición dimensional, geométrica y superficial.
+</p>
+        <p class="parrafo">
+Metrología.
+Instrumentación metrológica.
+Errores típicos en la medición.
+Registro de medidas.
+Fichas de toma de datos.
+Rigor en la obtención de valores.
+</p>
+        <p class="parrafo_2">
+Control de procesos automáticos:
+</p>
+        <p class="parrafo">
+Interpretación de gráficos de control de proceso.
+</p>
+        <p class="parrafo">
+Gráficos estadísticos de control de variables y atributos.
+Concepto de capacidad del proceso e índices que lo valoran.
+Criterios de interpretación de gráficos de control.
+Interés por dar soluciones técnicas ante la aparición de problemas.
+</p>
+        <p class="parrafo_2">
+Control de características del producto:
+</p>
+        <p class="parrafo">
+Realización de ensayos.
+</p>
+        <p class="parrafo">
+Ensayos no destructivos (END).
+Ensayos destructivos (ED).
+Equipos utilizados en los ensayos.
+Calibración y ajuste de equipos de ensayos destructivos (ED) y no destructivos (END).
+</p>
+        <p class="parrafo_2">
+Intervención en los sistemas y modelos de gestión de la calidad:
+</p>
+        <p class="parrafo">
+Cumplimentación de los registros de calidad.
+</p>
+        <p class="parrafo">
+Conceptos fundamentales de los sistemas de calidad.
+Normas aplicables al proceso inherente a esta figura profesional.
+Iniciativa personal para aportar ideas y acordar procedimientos
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar la función asociada a la calidad.
+</p>
+        <p class="parrafo">
+La función de asociada a la calidad incluye aspectos como:
+</p>
+        <p class="parrafo">
+La verificación de las características del producto.
+</p>
+        <p class="parrafo">
+El mantenimiento de instrumentos y equipos de medida y verificación.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+El mecanizado por arranque de material con máquinas herramientas de corte.
+</p>
+        <p class="parrafo">
+El mecanizado por conformado térmico y mecánico.
+El mecanizado por corte térmico y mecánico.
+El montaje con uniones fijas y desmontables.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar el objetivo general h), m) y las competencias f), l), m) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La calibración y el mantenimiento de los instrumentos de verificación y los equipos de ensayos.
+</p>
+        <p class="parrafo">
+La aplicación de los procedimientos de verificación y medida realizando cálculos para la obtención de las medidas dimensionales.
+La realización de ensayos para la determinación de las propiedades del producto o el control de sus características.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Formación y orientación laboral
+Código: 0096
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Selecciona oportunidades de empleo, identificando las diferentes posibilidades de inserción y las alternativas de aprendizaje a lo largo de la vida.
+Criterios de evaluación:
+a) Se ha valorado la importancia de la formación permanente como factor clave para la empleabilidad y la adaptación a las exigencias del proceso productivo.
+</p>
+        <p class="parrafo">
+b) Se han identificado los itinerarios formativo-profesionales relacionados con el perfil profesional del Técnico en Soldadura y Calderería.
+c) Se han determinado las aptitudes y actitudes requeridas para la actividad profesional relacionada con el perfil del título.
+d) Se han identificado los principales yacimientos de empleo y de inserción laboral para el Técnico en Soldadura y Calderería.
+e) Se han determinado las técnicas utilizadas en el proceso de búsqueda de empleo.
+f) Se ha previsto las alternativas de autoempleo en los sectores profesionales relacionados con el título.
+g) Se ha realizado una valoración de la personalidad, aspiraciones, actitudes y formación propia para la toma de decisiones.
+</p>
+        <p class="parrafo_2">
+2. Aplica las estrategias del trabajo en equipo, valorando su eficacia y eficiencia para la consecución de los objetivos de la organización.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han valorado las ventajas de trabajo en equipo en situaciones de trabajo relacionadas con el perfil del Técnico en Soldadura y Calderería.
+</p>
+        <p class="parrafo">
+b) Se han identificado los equipos de trabajo que pueden constituirse en una situación real de trabajo.
+c) Se han determinado las características del equipo de trabajo eficaz frente a los equipos ineficaces.
+d) Se ha valorado positivamente la necesaria existencia de diversidad de roles y opiniones asumidos por los miembros de un equipo.
+e) Se ha reconocido la posible existencia de conflicto entre los miembros de un grupo como un aspecto característico de las organizaciones.
+f) Se han identificado los tipos de conflictos y sus fuentes.
+g) Se han determinado procedimientos para la resolución del conflicto.
+</p>
+        <p class="parrafo_2">
+3. Ejerce los derechos y cumple las obligaciones que se derivan de las relaciones laborales, reconociéndolas en los diferentes contratos de trabajo.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han identificado los conceptos básicos del derecho del trabajo.
+</p>
+        <p class="parrafo">
+b) Se han distinguido los principales organismos que intervienen en las relaciones entre empresarios y trabajadores.
+c) Se han determinado los derechos y obligaciones derivados de la relación laboral.
+d) Se han clasificado las principales modalidades de contratación, identificando las medidas de fomento de la contratación para determinados colectivos.
+e) Se han valorado las medidas establecidas por la legislación vigente para la conciliación de la vida laboral y familiar.
+f) Se han identificado las causas y efectos de la modificación, suspensión y extinción de la relación laboral.
+g) Se ha analizado el recibo de salarios identificando los principales elementos que lo integran.
+h) Se han analizado las diferentes medidas de conflicto colectivo y los procedimientos de solución de conflictos.
+i) Se han determinado las condiciones de trabajo pactadas en un convenio colectivo aplicable a un sector profesional relacionado con el título de técnico en soldadura.
+j) Se han identificado las características definitorias de los nuevos entornos de organización del trabajo.
+</p>
+        <p class="parrafo_2">
+4. Determina la acción protectora del sistema de la Seguridad Social ante las distintas contingencias cubiertas, identificando las distintas clases de prestaciones.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha valorado el papel de la Seguridad Social como pilar esencial para la mejora de la calidad de vida de los ciudadanos.
+</p>
+        <p class="parrafo">
+b) Se han enumerado las diversas contingencias que cubre el sistema de Seguridad Social.
+c) Se han identificado los regímenes existentes en el sistema de Seguridad Social.
+d) Se han identificado las obligaciones de empresario y trabajador dentro del sistema de Seguridad Social.
+e) Se han identificado en un supuesto sencillo las bases de cotización de un trabajador y las cuotas correspondientes a trabajador y empresario.
+f) Se han clasificado las prestaciones del sistema de Seguridad Social, identificando los requisitos.
+g) Se han determinado las posibles situaciones legales de desempleo en supuestos prácticos sencillos.
+h) Se ha realizado el cálculo de la duración y cuantía de una prestación por desempleo de nivel contributivo básico.
+</p>
+        <p class="parrafo_2">
+5. Evalúa los riesgos derivados de su actividad, analizando las condiciones de trabajo y los factores de riesgo presentes en su entorno laboral.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha valorado la importancia de la cultura preventiva en todos los ámbitos y actividades de la empresa.
+</p>
+        <p class="parrafo">
+b) Se han relacionado las condiciones laborales con la salud del trabajador.
+c) Se han clasificado los factores de riesgo en la actividad y los daños derivados de los mismos.
+d) Se han identificado las situaciones de riesgo más habituales en los entornos de trabajo del técnico de soldadura.
+e) Se ha determinado la evaluación de riesgos en la empresa.
+f) Se han determinado las condiciones de trabajo con significación para la prevención en los entornos de trabajo relacionadas con el perfil profesional del Técnico en Soldadura y Calderería.
+g) Se han clasificado y descrito los tipos de daños profesionales, con especial referencia a accidentes de trabajo y enfermedades profesionales, relacionados con el perfil profesional del Técnico en Soldadura y Calderería.
+</p>
+        <p class="parrafo_2">
+6. Participa en la elaboración de un plan de prevención de riesgos en una pequeña empresa, identificando las responsabilidades de todos los agentes implicados.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han determinado los principales derechos y deberes en materia de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+b) Se han clasificado las distintas formas de gestión de la prevención en la empresa, en función de los distintos criterios establecidos en la normativa sobre prevención de riesgos laborales.
+c) Se han determinado las formas de representación de los trabajadores en la empresa en materia de prevención de riesgos.
+d) Se han identificado los organismos públicos relacionados con la prevención de riesgos laborales.
+e) Se ha valorado la importancia de la existencia de un plan preventivo en la empresa que incluya la secuenciación de actuaciones a realizar en caso de emergencia.
+f) Se ha definido el contenido del plan de prevención en un centro de trabajo relacionado con el sector profesional del Técnico en Soldadura y Calderería.
+g) Se ha proyectado un plan de emergencia y evacuación en una pyme.
+</p>
+        <p class="parrafo_2">
+7. Aplica las medidas de prevención y protección, analizando las situaciones de riesgo en el entorno laboral del técnico de soldadura.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han definido las técnicas de prevención y de protección individual y colectiva que deben aplicarse para evitar los daños en su origen y minimizar sus consecuencias en caso de que sean inevitables.
+</p>
+        <p class="parrafo">
+b) Se ha analizado el significado y alcance de los distintos tipos de señalización de seguridad.
+c) Se han analizado los protocolos de actuación en caso de emergencia.
+d) Se han identificado las técnicas de clasificación de heridos en caso de emergencia donde existan víctimas de diversa gravedad.
+e) Se han identificado las técnicas básicas de primeros auxilios que han de ser aplicadas en el lugar del accidente ante distintos tipos de daños y la composición y uso del botiquín.
+f) Se han determinado los requisitos y condiciones para la vigilancia de la salud del trabajador y su importancia como medida de prevención.
+</p>
+        <p class="parrafo_2">
+Duración: 50 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Búsqueda activa de empleo:
+Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico en Soldadura y Calderería.
+</p>
+        <p class="parrafo">
+Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.
+Identificación de itinerarios formativos relacionados con el Técnico en Soldadura y Calderería.
+Definición y análisis del sector profesional del título de técnico en Soldadura y Calderería.
+Proceso de búsqueda de empleo en empresas del sector.
+Oportunidades de aprendizaje y empleo en Europa.
+Técnicas e instrumentos de búsqueda de empleo.
+El proceso de toma de decisiones.
+</p>
+        <p class="parrafo_2">
+Gestión del conflicto y equipos de trabajo:
+</p>
+        <p class="parrafo">
+Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.
+</p>
+        <p class="parrafo">
+Equipos en la industria de la soldadura según las funciones que desempeñan.
+La participación en el equipo de trabajo.
+Conflicto: características, fuentes y etapas.
+Métodos para la resolución o supresión del conflicto.
+</p>
+        <p class="parrafo_2">
+Contrato de trabajo:
+</p>
+        <p class="parrafo">
+El derecho del trabajo.
+</p>
+        <p class="parrafo">
+Análisis de la relación laboral individual.
+Modalidades de contrato de trabajo y medidas de fomento de la contratación.
+Derechos y deberes derivados de la relación laboral.
+Modificación, suspensión y extinción del contrato de trabajo.
+Representación de los trabajadores.
+Análisis de un convenio colectivo aplicable al ámbito profesional del técnico en Soldadura y Calderería.
+Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales entre otros.
+</p>
+        <p class="parrafo_2">
+Seguridad Social, empleo y desempleo:
+</p>
+        <p class="parrafo">
+Estructura del Sistema de la Seguridad Social.
+</p>
+        <p class="parrafo">
+Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social, afiliación, altas, bajas y cotización.
+Situaciones protegibles en la protección por desempleo.
+</p>
+        <p class="parrafo_2">
+Evaluación de riesgos profesionales:
+</p>
+        <p class="parrafo">
+Valoración de la relación entre trabajo y salud.
+</p>
+        <p class="parrafo">
+Análisis de factores de riesgo.
+La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.
+Análisis de riesgos ligados a las condiciones de seguridad.
+Análisis de riesgos ligados a las condiciones ambientales.
+Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.
+Riesgos específicos en la industria de la soldadura.
+Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.
+</p>
+        <p class="parrafo_2">
+Planificación de la prevención de riesgos en la empresa:
+</p>
+        <p class="parrafo">
+Derechos y deberes en materia de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+Gestión de la prevención en la empresa.
+Organismos públicos relacionados con la prevención de riesgos laborales.
+Planificación de la prevención en la empresa.
+Planes de emergencia y de evacuación en entornos de trabajo.
+Elaboración de un plan de emergencia en una pyme.
+</p>
+        <p class="parrafo_2">
+Aplicación de medidas de prevención y protección en la empresa:
+</p>
+        <p class="parrafo">
+Determinación de las medidas de prevención y protección individual y colectiva.
+</p>
+        <p class="parrafo">
+Protocolo de actuación ante una situación de emergencia.
+Primeros auxilios.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo contiene las especificaciones de formación para dotar al alumnado de las competencias básicas para insertarse laboralmente y desarrollar su carrera profesional en el sector de fabricación mecánica.
+</p>
+        <p class="parrafo">
+La formación del módulo contribuye a alcanzar los objetivos generales l), m), n), o), q) y las competencias l), o), p), q), r), s), u) del título.
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+El manejo de las fuentes de información sobre el sistema educativo y laboral, en especial en lo referente al sector de las industrias transformadoras del metal.
+</p>
+        <p class="parrafo">
+La realización de pruebas de orientación y dinámicas sobre la propia personalidad y el desarrollo de las habilidades sociales.
+La preparación y realización de currículos (CVs) y entrevistas de trabajo.
+Identificación de la normativa laboral que afecta a los trabajadores del sector, manejo de los contratos más comúnmente utilizados, lectura comprensiva de los convenios colectivos de aplicación.
+La cumplimentación de recibos de salario de diferentes características y otros documentos relacionados.
+El análisis de la ley de Prevención de Riesgos Laborales, que le permita la evaluación de los riesgos derivados de las actividades desarrolladas en su sector productivo, y colaborar en la definición de un plan de prevención para una pequeña empresa, así cómo las medidas necesarias para su implementación.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Empresa e iniciativa emprendedora
+Código: 0097
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Reconoce las capacidades asociadas a la iniciativa emprendedora, analizando los requerimientos derivados de los puestos de trabajo y de las actividades empresariales.
+Criterios de evaluación:
+a) Se ha identificado el concepto de innovación y su relación con el progreso de la sociedad y el aumento en el bienestar de los individuos.
+</p>
+        <p class="parrafo">
+b) Se ha analizado el concepto de cultura emprendedora y su importancia como fuente de creación de empleo y bienestar social.
+c) Se ha valorado la importancia de la iniciativa individual, la creatividad, la formación y la colaboración como requisitos indispensables para tener éxito en la actividad emprendedora.
+d) Se ha analizado la capacidad de iniciativa en el trabajo de una persona empleada en una pyme de Soldadura y Calderería.
+e) Se ha analizado el desarrollo de la actividad emprendedora de un empresario que se inicie en el sector de la Fabricación Mecánica.
+f) Se ha analizado el concepto de riesgo como elemento inevitable de toda actividad emprendedora.
+g) Se ha analizado el concepto de empresario y los requisitos y actitudes necesarios para desarrollar la actividad empresarial.
+h) Se ha descrito la estrategia empresarial y se ha puesto en relación con los objetivos de la empresa.
+i) Se ha definido una determinada idea de negocio relacionada con el ámbito de la fabricación mecánica que servirá de punto de partida para la elaboración de un plan de empresa.
+</p>
+        <p class="parrafo_2">
+2. Define la oportunidad de creación de una pequeña empresa, valorando el impacto sobre el entorno de actuación e incorporando valores éticos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han descrito las funciones básicas que se realizan en una empresa y se ha analizado el concepto de sistema aplicado a la empresa.
+</p>
+        <p class="parrafo">
+b) Se han identificado los principales componentes del entorno general que rodea a la empresa, en especial el entorno económico, social, demográfico y cultural.
+c) Se ha analizado la influencia en la actividad empresarial de las relaciones con los clientes, con los proveedores y con la competencia, como principales integrantes del entorno específico.
+d) Se han identificado los elementos del entorno de una pyme de Soldadura y Calderería.
+e) Se han analizado los conceptos de cultura empresarial e imagen corporativa, y su relación con los objetivos empresariales.
+f) Se ha analizado el fenómeno de la responsabilidad social de las empresas y su importancia como un elemento de la estrategia empresarial.
+g) Se ha elaborado el balance social de una empresa de Soldadura y Calderería, y se han descrito los principales costes sociales en que incurren estas empresas, así como los beneficios sociales que producen.
+h) Se han identificado en empresas de Soldadura y Calderería prácticas que incorporan valores éticos y sociales.
+i) Se ha llevado a cabo un estudio de viabilidad económica y financiera de una «pyme» de Soldadura y Calderería.
+</p>
+        <p class="parrafo_2">
+3. Realiza las actividades para la constitución y puesta en marcha de una empresa, seleccionando la forma jurídica e identificando las obligaciones legales asociadas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han analizado las diferentes formas jurídicas de la empresa.
+</p>
+        <p class="parrafo">
+b) Se ha especificado el grado de responsabilidad legal de los propietarios de la empresa, en función de la forma jurídica elegida.
+c) Se ha diferenciado el tratamiento fiscal establecido para las diferentes formas jurídicas de la empresa.
+d) Se han analizado los trámites exigidos por la legislación vigente para la constitución de una «pyme».
+e) Se ha realizado una búsqueda exhaustiva de las diferentes ayudas para la creación de empresas de Soldadura y Calderería en la localidad de referencia.
+f) Se ha incluido en el plan de empresa todo lo relativo a la elección de la forma jurídica, estudio de viabilidad económico-financiera, trámites administrativos, ayudas y subvenciones.
+g) Se han identificado las vías de asesoramiento y gestión administrativa externos existentes a la hora de poner en marcha una «pyme».
+</p>
+        <p class="parrafo_2">
+4. Realiza actividades de gestión administrativa y financiera básica de una «pyme», identificando las principales obligaciones contables y fiscales y cumplimentando la documentación.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han analizado los conceptos básicos de contabilidad, así como las técnicas de registro de la información contable.
+</p>
+        <p class="parrafo">
+b) Se han descrito las técnicas básicas de análisis de la información contable, en especial en lo referente a la solvencia, liquidez y rentabilidad de la empresa.
+c) Se han definido las obligaciones fiscales de una empresa de Soldadura y Calderería.
+d) Se han diferenciado los tipos de impuestos en el calendario fiscal.
+e) Se ha cumplimentado la documentación básica de carácter comercial y contable para una «pyme» de Soldadura y Calderería, y se han descrito los circuitos que dicha documentación recorre en la empresa.
+f) Se ha incluido la anterior documentación en el plan de empresa.
+</p>
+        <p class="parrafo_2">
+Duración: 35 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Iniciativa emprendedora:
+Innovación y desarrollo económico. Principales características de la innovación en la actividad de soldadura (materiales, tecnología, organización de la producción, etc.).
+</p>
+        <p class="parrafo">
+Factores claves de los emprendedores: iniciativa, creatividad y formación.
+La actuación de los emprendedores como empleados de una pyme de Soldadura y Calderería.
+La actuación de los emprendedores como empresarios en el sector de fabricación mecánica.
+El empresario. Requisitos para el ejercicio de la actividad empresarial.
+Plan de empresa: la idea de negocio en el ámbito de la fabricación mecánica.
+</p>
+        <p class="parrafo_2">
+La empresa y su entorno:
+</p>
+        <p class="parrafo">
+Funciones básicas de la empresa.
+</p>
+        <p class="parrafo">
+La empresa como sistema.
+Análisis del entorno general de una pyme de soldadura y calderería.
+Análisis del entorno específico de una pyme de soldadura y calderería.
+Relaciones de una «pyme» de soldadura y calderería con su entorno.
+Relaciones de una «pyme» de soldadura y calderería con el conjunto de la sociedad.
+</p>
+        <p class="parrafo_2">
+Creación y puesta en marcha de una empresa:
+</p>
+        <p class="parrafo">
+Tipos de empresa.
+</p>
+        <p class="parrafo">
+La fiscalidad en las empresas.
+Elección de la forma jurídica.
+Trámites administrativos para la constitución de una empresa.
+Viabilidad económica y viabilidad financiera de una pyme de soldadura y calderería.
+Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.
+</p>
+        <p class="parrafo_2">
+Función administrativa:
+</p>
+        <p class="parrafo">
+Concepto de contabilidad y nociones básicas.
+</p>
+        <p class="parrafo">
+Análisis de la información contable.
+Obligaciones fiscales de las empresas.
+Requisitos y plazos para la presentación de documentos oficiales.
+Gestión administrativa de una empresa de soldadura y calderería.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desarrollar la propia iniciativa en el ámbito empresarial, tanto hacia el autoempleo como hacia la asunción de responsabilidades y funciones en el empleo por cuenta ajena.
+</p>
+        <p class="parrafo">
+La formación del módulo permite alcanzar los objetivos generales o) y p) y las competencias l), p) y q) del título.
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+Manejo de las fuentes de información sobre el sector de las industrias transformadoras del metal, incluyendo el análisis de los procesos de innovación sectorial en marcha.
+</p>
+        <p class="parrafo">
+La realización de casos y dinámicas de grupo que permitan comprender y valorar las actitudes de los emprendedores y ajustar la necesidad de los mismos al sector industrial relacionado con los procesos de soldadura.
+La utilización de programas de gestión administrativa para pymes del sector.
+La realización de un proyecto de plan de empresa relacionada con la actividad de soldadura y que incluya todas las facetas de puesta en marcha de un negocio, así como justificación de su responsabilidad social.
+</p>
+        <h5 class="seccion">
+Módulo Profesional: Formación en Centros de trabajo
+Código: 0098
+</h5>
+        <p class="parrafo">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Reconoce la estructura organizativa de la empresa, identificando las funciones internas y externas de la misma y su relación con el sector.
+Criterios de evaluación:
+a) Se ha identificado la estructura organizativa de la empresa y las funciones de cada área de la misma.
+</p>
+        <p class="parrafo">
+b) Se han identificado los elementos que constituyen la red logística de la empresa; proveedores, clientes, sistemas de producción, almacenaje, y otros.
+c) Se han identificado los procedimientos de trabajo en el desarrollo del proceso productivo.
+d) Se han relacionado las competencias de los recursos humanos con el desarrollo de la actividad productiva.
+e) Se ha interpretado la importancia de cada elemento de la red en el desarrollo de la actividad de la empresa.
+f) Se han relacionado características del mercado, tipo de clientes y proveedores y su posible influencia en el desarrollo de la actividad empresarial.
+g) Se han identificado los canales de comercialización más frecuentes en esta actividad.
+h) Se han relacionado ventajas e inconvenientes de la estructura de la empresa frente a otro tipo de organizaciones empresariales.
+</p>
+        <p class="parrafo_2">
+2. Aplica hábitos éticos y laborales en el desarrollo de su actividad profesional de acuerdo a las características del puesto de trabajo y procedimientos establecidos de la empresa.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han reconocido y justificado:
+La disposición personal y temporal que necesita el puesto de trabajo.
+</p>
+        <p class="parrafo">
+Las actitudes personales (puntualidad, empatía) y profesionales (orden, limpieza, seguridad necesarias para el puesto de trabajo, responsabilidad).
+Los requerimientos actitudinales ante la prevención de riesgos en la actividad profesional y las medidas de protección personal.
+Los requerimientos actitudinales referidas a la calidad en la actividad profesional.
+Las actitudes relacionales con el propio equipo de trabajo y con las jerarquías establecidas en la empresa.
+Las actitudes relacionadas con la documentación de las actividades realizadas en el ámbito laboral.
+Las necesidades formativas para la inserción y reinserción laboral en el ámbito científico y técnico del buen hacer del profesional.
+</p>
+        <p class="parrafo_2">
+b) Se han identificado las normas de prevención de riesgos laborales que hay que aplicar en actividad profesional y los aspectos fundamentales de la Ley de Prevención de Riesgos Laborales.
+</p>
+        <p class="parrafo">
+c) Se han aplicado los equipos de protección individual según los riesgos de la actividad profesional y las normas de la empresa.
+d) Se ha mantenido una actitud clara de respeto al medio ambiente en las actividades desarrolladas y aplicado las normas internas y externas vinculadas a la misma.
+e) Se han mantenido organizados, limpios y libres de obstáculos el puesto de trabajo o el área correspondiente al desarrollo de la actividad.
+f) Se han interpretado y cumplido las instrucciones recibidas, responsabilizándose del trabajo asignado.
+g) Se ha establecido una comunicación y una relación eficaz con la persona responsable en cada situación y con los miembros de su equipo, manteniendo un trato fluido y correcto.
+h) Se ha coordinado con el resto del equipo, informando de cualquier cambio, necesidad relevante o imprevisto que se presente.
+i) Se ha valorado la importancia de su actividad y la adaptación a los cambios de tareas asignados en el desarrollo de los procesos productivos de la empresa, integrándose en las nuevas funciones.
+j) Se ha comprometido responsablemente en la aplicación de las normas y procedimientos en el desarrollo de cualquier actividad o tarea.
+</p>
+        <p class="parrafo_2">
+3. Prepara materiales, equipos y máquinas para trazar, cortar, mecanizar, conformar y unir elementos, estructuras de construcciones y carpintería metálica e instalaciones de tubería industrial, según procedimientos establecidos, aplicando la normativa de prevención de riesgos laborales y protección ambiental.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha realizado el mantenimiento de usuario de máquinas y equipos, según instrucciones y procedimientos establecidos.
+</p>
+        <p class="parrafo">
+b) Se han preparado los materiales para su procesado según instrucciones y procedimientos.
+c) Se han seleccionados las máquinas y los equipos necesarios para realizar el mecanizado, conformado o soldeo.
+d) Se han seleccionado las herramientas y útiles necesarios, según las especificaciones del proceso que se va a desarrollar.
+e) Se ha verificado que el estado de las herramientas, útiles o equipos es el adecuado para realizar las operaciones indicadas en el procedimiento.
+f) Se han montado herramientas y útiles, comprobando que están centrados y alineados con la precisión requerida.
+g) Se han trazado los desarrollos de formas geométricas e intersecciones sobre chapas, perfiles comerciales y tubos.
+h) Se han definido las plantillas necesarias para la fabricación.
+i) Se han elaborado las plantillas con los refuerzos y espesores marcados.
+j) Se ha montado y amarrado la pieza, teniendo en cuenta su forma, dimensiones y proceso de mecanizado.
+k) Se han adoptado las medidas estipuladas relativas a prevención de riesgos y protección ambiental, en el desarrollo de las fases de preparación.
+</p>
+        <p class="parrafo_2">
+4. Mecaniza y conforma chapas, perfiles y tubería, según especificaciones de fabricación, aplicando la normativa de prevención de riesgos laborales y protección ambiental.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han regulado las herramientas y utillajes para realizar las operaciones de mecanizado y conformado.
+</p>
+        <p class="parrafo">
+b) Se han fijado los parámetros de mecanizado y conformado en función de la máquina, proceso, material de la pieza y la herramienta utilizada.
+c) Se han ejecutado las operaciones de mecanizado, corte y conformado según procedimientos establecidos, aplicando la normativa de prevención de riesgos laborales y protección ambiental.
+d) Se ha comprobado que el desgaste de la herramienta se encuentra dentro de los límites establecidos.
+e) Se han corregido las desviaciones del proceso, actuando sobre el mismo o comunicando las incidencias.
+f) Se han adaptado programas de CNC, robots o manipuladores partiendo del proceso de mecanizado establecido.
+g) Se ha controlado el correcto funcionamiento de los sistemas auxiliares de evacuación y transporte de residuos y refrigerantes.
+h) Se han adoptado las medidas estipuladas relativas a prevención de riesgos y protección ambiental, en el desarrollo de la fase de mecanizado.
+i) Se han realizado las operaciones de limpieza y mantenimiento de máquinas, utillajes y accesorios para dejarlos en estado óptimo de operatividad.
+</p>
+        <p class="parrafo_2">
+5. Monta instalaciones de tuberías, construcciones metálicas y carpintería metálica, cumpliendo el plan de prevención de riesgos laborales y protección ambiental, a partir de la documentación técnica aportada.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han montado los medios de seguridad requeridos para realizar las operaciones de montaje.
+</p>
+        <p class="parrafo">
+b) Se ha identificado la secuencia más idónea de montaje.
+c) Se han seleccionado los medios y equipos auxiliares necesarios para la realización del montaje.
+d) Se han posicionado y alineado los elementos dentro de tolerancias para su posterior armado.
+e) Se han dado los puntos de soldadura según el procedimiento establecido.
+f) Se ha realizado el montaje de instalaciones de tuberías, estructuras, calderería y carpintería metálica, según especificaciones de los planos constructivos.
+g) Se ha rigidizado el conjunto de forma apropiada, manteniendo tolerancias.
+h) Se ha comprobado el aplomado, la nivelación, la alineación y el ensamblaje de los elementos montados.
+i) Se ha aplicado la normativa de seguridad utilizando los sistemas de seguridad y de protección personal adecuados.
+</p>
+        <p class="parrafo_2">
+6. Obtiene chapas, perfiles y tubos soldados o recargados por soldadura eléctrica, oxigá</p>
+        <p class="parrafo_2">
+as, TIG, MIG/MAG, arco sumergido y superficies por proyección térmica o arco a partir de los planos constructivos cumpliendo el plan de prevención de riesgos laborales y protección ambiental.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se ha seleccionado el procedimiento atendiendo a los materiales y espesores, así como a criterios de calidad.
+</p>
+        <p class="parrafo">
+b) Se ha puesto a punto el equipo e instalación cumpliendo las normativas de seguridad y protección ambiental.
+c) Se han preparado los bordes según especificaciones o normas establecidas.
+d) Se han fijado los parámetros de las máquinas de soldar según las especificaciones del proceso.
+e) Se ha echado el cordón de soldadura con la forma y dimensiones especificado en el plano.
+f) Se ha inspeccionado visualmente la proyección térmica.
+g) Las desviaciones de forma y dimensión del cordón de soldadura se han corregido.
+h) Se ha realizado la soldadura sin mordeduras ni salpicaduras en las superficies adyacentes al cordón de soldadura.
+i) Se ha aplicado la normativa de seguridad utilizando los sistemas de seguridad y de protección personal adecuados.
+</p>
+        <p class="parrafo_2">
+7. Verifica dimensiones y características de piezas fabricadas, siguiendo las instrucciones establecidas en el plan de control.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+a) Se han seleccionado los instrumentos de medición de acuerdo a las especificaciones técnicas el producto.
+</p>
+        <p class="parrafo">
+b) Se ha comprobado que los instrumentos de verificación están calibrados.
+c) Se han verificado los productos, según procedimientos establecidos en las normas.
+d) Se ha realizado la verificación siguiendo las instrucciones contenidas en la documentación técnica y las pautas de control.
+e) Se ha realizado pruebas de resistencia estructural aplicando la normativa vigente. Se han realizado pruebas de estanqueidad aplicando la normativa vigente.
+f) Se ha aplicado la normativa de seguridad utilizando los sistemas de seguridad y de protección personal adecuados.
+g) Se han cumplimentado los partes de control.
+</p>
+        <p class="parrafo_2">
+Duración: 220 horas.
+Este módulo profesional contribuye a completar las competencias de este título y los objetivos generales del ciclo, tanto aquellos que se han alcanzado en el centro educativo, como los que son difíciles de conseguir en el mismo.
+</p>
+        <h5 class="seccion">
+Anexo II
+</h5>
+        <h5 class="seccion">
+Espacios
+</h5>
+        <p class="parrafo">
+Espacio formativo:
+</p>
+        <p class="parrafo">
+Aula polivalente.
+</p>
+        <p class="parrafo">
+Laboratorio de ensayos.
+Taller de construcciones metálicas.
+Taller de mecanizado.</p>
+        <table class="tabla">
+      <tr>
+        <td colspan="3">
+          <p class="cuerpo_tabla_izq">Anexo III A)
+</p>
+          <p class="cuerpo_tabla_izq">Especialidades del profesorado con atribución docente en los módulos profesionales del ciclo formativo de Soldadura y Calderería</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulo profesional</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Especialidad del profesorado</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cuerpo</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0007. Interpretación gráfica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Organización y Proyectos de Fabricación Mecánica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0091.  Trazado Corte y Conformado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Soldadura.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de F. P.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0092. Mecanizado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Soldadura.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de F. P.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0093. Soldadura en Atmósfera Natural.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Soldadura.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de F. P.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0094. Soldadura en Atmósfera Protegida.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Soldadura.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de F. P.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0095. Montaje.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor especialista.</p>
+        </td>
+        <td>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0006. Metrología y ensayos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Organización y Proyectos de Fabricación Mecánica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0096. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0097.  Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="3">
+          <p class="cuerpo_tabla_izq">Anexo III B)
+</p>
+          <p class="cuerpo_tabla_izq">Titulaciones equivalentes a efectos de docencia</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cuerpos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Especialidades</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Titulaciones</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">Profesores de Enseñanza Secundaria.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Diplomado en Ciencias Empresariales.
+Diplomado en Relaciones Laborales.
+Diplomado en Trabajo Social.
+Diplomado en Educación Social.
+Diplomado en Gestión y Administración Pública.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Organización y Proyectos de Fabricación Mecánica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ingeniero Técnico Industrial, en todas sus especialidades.
+Ingeniero Técnico de Minas, en todas sus especialidades.
+Ingeniero Técnico en Diseño Industrial.
+Ingeniero Técnico Aeronáutico, especialidad en Aeronaves, especialidad en Equipos y Materiales Aeroespaciales.
+Ingeniero Técnico Naval, en todas sus especialidades.
+Ingeniero Técnico Agrícola: especialidad en Explotaciones Agropecuarias, especialidad en Industrias Agrarias y Alimentarias, especialidad en Mecanización y Construcciones Rurales.
+Ingeniero Técnico de Obras Públicas, especialidad en Construcciones Civiles.
+Diplomado en Máquinas Navales.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesores Técnicos de Formación Profesional.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Soldadura.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Técnico Superior en Construcciones Metálicas.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo III C)
+</p>
+          <p class="cuerpo_tabla_izq">Titulaciones requeridas para la impartición de los módulos profesionales que conforman el título para los centros  de titularidad privada, de otras Administraciones distintas de la educativa y orientaciones para la Administración educativa</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Titulaciones</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0091.  Trazado Corte y Conformado.
+0092. Mecanizado.
+0093. Soldadura en Atmósfera Natural.
+0094. Soldadura en Atmósfera Protegida.
+0095. Montaje.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licenciado, Ingeniero, Arquitecto o el título de grado correspondiente u otros títulos equivalentes.
+Diplomado, Ingeniero Técnico o Arquitecto Técnico o el título de grado correspondiente u otros títulos equivalentes.
+Técnico Superior en Construcciones Metálicas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0006. Metrología y ensayos.
+0007.  Interpretación gráfica.
+0096. Formación y Orientación Laboral.
+0097.  Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licenciado, Ingeniero, Arquitecto o el título de grado correspondiente u otros títulos equivalentes.
+Diplomado, Ingeniero Técnico o Arquitecto Técnico o el título de grado correspondiente u otros títulos equivalentes.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo IV
+</p>
+          <p class="cuerpo_tabla_izq">Convalidaciones entre módulos profesionales establecidos en el título de Soldadura y Calderería al amparo de la Ley Orgánica 1/1990 y los establecidos en el título de Soldadura y Calderería al amparo de la Ley Orgánica 2/2006</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales del título LOGSE</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales del título LOE</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Desarrollos geométricos en construcciones metálicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0007.  Interpretación gráfica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Trazado y conformado en construcciones metálicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0091.  Trazado corte y conformado.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Mecanizado en construcciones metálicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0092. Mecanizado.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Soldadura en atmósfera natural.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0093. Soldadura en atmósfera natural.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Soldadura en atmósfera protegida.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0094. Soldadura en atmósfera protegida.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Montaje en construcciones mecánicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0095. Montaje.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Calidad en construcciones mecánicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0006. Metrología y ensayos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Administración, gestión y comercialización en la pequeña empresa.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0097.  Empresa e iniciativa emprendedora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulo profesional de formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0098. Módulo profesional de formación en centros de trabajo.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo V A)
+</p>
+          <p class="cuerpo_tabla_izq">Correspondencia de las unidades de competencia acreditadas de acuerdo a lo establecido en el Artículo 8 de la Ley Orgánica 5/2002, de 19 de junio, con los módulos profesionales para su convalidación</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Unidad de competencia acreditada</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulo profesional convalidables</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1139_2: Trazar y cortar chapas y perfiles.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0091. Trazado corte y conformado.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1142_2: Trazar y mecanizar tubería. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0091. Trazado corte y conformado.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1143_2: Conformar y armar tubería. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0091. Trazado corte y conformado.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1140_2: Mecanizar y conformar chapas y perfiles.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0092. Mecanizado.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0098_2: Realizar soldaduras y proyecciones térmicas por oxigás.
+UC0099_2: Realizar soldaduras con arco eléctrico con electrodo revestido. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0093. Soldadura en atmósfera natural.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0100_2: Realizar soldaduras con arco bajo gas protector con electrodo no consumible (TIG).
+UC0101_2: Realizar soldaduras con arco bajo gas protector con electrodo consumible (MIG, MAG) y proyecciones térmicas con arco.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0094. Soldadura en atmósfera protegida.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1141_2: Montar e instalar elementos y estructuras de construcciones y carpintería metálica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0095. Montaje.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1144_2: Montar instalaciones de tubería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0095. Montaje.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo V B)
+</p>
+          <p class="cuerpo_tabla_izq">Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulo profesional superado</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Unidad de competencia acreditables</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0007.  Interpretación gráfica.
+0091.  Trazado corte y conformado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1139_2: Trazar y cortar chapas y perfiles.
+UC1142_2: Trazar y mecanizar tubería.
+UC1143_2: Conformar y armar tubería. </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0007.  Interpretación gráfica.
+0092. Mecanizado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1140_2: Mecanizar y conformar chapas y perfiles.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0007.  Interpretación gráfica.
+0094. Soldadura en atmósfera natural.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0098_2: Realizar soldaduras y proyecciones térmicas por oxigás.
+UC0099_2: Realizar soldaduras con arco eléctrico con electrodo revestido.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0007.  Interpretación gráfica.
+0093. Soldadura en atmósfera protegida.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0100_2: Realizar soldaduras con arco bajo gas protector con electrodo no consumible (TIG).
+UC0101_2: Realizar soldaduras con arco bajo gas protector con electrodo consumible (MIG, MAG) y proyecciones térmicas con arco.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0007.  Interpretación gráfica.
+0095. Montaje.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC1141_2: Montar e instalar elementos y estructuras de construcciones y carpintería metálica.
+UC1144_2: Montar instalaciones de tubería.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 14/12/2007</li>
+  <li>Fecha de publicación: 17/01/2008</li>
+  <li>Fecha de entrada en vigor: 18/01/2008</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA el anexo indicado, por Real Decreto 1085/2020, de 9 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2020-17274">BOE-A-2020-17274</a>).</li>
+  <li>SE MODIFICA los arts. 2, 6, 10, 12, 15, las referencias indicadas, los anexos I, III, V A) y V B), por Real Decreto 499/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10684">BOE-A-2024-10684</a>).</li>
+  <li>SE DICTA DE CONFORMIDAD, estableciendo el currículo del ciclo formativo de grado medio: Orden EDU/2188/2009, de 3 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-13253">BOE-A-2009-13253</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 2, 6, 10, 12, 15, las referencias indicadas, los anexos I, III, V A) y V B), por Real Decreto 499/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10684">BOE-A-2024-10684</a>).</li>
+  <li>SE DEROGA el anexo indicado, por Real Decreto 1085/2020, de 9 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2020-17274">BOE-A-2020-17274</a>).</li>
+  <li>SE DICTA DE CONFORMIDAD, estableciendo el currículo del ciclo formativo de grado medio: Orden EDU/2188/2009, de 3 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-13253">BOE-A-2009-13253</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DEROGA el Real Decreto 1657/1994, de 22 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-1994-21112">BOE-A-1994-21112</a>).</li>
+  <li>DE CONFORMIDAD con el Real Decreto 1538/2006, de 15 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2007-92">BOE-A-2007-92</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Metalurgia</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

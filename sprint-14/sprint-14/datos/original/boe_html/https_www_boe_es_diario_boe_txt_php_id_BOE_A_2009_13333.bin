@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2009-13333 Orden EDU/2212/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Técnico Superior en Programación de la Producción en Fabricación Mecánica." />
+    <title>BOE-A-2009-13333 Orden EDU/2212/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Técnico Superior en Programación de la Producción en Fabricación Mecánica.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-13333"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13333" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#number" content="edu2212" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4157"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4865"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5107"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13333" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#number" content="edu2212" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4157"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4865"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5107"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/2212/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Técnico Superior en Programación de la Producción en Fabricación Mecánica." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2009-08-12" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2212/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2009-13333" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2009-13333" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2009-13333" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2009-13333" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2009-13333" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2009-13333" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2009-13333" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2009-13333</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><span class="linkBack">anterior</span></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2009-13334"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2009-13333</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/2212/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Técnico Superior en Programación de la Producción en Fabricación Mecánica.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 194, de 12 de agosto de 2009, páginas 68347 a 68372 (26 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2009-13333</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2009/07/03/edu2212" title="Permalink ELI">https://www.boe.es/eli/es/o/2009/07/03/edu2212</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2009/08/12/pdfs/BOE-A-2009-13333.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2009-13333">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1687/2007, de 14 de diciembre, establece el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 954/2008, de 6 de junio, en su disposición derogatoria primera, deroga el Real Decreto 2428/1994, de 16 de diciembre, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Producción por Mecanizado, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1687/2007, de 14 de diciembre, ha fijado el perfil profesional del título de Técnico Superior en Programación de la Producción en Fabricación Mecánica, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico Superior en Programación de la Producción en Fabricación Mecánica.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Programación de la Producción en Fabricación Mecánica establecido en el Real Decreto 1687/2007, de 14 de diciembre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Programación de la Producción en Fabricación Mecánica establecido en el Real Decreto 1687/2007, de 14 de diciembre, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo señalados como tales en el anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Programación de la Producción en Fabricación Mecánica.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el tutor de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de formación en centros de trabajo. El profesor responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.</p>
+        <p class="parrafo">4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutorización individual y colectiva. En cualquier caso, al menos el 50% de la duración total se llevará a cabo de forma presencial, completándose con la tutorización a distancia empleando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada en al menos dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas en su horario individual, al menos tres horas semanales, para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales compartirá, un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso, con un profesor de la especialidad de inglés. En este supuesto, la programación de dicho módulo incluirá unidades de trabajo o didácticas que se desarrollen exclusivamente en lengua inglesa, y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo IV de esta Orden.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 1687/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.3 del Real Decreto 1687/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Programación de la Producción en Fabricación Mecánica, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 1687/2007, de 14 de diciembre, citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por el interesado, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral de que, al menos tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por el interesado. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de trabajadores por cuenta propia, declaración del interesado de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2009-2010 se implantará el primer curso del ciclo formativo al que hace referencia el artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Producción por Mecanizado.</p>
+        <p class="parrafo">2. En el curso 2010-2011 se implantará el segundo curso del ciclo formativo al que hace referencia el artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Producción por Mecanizado.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos de formación intensiva de lengua inglesa destinados a todos los profesores de formación profesional que vayan a impartir docencia en dicha lengua, quienes tendrán la obligación de asistir a los mismos. La formación que se oferte a estas especialidades de profesorado será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el período de realización del módulo profesional de Formación en Centros de Trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, visitas culturales y a instituciones y asistencia a conferencias, que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumno que, al finalizar el curso escolar 2008-2009, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Producción por Mecanizado amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2011-2012, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1687/2007, de 14 de diciembre, por el que se establece el Título de Técnico Superior en Programación de la Producción en Fabricación Mecánica, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumno que, al finalizar el curso escolar 2008-2009, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Producción por Mecanizado amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 1687/2007, de 14 de diciembre, por el que se establece el Título de Técnico Superior en Programación de la Producción en Fabricación Mecánica, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumno que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para obtener el Título de Técnico Superior en Producción por Mecanizado amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumno que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1687/2007, de 14 de diciembre, por el que se establece el Título de Técnico Superior en Programación de la Producción en Fabricación Mecánica, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 3 de julio de 2009.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="capitulo_num">ANEXO I</h5>
+        <h5 class="capitulo">Módulos Profesionales</h5>
+        <p class="parrafo">Módulo Profesional: Interpretación gráfica.</p>
+        <p class="parrafo">Código: 0007.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Determinación de formas y dimensiones representadas en planos de fabricación:</p>
+        <p class="parrafo_2">Interpretación de planos de fabricación.</p>
+        <p class="parrafo">Normas de dibujo industrial: formatos, rotulación normalizada, líneas normalizadas, escalas.</p>
+        <p class="parrafo">Planos de conjunto y despiece: planos de conjunto, marcado de piezas, lista de despiece, planos de despiece.</p>
+        <p class="parrafo">Sistemas de representación gráfica.</p>
+        <p class="parrafo">Vistas: principios generales de representación, métodos de proyección, vistas principales y vistas auxiliares, elección de las vistas.</p>
+        <p class="parrafo">Cortes y secciones y roturas.</p>
+        <p class="parrafo">Desarrollo metódico del trabajo.</p>
+        <p class="parrafo">Autonomía en la interpretación.</p>
+        <p class="parrafo_2">Identificación de tolerancias de dimensiones y formas:</p>
+        <p class="parrafo_2">Interpretación de los símbolos utilizados en planos de fabricación.</p>
+        <p class="parrafo">Acotación: tipos de cotas, principios de acotación, disposición global de las cotas en función del proceso de mecanizado.</p>
+        <p class="parrafo">Representación de tolerancias dimensionales, geométricas y superficiales.</p>
+        <p class="parrafo">Manipulación de catálogos comerciales.</p>
+        <p class="parrafo">Representación de elementos de unión: uniones desmontables y fijas.</p>
+        <p class="parrafo">Representación de materiales.</p>
+        <p class="parrafo">Representación de tratamientos térmicos, termoquímicos, electroquímicos.</p>
+        <p class="parrafo">Representación de formas normalizadas (chavetas, roscas, guías, soldaduras y otros). Tablas de elementos normalizados</p>
+        <p class="parrafo">Desarrollo metódico del trabajo.</p>
+        <p class="parrafo_2">Croquización de utillajes y herramientas:</p>
+        <p class="parrafo_2">Croquización a mano alzada de soluciones constructivas de herramientas y utillajes para procesos de fabricación.</p>
+        <p class="parrafo">Técnicas de croquización a mano alzada:</p>
+        <p class="parrafo_2">Expresión de ideas y mensajes mediante el dibujo a mano alzada.</p>
+        <p class="parrafo">Conocimiento y manejo de los útiles de dibujo.</p>
+        <p class="parrafo">Rotulación.</p>
+        <p class="parrafo">Elementos para el croquizado.</p>
+        <p class="parrafo">Técnica para el trazado de líneas rectas.</p>
+        <p class="parrafo">Croquizado de figuras planas, arcos y circunferencias.</p>
+        <p class="parrafo">Toma de datos necesarios para la croquización.</p>
+        <p class="parrafo">Trazados preparatorios proporcionales.</p>
+        <p class="parrafo">Distribución de la representación en el formato.</p>
+        <p class="parrafo">Dibujo a mano alzada de cuerpos tridimensionales.</p>
+        <p class="parrafo_2">Creatividad e innovación en las soluciones constructivas.</p>
+        <p class="parrafo">Valoración del orden y limpieza en la realización del croquis.</p>
+        <p class="parrafo">Valoración del trabajo en equipo.</p>
+        <p class="parrafo_2">Interpretación de esquemas de automatización:</p>
+        <p class="parrafo_2">Identificación de componentes en esquemas neumáticos, hidráulicos, eléctricos y programables.</p>
+        <p class="parrafo">Simbología de elementos neumáticos, hidráulicos, eléctricos, electrónicos y programables.</p>
+        <p class="parrafo">Simbología de conexiones entre componentes.</p>
+        <p class="parrafo">Etiquetas de conexiones.</p>
+        <p class="parrafo">Catálogos comerciales, digitales y on-line.</p>
+        <p class="parrafo">Desarrollo metódico del trabajo.</p>
+        <p class="parrafo_2">Módulo Profesional: Definición de procesos de mecanizado, conformado y montaje.</p>
+        <p class="parrafo">Código: 0160.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Procesos de mecanizado:</p>
+        <p class="parrafo_2">Documentación de partida: especificaciones técnicas de fabricación.</p>
+        <p class="parrafo">Diagramas de procesos de fabricación.</p>
+        <p class="parrafo">Mecanizado por arranque de viruta, abrasión, electroerosión y especiales. Técnicas de operación.</p>
+        <p class="parrafo">Secuencia de las operaciones de proceso.</p>
+        <p class="parrafo">Cálculo de parámetros.</p>
+        <p class="parrafo">Máquinas herramientas.</p>
+        <p class="parrafo">Tipos de materiales utilizados en mecanizado. Formas comerciales.</p>
+        <p class="parrafo">Materiales normalizados.</p>
+        <p class="parrafo">Influencia de los tratamientos térmicos y superficiales habituales en las fases de los procesos de mecanizado.</p>
+        <p class="parrafo">Características de los materiales.</p>
+        <p class="parrafo">Selección de herramientas de corte.</p>
+        <p class="parrafo">Metrología: medición y verificación.</p>
+        <p class="parrafo">Hojas de Proceso.</p>
+        <p class="parrafo">Planificación metódica de las tareas a realizar con previsión de las dificultades y el modo de superarlas.</p>
+        <p class="parrafo">Reconocimiento y valoración de las técnicas de organización.</p>
+        <p class="parrafo">AMFE de proceso de mecanizado.</p>
+        <p class="parrafo">Elaboración de documentación del proceso para la unión y el montaje.</p>
+        <p class="parrafo">Minimización de residuos.</p>
+        <p class="parrafo">Evaluación de riesgos laborales: técnicas y elementos de protección.</p>
+        <p class="parrafo">Medidas de protección ambiental.</p>
+        <p class="parrafo_2">Procesos de conformado:</p>
+        <p class="parrafo_2">Documentación de partida: especificaciones técnicas de fabricación.</p>
+        <p class="parrafo">Diagramas de procesos de fabricación.</p>
+        <p class="parrafo">Punzonado, plegado, cizallado, procesado de chapa, curvado, forjado. Técnicas de operación.</p>
+        <p class="parrafo">Secuencia de las operaciones de proceso.</p>
+        <p class="parrafo">Cálculo de parámetros.</p>
+        <p class="parrafo">Máquinas para el conformado.</p>
+        <p class="parrafo">Formas comerciales de los materiales.</p>
+        <p class="parrafo">Selección de herramientas.</p>
+        <p class="parrafo">Selección de útiles y utillajes.</p>
+        <p class="parrafo">Procedimientos de medición y verificación utilizados en los procesos de conformado.</p>
+        <p class="parrafo">Accesorios y utillajes.</p>
+        <p class="parrafo">Reconocimiento y valoración de las técnicas de organización.</p>
+        <p class="parrafo">AMFE de proceso de conformado.</p>
+        <p class="parrafo">Elaboración de documentación del proceso para la unión y el montaje.</p>
+        <p class="parrafo">Minimización de residuos.</p>
+        <p class="parrafo">Evaluación de riesgos laborales: técnicas y elementos de protección.</p>
+        <p class="parrafo">Medidas de protección ambiental.</p>
+        <p class="parrafo_2">Procesos de montaje:</p>
+        <p class="parrafo_2">Documentación de partida: especificaciones técnicas de fabricación.</p>
+        <p class="parrafo">Diagramas de procesos de fabricación.</p>
+        <p class="parrafo">Ensamblado, pegado, entre otros. Técnicas de operación.</p>
+        <p class="parrafo">Secuencia de las operaciones de proceso.</p>
+        <p class="parrafo">Cálculo de parámetros.</p>
+        <p class="parrafo">Máquinas, accesorios y utillajes.</p>
+        <p class="parrafo">Influencia de los tratamientos térmicos y superficiales habituales en las fases de los procesos de montaje.</p>
+        <p class="parrafo">Selección de herramientas.</p>
+        <p class="parrafo">Procedimientos de medición y verificación utilizados en los procesos de montaje.</p>
+        <p class="parrafo">Planificación metódica de las tareas a realizar con previsión de las dificultades y el modo de superarlas.</p>
+        <p class="parrafo">Reconocimiento y valoración de las técnicas de organización.</p>
+        <p class="parrafo">AMFE de procesos de montaje.</p>
+        <p class="parrafo">Elaboración de documentación del proceso para la unión y el montaje.</p>
+        <p class="parrafo">Minimización de residuos.</p>
+        <p class="parrafo">Evaluación de riesgos laborales: técnicas y elementos de protección.</p>
+        <p class="parrafo">Medidas de protección ambiental.</p>
+        <p class="parrafo_2">Valoración de costes de mecanizado, conformado y montaje:</p>
+        <p class="parrafo_2">Componentes del coste. Coste de preparación, de operación y de materiales.</p>
+        <p class="parrafo">Cálculo y análisis de tiempos de los distintos procesos de: mecanizado, conformado y montaje.</p>
+        <p class="parrafo">Tiempos de preparación.</p>
+        <p class="parrafo">Cálculo de costes de los distintos procesos de: mecanizado, conformado y montaje.</p>
+        <p class="parrafo">Elaboración de presupuestos de mecanizado, conformado y montaje.</p>
+        <p class="parrafo">Valoración de la disminución del coste en la competitividad del proceso.</p>
+        <p class="parrafo">Rigor en las estimaciones y cálculos realizados.</p>
+        <p class="parrafo_2">Distribución en planta:</p>
+        <p class="parrafo_2">Sistemas de fabricación y montaje en fabricación mecánica.</p>
+        <p class="parrafo">Identificación/ concreción de los procesos a desarrollar.</p>
+        <p class="parrafo">Manipulación, transporte y almacenaje en el mecanizado, conformado y montaje.</p>
+        <p class="parrafo">Selección de equipos y medios.</p>
+        <p class="parrafo">Análisis de rutas de trabajo.</p>
+        <p class="parrafo">Optimización de posibles interferencias.</p>
+        <p class="parrafo">Distribución en planta de los recursos.</p>
+        <p class="parrafo">Consideraciones en la distribución en planta para la prevención de riesgos laborales.</p>
+        <p class="parrafo">Consideraciones en la distribución en planta para la protección ambiental.</p>
+        <p class="parrafo_2">Módulo Profesional: Mecanizado por Control Numérico.</p>
+        <p class="parrafo">Código: 0002.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Programación de control numérico:</p>
+        <p class="parrafo_2">Lenguajes de programación de control numérico.</p>
+        <p class="parrafo">Técnicas de programación.</p>
+        <p class="parrafo">Definición de trayectorias: Trayectorias de entrada, intermedia (recta-recta y recta-curva) y de salida. Compensación de radios.</p>
+        <p class="parrafo">Simulación programas.</p>
+        <p class="parrafo">Identificación y resolución problemas.</p>
+        <p class="parrafo">La iniciativa como herramienta de resolución de problemas.</p>
+        <p class="parrafo">Valoración del orden y limpieza en la ejecución de tareas.</p>
+        <p class="parrafo">Planificación de la actividad.</p>
+        <p class="parrafo">Autoevaluación de resultados.</p>
+        <p class="parrafo_2">Organización del trabajo:</p>
+        <p class="parrafo_2">Interpretación del proceso.</p>
+        <p class="parrafo">Relación del proceso con los medios y máquinas.</p>
+        <p class="parrafo">Distribución de cargas de trabajo.</p>
+        <p class="parrafo">Medidas de prevención y de tratamientos de residuos. Defensas o resguardos, enclavamientos, sistemas de seguridad activos o pasivos en las máquinas de CNC. Protecciones personales.</p>
+        <p class="parrafo">Calidad, normativas y catálogos.</p>
+        <p class="parrafo">Planificación de las tareas.</p>
+        <p class="parrafo">Valoración del orden y limpieza durante las fases del proceso.</p>
+        <p class="parrafo">Reconocimiento y valoración de las técnicas de organización.</p>
+        <p class="parrafo">Responsabilidad en el trabajo individual y en grupo.</p>
+        <p class="parrafo_2">Preparación de máquinas de control numérico:</p>
+        <p class="parrafo_2">Manejo y uso de diversas máquinas de control numérico: características y normas en el montaje de piezas, accesorios y herramientas en máquinas CNC; selección de útiles de sujeción.</p>
+        <p class="parrafo">Manejo y uso de diversos controles numéricos.</p>
+        <p class="parrafo">Operaciones de amarre de piezas y herramientas: Centrado o toma de referencias.</p>
+        <p class="parrafo">Montaje de piezas y herramientas.</p>
+        <p class="parrafo">Reglaje de herramientas: posicionado, toma de referencias e introducción de valores.</p>
+        <p class="parrafo">Identificación y resolución de problemas.</p>
+        <p class="parrafo">Utilización de manuales de la máquina.</p>
+        <p class="parrafo">Aplicación de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Aplicación de la normativa de protección ambiental.</p>
+        <p class="parrafo">El valor de un trabajo responsable.</p>
+        <p class="parrafo">Valoración del orden y limpieza durante las fases del proceso.</p>
+        <p class="parrafo">Actitud ordenada y metódica en la realización de las tareas.</p>
+        <p class="parrafo">Perseverancia ante las dificultades.</p>
+        <p class="parrafo_2">Control de procesos de mecanizado:</p>
+        <p class="parrafo_2">Ejecución de operaciones de mecanizados en maquinas herramientas de control numérico: modos de operación; simulación en vacio.</p>
+        <p class="parrafo">Empleo de útiles de verificación y control.</p>
+        <p class="parrafo">Corrección de las desviaciones de las piezas mecanizadas (tolerancias dimensionales, geométricas y superficiales). Correcciones de herramientas, de saltos de decalaje, de trayectorias, de velocidad y avance.</p>
+        <p class="parrafo">Identificación y resolución de problemas.</p>
+        <p class="parrafo">Valoración del orden y limpieza durante las fases del proceso.</p>
+        <p class="parrafo">Actitud ordenada y metódica en la realización de las tareas.</p>
+        <p class="parrafo">Perseverancia ante las dificultades.</p>
+        <p class="parrafo">Seguridad e higiene en el puesto de trabajo y entorno.</p>
+        <p class="parrafo_2">Módulo Profesional: Fabricación asistida por ordenador (CAM).</p>
+        <p class="parrafo">Código: 0161.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Modificación de geometrías:</p>
+        <p class="parrafo_2">Sistemas de representación en 2D.</p>
+        <p class="parrafo">Sistemas de representación en 3D.</p>
+        <p class="parrafo">Atributos de identidades: colores y tipos de líneas.</p>
+        <p class="parrafo">Creación de entidades gráficas: Procedimientos de introducción de datos.</p>
+        <p class="parrafo">Manipulación de entidades gráficas.</p>
+        <p class="parrafo">Órdenes de visualización.</p>
+        <p class="parrafo">Organización del dibujo.</p>
+        <p class="parrafo">Herramientas de delineación.</p>
+        <p class="parrafo">Formatos de intercambio gráfico.</p>
+        <p class="parrafo_2">Programación asistida por ordenador (CAM):</p>
+        <p class="parrafo_2">Definición de herramientas:</p>
+        <p class="parrafo">Generación de trayectorias: lineales, circulares</p>
+        <p class="parrafo">Operaciones de mecanizado: selección de herramientas y parámetros tecnológicos.</p>
+        <p class="parrafo">Estrategias de mecanizado.</p>
+        <p class="parrafo">Simulación del mecanizado. Mecanizado virtual.</p>
+        <p class="parrafo">Generación del código CNC.</p>
+        <p class="parrafo">Control de ejecución de procesos.</p>
+        <p class="parrafo_2">Organización del trabajo:</p>
+        <p class="parrafo_2">Interpretación del proceso.</p>
+        <p class="parrafo">Relación del proceso con los medios y máquinas.</p>
+        <p class="parrafo">Distribución de cargas de trabajo.</p>
+        <p class="parrafo">Medidas de prevención y de tratamientos de residuos.</p>
+        <p class="parrafo">Calidad, normativas y catálogos.</p>
+        <p class="parrafo">Planificación de las tareas.</p>
+        <p class="parrafo">Valoración del orden y limpieza durante las fases del proceso.</p>
+        <p class="parrafo">Reconocimiento y valoración de las técnicas de organización.</p>
+        <p class="parrafo_2">Ajuste de la programación:</p>
+        <p class="parrafo_2">Ejecución de operaciones de mecanizado en máquinas herramientas de control numérico.</p>
+        <p class="parrafo">Ejecución de operaciones de conformado en máquinas herramientas de control numérico.</p>
+        <p class="parrafo">Empleo de útiles de verificación y control.</p>
+        <p class="parrafo">Corrección de las desviaciones de las piezas mecanizadas (tolerancias dimensionales, geométricas y superficiales).</p>
+        <p class="parrafo">Identificación y resolución de problemas.</p>
+        <p class="parrafo">Perseverancia ante dificultades.</p>
+        <p class="parrafo_2">Módulo Profesional: Programación de sistemas automáticos de fabricación mecánica.</p>
+        <p class="parrafo">Código: 0162.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Automatización de procesos de fabricación mecánica:</p>
+        <p class="parrafo_2">Análisis de sistemas automatizados.</p>
+        <p class="parrafo">Componentes de sistemas automatizados: actuadores, captadores de información, interruptores, detectores, elementos de control y accionamiento.</p>
+        <p class="parrafo">Fundamentos de la automatización de la fabricación.</p>
+        <p class="parrafo">Células, líneas y sistemas de fabricación flexible.</p>
+        <p class="parrafo">Integración de sistemas flexibles.</p>
+        <p class="parrafo">Aplicaciones de la robótica en fabricación.</p>
+        <p class="parrafo">Procesos de transporte y montaje automático.</p>
+        <p class="parrafo">Sistemas modulares automáticos de útiles y herramientas.</p>
+        <p class="parrafo">Fabricación integrada por ordenador (CIM).</p>
+        <p class="parrafo">Interpretación de esquemas hidráulicos, neumáticos, eléctricos y sus combinaciones.</p>
+        <p class="parrafo">Automatización neumática.</p>
+        <p class="parrafo">Automatización hidráulica.</p>
+        <p class="parrafo">Automatización eléctrica y electrónica.</p>
+        <p class="parrafo">Sistemas modulares automáticos</p>
+        <p class="parrafo_2">Programación de sistemas automáticos:</p>
+        <p class="parrafo_2">Software de programación y simulación.</p>
+        <p class="parrafo">Robots.</p>
+        <p class="parrafo">Manipuladores.</p>
+        <p class="parrafo">Controladores lógicos programables.</p>
+        <p class="parrafo">Lenguajes de programación de PLCs y robots.</p>
+        <p class="parrafo">Elaboración de programas de PLCs y robots.</p>
+        <p class="parrafo">Simulación de la optimización de movimientos y comprobación de trayectorias.</p>
+        <p class="parrafo">Transferencia del programa.</p>
+        <p class="parrafo">Programación de PLCs.</p>
+        <p class="parrafo">Programación de robots.</p>
+        <p class="parrafo">Estimación de la productividad.</p>
+        <p class="parrafo_2">Preparación de sistemas automatizados:</p>
+        <p class="parrafo_2">Variables que hay que controlar.</p>
+        <p class="parrafo">Puesta en marcha de máquinas y equipos.</p>
+        <p class="parrafo">Reglaje de máquinas y accesorios.</p>
+        <p class="parrafo">Montaje de útiles y herramientas.</p>
+        <p class="parrafo">Herramientas para montaje y desmontaje.</p>
+        <p class="parrafo">Montaje y desmontaje de elementos de control y actuadores.</p>
+        <p class="parrafo">Riesgos laborales asociados a la preparación de máquinas.</p>
+        <p class="parrafo">Riesgos medioambientales asociados a la preparación de máquinas.</p>
+        <p class="parrafo">Cumplimiento de las normas de prevención de riesgos y de protección ambiental.</p>
+        <p class="parrafo_2">Control y supervisión:</p>
+        <p class="parrafo_2">Elementos de regulación neumáticos eléctricos e hidráulicos.</p>
+        <p class="parrafo">Parámetros de control.</p>
+        <p class="parrafo">Procedimientos para realizar mediciones.</p>
+        <p class="parrafo">Útiles y herramientas necesarias.</p>
+        <p class="parrafo">Control de la estación de trabajo</p>
+        <p class="parrafo">Distribución de las instrucciones de control a las estaciones de trabajo.</p>
+        <p class="parrafo">Control de la producción.</p>
+        <p class="parrafo">Control del tráfico.</p>
+        <p class="parrafo">Control de herramientas.</p>
+        <p class="parrafo">Monitorización de piezas.</p>
+        <p class="parrafo">Informes y control de seguimiento.</p>
+        <p class="parrafo">Sistemas SCADA.</p>
+        <p class="parrafo">Diagnósticos</p>
+        <p class="parrafo">Identificación y resolución de problemas.</p>
+        <p class="parrafo_2">Módulo Profesional: Programación de la producción.</p>
+        <p class="parrafo">Código: 0163.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Programación de la producción:</p>
+        <p class="parrafo_2">Productividad.</p>
+        <p class="parrafo">Políticas de producción.</p>
+        <p class="parrafo">Planificación de la producción.</p>
+        <p class="parrafo">Técnicas de programación de la producción: MRP. OPT, JIT</p>
+        <p class="parrafo">Capacidad de máquina.</p>
+        <p class="parrafo">Carga de trabajo.</p>
+        <p class="parrafo">Rutas de producción.</p>
+        <p class="parrafo">Lotes de producción.</p>
+        <p class="parrafo">Camino crítico.</p>
+        <p class="parrafo">Elaboración de planes de producción: estimación de tiempos, determinación de recursos, cálculo de cargas de trabajo y determinación de rutas de fabricación.</p>
+        <p class="parrafo">Ingeniería concurrente.</p>
+        <p class="parrafo">Software de gestión de la producción GPAO.</p>
+        <p class="parrafo">Iniciativa y autonomía en la ejecución del trabajo.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">Mantenimiento:</p>
+        <p class="parrafo_2">Tipos de mantenimiento: correctivo, preventivo, predictivo y proactivo.</p>
+        <p class="parrafo">Mantenimiento eléctrico.</p>
+        <p class="parrafo">Mantenimiento mecánico.</p>
+        <p class="parrafo">Planes de mantenimiento.</p>
+        <p class="parrafo">Software de gestión de mantenimiento.</p>
+        <p class="parrafo">Identificación de necesidades de mantenimiento.</p>
+        <p class="parrafo">Elaboración de planes de mantenimiento: definición de procedimientos de actuación, determinación de recursos, distribución de actividades o tareas.</p>
+        <p class="parrafo">Definición de necesidades de mantenimiento, elaboración de lista de repuestos y stock necesario o conveniente.</p>
+        <p class="parrafo">Iniciativa y autonomía en la ejecución del trabajo.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">Documentación:</p>
+        <p class="parrafo_2">Documentos para la programación de la producción: hojas de ruta, lista de materiales, fichas de trabajo, hojas de instrucciones, planos de fabricación, Control estadístico del proceso, etc.</p>
+        <p class="parrafo">Técnicas de codificación y archivo de documentación.</p>
+        <p class="parrafo">Software de gestión documental de la planificación y control de la producción.</p>
+        <p class="parrafo">Elaboración de documentos de programación y control.</p>
+        <p class="parrafo">Aplicación de métodos y tiempos de trabajo.</p>
+        <p class="parrafo">Orden y método en el desempeño de las actividades.</p>
+        <p class="parrafo">   </p>
+        <p class="parrafo_2">Control de la producción:</p>
+        <p class="parrafo_2">Técnicas de control de la producción.</p>
+        <p class="parrafo">Estadística.</p>
+        <p class="parrafo">Supervisión de procesos.</p>
+        <p class="parrafo">Reprogramación.</p>
+        <p class="parrafo">Métodos de seguimiento de la producción: PERT, GANTT, ROY, coste mínimo.</p>
+        <p class="parrafo">Identificación de causas que provocan desviaciones.</p>
+        <p class="parrafo">Interpretación de los informes de seguimiento y control.</p>
+        <p class="parrafo">Cálculo de indicadores del proceso.</p>
+        <p class="parrafo">Propuesta de soluciones en situaciones de incidencias.</p>
+        <p class="parrafo">Orden y método en el desempeño de las actividades.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">Aprovisionamiento:</p>
+        <p class="parrafo_2">Planificación y control del aprovisionamiento.</p>
+        <p class="parrafo">Logística de aprovisionamiento según planes de producción: fases del proceso, especificaciones necesarias del proceso.</p>
+        <p class="parrafo">Plan de aprovisionamiento.</p>
+        <p class="parrafo">Transporte y flujo de materiales.</p>
+        <p class="parrafo">Rutas de aprovisionamiento y logística.</p>
+        <p class="parrafo">Gestión de stocks, punto de pedido.</p>
+        <p class="parrafo">Utilización de aplicaciones informáticas.</p>
+        <p class="parrafo">Relación con proveedores.</p>
+        <p class="parrafo">Necesidades de transporte.</p>
+        <p class="parrafo">Orden y método en el desempeño de las actividades.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">Almacenaje y distribución:</p>
+        <p class="parrafo_2">Logística. Recepción de pedidos.</p>
+        <p class="parrafo">Sistemas de almacenaje: selección de métodos de almacenaje, determinación de equipos y medios.</p>
+        <p class="parrafo">Manipulación de mercancías.</p>
+        <p class="parrafo">Gestión de almacén.</p>
+        <p class="parrafo">Embalaje y etiquetado.</p>
+        <p class="parrafo">Control de inventarios: métodos de control, frecuencia del control de inventarios.</p>
+        <p class="parrafo">Métodos de valoración de inventarios.</p>
+        <p class="parrafo">Sistemas informáticos de gestión de logística y almacenamiento.</p>
+        <p class="parrafo">Medidas de seguridad y de protección ambiental que hay que observar.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">Módulo Profesional: Ejecución de procesos de fabricación.</p>
+        <p class="parrafo">Código: 0164.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Organización del trabajo:</p>
+        <p class="parrafo_2">Análisis del producto a fabricar.</p>
+        <p class="parrafo">Técnicas de organización.</p>
+        <p class="parrafo">Interpretación de la documentación técnica del proceso.</p>
+        <p class="parrafo">Selección de medios y máquinas necesarios.</p>
+        <p class="parrafo">Planificación de tareas.</p>
+        <p class="parrafo">Distribución de los espacios disponibles.</p>
+        <p class="parrafo">Organización de las distintas fases del proceso, contemplando la relación con los medios y máquinas.</p>
+        <p class="parrafo">Medidas de prevención y de tratamiento de residuos.</p>
+        <p class="parrafo">Calidad, normativas y catálogos.</p>
+        <p class="parrafo">Perseverancia ante las dificultades.</p>
+        <p class="parrafo_2">Preparación de máquinas, equipos, utillajes y herramientas:</p>
+        <p class="parrafo_2">Tipos de máquinas e instalaciones.</p>
+        <p class="parrafo">Elementos y mandos de las máquinas.</p>
+        <p class="parrafo">Preparación de máquinas, equipos, utillajes y herramientas.</p>
+        <p class="parrafo">Trazado y marcado de piezas.</p>
+        <p class="parrafo">Técnicas de preparación.</p>
+        <p class="parrafo">Montaje de piezas, herramientas, utillajes y accesorios para el mecanizado.</p>
+        <p class="parrafo">Montaje y reglaje de utillajes.</p>
+        <p class="parrafo">Selección y regulación de parámetros del proceso.</p>
+        <p class="parrafo">Toma de referencias.</p>
+        <p class="parrafo">Actitud favorable al trabajo en equipo.</p>
+        <p class="parrafo">Autonomía e iniciativa.</p>
+        <p class="parrafo_2">Operaciones de mecanizado, conformado y montaje:</p>
+        <p class="parrafo_2">Funcionamiento de las máquinas herramienta.</p>
+        <p class="parrafo">Herramientas de corte.</p>
+        <p class="parrafo">Sistemas auxiliares y accesorios.</p>
+        <p class="parrafo">Técnicas operativas de arranque de viruta.</p>
+        <p class="parrafo">Útiles de verificación y medición en función de la medida o aspecto que se ha de comprobar.</p>
+        <p class="parrafo">Metrología y verificación de piezas.</p>
+        <p class="parrafo">Mecanizado con abrasivos.</p>
+        <p class="parrafo">Técnicas operativas de rectificado.</p>
+        <p class="parrafo">Técnicas operativas en el mecanizado por electroerosión: por penetración y corte.</p>
+        <p class="parrafo">Técnicas operativas en los mecanizados especiales.</p>
+        <p class="parrafo">Técnicas operativas de corte y conformado.</p>
+        <p class="parrafo">Montaje de conjuntos mecánicos.</p>
+        <p class="parrafo">Técnicas operativas de montaje.</p>
+        <p class="parrafo">Ejecución de operaciones de: mecanizado, corte, conformado y montaje.</p>
+        <p class="parrafo">Control y ajuste de parámetros.</p>
+        <p class="parrafo">Identificación de defectos.</p>
+        <p class="parrafo">Corrección de defectos. Procedimientos y modos operatorios.</p>
+        <p class="parrafo">Actitud ordenada y metódica en el desarrollo de las actividades.</p>
+        <p class="parrafo_2">Mantenimiento de máquinas y equipos:</p>
+        <p class="parrafo_2">Plan de mantenimiento preventivo: operaciones, secuencia de las mismas y periodicidad.</p>
+        <p class="parrafo">Equipos y medios utilizados.</p>
+        <p class="parrafo">Engrases, niveles de líquidos y liberación de residuos.</p>
+        <p class="parrafo">Técnicas y procedimientos para la sustitución de elementos.</p>
+        <p class="parrafo">Planificación de la actividad.</p>
+        <p class="parrafo">Sustitución de elementos.</p>
+        <p class="parrafo">Valoración del orden y limpieza en la ejecución de tareas.</p>
+        <p class="parrafo">Participación solidaria en los trabajos de equipo.</p>
+        <p class="parrafo_2">Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de mecanizado, conformado y montaje.</p>
+        <p class="parrafo">Factores físicos del entorno de trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno de trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/ normas de orden y limpieza.</p>
+        <p class="parrafo">Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <p class="parrafo_2">Módulo Profesional: Gestión de la calidad, prevención de riesgos laborales y protección ambiental.</p>
+        <p class="parrafo">Código: 0165.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Aseguramiento de la calidad:</p>
+        <p class="parrafo_2">Normas de aseguramiento de la calidad. ISO9001:2000</p>
+        <p class="parrafo">Manual de calidad.</p>
+        <p class="parrafo">Manual de procesos.</p>
+        <p class="parrafo">Calidad en el diseño y en el producto.</p>
+        <p class="parrafo">Calidad en las compras.</p>
+        <p class="parrafo">Calidad en la producción.</p>
+        <p class="parrafo">Descripción de procesos (procedimientos). Indicadores. Objetivos.</p>
+        <p class="parrafo">Sistema documental.</p>
+        <p class="parrafo">Auditorías: tipos y objetivos.</p>
+        <p class="parrafo">Gestión de la documentación.</p>
+        <p class="parrafo_2">Gestión de la calidad:</p>
+        <p class="parrafo_2">Diferencias entre los modelos de excelencia empresarial.</p>
+        <p class="parrafo">El modelo europeo EFQM.</p>
+        <p class="parrafo">Los criterios del modelo EFQM.</p>
+        <p class="parrafo">Evaluación de la empresa al modelo EFQM.</p>
+        <p class="parrafo">Implantación de modelos de excelencia empresarial.</p>
+        <p class="parrafo">Problemas de la implantación de un modelo de excelencia: ventajas e inconvenientes.</p>
+        <p class="parrafo">Sistemas de autoevaluación: ventajas e inconvenientes.</p>
+        <p class="parrafo">Proceso de autoevaluación.</p>
+        <p class="parrafo">Plan de mejora.</p>
+        <p class="parrafo">Costes de calidad: estructura de costes, valoración y obtención de datos de coste.</p>
+        <p class="parrafo">Metodología para la elaboración de manuales de calidad; planes de mejora, indicadores de calidad</p>
+        <p class="parrafo">Reconocimiento a la empresa.</p>
+        <p class="parrafo">Herramientas de la Calidad Total. (5s, gestión de competencias, gestión de procesos, entre otros).</p>
+        <p class="parrafo">Áreas de mejora.</p>
+        <p class="parrafo_2">Prevención de riesgos laborales:</p>
+        <p class="parrafo_2">Disposiciones de ámbito estatal, autonómico o local.</p>
+        <p class="parrafo">Clasificación de normas por sector de actividad y tipo de riesgo.</p>
+        <p class="parrafo">La prevención de riesgos en las normas internas de las empresas.</p>
+        <p class="parrafo">Áreas funcionales de la empresa relacionadas con la prevención. Organigramas.</p>
+        <p class="parrafo">La organización de la prevención dentro de la empresa.</p>
+        <p class="parrafo">Equipos de protección individual con relación a los peligros de los que protegen.</p>
+        <p class="parrafo">Normas de conservación y mantenimiento.</p>
+        <p class="parrafo">Planes de emergencia.</p>
+        <p class="parrafo">Sistema documental de planes de emergencia.</p>
+        <p class="parrafo">Normas de certificación y uso.</p>
+        <p class="parrafo">Promoción de la cultura de la prevención de riesgos como modelo de política empresarial.</p>
+        <p class="parrafo_2">Protección del medio ambiente:</p>
+        <p class="parrafo_2">Identificación de las normas de protección ambiental que afectan al sector. ISO 14000.</p>
+        <p class="parrafo">Disposiciones de ámbito estatal y autonómico.</p>
+        <p class="parrafo">Planificación y control de la gestión ambiental.</p>
+        <p class="parrafo">Áreas funcionales de la empresa relacionadas con la protección del medio ambiente.</p>
+        <p class="parrafo">Organigramas.</p>
+        <p class="parrafo">La organización de la protección del medio ambiente dentro de la empresa.</p>
+        <p class="parrafo">Implantación de un sistema de gestión ambiental; auditorías.</p>
+        <p class="parrafo">Seguimiento, medición y acciones correctoras.</p>
+        <p class="parrafo">Medios y equipos necesarios para la protección ambiental.</p>
+        <p class="parrafo">Promoción de la cultura de la protección ambiental como modelo de política empresarial.</p>
+        <p class="parrafo_2">Gestión de residuos industriales:</p>
+        <p class="parrafo_2">Procedimientos de gestión de residuos.</p>
+        <p class="parrafo">Normativas relacionadas.</p>
+        <p class="parrafo">Residuos industriales.</p>
+        <p class="parrafo">Gestión de los residuos industriales.</p>
+        <p class="parrafo">Documentación necesaria para formalizar la gestión de los residuos industriales. Recogida y transporte de residuos industriales.</p>
+        <p class="parrafo">Centros de almacenamiento de residuos industriales.</p>
+        <p class="parrafo">Minimización de los residuos industriales: modificación del producto, optimización del proceso, buenas prácticas y utilización de tecnologías limpias. Reciclaje en origen.</p>
+        <p class="parrafo">Técnicas estadísticas de evaluación medio ambiental.</p>
+        <p class="parrafo">Técnicas de muestreo.</p>
+        <p class="parrafo">Planes de emergencia.</p>
+        <p class="parrafo">Actitud ordenada y metódica en el desempeño de la actividad.</p>
+        <p class="parrafo_2">Módulo Profesional: Verificación de productos.</p>
+        <p class="parrafo">Código: 0166.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Control dimensional:</p>
+        <p class="parrafo_2">Técnicas de medida dimensional.</p>
+        <p class="parrafo">Simbología utilizada.</p>
+        <p class="parrafo">Selección de instrumentos.</p>
+        <p class="parrafo">Pautas de control.</p>
+        <p class="parrafo">Instrumentos de medida. Medida directa y por comparación.</p>
+        <p class="parrafo">Procesos de medida.</p>
+        <p class="parrafo">Requisitos de la normas para los equipos de inspección, medida y ensayo.</p>
+        <p class="parrafo">Errores en la medición.</p>
+        <p class="parrafo">Rigor en los procesos de medida.</p>
+        <p class="parrafo_2">Control de características:</p>
+        <p class="parrafo_2">Características controlables mediante ensayos.</p>
+        <p class="parrafo">Realización de ensayos destructivos y no destructivos.</p>
+        <p class="parrafo">Procedimientos de ensayos Destructivos (ED).</p>
+        <p class="parrafo">Procedimientos de ensayos No Destructivos (END).</p>
+        <p class="parrafo">Probetas.</p>
+        <p class="parrafo">Errores en los ensayos, identificación.</p>
+        <p class="parrafo">Prevención de riesgos en la ejecución de ensayos destructivos y no destructivos.</p>
+        <p class="parrafo">Rigor en los procesos de realización de ensayos.</p>
+        <p class="parrafo">   </p>
+        <p class="parrafo_2">Calibración:</p>
+        <p class="parrafo_2">Procedimientos de calibración.</p>
+        <p class="parrafo">Cálculo de la incertidumbre de los instrumentos.</p>
+        <p class="parrafo">Calibración y trazabilidad.</p>
+        <p class="parrafo">Plan de calibración.</p>
+        <p class="parrafo">Normas de calibración.</p>
+        <p class="parrafo">Incertidumbre en la medida.</p>
+        <p class="parrafo">Ajuste de instrumentos de medida y ensayo.</p>
+        <p class="parrafo">Rigor en los procesos de calibración.</p>
+        <p class="parrafo">Valoración del trabajo en equipo.</p>
+        <p class="parrafo_2">Técnicas estadísticas de control de calidad:</p>
+        <p class="parrafo_2">Conceptos estadísticos.</p>
+        <p class="parrafo">Distribuciones de probabilidad y variabilidad de los procesos.</p>
+        <p class="parrafo">Gráficos de control.</p>
+        <p class="parrafo">Control por variables y por atributos.</p>
+        <p class="parrafo">Estudio de capacidad. Capacidad de proceso y de máquina.</p>
+        <p class="parrafo">Elaboración e interpretación de gráficos de control.</p>
+        <p class="parrafo">Cálculo de la capacidad del proceso y de máquina.</p>
+        <p class="parrafo">Rigor en la interpretación.</p>
+        <p class="parrafo">Actitud ordenada y metódica en el desarrollo de las actividades.</p>
+        <p class="parrafo_2">Módulo Profesional: Proyecto de fabricación de productos mecánicos.</p>
+        <p class="parrafo">Código: 0167.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Identificación de necesidades del sector productivo, y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guión de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo">   </p>
+        <p class="parrafo_2">Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad de proyectos.</p>
+        <p class="parrafo_2">Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="parrafo_2">Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo">Código: 0168.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico Superior en Programación de la Producción en Fabricación Mecánica.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico Superior en Programación de la Producción en Fabricación Mecánica.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de las expectativas previstas.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del Técnico Superior en Programación de la Producción en Fabricación Mecánica.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la fabricación mecánica según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del Técnico Superior en Programación de la Producción en Fabricación Mecánica.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">Seguridad Social, Empleo y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social, afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la fabricación mecánica.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">Aplicación de medidas de prevención y protección en la empresa.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo">Código: 0169.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de la fabricación mecánica (materiales, tecnología, organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la fabricación mecánica.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la fabricación mecánica.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la fabricación mecánica.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de la fabricación mecánica. y en el ámbito local.</p>
+        <p class="parrafo_2">La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la fabricación mecánica.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con el sector de la fabricación mecánica.</p>
+        <p class="parrafo">Relaciones de una empresa de fabricación mecánica con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de fabricación mecánica con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la fabricación mecánica.</p>
+        <p class="parrafo_2">Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la fabricación mecánica.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la fabricación mecánica.</p>
+        <p class="parrafo">Ayudas subvenciones e incentivos fiscales para las pymes relacionada con la fabricación mecánica.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la fabricación mecánica.</p>
+        <p class="parrafo_2">Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo">Código: 0170.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la fabricación mecánica.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la fabricación mecánica.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">Determinación de procesos de mecanizado:</p>
+        <p class="parrafo_2">Desagregación del proceso en fases y operaciones.</p>
+        <p class="parrafo">Determinación de los medios, herramientas utillajes y útiles de comprobación y medida.</p>
+        <p class="parrafo">Determinación del flujo de materiales en el proceso así cómo dimensiones y estado del material en bruto.</p>
+        <p class="parrafo">Determinación de los tiempos de operación.</p>
+        <p class="parrafo">Determinación de los medios de transporte.</p>
+        <p class="parrafo">Cálculo del flujo de materiales y la producción por unidad temporal.</p>
+        <p class="parrafo_2">Preparación de máquinas, equipos herramientas y utillajes para la fabricación y el montaje:</p>
+        <p class="parrafo_2">Montaje, alineado y regulación de herramientas, útiles y accesorios.</p>
+        <p class="parrafo">Programación y adaptación de programas de robots y manipuladores mediante PLCs.</p>
+        <p class="parrafo">Regulación de parámetros.</p>
+        <p class="parrafo">Elaboración y adaptación de programas de CNC.</p>
+        <p class="parrafo">Introducción y ajuste de parámetros del proceso.</p>
+        <p class="parrafo">Montaje y centrado de piezas con tomas de referencia.</p>
+        <p class="parrafo">Comprobación de la geometría de corte según especificaciones.</p>
+        <p class="parrafo">Ajustes y correcciones.</p>
+        <p class="parrafo">Orden y limpieza del área de trabajo.</p>
+        <p class="parrafo">Aplicación de la normativa de prevención y seguridad.</p>
+        <p class="parrafo_2">Verificación de características de productos fabricados:</p>
+        <p class="parrafo_2">Selección y comprobación de calibrado de instrumentos de verificación.</p>
+        <p class="parrafo">Relación de defectos con las causas que los provocan.</p>
+        <p class="parrafo">Confección de gráficos de control.</p>
+        <p class="parrafo">Interpretación de gráficos de control.</p>
+        <h5 class="capitulo_num">ANEXO II</h5>
+        <h5 class="capitulo">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <h5 class="seccion">Ciclo Formativo de Grado Superior: Programación de la Producción en Fabricación Mecánica</h5>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Duración <br/>(horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Primer curso <br/>(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="t_cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">2 trimestres <br/>(h/semana)</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">1 trimestre <br/>(horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0007. Interpretación gráfica (1), (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0160. Definición de procesos de mecanizado, conformado y montaje</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0002. Mecanizado por control numérico (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">300</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0164. Ejecución de procesos de fabricación</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0168. Formación y orientación laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés en el primer curso</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0163. Programación de la producción (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">80</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0162. Programación de sistemas automáticos en fabricación mecánica (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0161. Fabricación asistida por ordenador (CAM)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0166.  Verificación de productos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0165. Gestión de la calidad, prevención de riesgos laborales y protección    ambiental (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0169. Empresa e iniciativa emprendedora</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés en el segundo curso</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0170. Formación en centros de trabajo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0167. Proyecto de fabricación de productos mecánicos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">(1): Módulos profesionales soporte.</p>
+        <p class="parrafo">(2): Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="capitulo_num">ANEXO III</h5>
+        <h5 class="capitulo">Módulos susceptibles de ser impartidos en lengua inglesa</h5>
+        <p class="parrafo">0007. Interpretación gráfica.</p>
+        <p class="parrafo">0160. Definición de procesos de mecanizado, conformado y montaje.</p>
+        <p class="parrafo">0002. Mecanizado por control numérico</p>
+        <p class="parrafo">0162. Programación de sistemas automáticos en fabricación mecánica</p>
+        <p class="parrafo">0163. Programación de la producción.</p>
+        <p class="parrafo">0164. Ejecución de procesos de fabricación</p>
+        <p class="parrafo">0165. Gestión de la calidad, prevención de riesgos laborales y protección ambiental.</p>
+        <p class="parrafo">0166 Verificación de productos</p>
+        <h5 class="capitulo_num">ANEXO IV</h5>
+        <h5 class="capitulo">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="t_cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de ensayos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de automatismos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula-taller de CNC</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de mecanizado</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">300</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">240</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de mecanizados especiales</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">250</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">200</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>PCs instalados en red. <br/>Cañón de proyección. <br/>Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de ensayos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Instrumentos de medición directa e indirecta. <br/>Máquina de Medición por Coordenadas. <br/>Máquina universal de ensayos. <br/>Durómetro, rugosímetro. <br/>Ultrasonidos. <br/>Líquidos penetrantes. <br/>Partículas magnéticas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de automatismos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PCs instalados en red, cañón de proyección e internet. <br/>Software de simulación de la automatización. <br/>Entrenadores de electroneumática. <br/>Entrenadores de electrohidráulica. <br/>Robots. <br/>Manipuladores. <br/>PLCs.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula -Taller de CNC.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PCs instalados en red. <br/>Software de simulación CNC. <br/>Software de simulación CAM. <br/>Torno de Control numérico. <br/>Centro de mecanizado de control numérico. <br/>Equipo de prereglaje de herramientas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de mecanizado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Taladradoras. <br/>Sierra. <br/>Tornos paralelos convencionales. <br/>Fresadoras universales. <br/>Torno paralelo CNC. <br/>Fresadora CNC. <br/>Centro de mecanizado de alta velocidad.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de mecanizados especiales.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Máquinas de electroerosión de penetración. <br/>Máquinas de electroerosión de corte por hilo. <br/>Afiladora. <br/>Plegadora. <br/>Cizalladora. <br/>Punzonadora. <br/>Curvadora. <br/>Prensa. <br/>Rectificadora cilíndrica universal. <br/>Rectificadora de superficies planas.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 03/07/2009</li>
+  <li>Fecha de publicación: 12/08/2009</li>
+  <li>Fecha de entrada en vigor: 13/08/2009</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1687/2007, de 14 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-749">BOE-A-2008-749</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Industrias</li>
+  <li>Máquinas automáticas</li>
+  <li>Mecánica</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2022-18596 Real Decreto 904/2022, de 25 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Robótica colaborativa y se fijan los aspectos básicos del currículo." />
+    <title>BOE-A-2022-18596 Real Decreto 904/2022, de 25 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Robótica colaborativa y se fijan los aspectos básicos del currículo.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-18596"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2022-18596" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#date_document" content="2022-10-25" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#number" content="904" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/821"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4865"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2022-18596" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2022-10-25" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#number" content="904" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/821"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4865"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2022/10/25/904"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 904/2022, de 25 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Robótica colaborativa y se fijan los aspectos básicos del currículo." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2022-11-14" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2022/10/25/904/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2022-18596" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2022-18596" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2022-18596" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2022-18596" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2022-18596" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2022-18596" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2022-18596" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2022-18596</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><span class="linkBack">anterior</span></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2022-18597"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2022-18596</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 904/2022, de 25 de octubre, por el que se establece el Curso de especialización de Formación Profesional de Grado Superior en Robótica colaborativa y se fijan los aspectos básicos del currículo.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 273, de 14 de noviembre de 2022, páginas 154832 a 154860 (29 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Formación Profesional</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2022-18596</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2022/10/25/904" title="Permalink ELI">https://www.boe.es/eli/es/rd/2022/10/25/904</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2022/11/14/pdfs/BOE-A-2022-18596.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2022-18596" href="/diario_boe/epub.php?id=BOE-A-2022-18596">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2022-18596">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, modificada por la Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en su artículo 39.3 que los cursos de especialización tendrán una oferta modular, de duración variable, que integre los contenidos teórico-prácticos adecuados a los diversos campos profesionales. En su artículo 39.6, establece que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">Por otro lado, el artículo 42.2 dispone que los cursos de especialización complementarán o profundizarán en las competencias de quienes ya dispongan de un título de formación profesional o cumplan las condiciones de acceso que para cada uno se determine.</p>
+        <p class="parrafo">A efectos de la Clasificación Internacional Normalizada de la Educación (CINE-11), los cursos de especialización se considerarán un programa secuencial de los títulos de referencia que dan acceso a los mismos.</p>
+        <p class="parrafo">Por su parte, la Ley Orgánica 2/2006, de 3 de mayo en sus artículos 6.3, 6.4 y 6.5 establece, en relación con la formación profesional, que el Gobierno fijará los objetivos, competencias, contenidos, resultados de aprendizaje y criterios de evaluación del currículo básico. Los contenidos del currículo básico requerirán el 50 por 100 de los horarios para las comunidades autónomas que tengan lengua cooficial y el 60 por 100 para aquellas que no la tengan.</p>
+        <p class="parrafo">Además, esta misma ley en su artículo 6.5, establece que las administraciones educativas podrán, si así lo consideran, exceptuar los cursos de especialización de las enseñanzas de Formación Profesional de los porcentajes requeridos en enseñanzas mínimas, pudiendo establecer su oferta con una duración a partir del número de horas previsto en el currículo básico de cada uno de ellos.</p>
+        <p class="parrafo">Así mismo, el artículo 41.7 establece que podrán acceder a un curso de especialización de formación profesional quienes estén en posesión de un título de Técnico o de Técnico Superior asociados al mismo o cumplan los requisitos que para cada curso de especialización se determinen.</p>
+        <p class="parrafo">La Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la Formación Profesional, indica en su artículo 28 como Grado E de la oferta del Sistema de Formación Profesional, estableciendo en el artículo 51.1 que los cursos de especialización tienen como objeto complementar y profundizar en las competencias de quienes ya disponen de un título de formación profesional o cumplan las condiciones de acceso que para cada uno de los cursos se determinen.</p>
+        <p class="parrafo">Además, en el artículo 54.2 se determina que quienes superen un curso de especialización de Formación Profesional de grado superior obtendrán el título de Máster de Formación Profesional.</p>
+        <p class="parrafo">El Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, regula en su artículo 27 los cursos de especialización de formación profesional e indica los requisitos y condiciones a que deben ajustarse dichos cursos de especialización. En el mismo artículo se indica que versarán sobre áreas que impliquen profundización en el campo de conocimiento de los títulos de referencia, o bien una ampliación de las competencias que se incluyen en los mismos. Por tanto, en cada curso de especialización se deben especificar los títulos de formación profesional que dan acceso al mismo.</p>
+        <p class="parrafo">En este sentido los cursos de especialización deben responder de forma rápida a las innovaciones que se produzcan en el sistema productivo, así como a ámbitos emergentes que complementen la formación incluida en los títulos de referencia.</p>
+        <p class="parrafo">Asimismo, el artículo 9 del citado real decreto, establece la estructura de los cursos de especialización y se indica en el artículo 27 que, dada la naturaleza de los mismos, se requiere la especificación completa de la formación; no obstante, las administraciones educativas podrán incorporar especificaciones puntuales en razón de las características del sector productivo de su territorio.</p>
+        <p class="parrafo">A estos efectos, procede determinar para cada curso de especialización de formación profesional su identificación, el perfil profesional, el entorno profesional, la prospectiva en el sector o sectores, las enseñanzas del curso de especialización y los parámetros básicos de contexto formativo.</p>
+        <p class="parrafo">Con el fin de facilitar el reconocimiento de créditos entre el curso de especialización y las enseñanzas conducentes a títulos universitarios y viceversa, y de acuerdo con el artículo 10.3.g) del Real Decreto 1147/2011, de 29 de julio, se establecerá la equivalencia de cada módulo profesional con los créditos del Sistema Europeo de Transferencia y Acumulación de Créditos (ECTS) para todo el Estado.</p>
+        <p class="parrafo">Así, este real decreto, conforme a lo previsto en el Real Decreto 1147/2011, de 29 de julio, establece y regula, en los aspectos y elementos básicos antes indicados, el curso de especialización de formación profesional de grado superior del sistema educativo en Robótica colaborativa.</p>
+        <p class="parrafo">En relación con el contenido de carácter básico de este real decreto, se ha recurrido a una norma reglamentaria para establecer bases estatales conforme con el Tribunal Constitucional, que admite «excepcionalmente», las bases puedan establecerse mediante normas reglamentarias en determinados supuestos como ocurre en el presente caso, cuando «resulta complemento indispensable para asegurar el mínimo común denominador establecido en las normas legales básicas» (así, entre otras, en las SSTC 25/1983, de 7 de abril, 32/1983, de 28 de abril, 48/1988, de 22 de marzo, y 49/1988, de 22 de marzo).</p>
+        <p class="parrafo">Asimismo, cabe mencionar que este real decreto se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En la tramitación de este real decreto se han cumplido los trámites establecidos en la Ley 50/1997, de 27 de noviembre, del Gobierno, en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.</p>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución Española, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <p class="parrafo">Este real decreto se enmarca en el Componente 20 (Plan Estratégico de Impulso de la Formación), como parte de la Reforma 01: Plan de Modernización de la Formación Profesional. Proyecto 02. Renovación del Catálogo de Títulos en Sectores Estratégicos, perteneciente al Plan de Recuperación, Transformación y Resiliencia (PRTR).</p>
+        <p class="parrafo">En el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas, ha emitido dictamen el Consejo Escolar del Estado y han informado el Consejo General de la Formación Profesional y el Ministerio de Política Territorial.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación y Formación Profesional, y previa deliberación del Consejo de Ministros en su reunión del día 25 de octubre de 2022,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">
+          <strong>Disposiciones generales</strong>
+        </h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Este real decreto tiene por objeto el establecimiento del curso de especialización de Formación Profesional de Grado Superior en Robótica colaborativa, con carácter oficial y validez en todo el territorio nacional, así como de los aspectos básicos de su currículo.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">
+          <strong>Identificación del curso de especialización, perfil profesional, entorno profesional y prospectiva del curso de especialización en el sector o sectores</strong>
+        </h5>
+        <h5 class="articulo">Artículo 2. Identificación.</h5>
+        <p class="parrafo">El curso de especialización en Robótica colaborativa queda identificado para todo el territorio nacional por los siguientes elementos:</p>
+        <p class="parrafo_2">Denominación: Robótica colaborativa.</p>
+        <p class="parrafo">Nivel: Formación Profesional de Grado Superior.</p>
+        <p class="parrafo">Duración: 400 horas.</p>
+        <p class="parrafo">Familia Profesional: Electricidad y Electrónica (únicamente a efectos de clasificación de las enseñanzas de formación profesional).</p>
+        <p class="parrafo">Rama de conocimiento: Ingeniería y Arquitectura.</p>
+        <p class="parrafo">Equivalencia en créditos ECTS: 24.</p>
+        <p class="parrafo">Referente en la Clasificación Internacional Normalizada de la Educación: P-5.5.4.</p>
+        <p class="parrafo">Referencia del Marco Español de Cualificaciones para el aprendizaje permanente: 5 C.</p>
+        <h5 class="articulo">Artículo 3. Perfil profesional del curso de especialización.</h5>
+        <p class="parrafo">El perfil profesional del curso de especialización de Formación Profesional de Grado Superior en Robótica colaborativa queda determinado por su competencia general y sus competencias profesionales, personales y sociales.</p>
+        <h5 class="articulo">Artículo 4. Competencia general.</h5>
+        <p class="parrafo">La competencia general de este curso de especialización consiste en desarrollar proyectos de robótica colaborativa, tanto de brazos robóticos como de robots móviles autónomos, así como realizar el montaje, puesta en marcha y mantenimiento de dichos sistemas, respetando criterios de calidad, seguridad, accesibilidad y respeto al medio ambiente.</p>
+        <h5 class="articulo">Artículo 5. Competencias profesionales, personales y sociales.</h5>
+        <p class="parrafo">Las competencias profesionales, personales y sociales de este curso de especialización son las que se relacionan a continuación:</p>
+        <p class="parrafo_2">a) Definir los datos necesarios para el desarrollo de proyectos y memorias técnicas de proyectos basados en robótica colaborativa.</p>
+        <p class="parrafo">b) Seleccionar los equipos y elementos del sistema robótico colaborativo de acuerdo con las especificaciones y las prescripciones reglamentarias.</p>
+        <p class="parrafo">c) Configurar instalaciones y sistemas robóticos colaborativos, de acuerdo con las especificaciones y las prescripciones reglamentarias.</p>
+        <p class="parrafo">d) Elaborar los programas de control de acuerdo con las especificaciones y las características funcionales de la instalación.</p>
+        <p class="parrafo">e) Supervisar, montar, mantener y realizar la puesta en marcha del sistema robótico colaborativo.</p>
+        <p class="parrafo">f) Elaborar documentación técnica y administrativa de acuerdo con la legislación vigente y con los requerimientos del cliente.</p>
+        <p class="parrafo">g) Adaptarse a las nuevas situaciones laborales, manteniendo actualizados los conocimientos científicos, técnicos y tecnológicos relativos a su entorno profesional, gestionando su formación y los recursos existentes en el aprendizaje a lo largo de la vida y utilizando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">h) Resolver situaciones, problemas o contingencias con iniciativa y autonomía en el ámbito de su competencia, con creatividad, innovación y espíritu de mejora en el trabajo personal y en el de los miembros del equipo.</p>
+        <p class="parrafo">i) Organizar y coordinar equipos de trabajo con responsabilidad, supervisando el desarrollo del mismo, manteniendo relaciones fluidas y asumiendo el liderazgo, así como aportando soluciones a los conflictos grupales que se presenten.</p>
+        <p class="parrafo">j) Comunicarse con sus iguales, superiores, clientela y personas bajo su responsabilidad, utilizando vías eficaces de comunicación, transmitiendo la información o conocimientos adecuados y respetando la autonomía y competencia de las personas que intervienen en el ámbito de su trabajo.</p>
+        <p class="parrafo">k) Generar entornos seguros en el desarrollo de su trabajo y el de su equipo, supervisando y aplicando los procedimientos de prevención de riesgos laborales y ambientales, de acuerdo con lo establecido por la normativa y los objetivos de la empresa.</p>
+        <p class="parrafo">l) Supervisar y aplicar procedimientos de gestión de calidad, de accesibilidad universal y de «diseño para todas las personas», en las actividades profesionales incluidas en los procesos de producción o prestación de servicios.</p>
+        <p class="parrafo">m) Ejercer sus derechos y cumplir con las obligaciones derivadas de su actividad profesional, de acuerdo con lo establecido en la legislación vigente, participando activamente en la vida económica, social y cultural.</p>
+        <h5 class="articulo">Artículo 6. Entorno profesional.</h5>
+        <p class="parrafo">1. Las personas que hayan obtenido el certificado que acredita la superación de este curso de especialización podrán ejercer su actividad en empresas, públicas y privadas de todos los sectores productivos, tanto por cuenta ajena como propia, desempeñando su trabajo en el área de diseño, desarrollo, montaje, mantenimiento o consultoría de actividades relacionadas con la robótica colaborativa.</p>
+        <p class="parrafo">2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:</p>
+        <p class="parrafo_2">a) Jefe de equipo de supervisión de montaje de sistemas de robótica colaborativa.</p>
+        <p class="parrafo">b) Jefe de equipo de supervisión de mantenimiento de sistemas de robótica colaborativa.</p>
+        <p class="parrafo">c) Proyectista de sistemas de robótica colaborativa.</p>
+        <p class="parrafo">d) Técnico de puesta en marcha de sistemas de robótica colaborativa.</p>
+        <p class="parrafo">e) Programador de robots colaborativos.</p>
+        <h5 class="articulo">Artículo 7. Prospectiva del curso de especialización en el sector o sectores.</h5>
+        <p class="parrafo">Las administraciones educativas tendrán en cuenta, para la implantación de la oferta, la valoración de las siguientes consideraciones en su territorio:</p>
+        <p class="parrafo_2">a) Las economías tecnológicamente avanzadas se caracterizan por la implantación progresiva de la robótica para las tareas tediosas, repetitivas y poco ergonómicas, tanto en las empresas productoras como en los servicios, y ello conlleva que se transformen o remodelen puestos de trabajo y los operarios pasen a hacer tareas de mayor valor.</p>
+        <p class="parrafo">b) El uso de robots en el sector productivo crece a un considerable ritmo desde hace tiempo y, en los últimos años, los robots colaborativos han irrumpido con una implantación que aumenta a un ritmo muy superior al de los robots tradicionales.</p>
+        <p class="parrafo">c) La robótica colaborativa aporta la capacidad de trabajar compartiendo el espacio de operarios de manera segura haciendo posible crear nuevos tipos de aplicaciones en la que operario y robot puedan cooperar y facilitando su implantación en pequeñas y medianas empresas al tener menores requerimientos de espacio y económicos y, por lo tanto, con un retorno de la inversión más rápido que los robots tradicionales.</p>
+        <p class="parrafo">d) Avanzar en innovación y eficiencia industrial implica entender la importancia de crear espacios de trabajo en los que máquinas y personas colaboren y cooperen, invirtiendo no solo en tecnología, sino también en formación y desarrollo de habilidades que permita que el desarrollo del potencial humano para orientar a las máquinas hacia las tareas que son realmente beneficiosas.</p>
+        <p class="parrafo">e) La simplificación de la usabilidad en las tecnologías es un requisito para su democratización y la robótica colaborativa nació con esta premisa facilitando su rápida adopción por pequeñas y medianas empresas con producciones variables cuyos técnicos e, incluso, operarios pueden ser capaces de reprogramar los robots según la demanda, sin necesidad de recurrir a profesionales externos. De este modo, se coloca el control de la automatización de fábrica en manos de los operadores, en lugar de reemplazar a las personas, dándoles una herramienta para que hagan su trabajo de manera más eficiente</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">
+          <strong>Enseñanzas del curso de especialización y parámetros básicos de contexto</strong>
+        </h5>
+        <h5 class="articulo">Artículo 8. Objetivos generales.</h5>
+        <p class="parrafo">Los objetivos generales de este curso de especialización son los siguientes:</p>
+        <p class="parrafo_2">a) Analizar las necesidades y características de las instalaciones para definir los datos de los proyectos y memorias técnicas.</p>
+        <p class="parrafo">b) Identificar las características de los equipos y elementos de los sistemas robóticos para seleccionarlos.</p>
+        <p class="parrafo">c) Obtener las especificaciones técnicas y prescripciones reglamentarias para configurar instalaciones y sistemas robóticos.</p>
+        <p class="parrafo">d) Definir las condiciones de funcionamiento de los sistemas robóticos para elaborar los programas para su control y funcionamiento.</p>
+        <p class="parrafo">e) Realizar operaciones de montaje y puesta en marcha seguros de sistemas robóticos colaborativos.</p>
+        <p class="parrafo">f) Aplicar técnicas de mantenimiento en los equipos y elementos de los sistemas robóticos colaborativos para su mantenimiento y supervisión.</p>
+        <p class="parrafo">g) Desarrollar documentación técnica y administrativa, utilizando las herramientas ofimáticas y de diseño asistido por ordenador para los destinatarios.</p>
+        <p class="parrafo">h) Analizar y utilizar los recursos y oportunidades de aprendizaje relacionados con la evolución científica, tecnológica y organizativa del sector y las tecnologías de la información y la comunicación, para mantener el espíritu de actualización y adaptarse a nuevas situaciones laborales y personales.</p>
+        <p class="parrafo">i) Desarrollar la creatividad y el espíritu de innovación para responder a los retos que se presentan en los procesos y en la organización del trabajo y de la vida personal.</p>
+        <p class="parrafo">j) Evaluar situaciones de prevención de riesgos laborales y de protección ambiental, proponiendo y aplicando medidas de prevención personales y colectivas, de acuerdo con la normativa aplicable en los procesos de trabajo, para garantizar entornos seguros.</p>
+        <p class="parrafo">k) Identificar y proponer las acciones profesionales necesarias, para dar respuesta a la accesibilidad universal y al «diseño para todas las personas».</p>
+        <p class="parrafo">l) Identificar y aplicar parámetros de calidad en los trabajos y actividades realizados en el proceso de aprendizaje, para valorar la cultura de la evaluación y de la calidad y ser capaces de supervisar y mejorar procedimientos de gestión de calidad.</p>
+        <h5 class="articulo">Artículo 9. Módulos profesionales.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este curso de especialización quedan desarrollados en el anexo I de este real decreto, cumpliendo lo previsto en el artículo 10 apartado 3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo. Dichos módulos son los que a continuación se relacionan:</p>
+        <p class="parrafo_2">5087. Robótica colaborativa.</p>
+        <p class="parrafo">5088. Configuración y programación.</p>
+        <p class="parrafo">5089. Robots Móviles Autónomos.</p>
+        <p class="parrafo">5090. Seguridad y mantenimiento.</p>
+        <p class="parrafo_2">2. Las administraciones educativas podrán implantar de manera íntegra el curso de especialización objeto de este real decreto en cuanto a diseño curricular y duración. En caso de optar por complementar el currículo básico en el marco de sus competencias se regirán por lo dispuesto en los artículos 6.3, 6.4 y 6.5 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Espacios y equipamientos.</h5>
+        <p class="parrafo">1. Los espacios necesarios para el desarrollo de las enseñanzas de este curso de especialización son los establecidos en el anexo II de este real decreto.</p>
+        <p class="parrafo">2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza aprendizaje con la ergonomía y la movilidad requeridas dentro del mismo.</p>
+        <p class="parrafo">b) Deberán cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo.</p>
+        <p class="parrafo">c) Deberán respetar los espacios o superficies de seguridad que exijan las máquinas y equipos en funcionamiento.</p>
+        <p class="parrafo">d) Respetarán la normativa sobre prevención de riesgos laborales, la normativa sobre seguridad y salud en el puesto de trabajo y cuantas otras normas sean de aplicación.</p>
+        <p class="parrafo_2">3. Los espacios formativos establecidos podrán ser ocupados por diferentes grupos que cursen el mismo u otros cursos de especialización, o etapas educativas.</p>
+        <p class="parrafo">4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.</p>
+        <p class="parrafo">5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar al alumnado la adquisición de los resultados de aprendizaje y la calidad de la enseñanza. Además, deberán cumplir las siguientes condiciones:</p>
+        <p class="parrafo_2">a) El equipamiento (equipos, máquinas, entre otros) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y de prevención de riesgos y con cuantas otras sean de aplicación.</p>
+        <p class="parrafo">b) La cantidad y características del equipamiento deberán estar en función del número de personas matriculadas y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.</p>
+        <p class="parrafo_2">6. Las administraciones competentes velarán para que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.</p>
+        <h5 class="articulo">Artículo 11. Profesorado.</h5>
+        <p class="parrafo">1. La docencia de los módulos profesionales que constituyen las enseñanzas de este curso de especialización corresponde al profesorado del Cuerpo de Catedráticos de Enseñanza Secundaria, del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">2. Las titulaciones requeridas para acceder a los cuerpos docentes citados son, con carácter general, las establecidas en el artículo 13 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007 de 23 de febrero.</p>
+        <p class="parrafo">3. El profesorado especialista tendrá atribuida la competencia docente de los módulos profesionales especificados en el anexo III A) de este real decreto.</p>
+        <p class="parrafo">4. El profesorado especialista deberá cumplir los requisitos generales exigidos para el ingreso en la función pública docente establecidos en el artículo 12 del Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, aprobado por el Real Decreto 276/2007, de 23 de febrero.</p>
+        <p class="parrafo">5. Además, con el fin de garantizar que se da respuesta a las necesidades de los procesos involucrados en el módulo profesional, es necesario que el profesorado especialista acredite al inicio de cada nombramiento una experiencia profesional reconocida en el campo laboral correspondiente, debidamente actualizada, de al menos dos años de ejercicio profesional en los cuatro años inmediatamente anteriores al nombramiento.</p>
+        <p class="parrafo">6. Para el profesorado de los centros de titularidad privada, de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios para la impartición de los módulos profesionales que conforman el curso de especialización son las incluidas en el anexo III C) de este real decreto. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los objetivos de los módulos profesionales expresados en resultados de aprendizaje y, si dichos elementos citados no estuvieran incluidos, además de la titulación deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.</p>
+        <p class="parrafo">7. Las administraciones competentes velarán para que el profesorado que imparta los módulos profesionales cumpla con los requisitos especificados y garantizar así la calidad de estas enseñanzas.</p>
+        <p class="parrafo">8. Dada la naturaleza de estos cursos de especialización, el profesorado de centros públicos y privados deberá demostrar que posee los conocimientos suficientes sobre los contenidos de los módulos profesionales a impartir en dicho curso.</p>
+        <h5 class="articulo">Artículo. 12. Requisitos de los centros que impartan los cursos de especialización.</h5>
+        <p class="parrafo">Los centros docentes que oferten estos cursos de especialización deberán cumplir, además de lo establecido en este real decreto, el requisito de impartir alguno de los títulos que dan acceso a los mismos y que figuran en el artículo 13 de este real decreto.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV </h5>
+        <h5 class="capitulo_tit">
+          <strong>Acceso, vinculación a otros estudios y titulación</strong>
+        </h5>
+        <h5 class="articulo">Artículo 13. Requisitos de acceso al curso de especialización.</h5>
+        <p class="parrafo">Para acceder al curso de especialización en Robótica colaborativa es necesario estar en posesión de alguno de los siguientes títulos:</p>
+        <p class="parrafo_2">a) Técnico Superior en Sistemas Electrotécnicos y Automatizados, establecido por el Real Decreto 1127/2010, de 10 de septiembre, por el que se establece el título de Técnico Superior en Sistemas Electrotécnicos y Automatizados y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">b) Técnico Superior en Sistemas de Telecomunicaciones e Informáticos, establecido por el Real Decreto 883/2011, de 24 de junio, por el que se establece el título de Técnico Superior en Sistemas de Telecomunicaciones e Informáticos y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">c) Técnico Superior en Mecatrónica Industrial, establecido por el Real Decreto 1576/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Mecatrónica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">d) Técnico Superior en Mantenimiento Electrónico, establecido por el Real Decreto 1578/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Mantenimiento Electrónico y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">e) Técnico Superior en Automatización y Robótica Industrial, establecido por el Real Decreto 1581/2011, de 4 de noviembre, por el que se establece el Título de Técnico Superior en Automatización y Robótica Industrial y se fijan sus enseñanzas mínimas.</p>
+        <p class="parrafo">f) Técnico Superior en Electromedicina Clínica, establecido por el Real Decreto 838/2015, de 21 de septiembre, por el que se establece el título de Técnico Superior en Electromedicina Clínica y se fijan los aspectos básicos del currículo.</p>
+        <h5 class="articulo">Artículo 14. Vinculación a otros estudios.</h5>
+        <p class="parrafo">A efectos de facilitar el régimen de convalidaciones, en este real decreto se han asignado 24 créditos ECTS entre todos los módulos profesionales de este curso de especialización.</p>
+        <h5 class="articulo">Artículo 15. Titulación.</h5>
+        <p class="parrafo">Las personas que superen la totalidad de los módulos profesionales que componen dicho curso de especialización de formación profesional de grado superior obtendrán el Título de Máster de Formación Profesional en Robótica colaborativa.</p>
+        <h5 class="articulo">Disposición adicional primera. Regulación del ejercicio de la profesión.</h5>
+        <p class="parrafo">El curso de especialización establecido en este real decreto no constituye una regulación del ejercicio de profesión regulada alguna.</p>
+        <h5 class="articulo">Disposición adicional segunda. Oferta a distancia de este curso de especialización.</h5>
+        <p class="parrafo">Los módulos profesionales que forman las enseñanzas de este curso de especialización podrán ofertarse a distancia, siempre que se garantice que el alumnado pueda conseguir los resultados de aprendizaje de estos, de acuerdo con lo dispuesto en este real decreto. Para ello, las administraciones educativas, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias y dictarán las instrucciones precisas.</p>
+        <h5 class="articulo">Disposición adicional tercera. Accesibilidad universal en las enseñanzas de este curso de especialización.</h5>
+        <p class="parrafo">1. Las administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este curso de especialización los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en «diseño para todas las personas».</p>
+        <p class="parrafo">2. Asimismo, dichas administraciones adoptarán las medidas necesarias para que este alumnado pueda acceder y cursar dicho curso de especialización en las condiciones establecidas en la disposición final segunda del Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Titulaciones habilitantes a efectos de docencia.</h5>
+        <p class="parrafo">1. A los efectos del artículo 11.2 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.1 de la Ley Orgánica, 2/2006, de 3 de mayo, de Educación, y en la disposición adicional décimo quinta de la Ley Orgánica 4/2007, de 12 de abril, por la que se modifica la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, excepcionalmente habilitarán a efectos de docencia en centros de titularidad pública las titulaciones recogidas en el anexo III B) de este real decreto para las distintas especialidades del profesorado.</p>
+        <p class="parrafo">2. A los efectos del artículo 11.6 de este real decreto, y de conformidad con lo dispuesto en el artículo 95.1 de la Ley Orgánica, 2/2006, de 3 de mayo y en la disposición adicional décimo quinta de la Ley Orgánica 4/2007, de 12 de abril, excepcionalmente habilitarán a efectos de docencia para impartir módulos profesionales en centros de titularidad privada, de otras administraciones distintas a la educativa las titulaciones recogidas en el anexo III D) de este real decreto.</p>
+        <h5 class="articulo">Disposición final primera. Título competencial.</h5>
+        <p class="parrafo">Este real decreto se dicta al amparo de las competencias que atribuye al Estado el artículo 149.1.30.ª de la Constitución Española, para la regulación de las condiciones de obtención, expedición y homologación de los títulos académicos y profesionales y normas básicas para el desarrollo del artículo 27 de la Constitución Española, a fin de garantizar el cumplimiento de las obligaciones de los poderes públicos en esta materia.</p>
+        <h5 class="articulo">Disposición final segunda. Implantación del nuevo currículo.</h5>
+        <p class="parrafo">Las administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2023-2024. No obstante, podrán anticipar al año académico 2022-2023 la implantación de este curso de especialización.</p>
+        <h5 class="articulo">Disposición final tercera. Entrada en vigor.</h5>
+        <p class="parrafo">Este real decreto entrará en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 25 de octubre de 2022.</p>
+        <p class="firma_rey">FELIPE R.</p>
+        <p class="firma_ministro">La Ministra de Educación y Formación Profesional,</p>
+        <p class="firma_ministro">MARÍA DEL PILAR ALEGRÍA CONTINENTE</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO I</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>Módulos Profesionales</strong>
+        </h5>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Robótica Colaborativa.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 5.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5087.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1. Caracteriza diferentes tipos de robots, identificando los componentes que los forman y determinando sus aplicaciones en entornos productivos automatizados.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha determinado la tipología y las características de los robots y manipuladores.</p>
+        <p class="parrafo">b)	Se han identificado robots y manipuladores en función de la aplicación requerida.</p>
+        <p class="parrafo">c)	Se han reconocido los sistemas mecánicos utilizados en las articulaciones de robots y manipuladores.</p>
+        <p class="parrafo">d)	Se han caracterizado los elementos que conforman la unidad de control de robot.</p>
+        <p class="parrafo">e)	Se han identificado los elementos que conforman la unidad de programación. </p>
+        <p class="parrafo">2. Analiza la estructura de brazos robóticos colaborativos, identificando sus ventajas y determinando sus aplicaciones en entornos productivos automatizados.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado las características morfológicas del brazo robótico.</p>
+        <p class="parrafo">b)	Se han analizado las características funcionales del brazo robótico. </p>
+        <p class="parrafo">c)	Se han evaluado las ventajas del brazo robótico colaborativo respecto del brazo robótico clásico. </p>
+        <p class="parrafo">d)	Se han identificado aplicaciones en entornos productivos en las que se justifica el uso del brazo robótico colaborativo y sus elementos necesarios.</p>
+        <p class="parrafo">e)	Se ha caracterizado su aplicación en distintos sectores de importancia económica. </p>
+        <p class="parrafo">3. Caracteriza periféricos en entornos productivos, identificando su función y conexionado al robot.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han caracterizado los tipos de sensores y su conexionado al robot.</p>
+        <p class="parrafo">b)	Se han caracterizado los tipos de efectores finales y su conexionado al robot.</p>
+        <p class="parrafo">c)	Se han caracterizado los tipos de intercambiadores de herramientas y su conexionado al robot.</p>
+        <p class="parrafo">d)	Se han caracterizado los tipos de pulsadores e interruptores y su conexionado al robot.</p>
+        <p class="parrafo">e)	Se han caracterizado los tipos de cintas transportadoras y su conexionado al robot.</p>
+        <p class="parrafo">f)	Se han caracterizado los tipos de sistemas neumáticos y su conexionado al robot.</p>
+        <p class="parrafo">g)	Se han caracterizado los tipos de sistemas hidráulicos y su conexionado al robot.</p>
+        <p class="parrafo">h)	Se han caracterizado los tipos de automatismos eléctricos y su conexionado al robot.</p>
+        <p class="parrafo">4. Configura aplicaciones basadas en visión artificial identificando sus aplicaciones y calibrando las cámaras.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado los tipos de cámaras de visión artificial.</p>
+        <p class="parrafo">b)	Se han caracterizado los tipos de detección.</p>
+        <p class="parrafo">c)	Se han analizado las aplicaciones de cada tipo de detección.</p>
+        <p class="parrafo">d)	Se ha razonado la necesidad de calibrar cámara con robot.  </p>
+        <p class="parrafo">e)	Se ha realizado el proceso de calibración de la cámara.</p>
+        <p class="parrafo">f)	Se ha configurado un sistema basado en detección por visión artificial.</p>
+        <p class="parrafo">5. Automatiza procesos manuales integrando robots colaborativos mejorando los indicadores clave.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han calculado los indicadores clave de desempeño del proceso manual.</p>
+        <p class="parrafo">b)	Se ha dividido el proceso manual en tareas.</p>
+        <p class="parrafo">c)	Se ha razonado cómo pueden mejorarse los indicadores clave de desempeño del proceso.</p>
+        <p class="parrafo">d)	Se ha determinado el proceso de entrada de las piezas, su presentación y los elementos mecánicos que lo facilitan. </p>
+        <p class="parrafo">e)	Se ha determinado el proceso de salida de las piezas y los elementos mecánicos que lo facilitan.</p>
+        <p class="parrafo">f)	 Se ha determinado el modelo de robot adecuado según los requerimientos. </p>
+        <p class="parrafo">g)	Se ha determinado la herramienta adecuada según los requerimientos.</p>
+        <p class="parrafo">h)	Se ha implementado el programa de robot.</p>
+        <p class="parrafo">i)	Se han calculado los indicadores clave de desempeño del proceso automatizado.</p>
+        <p class="parrafo">j)	Se ha razonado cómo pueden mejorarse los indicadores clave de desempeño del proceso automatizado.</p>
+        <p class="parrafo">k)	Se han evaluado y corregido los posibles riesgos de la aplicación.</p>
+        <p class="parrafo">
+          <strong>Duración: 40 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Caracterización de los robots implantados en el sector productivo:</p>
+        <p class="parrafo">–	Tipología de los robots.</p>
+        <p class="parrafo">–	Definición de robot.</p>
+        <p class="parrafo">–	Ventajas del uso de robots en el entorno productivo.</p>
+        <p class="parrafo">–	Morfología de un brazo robótico. Elementos constitutivos. Grados de libertad.</p>
+        <p class="parrafo">–	Espacio de trabajo del robot.</p>
+        <p class="parrafo">–	Sistemas mecánicos: elementos mecánicos. Sistemas de transmisión.</p>
+        <p class="parrafo">–	Unidades de control de robots.</p>
+        <p class="parrafo">–	Unidades de programación.</p>
+        <p class="parrafo">Análisis de brazos robóticos industriales colaborativos:</p>
+        <p class="parrafo">–	Definición de robot colaborativo.</p>
+        <p class="parrafo">–	Características del brazo robótico colaborativo. </p>
+        <p class="parrafo">–	Ventajas específicas del uso de robots colaborativos.</p>
+        <p class="parrafo">–	Aplicaciones de los robots colaborativos:</p>
+        <p class="parrafo">o	Manipulación.</p>
+        <p class="parrafo">o	Paletizado y empaquetado.</p>
+        <p class="parrafo">o	Carga y descarga de máquinas.</p>
+        <p class="parrafo">o	Ensamblaje, Atornillado, soldadura, pulido entre otras </p>
+        <p class="parrafo">o	Dispensado.</p>
+        <p class="parrafo">o	Moldeo por inyección.</p>
+        <p class="parrafo">o	Manipulación con visión artificial.</p>
+        <p class="parrafo">o	Control de calidad.</p>
+        <p class="parrafo">o	Pruebas y análisis.</p>
+        <p class="parrafo">o	Cosecha</p>
+        <p class="parrafo">o	Tratamiento de cultivos</p>
+        <p class="parrafo">o	Poda, entre otros</p>
+        <p class="parrafo">–	Industria 4.0.</p>
+        <p class="parrafo">–	Agricultura 4.0</p>
+        <p class="parrafo">Caracterización de periféricos en el sector productivo:</p>
+        <p class="parrafo">–	Sensores.</p>
+        <p class="parrafo">–	Efectores finales.</p>
+        <p class="parrafo">–	Intercambiadores de herramientas.</p>
+        <p class="parrafo">–	Pulsadores e interruptores.</p>
+        <p class="parrafo">–	Cintas transportadoras.</p>
+        <p class="parrafo">–	Sistemas neumáticos.</p>
+        <p class="parrafo">–	Sistemas hidráulicos. </p>
+        <p class="parrafo">–	Automatismos eléctricos.</p>
+        <p class="parrafo">Configuración de aplicaciones basadas en visión artificial: </p>
+        <p class="parrafo">–	Tipos de cámaras.</p>
+        <p class="parrafo">–	Tipos de detección.</p>
+        <p class="parrafo">–	Aplicaciones.</p>
+        <p class="parrafo">–	Calibración de cámara.</p>
+        <p class="parrafo">–	Integración con información de otros señores. Fusión sensorial</p>
+        <p class="parrafo">–	Configuración de aplicaciones con visión artificial.</p>
+        <p class="parrafo">–	Construcción de modelos de la escena.</p>
+        <p class="parrafo">Automatización de un proceso manual mediante la integración de una aplicación robótica colaborativa:</p>
+        <p class="parrafo">–	Cálculo de los indicadores clave de desempeño del proceso.</p>
+        <p class="parrafo">–	División del proceso en tareas.</p>
+        <p class="parrafo">–	Determinación de la secuencia de acciones y disposición de los elementos.</p>
+        <p class="parrafo">–	Selección de robot colaborativo y complementos.</p>
+        <p class="parrafo">–	Autómatas programables.</p>
+        <p class="parrafo">–	Pantalla de operador.</p>
+        <p class="parrafo">–	Dispositivos de seguridad.</p>
+        <p class="parrafo">–	Programación del robot.</p>
+        <p class="parrafo">–	Comunicaciones en células robotizadas. </p>
+        <p class="parrafo">–	Evaluación de riesgos.</p>
+        <p class="parrafo">–	Marcado CE.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas:</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de automatizar procesos integrando robótica colaborativa.</p>
+        <p class="parrafo">Las funciones relacionadas con el desarrollo de proyectos de robótica colaborativa incluyen aspectos como:</p>
+        <p class="parrafo">–	Reconocimiento de diferentes tipos de robots.</p>
+        <p class="parrafo">–	Configuración de aplicaciones.</p>
+        <p class="parrafo">–	Automatización de procesos manuales.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), h), i), j), k) y l) así como las competencias profesionales y sociales a), b), g), h), i), j), k), l) y m) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo">–	La identificación y caracterización de elementos que conforman proyectos basados en robótica colaborativa. Incluyendo manipulación y robótica móvil.</p>
+        <p class="parrafo">–	La identificación de las características del brazo robótico.</p>
+        <p class="parrafo">–	La configuración de sistemas basado en detección por visión artificial.</p>
+        <p class="parrafo">–	La implementación de los programas de robot. </p>
+        <p class="parrafo">–	La evaluación de riesgos. </p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Configuración y programación.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 10.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5088.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Configura los parámetros fundamentales del sistema, identificando los menús del panel de control y creando programas básicos de movimiento.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado los menús de la consola de programación. </p>
+        <p class="parrafo">b)	Se han identificado los elementos del panel de conexiones.</p>
+        <p class="parrafo">c)	Se ha desplazado el robot mediante el panel de movimiento usando los recursos de este.</p>
+        <p class="parrafo">d)	Se han configurado la posición y orientación del Punto Central de Herramienta mediante el método que incluye posicionar la herramienta del robot en diferentes orientaciones respecto al mismo punto de referencia.</p>
+        <p class="parrafo">e)	Se han configurado los parámetros de Carga y Centro de Gravedad de la herramienta mediante la utilidad del robot para determinarlos.</p>
+        <p class="parrafo">f)	Se ha posicionado el robot en varias posiciones y orientaciones determinadas. </p>
+        <p class="parrafo">g)	Se han generado movimientos con los comandos de los diferentes tipos de movimiento en programa de robot.</p>
+        <p class="parrafo">h)	Se ha implementado lectura de señales de entrada y modificación de señales de salida.</p>
+        <p class="parrafo">2.	Desarrolla programas, interactuando con señales de entradas y salidas y optimizando movimientos y tiempo de ciclo.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha desarrollado un programa de coger y dejar un objeto interactuando con sensores.</p>
+        <p class="parrafo">b)	Se han actualizado los parámetros de carga y centro de gravedad de la herramienta al coger y dejar objetos.</p>
+        <p class="parrafo">c)	Se ha optimizado el movimiento y tiempo de ciclo del programa.</p>
+        <p class="parrafo">d)	Se ha estructurado el programa según sus acciones principales y renombrado los puntos de paso, las señales y variables utilizadas.</p>
+        <p class="parrafo">e)	Se ha configurado limitaciones en los diferentes parámetros de las funciones de seguridad.</p>
+        <p class="parrafo">f)	Se ha configurado el arranque automático de un programa encender robot.</p>
+        <p class="parrafo">g)	Se han implementado subprogramas.</p>
+        <p class="parrafo">h)	Se han aplicado bucles y comandos condicionales para posibilitar una ejecución no lineal del programa.</p>
+        <p class="parrafo">i)	Se ha creado un sistema de referencia generando movimientos respecto a este.</p>
+        <p class="parrafo">3.	Aplica recursos avanzados de programación, ampliando la funcionalidad del programa y la interactuación con otros dispositivos. </p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han implementado hilos de ejecución en paralelo al programa principal, generados simultáneamente a este o por una condición.</p>
+        <p class="parrafo">b)	Se han ejecutado comandos en el lenguaje de bajo nivel.</p>
+        <p class="parrafo">c)	Se han implementado funciones en el lenguaje de bajo nivel.</p>
+        <p class="parrafo">d)	Se han ejecutado comandos en el lenguaje de bajo nivel enviados de manera remota.</p>
+        <p class="parrafo">e)	Se ha cargado, ejecutado, pausado y parado un programa mediante comandos enviados de manera remota.</p>
+        <p class="parrafo">f)	Se han configurado los buses de comunicaciones.</p>
+        <p class="parrafo">g)	Se han escrito y leído registros del robot para interactuar con otros periféricos mediante los buses de comunicación.</p>
+        <p class="parrafo">4.	Desarrolla programas para aplicaciones concretas a partir de las especificaciones, secuenciando las diferentes fases de la acción y estructurándolo mediante un diagrama de flujo.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha caracterizado y secuenciado cada aplicación.</p>
+        <p class="parrafo">b)	Se ha implementado un diagrama de flujo.</p>
+        <p class="parrafo">c)	Se ha valorado la estructura de programa más apropiada para cada aplicación específica dado un diagrama de flujo.</p>
+        <p class="parrafo">d)	Se ha implementado un programa que permita acciones como paletizar, dosificar, pulir, atornillar, entre otras.</p>
+        <p class="parrafo">e)	Se ha implementado un programa para detectar y coger sin dañar un elemento de interés.</p>
+        <p class="parrafo">f)	Se ha implementado un programa que utiliza un Punto Central de Herramienta remoto.</p>
+        <p class="parrafo">
+          <strong>Duración: 90 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Configuración y programación básicas:</p>
+        <p class="parrafo">–	Manejo de la consola de programación.</p>
+        <p class="parrafo">–	Panel de conexiones.</p>
+        <p class="parrafo">–	Posicionamiento del robot.</p>
+        <p class="parrafo">–	Selección y ejecución de programas. </p>
+        <p class="parrafo">–	Configuración del Punto Central de Herramienta.</p>
+        <p class="parrafo">–	Configuración de la carga y Centro de Gravedad.</p>
+        <p class="parrafo">–	Tipos de movimientos.</p>
+        <p class="parrafo">–	Puntos de paso.</p>
+        <p class="parrafo">–	Entradas y salidas. </p>
+        <p class="parrafo">Desarrollo de programas:</p>
+        <p class="parrafo">–	Actualización de Carga y Centro de Gravedad durante programa.</p>
+        <p class="parrafo">–	Recursos de optimización del movimiento y tiempo de ciclo. </p>
+        <p class="parrafo">–	Estructura y nomenclatura de programa.</p>
+        <p class="parrafo">–	Funciones de seguridad. </p>
+        <p class="parrafo">–	Arranque automático.</p>
+        <p class="parrafo">–	Subprogramas.</p>
+        <p class="parrafo">–	Comandos condicionales de control del flujo del programa.</p>
+        <p class="parrafo">–	Sistemas de referencia.</p>
+        <p class="parrafo">Recursos avanzados de programación:</p>
+        <p class="parrafo">–	Hilos de ejecución en paralelo al programa principal.</p>
+        <p class="parrafo">–	Programación en lenguaje de bajo nivel. </p>
+        <p class="parrafo">–	Control remoto. </p>
+        <p class="parrafo">–	Buses de comunicación.</p>
+        <p class="parrafo">–	Registros del robot.</p>
+        <p class="parrafo">Programación de aplicaciones:</p>
+        <p class="parrafo">–	Programación secuencial. Diagramas de flujo y gráficos secuenciales.</p>
+        <p class="parrafo">–	Detectar, coger y dejar.</p>
+        <p class="parrafo">–	Paletizado.</p>
+        <p class="parrafo">–	Cinta transportadora.</p>
+        <p class="parrafo">–	Dosificación.</p>
+        <p class="parrafo">–	Pulido.</p>
+        <p class="parrafo">–	Punto Central de Herramienta remoto.</p>
+        <p class="parrafo">–	Atornillado.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas:</strong>
+        </p>
+        <p class="parrafo_2">Este módulo profesional contiene la formación necesaria para desempeñar la función de desarrollar programas y configuración de sistemas robóticos colaborativos. </p>
+        <p class="parrafo">Las funciones de configuración y programación de robot colaborativos incluyen aspectos como:</p>
+        <p class="parrafo">–	Configuración de panel de control y creación de programas básicos de movimiento.</p>
+        <p class="parrafo">–	Desarrollo de programas.</p>
+        <p class="parrafo">–	Ampliación de las funcionalidades del programa.</p>
+        <p class="parrafo">–	Programación de aplicaciones específicas.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales c), d), h), i), j), k) y l) así como las competencias profesionales y sociales c), d), g), h), i), j), k), l) y m) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo">–	La identificación y caracterización de cada aplicación. </p>
+        <p class="parrafo">–	La configuración de parámetros relacionados con el robot.</p>
+        <p class="parrafo">–	La ejecución de comandos en el lenguaje de bajo nivel. </p>
+        <p class="parrafo">–	La elaboración de diagramas de flujo. </p>
+        <p class="parrafo">–	La implementación de programas y aplicaciones para configurar las herramientas. </p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Robots Móviles Autónomos.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 5.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5089.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Caracteriza robots móviles autónomos identificando los componentes que lo forman y determinando su funcionamiento.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han establecido las diferencias entre robots móviles autónomos colaborativos y vehículos de guiado automático.</p>
+        <p class="parrafo">b)	Se han identificado los componentes de los robots móviles autónomos colaborativos.</p>
+        <p class="parrafo">c)	Se ha evaluado la función de cada elemento del robot.</p>
+        <p class="parrafo">d)	Se han reconocido los elementos mecánicos utilizados por el sistema de control de movimiento del robot móvil autónomo.</p>
+        <p class="parrafo">e)	Se han relacionado los elementos eléctricos que conforman la morfología del robot móvil autónomo.</p>
+        <p class="parrafo">f)	Se han caracterizado los diferentes sensores del sistema robótico.</p>
+        <p class="parrafo">g)	Se han evaluado complementos que interactúan con el robot.</p>
+        <p class="parrafo">2.	Determina el funcionamiento general del sistema robótico identificando aplicaciones y procesos automatizables y caracterizando el entorno de trabajo adecuado.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han identificado los principios fundamentales del funcionamiento del sistema. </p>
+        <p class="parrafo">b)	Se han identificado los pasos necesarios para poder hacer una auditoría de una planta previamente al proceso de automatización.</p>
+        <p class="parrafo">c)	Se ha realizado una auditoría de red Wifi para garantizar un funcionamiento adecuado del robot móvil autónomo.</p>
+        <p class="parrafo">d)	Se han determinado los requisitos básicos para el correcto proceso de mapeo del entorno.</p>
+        <p class="parrafo">e)	Se han analizado procesos automatizables en los que se justifica la aplicación de un sistema basado en robot móvil autónomo colaborativo.</p>
+        <p class="parrafo">f)	Se ha seleccionado el robot y elementos complementarios necesarios en una aplicación específica.</p>
+        <p class="parrafo">3.	Configura y desarrolla aplicaciones basadas en robots móviles autónomos, teniendo en cuenta sus características y el contexto de trabajo.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han instalado de forma adecuada los elementos necesarios en el entorno para apoyar la navegación del robot móvil.</p>
+        <p class="parrafo">b)	Se ha configurado la interfaz de red del robot para poder conectarse adecuadamente a una red de planta mediante su propia red wifi.</p>
+        <p class="parrafo">c)	Se ha creado y optimizado un plano del entorno.</p>
+        <p class="parrafo">d)	Se ha comprobado y corregido la precisión de la localización alcanzada en diferentes puntos en el plano.</p>
+        <p class="parrafo">e)	Se ha establecido una secuencia de control relativa a una aplicación mediante un gráfico secuencial o un diagrama de flujo.</p>
+        <p class="parrafo">f)	Se ha creado una misión relativa a una aplicación aplicando zonas, posiciones y marcadores.</p>
+        <p class="parrafo">g)	Se han aplicado operadores lógicos, recarga de batería y registros del PLC a una misión.</p>
+        <p class="parrafo">h)	Se ha incorporado una misión en otra mayor.</p>
+        <p class="parrafo">i)	Se ha establecido una cola de misiones.</p>
+        <p class="parrafo">j)	Se ha configurado la puesta en marcha y recarga automáticas en el programa de gestión de flotas.</p>
+        <p class="parrafo">k)	Se ha planificado la misión generando un plan para cada robot de la flota.</p>
+        <p class="parrafo">l)	Se ha integrado una supervisión de los robots durante la ejecución de la misión.</p>
+        <p class="parrafo">4.	Verifica el funcionamiento de robots móviles autónomos teniendo en cuenta su aplicación y los objetivos del sistema.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha comprobado el conexionado entre los elementos que conforman un robot móvil autónomo.</p>
+        <p class="parrafo">b)	Se ha verificado el funcionamiento de los dispositivos de seguridad (PLC de seguridad, láseres de seguridad y otros elementos).</p>
+        <p class="parrafo">c)	Se ha seguido un protocolo de actuación para la puesta en servicio de un robot móvil autónomo.</p>
+        <p class="parrafo">d)	Se ha verificado la secuencia de funcionamiento.</p>
+        <p class="parrafo">e)	Se han calibrado los sensores internos para el posicionamiento del robot móvil autónomo.</p>
+        <p class="parrafo">f)	Se ha comprobado la respuesta del robot ante situaciones anómalas.</p>
+        <p class="parrafo">g)	Se ha monitorizado el estado de las señales externas e internas y el valor de los datos procesados.</p>
+        <p class="parrafo">h)	Se ha actualizado software y firmware del robot.</p>
+        <p class="parrafo">i)	Se han tenido en cuenta las normas de seguridad.</p>
+        <p class="parrafo">j)	Se ha realizado el plan de mantenimiento.</p>
+        <p class="parrafo">5.	Repara averías en robot móviles autónomos diagnosticando disfunciones y elaborando informes de incidencias.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han evaluado métodos eficaces para la resolución de problemas.</p>
+        <p class="parrafo">b)	Se ha accedido de forma remota al robot para poder realizar el diagnóstico.</p>
+        <p class="parrafo">c)	Se han reconocido los puntos susceptibles de avería.</p>
+        <p class="parrafo">d)	Se ha utilizado instrumentación de medida y comprobación.</p>
+        <p class="parrafo">e)	Se han analizado las misiones.</p>
+        <p class="parrafo">f)	Se ha analizado el programa.</p>
+        <p class="parrafo">g)	Se han diagnosticado las causas de las averías.</p>
+        <p class="parrafo">h)	Se han localizado y reparado las averías</p>
+        <p class="parrafo">i)	Se han restaurado copias de seguridad</p>
+        <p class="parrafo">j)	Se ha restablecido el funcionamiento del sistema.</p>
+        <p class="parrafo">k)	Se ha documentado la intervención en un informe de incidencias del sistema.</p>
+        <p class="parrafo">l)	Se han tenido en cuenta las normas de seguridad.</p>
+        <p class="parrafo">
+          <strong>Duración: 40 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Caracterización de los robots móviles autónomos:</p>
+        <p class="parrafo">–	Características de los robots móviles autónomos y de los vehículos de guiado automático.</p>
+        <p class="parrafo">–	Morfología del robot móvil autónomo. Elementos constitutivos.</p>
+        <p class="parrafo">–	Tipología y funcionamiento de los sensores.</p>
+        <p class="parrafo">–	Interactuación con periféricos y sensores externos.</p>
+        <p class="parrafo">Determinación del funcionamiento general del sistema robótico:</p>
+        <p class="parrafo">–	Funcionamiento general del sistema.</p>
+        <p class="parrafo">–	Tipos de aplicaciones y procesos automatizables.</p>
+        <p class="parrafo">–	Identificación de entornos de trabajo adecuados.</p>
+        <p class="parrafo">–	Selección del robot y elementos complementarios.</p>
+        <p class="parrafo">Configuración y desarrollo de aplicaciones basadas en robots móviles autónomos:</p>
+        <p class="parrafo">–	Software de configuración y programación.</p>
+        <p class="parrafo">–	Interfaz de programación del robot.</p>
+        <p class="parrafo">–	Configuración del interfaz de red del robot.</p>
+        <p class="parrafo">–	Creación y optimización de planos.</p>
+        <p class="parrafo">–	Definición de zonas, posiciones y marcadores en el plano.</p>
+        <p class="parrafo">–	Creación de misiones y gestión de cola.</p>
+        <p class="parrafo">–	Gestión de periféricos y sensores externos.</p>
+        <p class="parrafo">–	Gestión de flotas.</p>
+        <p class="parrafo">Verificación del funcionamiento de robots móviles autónomos:</p>
+        <p class="parrafo">–	Técnicas de verificación. Conexiones y funcionamiento.</p>
+        <p class="parrafo">–	Monitorización de programas. Visualización de variables, señales y registros. Ejecución de programas paso a paso, cíclicos y de forma continuada, entre otros.</p>
+        <p class="parrafo">–	Instrumentos de medida. Técnicas de medida.</p>
+        <p class="parrafo">–	Actualización de software y firmware.</p>
+        <p class="parrafo">–	Mantenimiento preventivo.</p>
+        <p class="parrafo">Reparación de averías:</p>
+        <p class="parrafo">–	Métodos de resolución de problemas. Método de las Ocho Disciplinas, entre otros.</p>
+        <p class="parrafo">–	Diagnóstico y localización averías: técnicas de actuación. Instrumentos de medida y comprobación. Fichero de registro.</p>
+        <p class="parrafo">–	Análisis de misiones y mapa. Registros de trazas</p>
+        <p class="parrafo">–	Restauración de copias de seguridad.</p>
+        <p class="parrafo">–	Arranque y parada del robot. </p>
+        <p class="parrafo">–	Arranque y parada de la flota.</p>
+        <p class="parrafo">–	Reglamentación vigente.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas:</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de configuración, mantenimiento y reparación de robots móviles autónomos.</p>
+        <p class="parrafo">Las funciones relacionadas con la configuración y reparación de robots móviles autónomos incluyen aspectos como:</p>
+        <p class="parrafo">–	Identificación de los elementos que conforman los robots móviles autónomos.</p>
+        <p class="parrafo">–	Configuración y desarrollo de aplicaciones.</p>
+        <p class="parrafo">–	Verificación del funcionamiento del sistema.</p>
+        <p class="parrafo">–	Diagnóstico de averías.</p>
+        <p class="parrafo">–	Verificación y reparación de averías.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales d), e), f), h), i), j), k) y l) así como las competencias profesionales y sociales d), e), f), g), h), i), j), k), l) y m) del curso de especialización.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo">–	La identificación de Robots Móviles Autónomos colaborativos. </p>
+        <p class="parrafo">–	La configuración de aplicaciones basadas en Robots Móviles Autónomos colaborativos.</p>
+        <p class="parrafo">–	La verificación y evaluación del funcionamiento de robots.</p>
+        <p class="parrafo">–	El diagnóstico y reparación de averías en entornos productivos y robotizados.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Seguridad y mantenimiento.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Equivalencia en créditos ECTS: 4.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 5090.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Resultados de aprendizaje y criterios de evaluación.</strong>
+        </p>
+        <p class="parrafo">1.	Caracteriza la seguridad de una instalación robótica, teniendo en cuenta las características de la instalación y la normativa de aplicación.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha tenido en cuenta las características de la instalación.</p>
+        <p class="parrafo">b)	Se han identificado las categorías y tipos de paro.</p>
+        <p class="parrafo">c)	Se han caracterizado los modos de seguridad.</p>
+        <p class="parrafo">d)	Se han caracterizado los modos operativos.</p>
+        <p class="parrafo">e)	Se han identificado las funciones de seguridad del robot.</p>
+        <p class="parrafo">f)	Se han caracterizado los elementos de seguridad.</p>
+        <p class="parrafo">2.	Aplica las funciones de seguridad del robot teniendo en cuenta su función en el sistema y el entorno de trabajo.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha caracterizado la limitación de fuerza.</p>
+        <p class="parrafo">b)	Se ha tenido en cuenta la limitación de potencia.</p>
+        <p class="parrafo">c)	Se ha caracterizado la limitación de momento.</p>
+        <p class="parrafo">d)	Se ha configurado limitaciones en los parámetros de las funciones de seguridad. </p>
+        <p class="parrafo">e)	Se han creado planos de seguridad.</p>
+        <p class="parrafo">f)	Se han configurado entradas configurables de seguridad.</p>
+        <p class="parrafo">g)	Se han configurado salidas configurables de seguridad.</p>
+        <p class="parrafo">3.	Evalúa la normativa vigente en seguridad para máquinas aplicando sus principios sobre robots.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se han caracterizado directivas, leyes y estándares.</p>
+        <p class="parrafo">b)	Se han identificado los principios generales de diseño con seguridad para máquinas según normativa vigente.</p>
+        <p class="parrafo">c)	Se han identificado los requisitos fundamentales del sistema de seguridad para robots integrados en entornos productivos según normativa vigente.</p>
+        <p class="parrafo">d)	Se han caracterizado los tipos de operación colaborativa.</p>
+        <p class="parrafo">e)	Se han caracterizado los tipos de contacto.</p>
+        <p class="parrafo">f)	Se ha calculado la distancia de seguridad según normativa vigente.</p>
+        <p class="parrafo">g)	Se ha elaborado una evaluación de riesgos en una aplicación colaborativa.</p>
+        <p class="parrafo">h)	Se han aplicado medidas correctoras para eliminación y/o reducción de riesgos en una aplicación robótica colaborativa.</p>
+        <p class="parrafo">4.	Verifica el funcionamiento seguro de robots y periféricos teniendo en cuenta su área de trabajo y su interacción en el conjunto.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha verificado el funcionamiento de los dispositivos de seguridad de la instalación robótica.</p>
+        <p class="parrafo">b)	Se ha verificado el funcionamiento de los dispositivos de seguridad de los robots y periféricos de la instalación robótica.</p>
+        <p class="parrafo">c)	Se ha comprobado el funcionamiento seguro del conexionado entre los elementos que conforman un sistema robotizado.</p>
+        <p class="parrafo">d)	Se ha verificado la secuencia de funcionamiento siguiendo las normas de seguridad.</p>
+        <p class="parrafo">e)	Se ha comprobado la respuesta segura de la instalación robótica ante situaciones anómalas.</p>
+        <p class="parrafo">f)	Se ha realizado el plan de mantenimiento de la instalación robótica segura.</p>
+        <p class="parrafo">5.	Mantiene entornos productivos robotizados diagnosticando y solucionando disfunciones y elaborando informes de incidencias.</p>
+        <p class="parrafo">Criterios de evaluación:</p>
+        <p class="parrafo">a)	Se ha examinado el plan de mantenimiento de la instalación robótica.</p>
+        <p class="parrafo">b)	Se han examinado los documentos técnicos de los elementos de la instalación robótica.</p>
+        <p class="parrafo">c)	Se ha actualizado el software y firmware de los robots y periféricos de la instalación.</p>
+        <p class="parrafo">d)	Se han creado copias de seguridad de los ficheros del sistema robótico.</p>
+        <p class="parrafo">e)	Se ha utilizado instrumentación de medida y comprobación.</p>
+        <p class="parrafo">f)	Se han diagnosticado y solucionado disfunciones del sistema.</p>
+        <p class="parrafo">g)	Se ha restablecido el funcionamiento del sistema.</p>
+        <p class="parrafo">h)	Se ha elaborado un informe del proceso y las actuaciones realizadas en el mantenimiento del sistema.</p>
+        <p class="parrafo">
+          <strong>Duración: 30 horas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos básicos:</strong>
+        </p>
+        <p class="parrafo">Caracterización de la seguridad en una instalación robótica:</p>
+        <p class="parrafo">–	Categorías y tipos de paro.</p>
+        <p class="parrafo">–	Modos de seguridad.</p>
+        <p class="parrafo">–	Modos operativos.</p>
+        <p class="parrafo">–	Funciones de seguridad del robot.</p>
+        <p class="parrafo">–	Elementos de seguridad.</p>
+        <p class="parrafo">Aplicación de funciones de seguridad del robot:</p>
+        <p class="parrafo">–	Definición de parámetros de las funciones de seguridad.</p>
+        <p class="parrafo">–	Planos de seguridad.</p>
+        <p class="parrafo">–	Entradas configurables.</p>
+        <p class="parrafo">–	Salidas configurables.</p>
+        <p class="parrafo">Marco normativa de aplicación:</p>
+        <p class="parrafo">–	Directivas, leyes y estándares.</p>
+        <p class="parrafo">–	Evaluación de riesgos en una aplicación colaborativa: DM 2006/42/EC– Anexo I.</p>
+        <p class="parrafo">–	Directiva de baja tensión. 2014/35/EU (LVD) C.</p>
+        <p class="parrafo">–	Seguridad de las máquinas. Principios generales para el diseño. Evaluación del riesgo y reducción del riesgo: ISO 12100.</p>
+        <p class="parrafo">–	Seguridad de las máquinas. Partes de los sistemas de mando relativas a la seguridad. Parte 1: Principios generales para el diseño: ISO 13849–1.</p>
+        <p class="parrafo">–	Robots y dispositivos robóticos. Requisitos de seguridad para robots integrados en entornos productivos. Parte 1: Robots: ISO 10218–1:2011, ISO 18497:2018</p>
+        <p class="parrafo">–	Robots y dispositivos robóticos. Requisitos de seguridad para robots integrados en entornos productivos. Parte 2: Sistemas robot e integración: ISO 10218–2:2011, ISO 18497:2018</p>
+        <p class="parrafo">–	Robots y dispositivos robóticos— Robots Colaborativos ISO/TS 15066.</p>
+        <p class="parrafo">–	Seguridad de las máquinas. Posicionamiento de los protectores con respecto a la velocidad de aproximación de partes del cuerpo humano: ISO 13855:2018.</p>
+        <p class="parrafo">–	Actualización de normativa de aplicación</p>
+        <p class="parrafo">Verificación del funcionamiento seguro de robots y periféricos:</p>
+        <p class="parrafo">–	Parámetros de seguridad de la instalación robótica.</p>
+        <p class="parrafo">–	Parámetros de seguridad de los robots y periféricos de la instalación robótica.</p>
+        <p class="parrafo">–	Técnicas de verificación de la seguridad. Conexiones y funcionamiento.</p>
+        <p class="parrafo">–	Elabora plan de mantenimiento preventivo para una instalación segura.</p>
+        <p class="parrafo">Mantenimiento de entornos productivos robotizados:</p>
+        <p class="parrafo">–	Plan de mantenimiento de la instalación robótica.</p>
+        <p class="parrafo">–	Mantenimiento de robots y periféricos de la instalación. Guías técnicas.</p>
+        <p class="parrafo">–	Actualización de software y firmware.</p>
+        <p class="parrafo">–	Creación de copias de seguridad.</p>
+        <p class="parrafo">–	Diagnóstico y localización de disfunciones: técnicas de actuación.</p>
+        <p class="parrafo">–	Documentación del proceso y actuaciones en el mantenimiento de la instalación robótica.</p>
+        <p class="parrafo">–	Reglamentación vigente.</p>
+        <p class="parrafo">
+          <strong>Orientaciones pedagógicas.</strong>
+        </p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para desempeñar la función de mantenimiento de sistemas robóticos colaborativos seguros. </p>
+        <p class="parrafo_2">Las funciones de mantenimiento de sistemas robóticos colaborativos seguros incluyen aspectos como:</p>
+        <p class="parrafo">–	La normativa vigente de aplicación.</p>
+        <p class="parrafo">–	Configuración de parámetros de seguridad.</p>
+        <p class="parrafo">–	Mantenimiento de seguridad de dispositivos.</p>
+        <p class="parrafo_2">La formación del módulo contribuye a alcanzar los objetivos generales e), f), g), h), i), j), k) y l) así como las competencias profesionales y sociales e), f), g), h), i), j), k), l) y m) del curso de especialización.</p>
+        <p class="parrafo_2">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo">–	La identificación de las características de la instalación y la normativa de aplicación. </p>
+        <p class="parrafo">–	La configuración de parámetros de seguridad.</p>
+        <p class="parrafo">–	La aplicación de la normativa vigente. </p>
+        <p class="parrafo">–	La verificación de seguridad de los dispositivos</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO II</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>Espacios y equipamientos mínimos</strong>
+        </h5>
+        <p class="parrafo">
+          <strong>Espacios:</strong>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Espacio formativo</strong></p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla"><strong>Superficie m²</strong></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>30 alumnos</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>20 alumnos</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">120</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">90</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo">
+          <strong>Equipamientos mínimos:</strong>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>Espacio formativo</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>Equipamiento</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula técnica</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Sistemas de proyección.</p>
+            <p class="cuerpo_tabla_izq">Medios audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Ordenadores instalados en red con acceso a internet.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de reprografía.</p>
+            <p class="cuerpo_tabla_izq">Brazo robótico colaborativo con herramienta pinza o ventosa de vacío.</p>
+            <p class="cuerpo_tabla_izq">Equipos periféricos para brazo robótico.</p>
+            <p class="cuerpo_tabla_izq">Robot móvil autónomo y/o vehículo de guiado automático</p>
+            <p class="cuerpo_tabla_izq">Sistemas de guiado.</p>
+            <p class="cuerpo_tabla_izq">Software simulador del brazo robótico colaborativo. </p>
+            <p class="cuerpo_tabla_izq">Software de configuración de sistema de visión artificial.</p>
+            <p class="cuerpo_tabla_izq">Software simulador de robot móvil autónomo.</p>
+            <p class="cuerpo_tabla_izq">Equipos de verificación y medida.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III A)</h5>
+        <h5 class="anexo_tit">
+          <strong>Especialidades del profesorado con atribución docente en los módulos profesionales del curso de especialización en Robótica colaborativa</strong>
+        </h5>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>Módulo profesional</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>Especialidad del profesorado</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>Cuerpo</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5087. Robótica colaborativa.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Equipos Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">• Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">• Mecanizado y Mantenimiento de Máquinas.</p>
+            <p class="cuerpo_tabla_izq">• Oficina de Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5088. Configuración y programación.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrónicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5089. Robots Móviles Autónomos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Equipos Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">• Instalaciones Electrotécnicas.</p>
+            <p class="cuerpo_tabla_izq">• Mecanizado y Mantenimiento de Máquinas.</p>
+            <p class="cuerpo_tabla_izq">• Oficina de Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Profesores Técnicos de Formación Profesional.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">5090. Seguridad y mantenimiento.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Fabricación Mecánica.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrónicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <p class="cuerpo_tabla_izq">• Profesor Especialista.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III B)</h5>
+        <h5 class="anexo_tit">
+          <strong>Titulaciones habilitantes a efectos de docencia</strong>
+        </h5>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>Módulo profesional</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>Especialidad del profesorado</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>Cuerpo</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">
+            <p class="cuerpo_tabla_izq">• Catedráticos de Enseñanza Secundaria.</p>
+            <p class="cuerpo_tabla_izq">• Profesores de Enseñanza Secundaria.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Organización y Proyectos de Fabricación Mecánica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronaves, especialidad en Equipos y Materiales Aeroespaciales. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola: especialidad en Explotaciones Agropecuarias, especialidad en Industrias Agrarias y Alimentarias, especialidad en Mecanización y Construcciones Rurales. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Obras Públicas, especialidad en Construcciones Civiles. </p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrónicos.</p>
+            <p class="cuerpo_tabla_izq">• Sistemas Electrotécnicos y Automáticos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Diplomado en Radioelectrónica Naval. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronavegación. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, especialidad en Electricidad, especialidad en Electrónica Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">• Profesores Técnicos de Formación Profesional.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Mecanizado y Mantenimiento de Máquinas.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Técnico Superior en Producción por Mecanizado u otros títulos equivalentes.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III C)</h5>
+        <h5 class="anexo_tit">
+          <strong>Titulaciones requeridas para impartir los módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</strong>
+        </h5>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos Profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5087. Robótica colaborativa.</p>
+            <p class="cuerpo_tabla_izq">5088. Configuración y programación.</p>
+            <p class="cuerpo_tabla_izq">5089. Robots Móviles Autónomos.</p>
+            <p class="cuerpo_tabla_izq">5090. Seguridad y mantenimiento.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Título de Grado universitario o titulación equivalente, además de la formación pedagógica y didáctica de nivel de Postgrado recogida en Real Decreto 1834/2008, de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la educación secundaria obligatoria, el bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <h5 class="anexo_num">ANEXO III D)</h5>
+        <h5 class="anexo_tit">
+          <strong>Titulaciones habilitantes a efectos de docencia para impartir módulos profesionales que conforman el curso de especialización para los centros de titularidad privada, de otras administraciones distintas a la educativa y orientaciones para la administración educativa</strong>
+        </h5>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla">Módulos profesionales</p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Titulaciones</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5088. Configuración y programación.</p>
+            <p class="cuerpo_tabla_izq">5090. Seguridad y mantenimiento.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Industrial, en todas sus especialidades. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Minas, en todas sus especialidades. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Diseño Industrial.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Aeronáutico, especialidad en Aeronaves, especialidad en Equipos y Materiales Aeroespaciales, especialidad en Aeronavegación. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Naval, en todas sus especialidades. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico Agrícola: especialidad en Explotaciones Agropecuarias, especialidad en Industrias Agrarias y Alimentarias, especialidad en Mecanización y Construcciones Rurales. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Obras Públicas, especialidad en Construcciones Civiles. </p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico en Informática de Sistemas.</p>
+            <p class="cuerpo_tabla_izq">• Ingeniero Técnico de Telecomunicación, en todas sus especialidades.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Máquinas Navales.</p>
+            <p class="cuerpo_tabla_izq">• Diplomado en Radioelectrónica Naval. </p>
+            <p class="cuerpo_tabla_izq">Además de alguno de los anteriores, se requerirá la formación pedagógica y didáctica de nivel de Postgrado recogida en Real Decreto 1834/2008, de 8 de noviembre, por el que se definen las condiciones de formación para el ejercicio de la docencia en la educación secundaria obligatoria, el bachillerato, la formación profesional y las enseñanzas de régimen especial y se establecen las especialidades de los cuerpos docentes de enseñanza secundaria.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">5087. Robótica colaborativa.</p>
+            <p class="cuerpo_tabla_izq">5089. Robots Móviles Autónomos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">• Técnico Superior en Producción por Mecanizado u otros títulos equivalentes.</p>
+            <p class="cuerpo_tabla_izq">Además, se requerirá la formación equivalente a la formación pedagógica y didáctica recogida en la Orden EDU/2645/2011, de 23 de septiembre, por la que se establece la formación equivalente a la formación pedagógica y didáctica exigida para aquellas personas que estando en posesión de una titulación declarada equivalente a efectos de docencia no pueden realizar los estudios de máster.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 25/10/2022</li>
+  <li>Fecha de publicación: 14/11/2022</li>
+  <li>Fecha de entrada en vigor: 04/12/2022</li>
+  <li>Aplicable en la forma indicada en la disposición final 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 9, 11, el anexo III, las referencias indicadas; SE AÑADE el art. 5 bis y el anexo IV.A y B; y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA los arts. 9, 11, el anexo III, las referencias indicadas; SE AÑADE el art. 5 bis y el anexo IV.A y B; y SE SUPRIME el art. 12 y la disposición adicional 4, por Real Decreto 497/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10682">BOE-A-2024-10682</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>la Ley Orgánica 3/2022, de 31 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2022-5139">BOE-A-2022-5139</a>).</li>
+      <li>el Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Certificado de Profesionalidad</li>
+  <li>Currículo</li>
+  <li>Electrónica</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Máquinas automáticas</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

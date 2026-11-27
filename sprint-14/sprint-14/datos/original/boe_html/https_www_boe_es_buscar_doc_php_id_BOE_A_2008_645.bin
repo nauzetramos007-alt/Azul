@@ -1,0 +1,3525 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2008-645 Real Decreto 1685/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Audiología Protésica y se fijan sus enseñanzas mínimas." />
+    <title>BOE-A-2008-645 Real Decreto 1685/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Audiología Protésica y se fijan sus enseñanzas mínimas.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/buscar/doc.php?id=BOE-A-2008-645"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2008-645" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#date_document" content="2007-12-14" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#number" content="1685" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/611"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5782"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2008-645" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2007-12-14" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#number" content="1685" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/611"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5782"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 1685/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Audiología Protésica y se fijan sus enseñanzas mínimas." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2008-01-15" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2007/12/14/1685/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="doc.php?lang=es&amp;id=BOE-A-2008-645" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="doc.php?lang=ca&amp;id=BOE-A-2008-645" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=gl&amp;id=BOE-A-2008-645" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="doc.php?lang=eu&amp;id=BOE-A-2008-645" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="doc.php?lang=va&amp;id=BOE-A-2008-645" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="doc.php?lang=en&amp;id=BOE-A-2008-645" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="doc.php?lang=fr&amp;id=BOE-A-2008-645" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/buscar/">Buscar</a></li>        <li class="destino">Documento BOE-A-2008-645</li>
+        </ul>
+        <div id="solapa">
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolBdatos">
+<h2 class="fuera">Documento BOE-A-2008-645</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 1685/2007, de 14 de diciembre, por el que se establece el título de Técnico Superior en Audiología Protésica y se fijan sus enseñanzas mínimas.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 13, de 15 de enero de 2008, páginas 2615 a 2638 (24 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Ciencia</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2008-645</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2007/12/14/1685" title="Permalink ELI">https://www.boe.es/eli/es/rd/2007/12/14/1685</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF2">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2008/01/15/pdfs/A02615-02638.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2008-645">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">
+La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 39.6 que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.
+La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.1 que la Administración General del Estado, de conformidad con lo dispuesto en el artículo 149.1.30.ª y 7.ª de la Constitución y previa consulta al Consejo General de la Formación Profesional, determinará los títulos y los certificados de profesionalidad, que constituirán las ofertas de formación profesional referidas al Catálogo Nacional de Cualificaciones Profesionales.
+El Real Decreto 1538/2006, de 15 de diciembre, ha establecido la ordenación general de la formación profesional del sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.
+Por otra parte, del mismo modo, concreta en el artículo 7 el perfil profesional de dichos títulos, que incluirá la competencia general, las competencias profesionales, personales y sociales, las cualificaciones y, en su caso, las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en los títulos, de modo que cada título incorporará, al menos, una cualificación profesional completa, con el fin de lograr que, en efecto, los títulos de formación profesional respondan a las necesidades demandadas por el sistema productivo y a los valores personales y sociales para ejercer una ciudadanía democrática.
+Este marco normativo hace necesario que ahora el Gobierno, previa consulta a las Comunidades Autónomas, establezca cada uno de los títulos que formarán el Catálogo de títulos de la formación profesional del sistema educativo, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que, sin perjuicio de las competencias atribuidas a las Administraciones educativas en esta materia, constituyan los aspectos básicos del currículo que aseguren una formación común y garanticen la validez de los títulos, en cumplimiento con lo dispuesto en el artículo 6. 2 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+A estos efectos, procede determinar para cada título su identificación, su perfil profesional, el entorno profesional, la prospectiva del título en el sector o sectores, las enseñanzas del ciclo formativo, la correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención, los parámetros básicos de contexto formativo para cada módulo profesional; a saber, los espacios, los equipamientos necesarios, las titulaciones y especialidades del profesorado y sus equivalencias a efectos de docencia, previa consulta a las Comunidades Autónomas, según lo previsto en el artículo 95 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
+Asimismo, en cada título también se determinarán los accesos a otros estudios y, en su caso, las modalidades y materias de bachillerato que facilitan la conexión con el ciclo formativo de grado superior, las convalidaciones, exenciones y equivalencias y la información sobre los requisitos necesarios según la legislación vigente para el ejercicio profesional, cuando proceda.
+Con el fin de facilitar el reconocimiento de créditos entre los títulos de técnico superior y las enseñanzas conducentes a títulos universitarios y viceversa, en los ciclos formativos de grado superior se establecerá la equivalencia de cada módulo profesional con créditos europeos, ECTS, tal y como se definen en el Real Decreto 1125/2003, de 5 de septiembre, por el que se establece el sistema europeo de créditos y el sistema de calificaciones en las titulaciones universitarias de carácter oficial y validez en todo el territorio nacional.
+Así, el presente real decreto conforme a lo previsto en el Real Decreto 1538/2006, de 15 de diciembre, establece y regula, en los aspectos y elementos básicos antes indicados, el título de formación profesional del sistema educativo de Técnico Superior en Audiología Protésica.
+En el proceso de elaboración de este real decreto han sido consultadas las Comunidades Autónomas y han emitido informe el Consejo General de la Formación Profesional, el Consejo Escolar del Estado, y el Ministerio de Administraciones Públicas.
+En su virtud, a propuesta de la Ministra de Educación y Ciencia y previa deliberación del Consejo de Ministros en su reunión del día 14 de diciembre de 2007,
+</p>
+        <h5 class="seccion">
+D I S P O N G O :
+</h5>
+        <h5 class="capitulo_num">
+CAPÍTULO I
+</h5>
+        <h5 class="capitulo_tit">
+Disposiciones generales
+</h5>
+        <h5 class="articulo">
+Artículo 1. Objeto.
+</h5>
+        <p class="parrafo">
+1. El presente real decreto tiene por objeto el establecimiento del título de Técnico Superior en Audiología Protésica, con carácter oficial y validez en todo el territorio nacional, así como de sus correspondientes enseñanzas mínimas.
+</p>
+        <p class="parrafo">
+2. Lo dispuesto en este real decreto sustituye a la regulación del título con la denominación de Técnico Superior en Audioprótesis contenido en el Real Decreto 62/2001, de 26 de enero.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO II
+</h5>
+        <h5 class="capitulo_tit">
+Identificación del título, perfil profesional, entorno profesional y prospectiva del título en el sector o sectores
+</h5>
+        <h5 class="articulo">
+Artículo 2. Identificación.
+</h5>
+        <p class="parrafo">
+El título de Técnico Superior en Audiología Protésica queda identificado por los siguientes elementos:
+Denominación: Audiología Protésica.
+</p>
+        <p class="parrafo">
+Nivel: Formación Profesional de Grado Superior.
+Duración: 2000 horas.
+Familia Profesional: Sanidad.
+Referente europeo: CINE -5b (Clasificación Internacional Normalizada de la Educación).
+</p>
+        <h5 class="articulo">
+Artículo 3. Perfil profesional del título.
+</h5>
+        <p class="parrafo">
+El perfil profesional del título de Técnico Superior en Audiología Protésica queda determinado por su competencia general, sus competencias profesionales, personales y sociales, y por la relación de cualificaciones y, en su caso, unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.
+</p>
+        <h5 class="articulo">
+Artículo 4. Competencia general.
+</h5>
+        <p class="parrafo">
+La competencia general de este título consiste en seleccionar y adaptar prótesis auditivas realizando la evaluación audiológica, efectuando el seguimiento del usuario y el mantenimiento de prótesis, así como determinar medidas de protección acústica a partir de la evaluación de los niveles sonoros.
+</p>
+        <h5 class="articulo">
+Artículo 5. Competencias profesionales, personales y sociales.
+</h5>
+        <p class="parrafo">
+Las competencias profesionales, personales y sociales de este título son las que se relacionan a continuación:
+a) Realizar exploraciones audiológicas para analizar la funcionalidad del oído.
+</p>
+        <p class="parrafo">
+b) Seleccionar el tipo de prótesis auditiva no implantada para cada paciente.
+c) Regular las prótesis auditivas implantadas y adaptar las no implantadas para cada caso.
+d) Seleccionar y adaptar ayudas técnicas auditivas según valoración de las necesidades del usuario.
+e) Elaborar adaptadores anatómicos y protectores auditivos a partir de las características morfológicas del oído y de los dispositivos que se alojarán en su interior.
+f) Montar los dispositivos electroacústicos o acústicos en el adaptador anatómico y en el protector auditivo.
+g) Detectar y sustituir los elementos averiados de prótesis auditivas y ayudas técnicas auditivas según protocolos de seguridad y calidad establecidos.
+h) Seleccionar residuos y productos caducados para su eliminación de acuerdo con la normativa ambiental vigente.
+i) Instruir al paciente y familiares en el uso y mantenimiento de la prótesis auditiva y las ayudas técnicas auditivas.
+j) Elaborar presupuestos estimando el coste de adaptaciones, elaboraciones y reparaciones de prótesis o protectores auditivos.
+k) Medir niveles sonoros en recintos para elaborar informes y mapas de niveles sonoros.
+l) Recomendar medidas de protección específica contra el ruido en función de los niveles de exposición estimados, según la normativa vigente.
+m) Colaborar en el equipo de atención interdisciplinar, asumiendo sus responsabilidades, cumpliendo los objetivos asignados y manteniendo el flujo de información adecuado.
+n) Comunicarse con el usuario empleando sistemas complementarios.
+ñ) Apoyar psicológicamente a los usuarios manteniendo un trato cortés y de respeto.
+o) Gestionar la documentación administrativa y sanitaria generada en el gabinete audioprotésico para dar respuesta a las necesidades de atención de los usuarios.
+p) Adaptarse a diferentes puestos de trabajo y nuevas situaciones laborales, originados por cambios tecnológicos y organizativos en la prestación de los servicios.
+q) Resolver problemas y tomar decisiones individuales siguiendo las normas y procedimientos establecidos, definidos dentro del ámbito de su competencia.
+r) Ejercer sus derechos y cumplir con las obligaciones derivadas de las relaciones laborales, de acuerdo con lo establecido en la legislación vigente.
+s) Gestionar su carrera profesional, analizando las oportunidades de empleo, autoempleo y de aprendizaje.
+t) Crear y gestionar una empresa, realizando un estudio de viabilidad, de planificación y de comercialización.
+u) Participar de forma activa en la vida económica, social y cultural, con una actitud crítica y de responsabilidad.
+</p>
+        <h5 class="articulo">
+Artículo 6. Relación de cualificaciones y unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título.
+</h5>
+        <p class="parrafo">
+Cualificaciones profesionales completas:
+a) Audioprótesis SAN126_3. (R.D. 1087/2005) que comprende las siguientes unidades de competencia:
+UC0382_3: Gestionar un gabinete audioprotésico.
+</p>
+        <p class="parrafo">
+UC0383_3: Analizar las características anatomosensoriales auditivas.
+UC0384_3: Seleccionar y adaptar prótesis auditivas.
+UC0385_3: Elaborar adaptadores anatómicos, protectores y prótesis auditivas.
+UC0386_3: Reparar prótesis auditivas.
+UC0387_3: Medir niveles sonoros y recomendar protecciones contra el ruido.
+</p>
+        <h5 class="articulo">
+Artículo 7. Entorno profesional.
+</h5>
+        <p class="parrafo">
+1. Este profesional ejerce su actividad en el sector sanitario público y privado, en empresas privadas del sector, en gabinetes audioprotésicos y en prevención de efectos de ruido ambiental.
+</p>
+        <p class="parrafo">
+2. Las ocupaciones y puestos de trabajo más relevantes son los siguientes:
+</p>
+        <p class="parrafo">
+Técnico superior en audioprótesis.
+</p>
+        <p class="parrafo">
+Técnico especialista audioprotesista.
+Técnico en elaboración de moldes y protectores auditivos.
+Técnico en medición de nivel sonoro.
+Audiometrista.
+</p>
+        <h5 class="articulo">
+Artículo 8. Prospectiva del título en el sector o sectores.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas tendrán en cuenta, al desarrollar el currículo correspondiente, las siguientes consideraciones:
+a) Los avances terapéuticos en el tratamiento de las deficiencias auditivas, la mayor esperanza de vida de la población y el fenómeno de la inmigración determinan, entre otros aspectos, que se realicen pruebas audiológicas a sectores de la población cada vez más amplios, lo que exige a estos profesionales dar respuesta a las necesidades de colectivos que hasta el presente no solicitaban estos servicios.
+</p>
+        <p class="parrafo">
+b) Los avances en prótesis implantables exigen un profesional formado, para colaborar con el equipo interdisciplinar en el seguimiento del paciente.
+c) Existe también una tendencia progresiva en la demanda de prótesis auditivas y ayudas técnicas que estos profesionales elaboran, adaptan y, en su caso, reparan, atendiendo no sólo a la recuperación de la función auditiva, sino también a aspectos de comodidad, de facilidad de manipulación y a razones estéticas.
+d) Pero los retos más importantes en los próximos años para estos profesionales son los que hacen referencia a su labor como miembros de los equipos multidisciplinarios que atienden a las personas con pérdida auditiva en los cuales deberán asumir tareas de mayor responsabilidad, ya que el éxito de la recuperación funcional de la persona requiere también su implicación en el proceso.
+e) Para ello este profesional necesita adquirir capacitación para detectar actitudes y estados emocionales que la pérdida auditiva produce en la persona y conocer las vías de integración sociolaboral de la misma.
+f) Es particularmente importante que conozcan las opciones educativas de los niños con pérdida auditiva facilitando, desde su campo de actuación, la labor de otros profesionales educativos, para llevar al máximo el aprovechamiento de los restos auditivos de los niños sordos.
+g) Teniendo en cuenta la importancia de la comunicación con el paciente para conseguir una mayor calidad en la prestación del servicio, es necesaria la formación en sistemas de comunicación alternativa para la adaptación de las técnicas de evaluación auditiva en aquellas situaciones en las que alteraciones no auditivas afectan al proceso evaluador.
+h) Por último, el problema creciente de la contaminación acústica abre para estos profesionales un nuevo campo de actuación en el área sanitaria preventiva, orientando al usuario del gabinete en comportamientos que reduzcan su exposición al ruido, recomendando protectores auditivos, determinando los niveles de ruido en el entorno sociolaboral de la persona y orientando en las medidas de aislamiento que se pueden aplicar a las fuentes generadoras del mismo.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO III
+</h5>
+        <h5 class="capitulo_tit">
+Enseñanzas del ciclo formativo y parámetros básicos de contexto
+</h5>
+        <h5 class="articulo">
+Artículo 9. Objetivos generales.
+</h5>
+        <p class="parrafo">
+Los objetivos generales de este ciclo formativo son los siguientes:
+a) Identificar las fases del proceso relacionándolas con los objetivos para realizar exploraciones audiológicas.
+</p>
+        <p class="parrafo">
+b) Identificar los tipos de prótesis auditivas, analizando sus características y aplicaciones, para seleccionarlas.
+c) Reconocer las características anatomo-sensoriales analizando resultados de exploraciones y pruebas audiológicas para adaptar la prótesis auditiva.
+d) Identificar procesos de fabricación y montaje relacionándolos con las posibilidades técnicas y características del hipoacúsico, para elaborar adaptadores anatómicos, protectores y prótesis auditivas.
+e) Caracterizar las ayudas técnicas auditivas identificando sus aplicaciones para seleccionarlas en función de las necesidades del usuario.
+f) Analizar los diferentes tipos de adaptadores anatómicos y protectores auditivos, relacionándolos con las características morfológicas del oído para su elaboración o adaptación.
+g) Relacionar las fases de montaje con su aplicación para montar dispositivos electroacústicos o acústicos.
+h) Identificar averías en prótesis auditivas y ayudas técnicas, valorando su repercusión en la funcionalidad del dispositivo, para detectar y sustituir elementos.
+i) Analizar la repercusión en el ambiente de los materiales utilizados en gabinetes de audioprótesis, para seleccionar los residuos generados.
+j) Reconocer las características de las prótesis auditivas y de las ayudas técnicas auditivas relacionándolas con sus aplicaciones para instruir en su uso y mantenimiento.
+k) Determinar el coste de elementos, equipos y mano de obra, relacionándolo con la dificultad asociada al proceso, para elaborar presupuestos previos de adaptaciones, ajustes, elaboraciones y reparaciones de prótesis o protectores auditivos.
+l) Identificar los elementos de protección sonora analizando los niveles de exposición al ruido para recomendar medidas de protección específica contra el ruido.
+m) Aplicar diferentes técnicas de comunicación, relacionándolas con las características del usuario, para atender al hipoacúsico.
+n) Caracterizar el plan de mantenimiento del gabinete siguiendo instrucciones técnicas y aplicando normas de calidad, seguridad e higiene para mantener equipos y maquinaria del gabinete.
+ñ) Reconocer sus derechos y deberes como agente activo en la sociedad, analizando el marco legal que regula las condiciones sociales y laborales para participar como ciudadano democrático.
+o) Valorar las actividades de trabajo en la prestación del servicio, identificando su aportación al proceso global para conseguir los objetivos establecidos.
+p) Identificar y valorar las oportunidades de aprendizaje y empleo, analizando las ofertas y demandas del mercado laboral para gestionar su carrera profesional.
+q) Reconocer las oportunidades de negocio, identificando y analizando demandas del mercado para crear y gestionar una pequeña empresa.
+r) Reconocer sus derechos y deberes como agente activo en la sociedad, analizando el marco legal que regula las condiciones sociales y laborales para participar como ciudadano democrático.
+</p>
+        <h5 class="articulo">
+Artículo 10. Módulos profesionales.
+</h5>
+        <p class="parrafo">
+1. Los módulos profesionales de este ciclo formativo:
+a) Quedan desarrollados en el anexo I del presente real decreto, cumpliendo lo previsto en el artículo 14 del Real Decreto 1538/2006, de 15 de diciembre.
+</p>
+        <p class="parrafo">
+b) Son los que a continuación se relacionan:
+</p>
+        <p class="parrafo">
+0199. Características anatomosensoriales auditivas.
+</p>
+        <p class="parrafo">
+0200. Tecnología electrónica en audioprótesis.
+0201. Acústica y elementos de protección sonora.
+0202. Elaboración de moldes y protectores auditivos.
+0203. Elección y adaptación de prótesis auditivas.
+0204. Atención al hipoacúsico.
+0205. Audición y comunicación verbal.
+0206. Proyecto de Audiología Protésica.
+0207. Formación y orientación laboral.
+0208. Empresa e iniciativa emprendedora.
+0209. Formación en centros de trabajo.
+</p>
+        <p class="parrafo_2">
+2. Las Administraciones educativas establecerán los currículos correspondientes respetando lo establecido en este real decreto y de acuerdo con lo dispuesto en el Artículo 17 del Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.
+</p>
+        <h5 class="articulo">
+Artículo 11. Espacios y equipamientos.
+</h5>
+        <p class="parrafo">
+1. Los espacios necesarios para el desarrollo de las enseñanzas de este ciclo formativo son los establecidos en el anexo II de este real decreto.
+</p>
+        <p class="parrafo">
+2. Los espacios dispondrán de la superficie necesaria y suficiente para desarrollar las actividades de enseñanza que se deriven de los resultados de aprendizaje de cada uno de los módulos profesionales que se imparten en cada uno de los espacios, además deberán cumplir las siguientes condiciones:
+</p>
+        <p class="parrafo">
+a) La superficie se establecerá en función del número de personas que ocupen el espacio formativo y deberá permitir el desarrollo de las actividades de enseñanza-aprendizaje con la «ergonomía» y la movilidad requerida dentro del mismo.
+</p>
+        <p class="parrafo">
+b) Cubrir la necesidad espacial de mobiliario, equipamiento e instrumentos auxiliares de trabajo, así como la observación de los espacios o superficies de seguridad de la máquinas y equipos en su funcionamiento.
+c) Cumplir con la normativa referida a la prevención de riesgos laborales, la seguridad y salud en el puesto de trabajo y cuantas otras normas les sean de aplicación.
+</p>
+        <p class="parrafo_2">
+3. Los espacios formativos establecidos pueden ser ocupados por diferentes grupos de alumnos que cursen el mismo u otros ciclos formativos, o etapas educativas.
+</p>
+        <p class="parrafo">
+4. Los diversos espacios formativos identificados no deben diferenciarse necesariamente mediante cerramientos.
+5. Los equipamientos que se incluyen en cada espacio han de ser los necesarios y suficientes para garantizar la adquisición de los resultados de aprendizaje y la calidad de la enseñanza a los alumnos según el sistema de calidad adoptado, además deberán cumplir las siguientes condiciones:
+</p>
+        <p class="parrafo">
+a) El equipamiento (equipos, máquinas, etc.) dispondrá de la instalación necesaria para su correcto funcionamiento, cumplirá con las normas de seguridad y prevención de riesgos y con cuantas otras sean de aplicación.
+</p>
+        <p class="parrafo">
+b) La cantidad y características del equipamiento deberá estar en función del número de alumnos y permitir la adquisición de los resultados de aprendizaje, teniendo en cuenta los criterios de evaluación y los contenidos que se incluyen en cada uno de los módulos profesionales que se impartan en los referidos espacios.
+</p>
+        <p class="parrafo_2">
+6. Las Administraciones competentes velarán para que los espacios y el equipamiento sean los adecuados en cantidad y características para el desarrollo de los procesos de enseñanza y aprendizaje que se derivan de los resultados de aprendizaje de los módulos correspondientes y garantizar así la calidad de estas enseñanzas.
+</p>
+        <h5 class="articulo">
+Artículo 12. Profesorado.
+</h5>
+        <p class="parrafo">
+1. La atribución docente de los módulos profesionales que constituyen las enseñanzas de este ciclo formativo corresponde al profesorado del Cuerpo de Profesores de Enseñanza Secundaria y del Cuerpo de Profesores Técnicos de Formación Profesional, según proceda, de las especialidades establecidas en el anexo III A) de este real decreto.
+</p>
+        <p class="parrafo">
+2. Las titulaciones requeridas al profesorado de los cuerpos docentes son, con carácter general, las establecidas en el artículo 13 del Real Decreto 276/2007, de 23 de febrero. Las titulaciones equivalentes, a efectos de docencia, a las anteriores son, para las distintas especialidades del profesorado, las recogidas en el anexo III B) del presente real decreto.
+3. El profesorado especialista tendrá atribuida la competencia docente de los módulos profesionales especificados en el anexo III A) del presente real decreto.
+4. El profesorado especialista deberá cumplir los requisitos generales exigidos para el ingreso en la función pública docente establecidos en el artículo 12 del Real Decreto 276/2007, de 23 de febrero, por el que se aprueba el Reglamento de ingreso, accesos y adquisición de nuevas especialidades en los cuerpos docentes a que se refiere la Ley Orgánica 2/2006, de 3 de mayo, de Educación, y se regula el régimen transitorio de ingreso a que se refiere la disposición transitoria decimoséptima de la citada ley.
+5. Además, con el fin de garantizar que responden a las necesidades de los procesos involucrados en el módulo profesional, es necesario que el profesorado especialista acredite, al inicio de cada nombramiento, una experiencia profesional reconocida en el campo laboral correspondiente, debidamente actualizada, con al menos dos años de ejercicio profesional en los cuatro años inmediatamente anteriores al nombramiento.
+6. Las titulaciones requeridas y los requisitos necesarios para la impartición de los módulos profesionales que conforman el título para el profesorado de los centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas se concretan en el anexo III C) del presente real decreto, siempre que las enseñanzas conducentes a la titulación engloben los objetivos de los módulos profesionales o se acredite, mediante «certificación», una experiencia laboral de, al menos tres años, en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.
+7. Las Administraciones competentes velarán para que los profesores que imparten los módulos profesionales cumplan con los requisitos especificados y garantizar así la calidad de estas enseñanzas.
+</p>
+        <h5 class="capitulo_num">
+CAPÍTULO IV
+</h5>
+        <h5 class="capitulo_tit">
+Accesos y vinculación a otros estudios, y correspondencia de módulos profesionales con las unidades de competencia
+</h5>
+        <h5 class="articulo">
+Artículo 13. Preferencias para el acceso a este ciclo formativo en relación con las modalidades y materias de Bachillerato cursadas.
+</h5>
+        <p class="parrafo">
+Tendrán preferencia para acceder a este ciclo formativo aquellos alumnos que hayan cursado la modalidad de Bachillerato de Ciencias y Tecnología.
+</p>
+        <h5 class="articulo">
+Artículo 14. Acceso y vinculación a otros estudios.
+</h5>
+        <p class="parrafo">
+1. El título de Técnico Superior en Audiología Protésica permite el acceso directo para cursar cualquier otro ciclo formativo de grado superior, en las condiciones de acceso que se establezcan.
+</p>
+        <p class="parrafo">
+2. El título de Técnico Superior en Audiología Protésica permite el acceso directo a las enseñanzas conducentes a los títulos universitarios de grado en las condiciones de admisión que se establezcan.
+3. El Gobierno, oído el Consejo de Universidades, regulará, en norma específica, el reconocimiento de créditos entre los títulos de técnico superior de la formación profesional y las enseñanzas universitarias de grado. A efectos de facilitar el régimen de convalidaciones, se han asignado 120 créditos ECTS en las enseñanzas mínimas establecidas en este real decreto entre los módulos profesionales de este ciclo formativo.
+</p>
+        <h5 class="articulo">
+Artículo 15. Convalidaciones y exenciones.
+</h5>
+        <p class="parrafo">
+1. Las convalidaciones de módulos profesionales de los títulos de formación profesional establecidos al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, con los módulos profesionales de los títulos establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, se establecen en el anexo IV del presente real decreto.
+</p>
+        <p class="parrafo">
+2. Serán objeto de convalidación los módulos profesionales, comunes a varios ciclos formativos, de igual denominación, contenidos, objetivos expresados como resultados de aprendizaje, criterios de evaluación y similar duración. No obstante lo anterior, y de acuerdo con el artículo 45.2 del Real Decreto 1538/2006, de 15 de diciembre, quienes hubieran superado el módulo profesional de Formación y orientación laboral o el módulo profesional de Empresa e Iniciativa Emprendedora en cualquiera de los ciclos formativos correspondientes a los títulos establecidos al amparo de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, tendrán convalidados dichos módulos en cualquier otro ciclo formativo establecido al amparo de la misma ley.
+3. El módulo profesional de Formación y orientación laboral de cualquier Título de formación profesional podrá ser objeto de convalidación siempre que se cumplan los requisitos establecidos en el artículo 45,.3, del Real Decreto 1538/2006, de 15 de diciembre, que se acredite, al menos, un año de experiencia laboral, y se posea el certificado de Técnico en Prevención de Riesgos Laborales, Nivel Básico, expedido de acuerdo con lo dispuesto en el Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.
+4. De acuerdo con lo establecido en el artículo 49 del Real Decreto 1538/2006, de 15 de diciembre, podrá determinarse la exención total o parcial del módulo profesional de formación en centros de trabajo por su correspondencia con la experiencia laboral, siempre que se acredite una experiencia relacionada con este ciclo formativo en los términos previstos en dicho artículo.
+</p>
+        <h5 class="articulo">
+Artículo 16. Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación, convalidación o exención.
+</h5>
+        <p class="parrafo">
+1. La correspondencia de las unidades de competencia con los módulos profesionales que forman las enseñanzas del título de Técnico Superior en Audiología Protésica para su convalidación o exención queda determinada en el anexo V A) de este real decreto.
+</p>
+        <p class="parrafo">
+2. La correspondencia de los módulos profesionales que forman las enseñanzas del título de Técnico Superior en Audiología Protésica con las unidades de competencia para su acreditación, queda determinada en el anexo V B) de este real decreto.
+</p>
+        <h5 class="articulo">
+Disposición adicional primera. Referencia del título en el marco europeo.
+</h5>
+        <p class="parrafo">
+Una vez establecido el marco nacional de cualificaciones, de acuerdo con las recomendaciones europeas, se determinará el nivel correspondiente de esta titulación en el marco nacional y su equivalente en el europeo.
+</p>
+        <h5 class="articulo">
+Disposición adicional segunda. Oferta a distancia del presente título.
+</h5>
+        <p class="parrafo">
+Los módulos profesionales que forman las enseñanzas de este ciclo formativo podrán ofertarse a distancia, siempre que se garantice que el alumno puede conseguir los resultados de aprendizaje de los mismos, de acuerdo con lo dispuesto en el presente real decreto. Para ello, las Administraciones educativas, en el ámbito de sus respectivas competencias, adoptarán las medidas que estimen necesarias y dictarán las instrucciones precisas.
+</p>
+        <h5 class="articulo">
+Disposición adicional tercera. Titulaciones equivalentes y vinculación con capacitaciones profesionales.
+</h5>
+        <p class="parrafo">
+1. El título de Técnico Superior en Audioprótesis, establecido por el Real Decreto 62/2001, de 26 de enero, tendrá los mismos efectos profesionales y académicos que el título de Técnico Superior en Audiología Protésica establecido en el presente real decreto.
+</p>
+        <p class="parrafo">
+2. La formación establecida en este real decreto en el módulo profesional de Formación y orientación laboral capacita para llevar a cabo responsabilidades profesionales equivalentes a las que precisan las actividades de nivel básico en prevención de riesgos laborales establecidas en el Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención, siempre que tenga, al menos, 45 horas lectivas.
+</p>
+        <h5 class="articulo">
+Disposición adicional cuarta. Regulación del ejercicio de la profesión.
+</h5>
+        <p class="parrafo">
+1. De conformidad con lo establecido en el Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo, los elementos recogidos en el presente real decreto no constituyen una regulación del ejercicio de profesión titulada alguna.
+</p>
+        <p class="parrafo">
+2. Asimismo, las equivalencias de titulaciones académicas establecidas en el apartado 1 de la disposición adicional tercera de este real decreto, se entenderán sin perjuicio del cumplimiento de las disposiciones que habilitan para el ejercicio de las profesiones reguladas.
+</p>
+        <h5 class="articulo">
+Disposición adicional quinta. Equivalencias a efectos de docencia en los procedimientos selectivos de ingreso en el Cuerpo de Profesores Técnicos de Formación Profesional.
+</h5>
+        <p class="parrafo">
+Se declaran equivalentes a efectos de docencia las titulaciones de Técnico Especialista y Técnico Superior en una especialidad de formación profesional, siempre que se acredite una experiencia docente en la misma de, al menos, dos años en centros educativos públicos dependientes de la Administración educativa convocante, cumplidos a 31 de agosto de 2007.
+</p>
+        <h5 class="articulo">
+Disposición adicional sexta. Accesibilidad universal en las enseñanzas de este título.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas, en el ámbito de sus respectivas competencias, incluirán en el currículo de este ciclo formativo los elementos necesarios para garantizar que las personas que lo cursen desarrollen las competencias incluidas en el currículo en diseño para todos.
+</p>
+        <p class="parrafo">
+Asimismo, dichas Administraciones adoptarán las medidas que estimen necesarias para que este alumnado pueda acceder y cursar dicho ciclo formativo en las condiciones establecidas en la disposición final décima de la Ley 51/2003, de 2 de diciembre, de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.
+</p>
+        <h5 class="articulo">
+Disposición derogatoria única. Derogación de normas.
+</h5>
+        <p class="parrafo">
+Quedan derogadas todas y cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en este real decreto.
+</p>
+        <h5 class="articulo">
+Disposición final primera. Título competencial.
+</h5>
+        <p class="parrafo">
+El presente real decreto, tiene carácter de norma básica, al amparo de las competencias que atribuye al Estado el artículo 149.1.1.ª y 30.ª de la Constitución.
+</p>
+        <h5 class="articulo">
+Disposición final segunda. Implantación del Título.
+</h5>
+        <p class="parrafo">
+Las Administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2009/2010. No obstante, podrán anticipar al año académico 2008/2009 la implantación de este ciclo formativo.
+</p>
+        <h5 class="articulo">
+Disposición final tercera. Entrada en vigor.
+</h5>
+        <p class="parrafo">
+El presente real decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.
+</p>
+        <p class="parrafo_2">
+Dado en Madrid, el 14 de diciembre de 2007.
+</p>
+        <p class="firma_rey">
+JUAN CARLOS R.
+</p>
+        <p class="firma_ministro">
+La Ministra de Educación y Ciencia,
+MERCEDES CABRERA CALVO-SOTELO
+</p>
+        <h5 class="seccion">
+Anexo I
+</h5>
+        <h5 class="seccion">
+MÓDULOS PROFESIONALES
+</h5>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Características anatomosensoriales auditivas
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 19
+</h5>
+        <h5 class="subseccion">
+Código: 0199
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Describe las características anatomofisiológicas y patológicas generales y del aparato auditivo interpretando prescripciones facultativas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las características anatómicas relacionadas.
+</p>
+        <p class="parrafo">
+b) Se han precisado los mecanismos fisiológicos y sensoriales relacionados.
+c) Se han reconocido las patologías generales que influyan en la audición o que tengan repercusión en la adaptación protésica.
+d) Se han utilizado los términos médico-sanitarios básicos.
+e) Se han descrito las características anatómicas del aparato auditivo.
+f) Se han precisado los mecanismos fisiológicos y sensoriales del aparato auditivo.
+g) Se han reconocido las patologías otológicas asociadas a la deficiencia auditiva.
+h) Se ha interpretado la prescripción facultativa.
+i) Se han registrado los datos en la historia clínica audioprotésica.
+</p>
+        <p class="parrafo_2">
+2. Realiza exploraciones y pruebas audiológicas en adultos justificando las pruebas seleccionadas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las características generales del instrumental y de los equipos.
+</p>
+        <p class="parrafo">
+b) Se ha determinado la necesidad de calibración de los equipos
+c) Se han realizado y descrito la exploración otoscópica y acumétrica.
+d) Se han realizado y descrito las pruebas audiológicas subjetivas.
+e) Se han realizado y descrito las pruebas audiológicas objetivas.
+f) Se han realizado y descrito las técnicas de audiología infantil.
+g) Se han realizado y descrito las pruebas de audiología laboral.
+</p>
+        <p class="parrafo_2">
+3. Realiza estudios de audición infantil relacionándolo con las características físicas y desarrollo cognitivo del niño.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha realizado la puesta a punto del equipo para la exploración.
+</p>
+        <p class="parrafo">
+b) Se han seleccionado las exploraciones y las pruebas necesarias en la orientación audioprotésica.
+c) Se han diferenciado las técnicas en función de la edad.
+d) Se han aplicado técnicas en función de las características físicas y desarrollo cognitivo.
+e) Se han interpretado los resultados obtenidos
+f) Se han elaborado informes del estado auditivo.
+</p>
+        <p class="parrafo_2">
+4. Determina las posibilidades de corrección de las pérdidas auditivas analizando las características anatomosensoriales del usuario y las indicaciones clínicas de las prótesis auditivas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han interpretado los datos obtenidos en la exploración.
+</p>
+        <p class="parrafo">
+b) Se han clasificado los distintos tipos de pérdida auditiva en función de la localización de la alteración anatomosensorial que la origina.
+c) Se han relacionado las desviaciones obtenidas en las diferentes pruebas audiológicas con los distintos tipos de pérdida auditiva.
+d) Se han descrito las implicaciones de cada tipo de pérdida auditiva en la selección, adaptación y rendimiento de prótesis auditivas.
+e) Se ha interpretado la acción de la prótesis auditiva con los diferentes tipos de hipoacusia.
+f) Se han descrito las principales contraindicaciones morfológicas y funcionales para la adaptación de prótesis auditivas.
+g) Se han seleccionado el formato y gráfica de presentación de los resultados.
+h) Se han interpretado los resultados de la evaluación audiológica.
+</p>
+        <p class="parrafo_2">
+Duración: 180 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Interpretación de la prescripción facultativa del usuario hipoacúsico:
+Patología general relacionada con la pérdida de audición o con la adaptación protésica.
+</p>
+        <p class="parrafo">
+Anatomía y fisiología del aparato auditivo y vestibular.
+Patologías del aparato auditivo.
+Exploración anatómica y funcional del oído.
+</p>
+        <p class="parrafo_2">
+Realización de exploraciones y pruebas audiológicas en adultos:
+</p>
+        <p class="parrafo">
+Equipo de otoemisiones acústicas.
+</p>
+        <p class="parrafo">
+Equipo de potenciales evocados auditivos.
+Sala de campo libre.
+Realización de pruebas.
+Otoscopia.
+Acumetría.
+Audiometría.
+Logoaudiometría.
+Pruebas psicoacústicas.
+Potenciales evocados auditivos.
+Otomisiones acústicas.
+</p>
+        <p class="parrafo_2">
+Realización de estudios de audición infantil:
+</p>
+        <p class="parrafo">
+Audiometría con refuerzo visual por juego.
+</p>
+        <p class="parrafo">
+Realización de pruebas.
+Elementos diferenciales de la anatomía infantil.
+Características del desarrollo cognitivo en el niño.
+</p>
+        <p class="parrafo_2">
+Determinación de las posibilidades de corrección de pérdidas auditivas:
+</p>
+        <p class="parrafo">
+Tipos de pérdida auditiva.
+</p>
+        <p class="parrafo">
+Patrones audiológicos de cada tipo de pérdida auditiva.
+Integración de pruebas audiológicas.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas:
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar las funciones de valoración y análisis de las características anatomosensoriales de la persona con pérdida auditiva.
+</p>
+        <p class="parrafo">
+La valoración y análisis de las características anatomosensoriales de la persona con pérdida auditiva incluyen aspectos como:
+</p>
+        <p class="parrafo">
+La exploración clínica según el protocolo.
+</p>
+        <p class="parrafo">
+El reconocimiento del tipo de pérdida o de deficiencia auditiva.
+La valoración de resultados.
+La evaluación audiológica clínica previa a la selección de una prótesis.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Gabinetes audioprotésicos.
+</p>
+        <p class="parrafo">
+Clínicas audiológicas.
+Servicios de otorrinolaringología de hospital.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales a), b), c) y d) del ciclo formativo, y las competencias a) y q) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La identificación de estructuras anatómicas sobre modelos y láminas.
+</p>
+        <p class="parrafo">
+La comprensión del funcionamiento del órgano de la audición mediante modelos prácticos y videos.
+La observación de imágenes de diferentes patologías.
+La realización de técnicas de exploración según protocolos.
+La interpretación de gráficos y resultados de casos clínicos.
+La valoración de características sensoriales auditivas mediante la correlación de los resultados obtenidos.
+El registro de datos en la historia clínica audioprotésica.
+</p>
+        <h5 class="capitulo_tit">
+Módulo profesional:  Tecnología Electrónica en Audioprótesis
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 13
+</h5>
+        <h5 class="subseccion">
+Código: 0200 
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Mide magnitudes eléctricas y electromagnéticas en circuitos eléctricos relacionando instrumentos y técnicas de medida.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado los fenómenos eléctricos y electromagnéticos que aparecen en los circuitos electrónicos.
+</p>
+        <p class="parrafo">
+b) Se han definido las magnitudes eléctricas y electromagnéticas fundamentales y sus unidades de medida, presentes en los circuitos de corriente continua y de corriente alterna.
+c) Se han enunciado las leyes y principios eléctricos y electromagnéticos fundamentales.
+d) Se han distinguido magnitudes eléctricas utilizando diferentes aparatos de medida.
+e) Se ha seleccionado el instrumento de medida y los elementos auxiliares más adecuados en función de la magnitud, rango y precisión requeridos.
+f) Se han seguido los procedimientos normalizados para el conexionado del aparato de medida.
+g) Se han interpretado los resultados obtenidos y relacionado los efectos que se producen con las causas que los originan.
+h) Se ha elaborado un informe de las actividades desarrolladas y resultados obtenidos.
+i) Se han reconocido los distintos tipos de fuentes de energía utilizadas en prótesis auditivas.
+</p>
+        <p class="parrafo_2">
+2. Monta circuitos eléctricos y electrónicos analógicos, interpretando esquemas y diagramas de bloques.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha identificado y explicado el principio de funcionamiento y las características morfológicas y eléctricas de los componentes electrónicos analógicos básicos, su tipología y aplicaciones más características.
+</p>
+        <p class="parrafo">
+b) Se ha descrito el funcionamiento de los circuitos electrónicos analógicos básicos, explicado las características, valores de las magnitudes eléctricas, el tipo y forma de las señales presentes y el tratamiento que sufren dichas señales a lo largo del circuito.
+c) Se han identificado los componentes del circuito.
+d) Se han relacionado los símbolos que aparecen en los esquemas con los elementos reales.
+e) Se han identificado los bloques funcionales presentes en el circuito y explicado sus características y tipología.
+f) Se han calculado las magnitudes básicas características del circuito.
+g) Se han montado circuitos analógicos básicos utilizando sistemas de inserción rápida.
+h) Se han identificado las variaciones en los parámetros característicos del circuito con suposiciones y/o modificaciones en los componentes del mismo.
+i) Se ha explicado la relación entre los efectos detectados y las causas que los producen.
+j) Se han montado circuitos analógicos básicos, utilizando placas de circuito impreso, de proceso manual.
+</p>
+        <p class="parrafo_2">
+3. Monta circuitos electrónicos digitales, describiendo sus esquemas y funcionamiento.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado los componentes del circuito.
+</p>
+        <p class="parrafo">
+b) Se han interpretado los símbolos y bloques funcionales que aparecen en los esquemas.
+c) Se ha explicado el funcionamiento, características y tipología de componentes y bloques funcionales del circuito.
+d) Se ha explicado el funcionamiento del circuito.
+e) Se han aplicado las leyes y teoremas fundamentales del Álgebra de Boole en el análisis del circuito.
+f) Se han montado circuitos digitales básicos.
+g) Se han contrastado los estados lógicos previstos con las señales reales medidas.
+h) Se han identificado las variaciones en el circuito modificando los parámetros.
+</p>
+        <p class="parrafo_2">
+4. Detecta disfunciones básicas en circuitos electrónicos con dispositivos programables y periféricos asociados, describiendo esquemas y funcionamiento.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han explicado las diferencias básicas que existen entre los circuitos electrónicos digitales cableados y programados.
+</p>
+        <p class="parrafo">
+b) Se han identificado los componentes y bloques funcionales del circuito.
+c) Se han relacionado los símbolos que aparecen en los esquemas con los elementos reales.
+d) Se ha explicado el funcionamiento de los bloques funcionales presentes en el dispositivo microprocesador.
+e) Se han explicado el funcionamiento del circuito y sus mediciones.
+f) Se han relacionando las funciones que realiza el programa de control con las señales de entrada/salida del dispositivo microprocesador y periféricos asociados.
+g) Se han descrito los bloques de los audífonos y prótesis implantables.
+h) Se han identificado las variaciones en el circuito modificando los parámetros.
+i) Se ha descrito el comportamiento de prótesis no implantables.
+j) Se ha identificado la relación entre los efectos detectados y las causas que los producen.
+</p>
+        <p class="parrafo_2">
+5. Repara audífono y ayudas técnicas auditivas identificando los componentes de las mismas y relacionándolos con sus posibles averías.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las principales fuentes de avería.
+</p>
+        <p class="parrafo">
+b) Se han clasificado los equipos de ayudas técnicas electrónicas en audioprótesis.
+c) Se han descrito los bloques que componen las ayudas técnicas
+d) Se han manejado los mandos presentes en cada equipo.
+e) Se ha observado que el comportamiento de las ayudas técnicas es el previsto.
+f) Se han aplicado los protocolos de seguridad y salud laboral.
+g) Se ha demostrado autonomía en la resolución de contingencias.
+h) Se ha definido un conjunto de recomendaciones de uso y mantenimiento de ayudas técnicas.
+i) Se ha aplicado la normativa de residuos y protección medioambiental.
+</p>
+        <p class="parrafo_2">
+Duración: 120 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Medición de magnitudes eléctricas y electromagnéticas:
+Magnitudes eléctricas y electromagnéticas.
+</p>
+        <p class="parrafo">
+Fuentes de energía.
+Circuitos en corriente continua (CC).
+Circuitos en corriente alterna (CA).
+Medida de magnitudes analógicas.
+Aplicación de leyes y teoremas en el cálculo básico de circuitos.
+</p>
+        <p class="parrafo_2">
+Montaje de circuitos eléctricos y electrónicos analógicos:
+</p>
+        <p class="parrafo">
+Componentes eléctricos y electrónicos.
+</p>
+        <p class="parrafo">
+Transductores.
+Circuitos de aplicación y sus elementos.
+Aplicaciones con circuitos integrados lineales.
+Construcción manual de circuitos impresos.
+</p>
+        <p class="parrafo_2">
+Montaje de circuitos electrónicos digitales:
+</p>
+        <p class="parrafo">
+Puertas lógicas.
+</p>
+        <p class="parrafo">
+Circuitos combinacionales.
+Circuitos secuenciales.
+Circuitos digitales aritméticos.
+Circuitos electrónicos de conversión A/D y D/A.
+Circuitos específicos. Características.
+</p>
+        <p class="parrafo_2">
+Detección de disfunciones simples en circuitos electrónicos con dispositivos programables y periféricos asociados:
+</p>
+        <p class="parrafo">
+Sistemas cableados y sistemas programables. Diferencias.
+</p>
+        <p class="parrafo">
+Memorias electrónicas y matrices programables.
+«Buses» utilizados en las memorias.
+Microprocesadores, microcontroladores y dispositivos periféricos. DSP: microprocesadores aplicados en audífonos.
+Medidas en electrónica digital.
+</p>
+        <p class="parrafo_2">
+Reparación de audífono y ayudas técnicas auditivas:
+</p>
+        <p class="parrafo">
+Tipos de prótesis.
+</p>
+        <p class="parrafo">
+Componentes de las prótesis.
+Detección y causas de averías.
+Técnicas de reparación de prótesis auditivas y ayudas técnicas.
+Normativa sobre seguridad y salud laboral.
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo_2">
+Este módulo profesional contiene la formación necesaria para desempeñar las funciones de análisis, montaje y operación de prótesis auditivas y ayudas técnicas.
+</p>
+        <p class="parrafo">
+El análisis, montaje y operación de prótesis auditivas y ayudas técnicas incluye aspectos como:
+</p>
+        <p class="parrafo">
+Análisis de magnitudes eléctricas y equipos.
+</p>
+        <p class="parrafo">
+Montaje de circuitos utilizados en prótesis auditivas.
+Estudio e implementación de las ayudas técnicas.
+Valoración de resultados.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Gabinetes audioprotésicos.
+</p>
+        <p class="parrafo">
+Talleres de montaje y reparación de audífonos.
+Fábricas de elaboración de equipos audioprotésicos y ayudas técnicas.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales g) y h) del ciclo formativo, y las competencias d), f) y g) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La identificación de equipos electrónicos utilizados en audioprótesis.
+</p>
+        <p class="parrafo">
+La interpretación de documentación técnica e instrucciones de uso de equipos.
+La medición de magnitudes eléctricas con especial atención a las relacionadas con la amplificación de señales.
+La identificación de circuitos electrónicos analógicos y digitales.
+La realización de técnicas de soldadura y desoldadura.
+La identificación de dispositivos programables.
+Descripción del comportamiento de prótesis implantables usando simuladores.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Acústica y elementos de protección sonora
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 11
+</h5>
+        <h5 class="subseccion">
+Código: 0201
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Mide los parámetros físicos del sonido reconociendo su naturaleza y describiendo sus propiedades físicas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las características del movimiento vibratorio armónico.
+</p>
+        <p class="parrafo">
+b) Se ha descrito la propagación del movimiento ondulatorio.
+c) Se han identificado los parámetros de las ondas sonoras.
+d) Se han identificado los fenómenos de interferencias entre las ondas.
+e)  Se ha reconocido el fenómeno de la difracción.
+f) Se han definido las leyes de la reflexión y la refracción.
+g) Se ha identificado el fenómeno de focalización.
+h) Se han descrito los factores que intervienen en la velocidad de propagación del sonido.
+i) Se han definido las ondas estacionarias sonoras, los modos normales de vibración y el fenómeno de la resonancia acústica.
+j) Se ha aplicado el teorema de Fourier para el análisis de las ondas sonoras complejas.
+</p>
+        <p class="parrafo_2">
+2. Determina la percepción auditiva del individuo describiendo los procesos psicoacústicos involucrados.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha definido el rango dinámico del oído.
+</p>
+        <p class="parrafo">
+b) Se ha descrito el enmascaramiento, sus tipos y patrones.
+c) Se han descrito las características de la selectividad frecuencial y discriminación de frecuencias en personas normooyentes y con pérdida auditiva.
+d) Se ha descrito la discriminación de intensidad sonora y el fenómeno subjetivo de sonoridad
+e) Se ha descrito la discriminación frecuencial y el fenómeno subjetivo de percepción tonal.
+f) Se ha explicado el enmascaramiento en la percepción sonora.
+g) Se han descrito las características de la resolución y de la integración temporal en la audición normal y en la pérdida auditiva.
+h) Se han enunciado las teorías de percepción del tono.
+i) Se han descrito los mecanismos de la audición binaural.
+j) Se han descrito las características de la percepción del habla.
+</p>
+        <p class="parrafo_2">
+3. Diseña salas de campo sonoro relacionando las propiedades del recinto con las pruebas a efectuar.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las características acústicas de las salas de campo sonoro.
+</p>
+        <p class="parrafo">
+b) Se ha descrito la normativa vigente.
+c) Se han seleccionado los materiales para el acondicionamiento acústico de la sala.
+d) Se ha determinado la posición de los elementos en la sala.
+e) Se han identificado los métodos de calibración de un campo acústico de medida.
+f) Se han aplicado procedimientos de determinación de umbrales auditivos para el calibrado de la sala.
+g) Se ha utilizado el sonómetro para determinar la adecuación del acondicionamiento de la sala.
+h) Se ha revisado el equipo visualmente y acústicamente en el rango de las frecuencias de examen.
+i) Se han llevado a cabo comprobaciones electroacústicas en el equipo.
+</p>
+        <p class="parrafo_2">
+4. Mide niveles sonoros y de exposición al ruido aplicando técnicas de sonometría.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha descrito la audición verbal y musical en un recinto cerrado.
+</p>
+        <p class="parrafo">
+b) Se han descrito las características acústicas de recintos abiertos y cerrados.
+c) Se han identificado los parámetros que determinan los niveles de exposición al ruido.
+d) Se ha descrito la normativa vigente en medición de niveles sonoros.
+e) Se han medido niveles sonoros en recintos abiertos y cerrados.
+f) Se han elaborado informes y mapas de los niveles sonoros de los recintos evaluados.
+</p>
+        <p class="parrafo_2">
+5. Determina necesidades de protección auditiva relacionando las mediciones del entorno con la normativa vigente.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito los efectos del ruido en la audición humana.
+</p>
+        <p class="parrafo">
+b) Se han descrito los elementos de protección sonora y aislamiento acústico.
+c) Se han enumerado las recomendaciones de protección sobre exposición al ruido.
+d) Se ha seleccionado el material de protección acústica según la normativa vigente.
+e) Se ha comprobado la efectividad de los elementos de protección sonora.
+f) Se ha emitido un informe con las condiciones de empleo de los protectores y comportamiento de las personas en el entorno ruidoso.
+g) Se ha demostrado autonomía en la resolución de contingencias.
+h) Se ha demostrado interés por atender las necesidades del usuario.
+</p>
+        <p class="parrafo_2">
+Duración: 95 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Medición de parámetros físicos del sonido:
+Sonidos, infrasonidos y ultrasonidos.
+</p>
+        <p class="parrafo">
+Parámetros físicos del sonido.
+Fuentes sonoras: esféricas, cilíndricas y planas.
+Niveles acústicos.
+Superposición de ondas sonoras.
+Resonancia acústica.
+Difracción de ondas sonoras.
+Acoplamiento de impedancias.
+Filtros acústicos.
+</p>
+        <p class="parrafo_2">
+Determinación de la percepción auditiva:
+</p>
+        <p class="parrafo">
+Rango dinámico normal y patológico.
+</p>
+        <p class="parrafo">
+El efecto del enmascaramiento.
+Resolución de frecuencia y discriminación de frecuencias. Filtros auditivos.
+Sonía, sensación de intensidad.
+Percepción de la sonoridad. Ley de Weber-Fechner.
+Resolución frecuencial. Curvas psicoacústicas de sintonía.
+Resolución e integración temporal en la audición normal y en la pérdida auditiva.
+Audición binaural.
+</p>
+        <p class="parrafo_2">
+Diseño de salas de campo sonoro:
+</p>
+        <p class="parrafo">
+Características acústicas de las salas audiométricas de campo sonoro.
+</p>
+        <p class="parrafo">
+Normativa sobre las características técnicas de las instalaciones de campo sonoro.
+Niveles sonoros en recintos.
+Corrección acústica de una sala. Aislamiento acústico: Técnicas y materiales.
+Acondicionamiento acústico.
+Salas audiométricas: Características físicas y acústicas.
+</p>
+        <p class="parrafo_2">
+Medición de niveles sonoros y exposición al ruido:
+</p>
+        <p class="parrafo">
+La audición verbal y musical en recintos cerrados.
+</p>
+        <p class="parrafo">
+El sonido en espacios abiertos y cerrados.
+Realización de mapas de ruido.
+Normativa vigente en materia de medición de niveles sonoros.
+</p>
+        <p class="parrafo_2">
+Protección auditiva en entornos ruidosos:
+</p>
+        <p class="parrafo">
+Elementos de protección sonora. Equipos de protección individual. Aislamiento de maquinaria.
+</p>
+        <p class="parrafo">
+Legislación sobre protección auditiva.
+Selección y utilización de protectores auditivos.
+Mantenimiento de protectores auditivos.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar las funciones de prestación del servicio y de prevención, seguridad y protección.
+</p>
+        <p class="parrafo">
+La prestación del servicio y la prevención, seguridad y protección incluyen aspectos como:
+</p>
+        <p class="parrafo">
+Calibración de salas de campo acústico.
+</p>
+        <p class="parrafo">
+Medición de niveles sonoros y niveles de exposición al ruido.
+Elaboración de mapas de ruido.
+Análisis de las necesidades de protección auditiva en entornos ruidosos.
+Recomendación de medidas de protección contra el ruido.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Gabinetes de adaptación audioprotésica.
+</p>
+        <p class="parrafo">
+Clínicas audiológicas.
+Empresas de medición y protección sonora.
+Equipos de Medicina Laboral.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos del ciclo formativo i), l) y n) y las competencias generales k) y l) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La descripción de las propiedades físicas del sonido mediante la resolución de supuestos prácticos.
+</p>
+        <p class="parrafo">
+El reconocimiento de las características acústicas del medio utilizando simuladores y modelos del laboratorio de acústica.
+La identificación de los mecanismos de la percepción del sonido mediante modelos y vídeos.
+La identificación de equipos e instalaciones.
+La interpretación de documentación técnica e instrucciones de uso de instrumentos y equipos.
+La realización de supuestos prácticos de calibración de salas de campo sonoro.
+El análisis de las características acústicas de recintos a partir de los resultados obtenidos.
+La confección de mapas de ruido siguiendo protocolos.
+La selección de protectores auditivos en entornos ruidosos partiendo de supuestos prácticos.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Elaboración de moldes y protectores auditivos
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS:14
+</h5>
+        <h5 class="subseccion">
+Código: 0202
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Obtiene la impresión del oído externo, relacionando técnicas de impresión con tipos de adaptadores anatómicos o protectores.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado los tipos de adaptadores anatómicos y protectores auditivos y aplicaciones.
+</p>
+        <p class="parrafo">
+b) Se han descrito los protocolos para la toma de impresión.
+c) Se ha transmitido información al usuario con claridad, orden y precisión.
+d) Se han identificado las características anatómicas del oído externo y determinado los parámetros de medición.
+e) Se ha comprobado el estado de salud del oído externo y detectado las patologías que condicionan o contraindican la toma de impresión.
+f) Se han seleccionado los materiales e instrumentos para la toma de impresión.
+g) Se ha obtenido la impresión del oído externo empleando sistemas de toma de impresión.
+h) Se han aplicado los protocolos de seguridad e higiene.
+i) Se ha comprobado que la impresión obtenida satisface los criterios de fiabilidad y calidad.
+j) Se ha registrado la impresión en el soporte correspondiente.
+</p>
+        <p class="parrafo_2">
+2. Prepara la impresión, relacionando técnicas con los adaptadores anatómicos o protectores auditivos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito los procesos de preparación manual o digitalizada.
+</p>
+        <p class="parrafo">
+b) Se ha obtenido la preparación de la impresión utilizando materiales, instrumental y equipos.
+c) Se han manejado aplicaciones informáticas para digitalizar la impresión.
+d) Se ha considerado la forma del adaptador anatómico o protector auditivo.
+e) Se ha creado un fichero informático con la digitalización de la impresión.
+f) Se han aplicado protocolos de seguridad e higiene.
+g) Se ha comprobado que la preparación de la impresión obtenida satisface los criterios de fiabilidad y calidad.
+h) Se ha aplicado la normativa de residuos y protección ambiental.
+</p>
+        <p class="parrafo_2">
+3. Confecciona el contramolde relacionando las técnicas de elaboración con los adaptadores anatómicos o protectores auditivos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las características de los materiales empleados en la confección del contramolde.
+</p>
+        <p class="parrafo">
+b) Se han utilizado los aparatos, materiales y utillaje que se emplean en el proceso.
+c) Se han descrito los procesos de confección del contramolde.
+d) Se han aplicado las técnicas de confección del contramolde.
+e) Se han aplicado los protocolos de seguridad e higiene.
+f) Se ha comprobado que el contramolde obtenido satisface los criterios de fiabilidad y calidad.
+g) Se ha aplicado la normativa de residuos y protección ambiental.
+</p>
+        <p class="parrafo_2">
+4. Elabora el adaptador anatómico, aplicando técnicas de polimerización o vulcanización y acabado final.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han seleccionado materiales, aparatos, herramientas y utillaje.
+</p>
+        <p class="parrafo">
+b) Se han descrito los procesos de elaboración según el tipo de adaptador anatómico.
+c) Se han realizado las técnicas de polimerización o vulcanizado según el adaptador anatómico.
+d) Se han efectuado los procedimientos de mecanizado y acabado para cada adaptador anatómico.
+e) Se ha comprobado que el adaptador anatómico obtenido satisface los criterios de fiabilidad y calidad.
+f) Se ha evaluado la necesidad de reajuste.
+g) Se han efectuado los procedimientos de reajuste para cada adaptador anatómico o protector auditivo.
+h) Se han aplicado los protocolos de seguridad e higiene.
+i) Se ha aplicado la normativa de residuos y protección ambiental.
+j) Se han aplicado métodos de organización y programación de la producción.
+</p>
+        <p class="parrafo_2">
+5. Monta dispositivos acústicos o electroacústicos, describiendo las técnicas de ensamblaje al adaptador anatómico.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han seleccionado los circuitos electroacústicos y filtros acústicos para obtener el mayor rendimiento auditivo.
+</p>
+        <p class="parrafo">
+b) Se han montado los circuitos y filtros.
+c) Se han utilizado el equipo de medición y los medios técnicos para realizar el montaje.
+d) Se han seguido los protocolos de montaje de los diferentes dispositivos en los adaptadores anatómicos.
+e) Se han realizado las mediciones de los parámetros de los equipos.
+f) Se ha realizado el control de calidad final de las prótesis auditivas.
+g) Se han aplicado los protocolos de seguridad e higiene laboral.
+h) Se ha aplicado la normativa de residuos y protección ambiental.
+</p>
+        <p class="parrafo_2">
+6. Elabora protectores auditivos relacionando las características aislantes del protector con los requerimientos legislativos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado los diferentes tipos de protectores auditivos.
+</p>
+        <p class="parrafo">
+b) Se han determinado las características y/o necesidades del usuario para el asesoramiento sobre el protector adecuado.
+c) Se ha analizado la información proporcionada por el fabricante en los protectores fabricados industrialmente.
+d) Se ha realizado la comprobación de las características aislantes de los protectores elaborados individualmente.
+e) Se han realizado las mediciones de los parámetros de los equipos.
+f) Se ha realizado el control de calidad final de las prótesis auditivas.
+g) Se han relacionado las características aislantes del protector con los requerimientos indicados por la legislación.
+</p>
+        <p class="parrafo_2">
+Duración: 135 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Obtención de la impresión del oído externo:
+Tipos de adaptadores anatómicos y protectores auditivos.
+</p>
+        <p class="parrafo">
+Toma de impresión del conducto auditivo y pabellón auricular.
+Sistemas de toma de impresión.
+</p>
+        <p class="parrafo_2">
+Preparación de impresiones:
+</p>
+        <p class="parrafo">
+Procesos de preparación.
+</p>
+        <p class="parrafo">
+Técnicas de preparación.
+Equipos y aplicaciones informáticas para digitalizar la impresión.
+</p>
+        <p class="parrafo_2">
+Confección del contramolde:
+</p>
+        <p class="parrafo">
+Tipos de materiales.
+</p>
+        <p class="parrafo">
+Técnicas.
+</p>
+        <p class="parrafo_2">
+Elaboración de adaptadores anatómicos:
+</p>
+        <p class="parrafo">
+Tipos de material.
+</p>
+        <p class="parrafo">
+Procesos de elaboración.
+Mecanizado de adaptadores anatómicos.
+Técnicas de acabado.
+Normativa sobre seguridad y salud laboral.
+</p>
+        <p class="parrafo_2">
+Montaje de dispositivos acústicos y electroacústicos:
+</p>
+        <p class="parrafo">
+Selección de los circuitos electroacústicos.
+</p>
+        <p class="parrafo">
+Selección de filtros acústicos.
+Técnicas de montaje.
+Verificación del funcionamiento.
+</p>
+        <p class="parrafo_2">
+Elaboración de protectores auditivos:
+</p>
+        <p class="parrafo">
+Características aislantes de los protectores.
+</p>
+        <p class="parrafo">
+Técnicas de polimerización o vulcanizado.
+Mecanizado de protectores auditivos.
+Técnicas de acabado.
+Legislación vigente.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar las funciones de elaboración y modificación de prótesis auditivas.
+</p>
+        <p class="parrafo">
+La elaboración, modificación, y reparación de prótesis auditivas incluye aspectos como:
+</p>
+        <p class="parrafo">
+Obtención y preparación de la impresión.
+</p>
+        <p class="parrafo">
+Confección del contramolde.
+Elaboración del adaptador anatómico.
+Montaje del circuito electroacústico en el audífono intraauricular.
+Montaje del dispositivo acústico en el protector auditivo.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Gabinetes audioprotésicos.
+</p>
+        <p class="parrafo">
+Talleres de elaboración, montaje y reparación de prótesis auditivas.
+Fábricas de elaboración de prótesis auditivas.
+Departamentos comerciales.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales d), f) e i) del ciclo formativo y las competencias e), f) y h) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La identificación de equipos e instalaciones.
+</p>
+        <p class="parrafo">
+La obtención de impresiones del oído externo, siguiendo el proceso indicado.
+La elaboración de adaptadores anatómicos y protectores auditivos.
+El montaje de dispositivos electroacústicos en las prótesis auditivas.
+El montaje de dispositivos acústicos en los protectores auditivos.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Elección y adaptación de prótesis auditivas
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 15
+</h5>
+        <h5 class="subseccion">
+Código: 0203 
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Selecciona la prótesis auditiva no implantable relacionando sus especificaciones técnicas con las características anatomosensoriales del usuario.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las características técnicas de las prótesis auditivas no implantables.
+</p>
+        <p class="parrafo">
+b) Se han descrito las características personales, sociales y anatomosensoriales del hipoacúsico.
+c) Se ha emitido un pronóstico audioprotésico.
+d) Se ha seleccionado la vía de estimulación.
+e) Se han determinado los parámetros de estimulación a través del método prescriptivo.
+f) Se han determinado las características de la adaptación protésica.
+g) Se han comprobado las características electroacústicas de las prótesis seleccionadas.
+h) Se han determinado los métodos complementarios de rehabilitación del sistema auditivo.
+i) Se ha demostrado interés por atender las necesidades del usuario.
+</p>
+        <p class="parrafo_2">
+2. Adapta la prótesis auditiva no implantable aplicando técnicas de programación.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han manejado equipos y aplicaciones informáticas para la programación de las prótesis auditivas.
+</p>
+        <p class="parrafo">
+b) Se ha demostrado interés por la incorporación de nuevas tecnologías y procedimientos en la adaptación audioprotésica.
+c) Se han ajustado los valores de los parámetros de las prótesis auditivas.
+d) Se han realizado mediciones electroacústicas de verificación del preajuste de las prótesis auditivas de vía aérea.
+e) Se han contemplado las características individuales del usuario en el ajuste de los parámetros de la audioprótesis.
+f) Se ha elaborado un plan de acomodación a la prótesis auditiva.
+</p>
+        <p class="parrafo_2">
+3. Regula la prótesis auditiva implantada, aplicando técnicas de programación.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las prótesis auditivas implantables.
+</p>
+        <p class="parrafo">
+b) Se ha identificado la prótesis implantada.
+c) Se han manejado equipos y aplicaciones informáticas para la programación de las prótesis.
+d) Se ha evaluado la integridad del implante coclear.
+e) Se ha seleccionado el modo de estimulación, la estrategia de codificación y los parámetros de programación del implante coclear.
+f) Se ha determinado el rango dinámico eléctrico correspondiente a cada uno de los electrodos del implante coclear.
+g) Se ha programado el implante de oído medio.
+h) Se ha ajustado el audífono osteointegrado.
+i) Se ha descrito el implante de tronco cerebral.
+</p>
+        <p class="parrafo_2">
+4. Comprueba el resultado de la adaptación protésica aplicando técnicas audiológicas subjetivas y objetivas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las pruebas objetivas y subjetivas.
+</p>
+        <p class="parrafo">
+b) Se han seleccionado las pruebas de verificación en función del tipo de prótesis.
+c) Se ha considerado la edad del usuario y su capacidad de respuesta durante la evaluación.
+d) Se han realizado las pruebas de verificación.
+e) Se han determinado las correcciones para mejorar los resultados.
+f) Se han realizado los reajustes, verificando el resultado final.
+g) Se ha responsabilizado del trabajo desarrollado y del cumplimiento de los objetivos.
+h) Se ha demostrado autonomía en la resolución de contingencias relacionadas con su actividad.
+</p>
+        <p class="parrafo_2">
+5. Selecciona la ayuda técnica complementaria, relacionándola con las características del usuario y su entorno.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las ayudas técnicas complementarias.
+</p>
+        <p class="parrafo">
+b) Se han identificado factores individuales y del entorno.
+c) Se ha identificado la finalidad de las ayudas técnicas complementarias.
+d) Se ha determinado la ayuda técnica complementaria.
+e) Se ha verificado la compatibilidad de la ayuda técnica complementaria con la prótesis auditiva del usuario.
+f) Se han adaptado los parámetros de funcionamiento de la ayuda técnica complementaria.
+g) Se ha verificado el resultado de la adaptación de la ayuda técnica complementaria.
+</p>
+        <p class="parrafo_2">
+6. Evalúa la satisfacción del usuario aplicando protocolos de calidad.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las características generales de las escalas de valoración de la calidad de vida.
+</p>
+        <p class="parrafo">
+b) Se han clasificado las escalas de acuerdo con la edad de aplicación y sus objetivos.
+c) Se ha descrito el protocolo de aplicación de cada escala.
+d) Se ha seleccionado la escala según las características individuales del usuario.
+e) Se han analizado los resultados cuantitativa y cualitativamente.
+f) Se ha determinado la necesidad de revisión de la adaptación protésica o de ayudas técnicas auditivas.
+g) Se ha demostrado responsabilidad ante los éxitos y fracasos.
+</p>
+        <p class="parrafo_2">
+Duración: 140 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Elección de la prótesis auditiva no implantable:
+Prótesis auditivas no implantables.
+</p>
+        <p class="parrafo">
+Medición de las características electroacústicas de las prótesis auditivas.
+Normativa de medición.
+Métodos prescriptivos.
+Métodos complementarios de rehabilitación del sistema auditivo.
+</p>
+        <p class="parrafo_2">
+Adaptación de la prótesis auditiva no implantable:
+</p>
+        <p class="parrafo">
+Equipos y aplicaciones informáticas.
+</p>
+        <p class="parrafo">
+Parámetros de programación.
+Preajuste en acoplador acústico.
+Adaptación protésica en niños, adultos y en ancianos.
+</p>
+        <p class="parrafo_2">
+Regulación de prótesis auditivas implantadas:
+</p>
+        <p class="parrafo">
+Prótesis auditivas implantables.
+</p>
+        <p class="parrafo">
+Programación de implantes cocleares.
+Ajuste de audífonos osteointegrados.
+Programación de implantes de oído medio.
+</p>
+        <p class="parrafo_2">
+Verificación del resultado de la adaptación protésica:
+</p>
+        <p class="parrafo">
+Clasificación de las pruebas de verificación.
+</p>
+        <p class="parrafo">
+Pruebas de verificación subjetiva en niños y adultos.
+Pruebas de verificación objetiva.
+Proceso de «adaptación fina» y resolución de problemas.
+</p>
+        <p class="parrafo_2">
+Selección de ayudas técnicas complementarias:
+</p>
+        <p class="parrafo">
+Ayudas técnicas relacionadas y no relacionadas con el audífono.
+</p>
+        <p class="parrafo">
+Selección, adaptación y verificación.
+</p>
+        <p class="parrafo_2">
+Evaluación de la satisfacción del usuario:
+</p>
+        <p class="parrafo">
+Escalas de aplicación general.
+</p>
+        <p class="parrafo">
+Escalas para la evaluación de niños.
+Escalas para la evaluación de adultos.
+Escalas específicas para la evaluación de ancianos.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar las funciones de selección y adaptación de prótesis y ayudas técnicas auditivas, de verificación y validación de su rendimiento.
+</p>
+        <p class="parrafo">
+La selección y adaptación de prótesis y ayudas técnicas auditivas, y la verificación y validación de su rendimiento incluyen aspectos como:
+</p>
+        <p class="parrafo">
+Selección y adaptación audioprotésica.
+</p>
+        <p class="parrafo">
+Verificación de la adaptación audioprotésica.
+Validación del rendimiento audioprotésico.
+Selección de ayudas técnicas.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Gabinetes audioprotésicos.
+</p>
+        <p class="parrafo">
+Clínicas audiológicas.
+Servicios de otorrinolaringología de hospitales.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales e), j) y m) del ciclo formativo y las competencias b), c), d) e i) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La descripción de las indicaciones clínicas y contraindicaciones de las prótesis auditivas, apoyándose sobre supuestos prácticos.
+</p>
+        <p class="parrafo">
+El conocimiento de las características y la interpretación de información técnica de prótesis auditivas.
+La identificación de factores relevantes en la adaptación protésica.
+La utilización de métodos prescriptivos de ganancia, respuesta en frecuencia y salida máxima utilizando simulaciones informáticas.
+La valoración del pronóstico audioprotésico en casos simulados.
+La realización de técnicas de programación según protocolos.
+La programación de los parámetros de las audioprótesis implantables y no implantables realizando simulaciones informáticas.
+El estudio del efecto de la modificación de los distintos parámetros mediante el uso de modelos-simuladores.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Atención al hipoacúsico
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 6
+</h5>
+        <h5 class="subseccion">
+Código: 0204
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Detecta actitudes y estados emocionales en la pérdida auditiva, aplicando principios básicos de psicología general.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las actitudes y estados emocionales ligados a la pérdida auditiva.
+</p>
+        <p class="parrafo">
+b) Se han clasificado y descrito las características psicológicas y conductuales más habituales en el niño hipoacúsico y su familia.
+c) Se ha descrito el perfil psicológico de los adolescentes con deficiencia auditiva.
+d) Se han descrito las características psicológicas de los adultos con pérdida auditiva.
+e) Se ha descrito el perfil psicológico de las personas de edad avanzada con pérdida auditiva.
+f) Se han seleccionado las actuaciones de apoyo psicológico y de atención a la persona con pérdida auditiva y a su familia.
+</p>
+        <p class="parrafo_2">
+2. Informa al usuario, describiendo el plan de adaptación protésica.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado aspectos emocionales ante la adaptación de una prótesis auditiva.
+</p>
+        <p class="parrafo">
+b) Se han descrito técnicas comunicativas en el proceso de información al usuario.
+c) Se ha aplicado la técnica comunicativa en función de las actitudes y estados emocionales detectados.
+d) Se ha descrito la secuencia del proceso de adaptación.
+e) Se han definido las instrucciones de uso y mantenimiento de la prótesis o de la ayuda técnica auditiva.
+f) Se ha elaborado el plan de seguimiento del usuario.
+g) Se ha demostrado interés y preocupación por atender las necesidades de los usuarios.
+h) Se ha demostrado cortesía, respeto y discreción.
+</p>
+        <p class="parrafo_2">
+3. Informa a la comunidad educativa de los niños y niñas con pérdida auditiva, describiendo modelos y pautas de actuación.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado los problemas de aprendizaje en niños con pérdida auditiva.
+</p>
+        <p class="parrafo">
+b) Se han definido las opciones comunicativas en la educación para niños con pérdida auditiva.
+c) Se han descrito los modelos de integración educativa para niños con pérdida auditiva.
+d) Se han descrito las situaciones sociolingüísticas de los niños sordos hijos de padres sordos y las de los hijos sordos de padres oyentes.
+e) Se han identificado planes de actuación para el aprovechamiento de los restos auditivos y el desarrollo de la lengua oral en niños sordos.
+f) Se han descrito las pautas de relación con otros profesionales implicados en la atención educativa.
+g) Se ha demostrado interés en la colaboración con el sistema educativo.
+</p>
+        <p class="parrafo_2">
+4. Establece comunicación con el paciente sordo aplicando diferentes sistemas de comunicación complementarios o alternativos a la comunicación oral.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han clasificado los sistemas aumentativos y alternativos de comunicación.
+</p>
+        <p class="parrafo">
+b) Se han identificado los fundamentos y la metodología de cada sistema.
+c) Se han descrito aplicaciones informáticas para la comunicación.
+d) Se han identificado los sistemas de comunicación empleados por el usuario.
+e) Se han utilizado los elementos básicos de cada uno de los sistemas.
+f) Se ha demostrado interés por brindar al usuario información accesible.
+</p>
+        <p class="parrafo_2">
+5. Interviene en los equipos interdisciplinares de rehabilitación de pérdidas auditiva reconociendo sus funciones.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha utilizado la terminología adecuada.
+</p>
+        <p class="parrafo">
+b) Se ha descrito la clasificación de la discapacidad auditiva.
+c) Se han definido las áreas de intervención en el programa de rehabilitación del niño y del adulto.
+d) Se han detallado los componentes de los equipos interprofesionales.
+e) Se han identificado las funciones de cada profesional en el programa de rehabilitación.
+f) Se han descrito las pautas de participación y colaboración con el equipo interprofesional.
+g) Se ha demostrado cordialidad, amabilidad y actitud conciliadora y sensible.
+</p>
+        <p class="parrafo_2">
+6. Elabora informes audioprotésicos seleccionando datos técnicos y clínicos relevantes.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han definido las características de los informes audiológico-protésicos.
+</p>
+        <p class="parrafo">
+b) Se han identificado los datos pertinentes.
+c) Se ha utilizado la terminología técnico-sanitaria adecuada.
+d) Se ha redactado el informe en función de la evaluación de la pérdida y de una propuesta audioprotésica.
+e) Se ha seleccionado el formato de presentación de los datos.
+f) Se han definido los canales de transmisión de la información.
+g) Se ha informado con claridad, de manera ordenada, estructurada y precisa.
+h) Se ha seguido el protocolo que garantiza el secreto profesional.
+</p>
+        <p class="parrafo_2">
+Duración: 50 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Detección de actitudes y estados emocionales en la pérdida auditiva:
+El niño sordo.
+</p>
+        <p class="parrafo">
+La familia y el niño sordo.
+Adolescencia y pérdida auditiva.
+El adulto con pérdida auditiva.
+El anciano con pérdida auditiva.
+Programas de intervención familiar.
+</p>
+        <p class="parrafo_2">
+Información al usuario:
+</p>
+        <p class="parrafo">
+Plan de adaptación protésica y seguimiento.
+</p>
+        <p class="parrafo">
+Instrucciones de uso y mantenimiento de prótesis.
+</p>
+        <p class="parrafo_2">
+Información a la comunidad educativa de los niños con pérdida auditiva:
+</p>
+        <p class="parrafo">
+Problemas de aprendizaje del niño sordo.
+</p>
+        <p class="parrafo">
+Situaciones y necesidades cognitivas, socioafectivas y lingüísticas del niño sordo.
+Atención temprana. Métodos de actuación.
+Modelos de integración educativa.
+</p>
+        <p class="parrafo_2">
+Comunicación con el paciente sordo:
+</p>
+        <p class="parrafo">
+Lectura labial.
+</p>
+        <p class="parrafo">
+Dactilología.
+Comunicación bimodal.
+Palabra complementada.
+Lengua de signos.
+</p>
+        <p class="parrafo_2">
+Intervención en los equipos interdisciplinares de rehabilitación de pérdida auditiva:
+</p>
+        <p class="parrafo">
+Equipos Interprofesionales y agentes sociales.
+</p>
+        <p class="parrafo">
+Áreas de intervención de los programas de rehabilitación.
+Función del audioprotesista dentro de la rehabilitación.
+Comunicación interprofesional.
+</p>
+        <p class="parrafo_2">
+Elaboración de los informes audioprotésicos:
+</p>
+        <p class="parrafo">
+Protocolos de informes audioprotésicos de adultos y niños.
+</p>
+        <p class="parrafo">
+Redacción de informes.
+Valoración de la coherencia del informe.
+Secreto profesional.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desempeñar la función de información y atención al usuario y su entorno en el proceso de adaptación protésica, además de participar en los equipos interprofesionales implicados en la rehabilitación de la pérdida auditiva.
+</p>
+        <p class="parrafo">
+La función de información y atención al usuario y su entorno en el proceso de adaptación protésica, así como la participación en los equipos interprofesionales implicados en la rehabilitación de la pérdida auditiva incluyen aspectos como:
+</p>
+        <p class="parrafo">
+Reconocimiento de las consecuencias de la pérdida auditiva.
+</p>
+        <p class="parrafo">
+Información al usuario y su familia del proceso de adaptación audioprotésica.
+Información de la integración educativa y sociolaboral de la persona con pérdida auditiva.
+Relación y participación en los equipos interprofesionales.
+Redacción de informes audioprotésicos.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Gabinetes audioprotésicos.
+</p>
+        <p class="parrafo">
+Clínicas audiológicas.
+Servicios de otorrinolaringología de hospital.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales j) y m) del ciclo formativo, y las competencias i), m), n) y ñ) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La descripción de las características psicológicas y las consecuencias de la pérdida auditiva.
+</p>
+        <p class="parrafo">
+La información al usuario mediante técnicas de simulación o psicodrama.
+La descripción de las opciones educativas, los modelos de integración educativa y sociolaboral de las personas con pérdida auditiva.
+El trabajo sobre barreras comunicativas.
+La descripción de los equipos interdisciplinarios y el papel del audioprotesista.
+La elaboración de informes audioprotésicos.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Audición y comunicación verbal
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 6
+</h5>
+        <h5 class="subseccion">
+Código: 0205 
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Reconoce los componentes del aparato fonador que participan en la producción de la voz identificando su función.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha descrito la anatomía de la laringe.
+</p>
+        <p class="parrafo">
+b) Se han precisado los mecanismos de la fisiología de la laringe.
+c) Se ha descrito la anatomía y fisiología del aparato fono-articulador.
+d) Se han descrito las teorías de producción de la voz.
+e) Se han enumerado las características acústicas de la voz.
+f) Se ha relacionado la anatomía del aparato fonoarticular con la producción de voz.
+</p>
+        <p class="parrafo_2">
+2. Describe los elementos estructurales de la lengua, relacionándolos con las características perceptivas del hipoacúsico.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han clasificado los elementos estructurales de la lengua según su importancia en la comunicación del hipoacúsico.
+</p>
+        <p class="parrafo">
+b) Se han clasificado los sonidos del habla respecto de los puntos articulatorios, precisando los principales déficits de expresión oral en personas con pérdida auditiva.
+c) Se han descrito las características fonológicas, fonéticas y de redundancia de la lengua.
+d) Se han explicado los aspectos lingüísticos relacionados con las formas de expresión oral más frecuentemente utilizados por los hipoacúsicos.
+e) Se han clasificado los niveles del lenguaje.
+f) Se han enumerado las teorías acerca del desarrollo del lenguaje.
+</p>
+        <p class="parrafo_2">
+3. Identifica el proceso normalizado de adquisición del lenguaje hablado en el niño hipoacúsico relacionándolo con el desarrollo normalizado del lenguaje hablado.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han definido las etapas evolutivas del desarrollo del lenguaje en el niño oyente.
+</p>
+        <p class="parrafo">
+b) Se ha considerado la influencia de los estímulos en el desarrollo del lenguaje hablado.
+c) Se ha relacionado el inicio de la hipoacusia con el desarrollo del habla en el niño hipoacúsico.
+d) Se han identificado las implicaciones en el desarrollo del lenguaje hablado según edad de diagnóstico e intervención en la hipoacusia.
+e) Se han descrito las modificaciones del desarrollo del lenguaje según el tipo y grado de hipoacusia.
+f) Se ha descrito el desarrollo cognitivo en el niño sordo.
+</p>
+        <p class="parrafo_2">
+4. Identifica los sonidos del habla, determinando la importancia de cada uno de ellos respecto de la pérdida auditiva.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han explicado los principales elementos acústicos que definen la inteligibilidad de la lengua hablada.
+</p>
+        <p class="parrafo">
+b) Se han clasificado los distintos sonidos del habla en función de su espectro acústico, determinando su grado de inteligibilidad.
+c) Se ha interpretado la curva audiométrica definiendo correctamente los patrones perceptivos de la pérdida auditiva.
+d) Se han identificado factores no patológicos que influyen en la evaluación auditiva
+e) Se han descrito las características del material verbal utilizado en la logoaudiometría.
+f) Se ha descrito la estructura acústica de los sonidos del habla, especificando los límites perceptivos en los diversos grados y tipos de hipoacusia.
+</p>
+        <p class="parrafo_2">
+Duración: 50 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Reconocimiento de los componentes del aparato fonador:
+Anatomía de la laringe.
+</p>
+        <p class="parrafo">
+Fisiología de la laringe.
+Anatomía y fisiología del aparato fonoarticular.
+Características acústicas de la voz.
+</p>
+        <p class="parrafo_2">
+Descripción de los elementos estructurales de la lengua:
+</p>
+        <p class="parrafo">
+Lenguaje y comunicación.
+</p>
+        <p class="parrafo">
+Características del signo lingüístico.
+Clasificación articulatoria de los sonidos del habla.
+</p>
+        <p class="parrafo_2">
+Identificación del desarrollo del lenguaje en el niño hipoacúsico:
+</p>
+        <p class="parrafo">
+La audición y el desarrollo del lenguaje hablado.
+</p>
+        <p class="parrafo">
+La sordera prelocutiva y el desarrollo del lenguaje hablado.
+El entorno del niño sordo como factor relevante en su desarrollo.
+Relación lenguaje pensamiento.
+</p>
+        <p class="parrafo_2">
+Identificación de los sonidos del habla:
+</p>
+        <p class="parrafo">
+La percepción continua y categorial.
+</p>
+        <p class="parrafo">
+La comprensión.
+La transmisión del habla.
+Estructura acústica de las vocales y las consonantes.
+Clasificación acústica de los sonidos del habla.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación soporte necesaria para conocer las características perceptivas del hipoacúsico.
+</p>
+        <p class="parrafo">
+El conocimiento de las características perceptivas del hipoacúsico incluyen aspectos como:
+</p>
+        <p class="parrafo">
+Reconocimiento del proceso de la producción de la voz.
+</p>
+        <p class="parrafo">
+Identificación de aspectos de fonética y fonología.
+Reconocimiento de las fases evolutivas del desarrollo del lenguaje normalizado en el niño normoyente y en el niño con pérdida auditiva.
+</p>
+        <p class="parrafo_2">
+Las actividades profesionales asociadas a esta función se aplican en:
+</p>
+        <p class="parrafo">
+Gabinetes audioprotésicos.
+</p>
+        <p class="parrafo">
+Clínicas audiológicas.
+Servicios de otorrinolaringología de hospital.
+</p>
+        <p class="parrafo_2">
+La formación del módulo contribuye a alcanzar los objetivos generales a) y c) del ciclo formativo, y las competencias a), i), n) y ñ) del título.
+</p>
+        <p class="parrafo">
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+La identificación de estructuras anatómicas sobre modelos.
+</p>
+        <p class="parrafo">
+La descripción del desarrollo normalizado del lenguaje y el proceso de desarrollo del lenguaje en el niño con pérdida auditiva apoyados en observaciones reales y vídeos.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Proyecto de audiología protésica
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 5
+</h5>
+        <h5 class="subseccion">
+Código: 0206
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Identifica necesidades del sector productivo, relacionándolas con proyectos tipo que las puedan satisfacer.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han clasificado las empresas del sector por sus características organizativas y el tipo de producto o servicio que ofrecen.
+</p>
+        <p class="parrafo">
+b) Se han caracterizado las empresas tipo indicando la estructura organizativa y las funciones de cada departamento.
+c) Se han identificado las necesidades más demandadas a las empresas.
+d) Se han valorado las oportunidades de negocio previsibles en el sector.
+e) Se ha identificado el tipo de proyecto requerido para dar respuesta a las demandas previstas.
+f) Se han determinado las características específicas que requiere el proyecto.
+g) Se han determinado las obligaciones fiscales, laborales y de prevención de riesgos y sus condiciones de aplicación.
+h) Se han identificado posibles ayudas o subvenciones para la incorporación de nuevas tecnologías de producción o de servicio que se proponen.
+i) Se ha elaborado el guión de trabajo que se va a seguir para la elaboración del proyecto.
+</p>
+        <p class="parrafo_2">
+2. Diseña proyectos relacionados con las competencias expresadas en el título, incluyendo y desarrollando las fases que lo componen.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha recopilado información relativa a los aspectos que van a ser tratados en el proyecto.
+</p>
+        <p class="parrafo">
+b) Se ha realizado el estudio de viabilidad técnica del mismo.
+c) Se han identificado las fases o partes que componen el proyecto y su contenido.
+d) Se han establecido los objetivos que se pretenden conseguir identificando su alcance.
+e) Se han previsto los recursos materiales y personales necesarios para realizarlo.
+f) Se ha realizado el presupuesto económico correspondiente.
+g) Se han identificado las necesidades de financiación para la puesta en marcha del mismo.
+h) Se ha definido y elaborado la documentación necesaria para su diseño.
+i) Se han identificado las normativas legales de aplicación al proyecto.
+j) Se han identificado los aspectos que se deben controlar para garantizar la calidad del proyecto.
+</p>
+        <p class="parrafo_2">
+3. Planifica la implementación o ejecución del proyecto, determinando el plan de intervención y la documentación asociada.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han secuenciado las actividades ordenándolas en función de las necesidades de implementación.
+</p>
+        <p class="parrafo">
+b) Se han determinado los recursos y la logística necesaria para cada actividad.
+c) Se han identificado las necesidades de permisos y autorizaciones para llevar a cabo las actividades.
+d) Se han determinado los procedimientos de actuación o ejecución de las actividades.
+e) Se han identificado los riesgos inherentes a la implementación definiendo el plan de prevención de riesgos y los medios y equipos necesarios.
+f) Se han planificado la asignación de recursos materiales y humanos y los tiempos de ejecución.
+g) Se han determinado las actuaciones en materia de residuos y protección ambiental.
+h) Se ha hecho la valoración económica que da respuesta a las condiciones de la implementación.
+i) Se ha definido y elaborado la documentación necesaria para la implementación o ejecución.
+</p>
+        <p class="parrafo_2">
+4. Define los procedimientos para el seguimiento y control en la ejecución del proyecto, justificando la selección de variables e instrumentos empleados.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha definido el procedimiento de evaluación de las actividades o intervenciones.
+</p>
+        <p class="parrafo">
+b) Se han definido los indicadores de calidad para realizar la evaluación.
+c) Se ha definido el procedimiento para la evaluación de las incidencias que puedan presentarse durante la realización de las actividades, su posible solución y registro.
+d) Se ha definido el procedimiento para gestionar los posibles cambios en los recursos y en las actividades, incluyendo el sistema de registro de los mismos.
+e) Se ha definido y elaborado la documentación necesaria para la evaluación de las actividades y del proyecto.
+f) Se ha establecido el procedimiento para la participación en la evaluación de los usuarios o clientes y se han elaborado los documentos específicos.
+g) Se ha establecido un sistema para garantizar el cumplimiento del pliego de condiciones del proyecto cuando este existe.
+</p>
+        <p class="parrafo_2">
+Duración: 25 horas.
+</p>
+        <p class="parrafo">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo complementa la formación de otros módulos profesionales en las funciones de organización del servicio, prevención, seguridad y protección, control de calidad y evaluación.
+</p>
+        <p class="parrafo">
+La función de organización del servicio tiene como objetivo establecer los criterios organizativos del proceso e incluye las subfunciones de programación de actividades, gestión de recursos materiales, humanos, de la información, gestión del plan de mantenimiento y reparación, la programación del plan de prevención de riesgos y seguridad, la coordinación y supervisión de la prestación del servicio.
+La función de prevención, seguridad y protección tiene por objetivo la aplicación de medidas que garanticen la seguridad de los trabajadores, usuarios y la colectividad; incluye las subfunciones prevención de riesgos, protección frente a riesgos y actuación ante emergencias y/o accidentes laborales.
+La función control de calidad y evaluación tiene por objetivo la realización de actividades que permitan monitorizar la calidad del proceso de producción o suministro de un servicio para mejorar su calidad; incluye las subfunciones control técnico del proceso, trazabilidad y evaluación.
+Las actividades profesionales asociadas a estas funciones se desarrollan tanto en gabinetes audioprotésicos, clínicas audiológicas, servicios de otorrinolaringología, talleres de montaje y reparación de audífonos, fábricas de elaboración de equipos audioprotésicos y ayudas técnicas, empresas de medición y protección sonora así como departamentos comerciales.
+Por sus propias características, la formación del módulo se relaciona con todos los objetivos generales del ciclo y todas las competencias profesionales, personales y sociales.
+Las líneas de actuación en el proceso de enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:
+</p>
+        <p class="parrafo">
+La ejecución de trabajos en equipo.
+</p>
+        <p class="parrafo">
+La autoevaluación del trabajo realizado.
+La autonomía y la iniciativa.
+El uso de las TIC.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Formación y orientación laboral
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 5
+</h5>
+        <h5 class="subseccion">
+Código: 0207
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Selecciona oportunidades de empleo, identificando las diferentes posibilidades de inserción y las alternativas de aprendizaje a lo largo de la vida.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha valorado la importancia de la formación permanente como factor clave para la empleabilidad y la adaptación a las exigencias del proceso productivo.
+</p>
+        <p class="parrafo">
+b) Se ha identificado los itinerarios formativos-profesionales relacionados con el perfil profesional del Técnico superior en Audiología Protésica.
+c) Se han determinado las aptitudes y actitudes requeridas para la actividad profesional relacionada con el perfil del título.
+d) Se ha identificado los principales yacimientos de empleo y de inserción laboral para el Técnico superior en Audiología Protésica.
+e) Se ha determinado las técnicas utilizadas en el proceso de búsqueda de empleo.
+f) Se han previsto las alternativas de autoempleo en los sectores profesionales relacionados con el título.
+g) Se ha realizado la valoración de la personalidad, aspiraciones, actitudes, y formación propia para la toma de decisiones.
+</p>
+        <p class="parrafo_2">
+2. Aplica las estrategias del trabajo en equipo, valorando su eficacia para la consecución de los objetivos de la organización.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han valorado las ventajas de trabajo en equipo en situaciones de trabajo relacionadas con el perfil del Técnico Superior en Audiología Protésica.
+</p>
+        <p class="parrafo">
+b) Se han identificado los equipos de trabajo que pueden constituirse en una situación real de trabajo.
+c) Se han determinado las características del equipo de trabajo eficaz frente a los equipos ineficaces.
+d) Se ha valorado positivamente la necesaria existencia de diversidad de roles y opiniones asumidos por los miembros de un equipo.
+e) Se ha reconocido la posible existencia de conflicto entre los miembros de un grupo como un aspecto característico de las organizaciones.
+f) Se han identificado los tipos de conflictos y sus fuentes.
+g) Se han determinado procedimientos para la resolución del conflicto.
+</p>
+        <p class="parrafo_2">
+3. Ejerce los derechos y cumple las obligaciones que se derivan de las relaciones laborales, reconociéndolas en los diferentes contratos de trabajo.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado los conceptos básicos del derecho del trabajo.
+</p>
+        <p class="parrafo">
+b) Se han distinguido los principales organismos que intervienen en las relaciones entre empresarios y trabajadores.
+c) Se han determinado los derechos y obligaciones derivados de la relación laboral.
+d) Se han clasificado las principales modalidades de contratación, identificando las medidas de fomento de la contratación para determinados colectivos.
+e) Se han valorado las medidas establecidas por la legislación vigente para la conciliación de la vida laboral y familiar.
+f) Se han identificado las causas y efectos de la modificación, suspensión y extinción de la relación laboral.
+g) Se ha analizado el recibo de salarios, identificando los principales elementos que lo integran.
+h) Se han analizado las diferentes medidas de conflicto colectivo y los procedimientos de solución de conflictos.
+i) Se han determinado las condiciones de trabajo pactadas en un convenio colectivo aplicable a un sector profesional relacionado con el título de Técnico superior en Audiología Protésica.
+j) Se han identificado las características definitorias de los nuevos entornos de organización del trabajo.
+</p>
+        <p class="parrafo_2">
+4. Determina la acción protectora del sistema de la Seguridad Social ante las distintas contingencias cubiertas, identificando las distintas clases de prestaciones.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha valorado el papel de la Seguridad Social como pilar esencial para la mejora de la calidad de vida de los ciudadanos.
+</p>
+        <p class="parrafo">
+b) Se han enumerado las diversas contingencias que cubre el sistema de Seguridad Social.
+c) Se han identificado los regímenes existentes en el sistema de la Seguridad Social.
+d) Se han identificado las obligaciones de empresario y trabajador dentro del sistema de Seguridad Social.
+e) Se han identificado en un supuesto sencillo las bases de cotización de un trabajador y las cuotas correspondientes a trabajador y empresario.
+f) Se han clasificado las prestaciones del sistema de Seguridad Social, identificando los requisitos.
+g) Se han determinado las posibles situaciones legales de desempleo en supuestos prácticos sencillos.
+h) Se ha realizado el cálculo de la duración y cuantía de una prestación por desempleo de nivel contributivo básico.
+</p>
+        <p class="parrafo_2">
+5. Evalúa los riesgos derivados de su actividad, analizando las condiciones de trabajo y los factores de riesgo presentes en su entorno laboral.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha valorado la importancia de la cultura preventiva en todos los ámbitos y actividades de la empresa.
+</p>
+        <p class="parrafo">
+b) Se han relacionado las condiciones laborales con la salud del trabajador.
+c) Se han clasificado los factores de riesgo en la actividad y los daños derivados de los mismos.
+d) Se han identificado las situaciones de riesgo más habituales en los entornos de trabajo del Técnico superior en Audiología Protésica.
+e) Se ha determinado la evaluación de riesgos en la empresa.
+f) Se han determinado las condiciones de trabajo con significación para la prevención en los entornos de trabajo relacionados con el perfil profesional del técnico superior en Audiología Protésica.
+g) Se han clasificado y descrito los tipos de daños profesionales, con especial referencia a accidentes de trabajo y enfermedades profesionales, relacionados con el perfil profesional del técnico superior en Audiología Protésica.
+</p>
+        <p class="parrafo_2">
+6. Participa en la elaboración de un plan de prevención de riesgos en una pequeña empresa, identificando las responsabilidades de todos los agentes implicados.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han determinado los principales derechos y deberes en materia de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+b) Se han clasificado las distintas formas de gestión de la prevención en la empresa, en función de los distintos criterios establecidos en la normativa sobre prevención de riesgos laborales.
+c) Se han determinado las formas de representación de los trabajadores en la empresa en materia de prevención de riesgos.
+d) Se han identificado los organismos públicos relacionados con la prevención de riesgos laborales.
+e) Se ha valorado la importancia de la existencia de un plan preventivo en la empresa, que incluya la secuenciación de actuaciones a realizar en caso de emergencia.
+f) Se ha definido el contenido del plan de prevención en un centro de trabajo relacionado con el sector profesional del Técnico superior en Audiología Protésica.
+g) Se ha proyectado un plan de emergencia y evacuación en una pequeña y mediana empresa (pyme).
+</p>
+        <p class="parrafo_2">
+7. Aplica las medidas de prevención y protección, analizando las situaciones de riesgo en el entorno laboral del Técnico superior en Audiología Protésica.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han definido las técnicas de prevención y de protección que deben aplicarse para evitar los daños en su origen y minimizar sus consecuencias en caso de que sean inevitables.
+</p>
+        <p class="parrafo">
+b) Se ha analizado el significado y alcance de los distintos tipos de señalización de seguridad.
+c) Se han analizado los protocolos de actuación en caso de emergencia.
+d) Se han identificado las técnicas de clasificación de heridos en caso de emergencia donde existan víctimas de diversa gravedad.
+e) Se han identificado las técnicas básicas de primeros auxilios que han de ser aplicadas en el lugar del accidente ante distintos tipos de daños y la composición y uso del botiquín.
+f) Se han determinado los requisitos y condiciones para la vigilancia de la salud del trabajador y su importancia como medida de prevención.
+</p>
+        <p class="parrafo_2">
+Duración: 50 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Búsqueda activa de empleo:
+Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Audiología Protésica.
+</p>
+        <p class="parrafo">
+Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.
+Identificación de itinerarios formativos relacionados con el técnico superior en Audiología Protésica.
+Definición y análisis del sector profesional del título de técnico superior en Audiología Protésica.
+Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.
+Oportunidades de aprendizaje y empleo en Europa.
+Técnicas e instrumentos de búsqueda de empleo.
+El proceso de toma de decisiones.
+</p>
+        <p class="parrafo_2">
+Gestión del conflicto y equipos de trabajo:
+</p>
+        <p class="parrafo">
+Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.
+</p>
+        <p class="parrafo">
+Equipos en el sector según las funciones que desempeñan.
+La participación en el equipo de trabajo.
+Conflicto: características, fuentes y etapas.
+Métodos para la resolución o supresión del conflicto.
+</p>
+        <p class="parrafo_2">
+Contrato de trabajo:
+</p>
+        <p class="parrafo">
+El derecho del trabajo.
+</p>
+        <p class="parrafo">
+Análisis de la relación laboral individual.
+Modalidades de contrato de trabajo y medidas de fomento de la contratación.
+Derechos y deberes derivados de la relación laboral.
+Modificación, suspensión y extinción del contrato de trabajo.
+Representación de los trabajadores.
+Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en Audiología Protésica.
+Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales, entre otros.
+</p>
+        <p class="parrafo_2">
+Seguridad Social, Empleo y Desempleo:
+</p>
+        <p class="parrafo">
+Estructura del Sistema de la Seguridad Social.
+</p>
+        <p class="parrafo">
+Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.
+Situaciones protegibles en la protección por desempleo.
+</p>
+        <p class="parrafo_2">
+Evaluación de riesgos profesionales:
+</p>
+        <p class="parrafo">
+Valoración de la relación entre trabajo y salud.
+</p>
+        <p class="parrafo">
+Análisis de factores de riesgo.
+La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.
+Análisis de riesgos ligados a las condiciones de seguridad.
+Análisis de riesgos ligados a las condiciones ambientales.
+Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.
+Riesgos específicos en el sector.
+Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.
+</p>
+        <p class="parrafo_2">
+Planificación de la prevención de riesgos en la empresa:
+</p>
+        <p class="parrafo">
+Derechos y deberes en materia de prevención de riesgos laborales.
+</p>
+        <p class="parrafo">
+Gestión de la prevención en la empresa.
+Organismos públicos relacionados con la prevención de riesgos laborales.
+Planificación de la prevención en la empresa.
+Planes de emergencia y de evacuación en entornos de trabajo.
+Elaboración de un plan de emergencia en una pyme.
+</p>
+        <p class="parrafo_2">
+Aplicación de medidas de prevención y protección en la empresa:
+</p>
+        <p class="parrafo">
+Determinación de las medidas de prevención y protección individual y colectiva.
+</p>
+        <p class="parrafo">
+Protocolo de actuación ante una situación de emergencia.
+Primeros auxilios.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para que el alumno pueda insertarse laboralmente y desarrollar su carrera profesional en el sector de la Audiología Protésica.
+</p>
+        <p class="parrafo">
+La formación del módulo contribuye a alcanzar los objetivos generales ñ), o), p), q) y r) del ciclo formativo, y las competencias p), q), r), s), t) y u) del título.
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+El manejo de las fuentes de información sobre el sistema educativo y laboral, en especial en lo referente al sector de la Audiología Protésica.
+</p>
+        <p class="parrafo">
+La realización de pruebas de orientación y dinámicas sobre la propia personalidad y el desarrollo de las habilidades sociales.
+La preparación y realización de currículos (CVs) y entrevistas de trabajo.
+Identificación de la normativa laboral que afecta a los trabajadores del sector, manejo de los contratos más comúnmente utilizados, lectura comprensiva de los convenios colectivos de aplicación.
+La cumplimentación de recibos de salario de diferentes características y otros documentos relacionados.
+El análisis de la Ley de Prevención de Riesgos Laborales que le permita la evaluación de los riesgos derivados de las actividades desarrolladas en el sector productivo, y colaborar en la definición de un plan de prevención para la empresa, así como las medidas necesarias que deban adoptarse para su implementación.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Empresa e Iniciativa Emprendedora
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 4
+</h5>
+        <h5 class="subseccion">
+Código: 0208
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Reconoce las capacidades asociadas a la iniciativa emprendedora, analizando los requerimientos derivados de los puestos de trabajo y de las actividades empresariales.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha identificado el concepto de innovación y su relación con el progreso de la sociedad y el aumento en el bienestar de los individuos.
+</p>
+        <p class="parrafo">
+b) Se ha analizado el concepto de cultura emprendedora y su importancia como fuente de creación de empleo y bienestar social.
+c) Se ha valorado la importancia de la iniciativa individual, la creatividad, la formación y la colaboración como requisitos indispensables para tener éxito en la actividad emprendedora.
+d) Se ha analizado la capacidad de iniciativa en el trabajo de una persona empleada en el sector.
+e) Se ha analizado el desarrollo de la actividad emprendedora de un empresario que se inicie en el sector.
+f) Se ha analizado el concepto de riesgo como elemento inevitable de toda actividad emprendedora.
+g) Se ha analizado el concepto de empresario y los requisitos y actitudes necesarios para desarrollar la actividad empresarial.
+h) Se ha descrito la estrategia empresarial relacionándola con los objetivos de la empresa.
+i) Se ha definido una determinada idea de negocio del ámbito del sector, que servirá de punto de partida para la elaboración de un plan de empresa.
+</p>
+        <p class="parrafo_2">
+2. Define la oportunidad de creación de una pequeña empresa, valorando el impacto sobre el entorno de actuación e incorporando valores éticos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han descrito las funciones básicas que se realizan en una empresa y se ha analizado el concepto de sistema aplicado a la empresa.
+</p>
+        <p class="parrafo">
+b) Se han identificado los principales componentes del entorno general que rodea a la empresa; en especial el entorno económico, social, demográfico y cultural.
+c) Se ha analizado la influencia en la actividad empresarial de las relaciones con los clientes, con los proveedores y con la competencia como principales integrantes del entorno específico.
+d) Se han identificado los elementos del entorno de una pyme del sector.
+e) Se han analizado los conceptos de cultura empresarial e imagen corporativa, y su relación con los objetivos empresariales.
+f) Se ha analizado el fenómeno de la responsabilidad social de las empresas y su importancia como un elemento de la estrategia empresarial.
+g) Se ha elaborado el balance social de una empresa del sector, y se han descrito los principales costes sociales en que incurren estas empresas, así como los beneficios sociales que producen.
+h) Se han identificado, en empresas del sector, prácticas que incorporan valores éticos y sociales.
+i) Se ha llevado a cabo un estudio de viabilidad económica y financiera de una pyme del sector.
+</p>
+        <p class="parrafo_2">
+3. Realiza las actividades para la constitución y puesta en marcha de una empresa, seleccionando la forma jurídica e identificando las obligaciones legales asociadas
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han analizado las diferentes formas jurídicas de la empresa.
+</p>
+        <p class="parrafo">
+b) Se ha especificado el grado de responsabilidad legal de los propietarios de la empresa en función de la forma jurídica elegida.
+c) Se ha diferenciado el tratamiento fiscal establecido para las diferentes formas jurídicas de la empresa.
+d) Se han analizado los trámites exigidos por la legislación vigente para la constitución de una pyme.
+e)  Se ha realizado una búsqueda exhaustiva de las diferentes ayudas para la creación de empresas del sector en la localidad de referencia.
+f) Se ha incluido en el plan de empresa todo lo relativo a la elección de la forma jurídica, estudio de viabilidad económico-financiera, trámites administrativos, ayudas y subvenciones.
+g) Se han identificado las vías de asesoramiento y gestión administrativa externos existentes a la hora de poner en marcha una pyme.
+</p>
+        <p class="parrafo_2">
+4. Realiza actividades de gestión administrativa y financiera básica de una pyme, identificando las principales obligaciones contables y fiscales y cumplimentando la documentación.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han analizado los conceptos básicos de contabilidad, así como las técnicas de registro de la información contable.
+</p>
+        <p class="parrafo">
+b) Se han descrito las técnicas básicas de análisis de la información contable, en especial en lo referente a la solvencia, liquidez y rentabilidad de la empresa.
+c) Se han definido las obligaciones fiscales de una empresa del sector.
+d) Se han diferenciado los tipos de impuestos en el calendario fiscal.
+e) Se ha cumplimentado la documentación básica de carácter comercial y contable (facturas, albaranes, notas de pedido, letras de cambio, cheques y otros) para una pyme del sector, y se han descrito los circuitos que dicha documentación recorre en la empresa.
+f) Se ha incluido la anterior documentación en el plan de empresa.
+</p>
+        <p class="parrafo_2">
+Duración: 35 horas.
+</p>
+        <p class="parrafo">
+Contenidos básicos:
+</p>
+        <p class="parrafo">
+Iniciativa emprendedora:
+Innovación y desarrollo económico. Principales características de la innovación en la actividad del sector (materiales, tecnología, organización de la producción, etc.).
+</p>
+        <p class="parrafo">
+Factores claves de los emprendedores: iniciativa, creatividad y formación.
+La actuación de los emprendedores como empleados de una pyme del sector.
+La actuación de los emprendedores como empresarios en el sector relacionado con la Audiología Protésica.
+El empresario. Requisitos para el ejercicio de la actividad empresarial.
+Plan de empresa: la idea de negocio en el ámbito del sector.
+</p>
+        <p class="parrafo_2">
+La empresa y su entorno:
+</p>
+        <p class="parrafo">
+Funciones básicas de la empresa.
+</p>
+        <p class="parrafo">
+La empresa como sistema.
+Análisis del entorno general de una pyme del sector.
+Análisis del entorno específico de una pyme del sector.
+Relaciones de una pyme del sector con su entorno.
+Relaciones de una pyme del sector con el conjunto de la sociedad.
+</p>
+        <p class="parrafo_2">
+Creación y puesta en marcha de una empresa:
+</p>
+        <p class="parrafo">
+Tipos de empresa.
+</p>
+        <p class="parrafo">
+La fiscalidad en las empresas.
+Elección de la forma jurídica.
+Trámites administrativos para la constitución de una empresa.
+Viabilidad económica y viabilidad financiera de una pyme del sector.
+Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.
+</p>
+        <p class="parrafo_2">
+Función administrativa:
+</p>
+        <p class="parrafo">
+Concepto de contabilidad y nociones básicas.
+</p>
+        <p class="parrafo">
+Análisis de la información contable.
+Obligaciones fiscales de las empresas.
+Gestión administrativa de una empresa del sector.
+</p>
+        <p class="parrafo_2">
+Orientaciones pedagógicas.
+</p>
+        <p class="parrafo">
+Este módulo profesional contiene la formación necesaria para desarrollar la propia iniciativa en el ámbito empresarial, tanto hacia el autoempleo como hacia la asunción de responsabilidades y funciones en el empleo por cuenta ajena.
+</p>
+        <p class="parrafo">
+La formación del módulo permite alcanzar los objetivos generales k), n), ñ), o). p), q) y r) del ciclo formativo, y las competencias j), o), p), q), r), s), t) y u) del título.
+Las líneas de actuación en el proceso enseñanza-aprendizaje que permiten alcanzar los objetivos del módulo versarán sobre:
+</p>
+        <p class="parrafo">
+Manejo de las fuentes de información sobre el sector.
+</p>
+        <p class="parrafo">
+La realización de casos y dinámicas de grupo que permitan comprender y valorar las actitudes de los emprendedores y ajustar la necesidad de los mismos al sector relacionado con la Audiología Protésica.
+La utilización de programas de gestión administrativa para pymes del sector.
+La realización de un proyecto de plan de empresa relacionada con la actividad del sector y que incluya todas las facetas de puesta en marcha de un negocio: viabilidad, organización de la producción y los recursos humanos, acción comercial, control administrativo y financiero, así como justificación de su responsabilidad social.
+</p>
+        <h5 class="capitulo_tit">
+Módulo Profesional: Formación en Centros de Trabajo
+</h5>
+        <h5 class="seccion">
+Equivalencia en créditos ECTS: 22
+</h5>
+        <h5 class="subseccion">
+Código: 0209
+</h5>
+        <p class="parrafo_2">
+Resultados de aprendizaje y criterios de evaluación.
+</p>
+        <p class="parrafo">
+1. Identifica la estructura y organización de la empresa relacionándola con la producción y comercialización de los productos que obtienen.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha identificado la estructura organizativa de la empresa y las funciones de cada área de la misma.
+</p>
+        <p class="parrafo">
+b) Se ha interpretado, a partir de organigramas, las relaciones organizativas y funcionales del departamento de control de calidad con los demás departamentos de la empresa.
+c) Se han identificado los elementos que constituyen la red logística de la empresa: proveedores, clientes, sistemas de producción, almacenaje y otros.
+d) Se han identificado los procedimientos de trabajo en el desarrollo del proceso productivo.
+e) Se han relacionado las competencias de los recursos humanos con el desarrollo de la actividad productiva.
+f) Se ha interpretado la importancia de cada elemento de la red en el desarrollo de la actividad de la empresa.
+g) Se han relacionado características del mercado, tipo de clientes y proveedores y su posible influencia en el desarrollo de la actividad empresarial.
+h) Se han identificado los canales de comercialización más frecuentes en esta actividad.
+i) Se han relacionado ventajas e inconvenientes de la estructura de la empresa frente a otro tipo de organizaciones empresariales.
+</p>
+        <p class="parrafo_2">
+2. Aplica hábitos éticos y laborales en el desarrollo de su actividad profesional de acuerdo a las características del puesto de trabajo y procedimientos establecidos en la empresa.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han reconocido y justificado:
+La disposición personal y temporal que necesita el puesto de trabajo.
+</p>
+        <p class="parrafo">
+Las actitudes personales (puntualidad, empatía, entre otras) y profesionales (orden, limpieza, seguridad necesarias para el puesto de trabajo, responsabilidad, entre otras).
+Los requerimientos actitudinales ante la prevención de riesgos en la actividad profesional y las medidas de protección personal.
+Los requerimientos actitudinales referidos a la calidad en la actividad profesional.
+Las actitudes relacionales con el propio equipo de trabajo y con las jerarquías establecidas en la empresa.
+Las actitudes relacionadas con la documentación de las actividades realizadas en el ámbito laboral.
+Las necesidades formativas para la inserción y reinserción laboral en el ámbito científico y técnico del profesional.
+</p>
+        <p class="parrafo_2">
+b) Se han identificado las normas de prevención de riesgos laborales que hay que aplicar en la actividad profesional y los aspectos fundamentales de la Ley de Prevención de Riesgos Laborales.
+</p>
+        <p class="parrafo">
+c) Se han aplicado los equipos de protección individual según los riesgos de la actividad profesional y las normas de la empresa.
+d) Se ha mantenido una actitud clara de respeto al medio ambiente en las actividades desarrolladas y aplicado las normas internas y externas vinculadas a la misma.
+e) Se ha mantenido organizado, limpio y libre de obstáculos el puesto de trabajo o el área correspondiente al desarrollo de la actividad.
+f) Se han interpretado y cumplido las instrucciones recibidas y se ha responsabilizado del trabajo asignado.
+g) Se ha establecido una comunicación y relación eficaz con la persona responsable en cada situación y miembros de su equipo, manteniendo un trato fluido y correcto.
+h) Se ha coordinado con el resto del equipo, informando de cualquier cambio, necesidad relevante o imprevisto que se presente.
+i) Se ha valorado la importancia de su actividad y la adaptación a los cambios de tareas asignadas en el desarrollo de los procesos productivos de la empresa, integrándose en las nuevas funciones.
+j) Se ha comprometido responsablemente en la aplicación de las normas y procedimientos en el desarrollo de cualquier actividad o tarea.
+</p>
+        <p class="parrafo_2">
+3. Se comunica con el usuario, su entorno y con los miembros del equipo de trabajo aplicando técnicas de comunicación y obteniendo la información necesaria para proceder a la adaptación protésica.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha recibido al usuario manteniendo un trato adecuado.
+</p>
+        <p class="parrafo">
+b) Se han tomado los datos personales, médicos y audioprotésicos útiles para la adaptación protésica.
+c) Se ha comprobado que la prescripción de la prótesis contiene los datos necesarios.
+d) Se ha mantenido comunicación fluida con los profesionales del gabinete y del equipo interdisciplinar.
+e) Se han considerado las actitudes y estados emocionales del usuario.
+f) Se han aplicado técnicas de comunicación con el usuario con pérdida auditiva con y sin audioprótesis,
+g) Se ha valorado la importancia de las asociaciones de personas con pérdida auditiva y sus familias para la socialización de los mismos.
+h) Se han identificado las opciones en los diferentes niveles educativos para la persona con pérdida auditiva.
+i) Se ha participado en la realización de itinerarios profesionales para hipoacúsicos, según legislación (LISMI y su actualización).
+</p>
+        <p class="parrafo_2">
+4. Gestiona el gabinete audioprotésico efectuando operaciones administrativas.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha organizado el fichero de usuarios en el soporte adecuado.
+</p>
+        <p class="parrafo">
+b) Se ha archivado la documentación según procedimientos establecidos en el gabinete.
+c) Se ha comprobado que el nivel de existencias de los materiales es el adecuado para cubrir las necesidades del gabinete.
+d) Se han realizado los pedidos en el momento y forma establecidos.
+e) Se ha almacenado o distribuido el material a las áreas correspondientes.
+f) Se han elaborado presupuestos y evaluado costes de producción de productos audioprotésicos.
+g) Se han obtenido informes y resúmenes de actividades a partir de la base de datos.
+</p>
+        <p class="parrafo_2">
+5. Identifica la prótesis más adecuada interpretando los datos anatomo-sensoriales de la persona con pérdida auditiva.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha realizado una exploración del oído externo mediante otoscopio.
+</p>
+        <p class="parrafo">
+b) Se ha identificado la patología que dificulta la realización de las pruebas auidológicas.
+c) Se ha evaluado la funcionalidad del oído a través de las pruebas audiológicas.
+d) Se han registrado e interpretado los datos clínicos.
+e) Se han calculado los objetivos electroacústicos de la adaptación mediante un método prescriptivo validado.
+f) Se han seleccionado las características de la adaptación.
+g) Se han comprobado las características electroacústicas de la prótesis seleccionada.
+h) Se ha atendido al usuario con un trato respetuoso y ético.
+</p>
+        <p class="parrafo_2">
+6. Elabora y repara prótesis auditivas según protocolos establecidos.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han seleccionado los materiales, equipos y utillaje para cada procedimiento.
+</p>
+        <p class="parrafo">
+b) Se han tomado impresiones para la confección del adaptador anatómico o protector auditivo.
+c) Se ha preparado la impresión en función del tipo de molde o protector auditivo.
+d) Se han realizado técnicas de polimerización o vulcanizado, según el adaptador anatómico o protector auditivo.
+e) Se han efectuado los procedimientos de mecanizado y acabado final para cada adaptador anatómico o protector auditivo.
+f) Se ha comprobado la eficacia de los adaptadores anatómicos y los protectores auditivos.
+g) Se ha realizado el montaje de los dispositivos acústicos o electroacústicos en los adaptadores anatómicos y protectores auditivos.
+h) Se han determinado las modificaciones y reparaciones que deben ser efectuadas.
+i) Se han aplicado las técnicas de reajuste y reparación de prótesis auditivas y ayudas técnicas.
+j) Se ha realizado el control de calidad final.
+</p>
+        <p class="parrafo_2">
+7. Adapta prótesis auditivas y ayudas técnicas, aplicando protocolos de actuación según las necesidades del usuario.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se ha realizado el preajuste en acoplador acústico de la prótesis seleccionada.
+</p>
+        <p class="parrafo">
+b) Se han explicado de forma comprensible las fases del proceso de adaptación, seguimiento y uso de la prótesis.
+c) Se ha asesorado sobre los beneficios de la aplicación de la prótesis auditiva.
+d) Se han ajustado los valores de los parámetros de las prótesis auditivas.
+e) Se han programado las prótesis auditivas implantables.
+f) Se han seleccionado y adaptado las ayudas técnicas auditivas.
+g) Se ha verificado el resultado de la adaptación de la prótesis auditiva y de las ayudas técnicas mediante pruebas objetivas y subjetivas.
+h) Se han realizado cambios en la adaptación según los datos obtenidos en las pruebas.
+i) Se ha validado el rendimiento de la adaptación protésica.
+j) Se ha demostrado responsabilidad en la actuación profesional.
+</p>
+        <p class="parrafo_2">
+8. Mide niveles sonoros aplicando protocolos y recomendando medidas de protección contra el ruido.
+</p>
+        <p class="parrafo">
+Criterios de evaluación:
+</p>
+        <p class="parrafo">
+a) Se han identificado las características sociolaborales del entorno ruidoso del usuario.
+</p>
+        <p class="parrafo">
+b) Se han determinado los trastornos auditivos del usuario influenciados por la contaminación acústica de su entorno sociolaboral.
+c) Se ha proporcionado información al usuario de los elementos de protección sonora individual.
+d) Se ha comprobado la efectividad de los elementos individuales de protección sonora utilizados por el usuario.
+e) Se ha efectuado el mantenimiento de los elementos individuales de protección sonora utilizados por el usuario.
+f) Se ha instruido a la persona en hábitos que reducen la exposición a la contaminación acústica.
+</p>
+        <p class="parrafo_2">
+Duración: 220 horas.
+Este módulo profesional contribuye a completar las competencias de este título y los objetivos generales del ciclo, tanto aquellos que se han alcanzado en el centro educativo, como los que son difíciles de conseguir en el mismo.
+</p>
+        <h5 class="capitulo_tit">
+ANEXO II
+Espacios
+</h5>
+        <h5 class="subseccion">
+Espacio formativo
+</h5>
+        <p class="parrafo_2">
+Aula polivalente.
+</p>
+        <p class="parrafo">
+Sala de pruebas de audición.
+Laboratorio técnico electroacústico.
+Taller de productos audioprotésicos.</p>
+        <table class="tabla">
+      <tr>
+        <td colspan="3">
+          <p class="cuerpo_tabla_izq">ANEXO III a)
+</p>
+          <p class="cuerpo_tabla_izq">Especialidades del profesorado con atribución docente en los módulos profesionales del ciclo formativo de Audiología Protésica</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulo profesional</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Especialidad del profesorado</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cuerpo</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0199. Características anatomosensoriales auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procedimientos de diagnóstico clínico y ortoprotésico.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de Formación Profesional.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0200. Tecnología electrónica en audioprótesis. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos electrónicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de Formación Profesional.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0201. Acústica y elementos de protección sonora </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procesos diagnósticos clínicos y productos ortoprotésicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">0202. Elaboración de moldes y protectores auditivos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procedimientos de diagnóstico clínico y ortoprotésico.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de Formación Profesional</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Especialista.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">0203. Elección y adaptación de prótesis auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procedimientos de diagnósticos clínicos y productos ortoprotésicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de Formación Profesional.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Especialista.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">0204. Atención al hipoacúsico.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procesos diagnósticos clínicos y productos ortoprotésicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor especialista.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0205. Audición y comunicación verbal.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procesos diagnósticos clínicos y productos ortoprotésicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">0206. Proyecto de Audiología Protésica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procedimientos de diagnóstico clínico y ortoprotésico.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor Técnico de Formación Profesional.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Procesos diagnósticos clínicos y productos ortoprotésicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0207. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0208. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesor de Enseñanza Secundaria.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="3">
+          <p class="cuerpo_tabla_izq">Anexo III B)
+</p>
+          <p class="cuerpo_tabla_izq">Titulaciones equivalentes a efectos de docencia</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cuerpos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Especialidades</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Titulaciones</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesores de Enseñanza Secundaria.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación y Orientación Laboral.</p>
+        </td>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">Diplomado en Ciencias Empresariales.
+Diplomado en Relaciones Laborales.
+Diplomado en Trabajo Social.
+Diplomado en Educación Social.
+Diplomado en Gestión y Administración Pública.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Profesores Técnicos de Formación Profesional</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Procedimientos de diagnóstico clínico y ortoprotésico.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Técnico Superior en Audioprótesis (*)</p>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3">
+          <p class="cuerpo_tabla_izq">(*) Únicamente para impartir los módulos profesionales 0202 y 0203 de este Ciclo Formativo.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo III C)
+</p>
+          <p class="cuerpo_tabla_izq">Titulaciones requeridas para la impartición de los módulos profesionales que conforman el título para los centros de titularidad privada, de otras Administraciones distintas de la educativa y orientaciones para la Administración educativa</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Titulaciones</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0199. Características anatomosensoriales auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licenciado, Ingeniero, Arquitecto o el título de grado correspondiente u otros títulos equivalentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0202. Elaboración y reparación de audioprótesis.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Diplomado, Ingeniero Técnico o Arquitecto Técnico o el título de grado correspondiente u otros títulos equivalentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0203. Elección y adaptación de Prótesis Auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Técnico Superior en Audioprótesis.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0206. Proyecto de Audiología protésica.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0200. Tecnología electrónica en audioprótesis.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licenciado, Ingeniero, Arquitecto o el título de grado correspondiente u otros títulos equivalentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Diplomado, Ingeniero Técnico o Arquitecto Técnico o el título de grado correspondiente u otros títulos equivalentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Técnico Superior en Desarrollo de Productos Electrónicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0201. Acústica y elementos de protección sonora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licenciado, Ingeniero, Arquitecto o el título de grado correspondiente u otros títulos equivalentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0204. Atención al hipoacúsico.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Diplomado, Ingeniero Técnico o Arquitecto Técnico o el título de grado correspondiente u otros títulos equivalentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0205. Comunicación y lengua oral.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0206. Proyecto de Audiología protésica.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0207. Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0208. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo IV
+</p>
+          <p class="cuerpo_tabla_izq">Convalidaciones entre módulos profesionales establecidos en el título de Técnico Superior en Audioprótesis, al amparo de la Ley Orgánica 1/1990 y los establecidos en el título de Técnico Superior en Audiología Protésica al amparo de la Ley Orgánica 2/2006</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales del Ciclo Formativo (LOGSE 1/1990): Audioprótesis</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales del Ciclo Formativo (LOE 2/2006): Audiología Protésica</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Administración y gestión de un gabinete audioprotésico.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0208. Empresa e iniciativa emprendedora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Características anatomosensoriales auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0199. Características anatomosensoriales auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Electrónica aplicada a audioprótesis.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0200. Tecnología electrónica en audioprótesis.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Acústica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0201. Acústica y elementos de protección sonora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Elaboración y reparación de audioprótesis.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0202. Elaboración de moldes y protectores auditivos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Elección y ajuste de prótesis auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0203. Elección y adaptación de prótesis auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0207. Formación y orientación laboral.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Administración, gestión y comercialización en la pequeña empresa.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0208. Empresa e iniciativa emprendedora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Formación en centro de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0209. Formación en centros de trabajo.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo V A)
+</p>
+          <p class="cuerpo_tabla_izq">Correspondencia de las unidades de competencia acreditadas de acuerdo a lo establecido en el Artículo 8 de la Ley Orgánica 5/2002, de 19 de junio, con los módulos profesionales para su convalidación</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Unidades de competencia acreditadas</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales convalidables</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0382_3: Gestionar un gabinete audioprotésico. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0208. Empresa e iniciativa emprendedora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0383_3: Analizar las características anatomosensoriales auditivas. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0199. Características anatomosensoriales auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0384_3: Seleccionar y adaptar prótesis auditivas. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0203. Elección y adaptación de prótesis auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0385_3: Elaborar adaptadores anatómicos, protectores y prótesis auditivas. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0202. Elaboración de moldes y protectores auditivos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0386_3: Reparar prótesis auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0200. Tecnología electrónica en audioprótesis.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0387_3: Medir niveles sonoros y recomendar protecciones contra el ruido. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">0201. Acústica y elementos de protección sonora.</p>
+        </td>
+      </tr>
+    </table>
+        <table class="tabla">
+      <tr>
+        <td colspan="2">
+          <p class="cuerpo_tabla_izq">Anexo V B)
+</p>
+          <p class="cuerpo_tabla_izq">Correspondencia de los módulos profesionales con las unidades de competencia para su acreditación</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Módulos profesionales superados</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Unidades de competencia acreditables</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          
+        </td>
+        <td>
+          
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0199. Características anatomosensoriales auditivas. </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0383_3: Analizar las características anatomosensoriales auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0200. Tecnología electrónica en audioprótesis.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0386_3: Reparar prótesis auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0201. Acústica y elementos de protección sonora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0387_3: Medir niveles sonoros y recomendar protecciones contra el ruido.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0202 Elaboración de moldes y protectores auditivos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0385_3: Elaborar adaptadores anatómicos, protectores y prótesis auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0203. Elección y adaptación de prótesis auditivas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0384_3: Seleccionar y adaptar prótesis auditivas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0208. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">UC0382_3: Gestionar un gabinete audioprotésico.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 14/12/2007</li>
+  <li>Fecha de publicación: 15/01/2008</li>
+  <li>Fecha de entrada en vigor: 16/01/2008</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA el anexo indicado, por Real Decreto 1085/2020, de 9 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2020-17274">BOE-A-2020-17274</a>).</li>
+  <li>SE MODIFICA:
+    <ul class="bullet-boe">
+      <li>los arts. 2, 10, 12, 15, anexos I, III, referencias indicadas y SE SUSTITUYE el anexo V.A y B, por Real Decreto 500/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10685">BOE-A-2024-10685</a>).</li>
+      <li>los arts. 2, 4, 5, 6, 8, 9 y el anexo I, por Real Decreto 287/2023, de 18 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2023-10393">BOE-A-2023-10393</a>).</li>
+    </ul>
+  </li>
+  <li>SE DICTA DE CONFORMIDAD, estableciendo el currículo del ciclo formativo grado superior: Orden EDU/2217/2009, de 3 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-13338">BOE-A-2009-13338</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE MODIFICA:
+    <ul class="bullet-boe">
+      <li>los arts. 2, 10, 12, 15, anexos I, III, referencias indicadas y SE SUSTITUYE el anexo V.A y B, por Real Decreto 500/2024, de 21 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-10685">BOE-A-2024-10685</a>).</li>
+      <li>los arts. 2, 4, 5, 6, 8, 9 y el anexo I, por Real Decreto 287/2023, de 18 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2023-10393">BOE-A-2023-10393</a>).</li>
+    </ul>
+  </li>
+  <li>SE DEROGA el anexo indicado, por Real Decreto 1085/2020, de 9 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2020-17274">BOE-A-2020-17274</a>).</li>
+  <li>SE DICTA DE CONFORMIDAD, estableciendo el currículo del ciclo formativo grado superior: Orden EDU/2217/2009, de 3 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-13338">BOE-A-2009-13338</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DEROGA el Real Decreto 62/2001, de 26 de enero (Ref. <a href="/buscar/doc.php?id=BOE-A-2001-3128">BOE-A-2001-3128</a>).</li>
+  <li>DE CONFORMIDAD con Real Decreto 1538/2006, de 15 de diciembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2007-92">BOE-A-2007-92</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Capacitación profesional</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Prótesis</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

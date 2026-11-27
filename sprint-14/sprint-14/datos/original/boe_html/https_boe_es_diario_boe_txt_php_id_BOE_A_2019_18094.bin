@@ -1,0 +1,2201 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2019-18094 Orden EFP/1213/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos." />
+    <title>BOE-A-2019-18094 Orden EFP/1213/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-18094"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2019-18094" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#date_document" content="2019-12-11" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#number" content="efp1213" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/100"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1617"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2019-18094" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2019-12-11" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#number" content="efp1213" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/100"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1617"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EFP/1213/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2019-12-18" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2019/12/11/efp1213/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2019-18094" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2019-18094" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2019-18094" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2019-18094" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2019-18094" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2019-18094" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2019-18094" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2019-18094</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2019-18093"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2019-18095"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2019-18094</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EFP/1213/2019, de 11 de diciembre, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 303, de 18 de diciembre de 2019, páginas 136363 a 136401 (39 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación y Formación Profesional</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2019-18094</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2019/12/11/efp1213" title="Permalink ELI">https://www.boe.es/eli/es/o/2019/12/11/efp1213</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2019/12/18/pdfs/BOE-A-2019-18094.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2019-18094" href="/diario_boe/epub.php?id=BOE-A-2019-18094">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2019-18094">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 74/2018, de 19 de febrero, por el que se establece el título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos y se fijan los aspectos básicos del currículo, actúa de conformidad con el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, y define en el artículo 9 la estructura de los títulos de formación profesional y de los cursos de especialización, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social e implanta el mencionado título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece que las administraciones educativas desarrollarán el currículo de los títulos de formación profesional, a partir del currículo básico y en las condiciones establecidas en su artículo 6 bis.4. Los centros docentes desarrollarán y completarán, en su caso y según lo establecido por las administraciones educativas, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 74/2018, de 19 de febrero, ha fijado el perfil profesional del título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos, los aspectos básicos del currículo y aquellos otros aspectos de la ordenación académica que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación y Formación Profesional, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos</p>
+        <p class="parrafo">Asimismo, cabe mencionar que esta orden se ajusta a los principios de buena regulación contenidos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, entre ellos los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia, en tanto que la misma persigue el interés general al facilitar la adecuación de la oferta formativa a las demandas de los sectores productivos, ampliar la oferta de formación profesional, avanzar en la integración de la formación profesional en el conjunto del sistema educativo y reforzar la cooperación entre las administraciones educativas, así como con los agentes sociales y las empresas privadas; no existiendo ninguna alternativa regulatoria menos restrictiva de derechos, resulta coherente con el ordenamiento jurídico y permite una gestión más eficiente de los recursos públicos. Del mismo modo, durante el procedimiento de elaboración de la norma se ha permitido la participación activa de los potenciales destinatarios a través del trámite de audiencia e información pública y quedan justificados los objetivos que persigue la ley.</p>
+        <p class="parrafo">En el proceso de elaboración de esta orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">
+          <strong>Disposiciones generales</strong>
+        </h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta orden tiene por objeto determinar el currículo correspondiente al título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos a partir del currículo básico establecido en el Real Decreto 74/2018, de 19 de febrero, por el que se establece el título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos y se fijan los aspectos básicos del currículo.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta orden será de aplicación en el ámbito de gestión del Ministerio de Educación y Formación Profesional.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">
+          <strong>Currículo</strong>
+        </h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos establecido en el Real Decreto 74/2018, de 19 de febrero, queda determinado en los términos fijados en esta orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, será el incluido en el título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos referido en el apartado anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación serán los incluidos en el título de Técnico en Montaje de estructuras e instalación de sistemas aeronáuticos referido en el apartado 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman este currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, serán los establecidos en el anexo I de esta orden.</p>
+        <h5 class="articulo">Artículo 4. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta orden se implantará teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el «diseño para todas las personas» y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 5. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación y Formación Profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="articulo">Artículo 6. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra comunidad autónoma en los términos establecidos en el artículo 48.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas u organizaciones, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">
+          <strong>Profesorado, espacios y equipamientos</strong>
+        </h5>
+        <h5 class="articulo">Artículo 7. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los anexos III A y III B del Real Decreto 74/2018, de 19 de febrero.</p>
+        <p class="parrafo">2. Para el profesorado de los centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, las titulaciones requeridas y los requisitos necesarios, para la impartición de los módulos profesionales que conforman el título, son las incluidas en el anexo III C) del Real Decreto 74/2018, de 19 de febrero.</p>
+        <p class="parrafo">3. En todo caso, se exigirá que las enseñanzas conducentes a las titulaciones citadas engloben los objetivos de los módulos profesionales, expresados en resultados de aprendizaje, criterios de evaluación y contenidos, y, si dichos objetivos no estuvieran incluidos, además de la titulación deberá acreditarse, mediante certificación, una experiencia laboral de, al menos, tres años en el sector vinculado a la familia profesional, realizando actividades productivas en empresas relacionadas implícitamente con los resultados de aprendizaje.</p>
+        <p class="parrafo">La certificación de la experiencia laboral deberá ser justificada en los términos del artículo 12 del Real Decreto 1224/2009, de 17 de julio, de reconocimiento de las competencias profesionales adquiridas por experiencia laboral.</p>
+        <p class="parrafo">4. Con objeto de garantizar el cumplimiento del artículo 12.6 del Real Decreto 74/2018, de 19 de febrero, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C) del Real Decreto 74/2018, de 19 de febrero citado.</p>
+        <p class="parrafo">b) Al objeto de justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">1.º Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas y las calificaciones.</p>
+        <p class="parrafo">2.º Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">Cuando las enseñanzas conducentes a las titulaciones incluidas en el anexo III C), citado en el apartado a), no engloben los objetivos del módulo profesional que se desea impartir, además de la titulación se aportarán los documentos indicados en el apartado c).</p>
+        <p class="parrafo">c) Al objeto de justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante la Certificación de la Tesorería General de la Seguridad Social, del Instituto Social de la Marina o de la mutualidad a la que estuvieran afiliadas, al que se le añadirá:</p>
+        <p class="parrafo_2">1.º Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada o contrato de trabajo. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">2.º En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="articulo">Artículo 8. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional, para permitir el desarrollo de las actividades de enseñanza, son los establecidos en el anexo III de esta orden y deberán cumplir lo establecido en el artículo 11 del Real Decreto 74/2018, de 19 de febrero, así como la normativa sobre igualdad de oportunidades, «diseño para todas las personas» y accesibilidad universal, prevención de riesgos laborales y seguridad y salud en el puesto de trabajo.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">
+          <strong>Otras ofertas y modalidad de estas enseñanzas</strong>
+        </h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <p class="parrafo">A tal efecto, se considerarán <em>circunstancias especiales</em> aquellas a las que se refieren los artículos 3.9 y 67. 1 de la Ley Orgánica 2/2006, de 3 de mayo, u otras que determine la Administración educativa en el ámbito de sus competencias.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo I del título IV del Real Decreto 1147/2011, de 29 de julio. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas para cumplir lo dispuesto en el artículo 41 del Real Decreto 1147/2011, de 29 de julio, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación y Formación Profesional podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional única. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la orden.</h5>
+        <p class="parrafo">Se autoriza a la persona titular de la Secretaría de Estado de Educación y Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 11 de diciembre de 2019.–La Ministra de Educación y Formación Profesional, María Isabel Celaá Diéguez.</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO I</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>Módulos</strong>
+          <strong> Profesionales</strong>
+        </h5>
+        <p class="parrafo">
+          <strong>1.	Módulo Profesional: Mecanizado básico.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 0260.	</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Elaboración de croquis de piezas:</p>
+        <p class="parrafo">–	Dibujo técnico básico.</p>
+        <p class="parrafo">–	Normalización de planos.</p>
+        <p class="parrafo">–	Simbología, normalización.</p>
+        <p class="parrafo">–	Planta, alzado, vistas y secciones.</p>
+        <p class="parrafo">–	Acotación.</p>
+        <p class="parrafo">–	Elementos para el croquizado.</p>
+        <p class="parrafo">–	Rotulación.</p>
+        <p class="parrafo">–	Trazados preparatorios.</p>
+        <p class="parrafo">–	Técnicas de croquización: representación del objeto; toma de medidas; acotación, entre otros.</p>
+        <p class="parrafo">–	Valoración del orden y limpieza en la realización de croquis.</p>
+        <p class="parrafo">b)	Trazado de piezas:</p>
+        <p class="parrafo">–	Fundamentos de metrología. </p>
+        <p class="parrafo">–	Sistemas de medidas: métrico e inglés.</p>
+        <p class="parrafo">–	Magnitudes y unidades.</p>
+        <p class="parrafo">–	Instrumentos de medida directa. Lineales: metros, reglas, pie de rey, tornillos micrométricos. Angulares: escuadras, goniómetros.</p>
+        <p class="parrafo">–	Aparatos de medida por comparación.</p>
+        <p class="parrafo">–	Apreciación de los aparatos de medida.</p>
+        <p class="parrafo">–	Teoría del nonius.</p>
+        <p class="parrafo">–	Tipos de medida.</p>
+        <p class="parrafo">–	El trazado en la elaboración de piezas.</p>
+        <p class="parrafo">–	Objeto del trazado, fases y procesos.</p>
+        <p class="parrafo">–	Productos utilizados en el trazado.</p>
+        <p class="parrafo">–	Útiles utilizados en el trazado.</p>
+        <p class="parrafo">–	Operaciones de trazado.</p>
+        <p class="parrafo"><em>–</em>	Valoración del orden y limpieza en la realización de croquis.</p>
+        <p class="parrafo">c)	Mecanizado manual:</p>
+        <p class="parrafo">–	Características de los materiales metálicos más usados en el automóvil (fundición, aceros y aleaciones de aluminio).</p>
+        <p class="parrafo">–	Propiedades que confieren los tratamientos térmicos y termoquímicos.</p>
+        <p class="parrafo">–	Elementos básicos del puesto de trabajo y su utilización.</p>
+        <p class="parrafo">–	Objeto del limado.</p>
+        <p class="parrafo">–	Uso y tipos de limas atendiendo a su forma y a su picado.</p>
+        <p class="parrafo">–	Técnicas de limado.</p>
+        <p class="parrafo">–	Corte de materiales con sierra de mano.</p>
+        <p class="parrafo">–	Hojas de sierra: características, tipos y elección en función del trabajo que se ha de realizar.</p>
+        <p class="parrafo">–	Operaciones de aserrado.</p>
+        <p class="parrafo">–	El corte con tijera de chapa: tipos de tijeras.</p>
+        <p class="parrafo">–	Procesos de corte con tijeras de chapa.</p>
+        <p class="parrafo">–	Normas de prevención que hay que observar,</p>
+        <p class="parrafo">–	Actitud metódica en la realización de actividades.</p>
+        <p class="parrafo">d)	Técnicas de roscado:</p>
+        <p class="parrafo">–	Objeto del taladrado.</p>
+        <p class="parrafo">–	Máquinas de taladrar.</p>
+        <p class="parrafo">–	Parámetros que es preciso tener en cuenta en función del material que se pretende taladrar.</p>
+        <p class="parrafo">–	Brocas, tipos y partes que las constituyen.</p>
+        <p class="parrafo">–	Materiales utilizados en la fabricación de brocas.</p>
+        <p class="parrafo">–	Proceso de taladrado.</p>
+        <p class="parrafo">–	Parámetros a tener en cuenta en procesos de taladrado.</p>
+        <p class="parrafo">–	Selección de brocas según tipo y material a taladrar.</p>
+        <p class="parrafo">–	El avellanado.</p>
+        <p class="parrafo">–	Clases de tornillos.</p>
+        <p class="parrafo">–	Partes que constituyen las roscas. Tipos de roscas y su utilización.</p>
+        <p class="parrafo">–	Sistemas de roscas.</p>
+        <p class="parrafo">–	Normalización y representación de roscas.</p>
+        <p class="parrafo">–	Cálculos para la ejecución de roscas interiores y exteriores.</p>
+        <p class="parrafo">–	Medición de roscas.</p>
+        <p class="parrafo">–	Procesos de ejecución de roscas.</p>
+        <p class="parrafo">–	Técnicas de roscado manual.</p>
+        <p class="parrafo">–	Influencia de las características de materiales en las operaciones de roscado.</p>
+        <p class="parrafo">–	Normas de prevención que hay que observar,</p>
+        <p class="parrafo"><em>–</em>	Actitud metódica en la realización de actividades.</p>
+        <p class="parrafo">e)	Uniones por soldadura blanda:</p>
+        <p class="parrafo">–	Técnicas de soldadura blanda.</p>
+        <p class="parrafo">–	Equipos de soldar: soldadores y lamparillas.</p>
+        <p class="parrafo">–	Materiales de aportación: en barra, en varilla.</p>
+        <p class="parrafo">–	Desoxidantes más utilizados.</p>
+        <p class="parrafo">–	Preparación del metal base.</p>
+        <p class="parrafo">–	El estañado.</p>
+        <p class="parrafo">–	Procesos de ejecución de soldaduras.</p>
+        <p class="parrafo">–	Modos operativos en la preparación y ejecución de la soldadura.</p>
+        <p class="parrafo">–	Uniones susceptibles de realizarse por soldadura blanda.</p>
+        <p class="parrafo">–	Medidas de prevención de riesgos y de protección ambiental que hay que observar.</p>
+        <p class="parrafo">
+          <strong>2.	Módulo Profesional: Montaje estructural aeronáutico.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 0801.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Partes fijas y móviles que constituyen las aeronaves:</p>
+        <p class="normal">–	Historia de la aeronáutica: La aeronáutica en España</p>
+        <p class="normal">–	Desarrollo de la industria aeronáutica.</p>
+        <p class="normal">–	Principios aerodinámicos.</p>
+        <p class="normal">–	Atmósfera.</p>
+        <p class="normal">–	Elementos que intervienen en la aerodinámica.</p>
+        <p class="normal">–	Peso-Sustentación.</p>
+        <p class="normal">–	Tracción-Resistencia.</p>
+        <p class="normal">–	Sustentación en las alas.</p>
+        <p class="normal">–	Interacción de las fuerzas.</p>
+        <p class="normal">–	Fuerza G.</p>
+        <p class="normal">–	Centro de gravedad: Estabilidad de la aeronave.</p>
+        <p class="normal">–	Estabilidad de vuelo.</p>
+        <p class="normal">–	Velocidad: Tipos de velocidad para la navegación.</p>
+        <p class="normal">–	Componentes de un avión.</p>
+        <p class="normal">–	Componentes fijos.</p>
+        <p class="normal">–	Componentes móviles (Superficies de mando y control).</p>
+        <p class="parrafo">b)	Principales sistemas y subsistemas:</p>
+        <p class="normal">–	Grupo de sistemas auxiliares.</p>
+        <p class="normal">–	Objetivos de los sistemas auxiliares.</p>
+        <p class="normal">–	Subsistemas eléctricos del avión:</p>
+        <p class="normal">○	Sistema de radio. Telecomunicaciones.</p>
+        <p class="normal">○	Sistema de iluminación.</p>
+        <p class="normal">○	Sistema de navegación.</p>
+        <p class="normal">–	Subsistemas hidráulicos y neumáticos del avión:</p>
+        <p class="normal">○	Sistema de combustible</p>
+        <p class="normal">○	Sistema hidráulico.</p>
+        <p class="normal">○	Sistema neumático. </p>
+        <p class="normal">○	Sistema de Oxígeno</p>
+        <p class="normal">○	Sistema de Control Ambiental. Presurización.</p>
+        <p class="normal">–	Motorizaciones del avión Planta de Potencia:</p>
+        <p class="normal">○	Motor turbofan.</p>
+        <p class="normal">○	Motor turbohélice.</p>
+        <p class="normal">○	Motores alternativos.</p>
+        <p class="normal">○	Motores a reacción.</p>
+        <p class="normal">–	Sistema de Acondicionamiento Interior.</p>
+        <p class="normal">–	Sistemas de emergencia.</p>
+        <p class="normal">–	Sistema de navegación.</p>
+        <p class="normal">–	Sistemas FITS.</p>
+        <p class="normal">–	Contramedidas.</p>
+        <p class="parrafo_2">c)	Operaciones de acoplamientos de piezas y montaje estructural con máquinas semi-automáticas:</p>
+        <p class="normal">–	Carga estructural en montajes aeronáuticos.</p>
+        <p class="normal">–	Evaluación de holguras en estructuras:</p>
+        <p class="normal">○	Estructuras metálicas.</p>
+        <p class="normal">○	Estructuras de materiales compuestos.</p>
+        <p class="normal">○	Estructuras híbridas.</p>
+        <p class="normal">–	Ajuste por mecanizado en piezas metálicas y de material compuesto. </p>
+        <p class="normal">–	Tipos de suplementos:</p>
+        <p class="normal">○	Suplementos sólidos.</p>
+        <p class="normal">○	Suplementos líquidos.</p>
+        <p class="normal">–	Procesos de instalación de suplementos sólidos y líquidos.</p>
+        <p class="normal">–	Procesos de curado de suplementos líquidos.</p>
+        <p class="normal">–	Tipos de máquinas semiautomáticas.</p>
+        <p class="normal">–	Elementos que componen las máquinas semi-automáticas.</p>
+        <p class="normal">○	Sistemas de lubricación.</p>
+        <p class="normal">•	Centralizado.</p>
+        <p class="normal">•	Incorporado a la máquina.</p>
+        <p class="normal">○	Boquillas.</p>
+        <p class="normal">○	Sistemas de amarre.</p>
+        <p class="normal">•	DASA.</p>
+        <p class="normal">•	Expansible.</p>
+        <p class="normal">•	¼ de vuelta.</p>
+        <p class="normal">•	Esférico.</p>
+        <p class="normal">•	Abrazadera.</p>
+        <p class="normal">•	Ventosa.</p>
+        <p class="normal">○	Conector.</p>
+        <p class="normal">○	Extractores de viruta.</p>
+        <p class="normal">○	Contador de ciclos.</p>
+        <p class="normal">○	Sistema anti vibración.</p>
+        <p class="normal">–	Plantillas de taladrado.</p>
+        <p class="normal">○	Sistemas de fijación.</p>
+        <p class="normal">○	Comprobaciones.</p>
+        <p class="normal">○	Tipos de casquillos e identificación.</p>
+        <p class="normal">–	Herramientas de corte para maquinas semi-automáticas.</p>
+        <p class="normal">–	Secuencias de taladrado.</p>
+        <p class="normal">–	Procesos de cambio de herramientas.</p>
+        <p class="normal">–	Preparación de la máquina antes de taladrar.</p>
+        <p class="normal">–	Mantenimiento de primer nivel de las máquinas.</p>
+        <p class="normal">–	Calibración de las máquinas.</p>
+        <p class="normal">–	Defectología por mala calibración y consecuencias.</p>
+        <p class="normal">–	Procesos de taladrado con máquinas semi-automáticas.</p>
+        <p class="normal">–	Precauciones en el manejo de las máquinas.</p>
+        <p class="normal">–	Equipos de protección individual en los procesos.</p>
+        <p class="parrafo">d)	Endurecimiento de taladros en frío:</p>
+        <p class="normal">–	Variaciones en las características de la estructura con el endurecimiento en frío de los taladros.</p>
+        <p class="normal">–	Objetivo del endurecimiento en frío:</p>
+        <p class="normal">○	Mejora en uniones trabajadas en frío.</p>
+        <p class="normal">–	Métodos de trabajo en frío de taladros.</p>
+        <p class="normal">–	Comportamiento del material durante el proceso de endurecimiento.</p>
+        <p class="normal">–	Equipos y herramientas para el trabajo en frío de taladros.</p>
+        <p class="normal">○	Escariadores especiales (codificación).</p>
+        <p class="normal">○	Pistolas extractoras.</p>
+        <p class="normal">•	Adaptadores de pistolas extractoras.</p>
+        <p class="normal">○	Extractores manuales.</p>
+        <p class="normal">○	Boquillas:</p>
+        <p class="normal">•	Taladros protuberantes.</p>
+        <p class="normal">•	Taladros avellanados.</p>
+        <p class="normal">○	Mandriles.</p>
+        <p class="normal">○	Calibres de comprobación (pasa-no pasa).</p>
+        <p class="normal">○	Calibres de mandriles.</p>
+        <p class="normal">○	Casquillos.</p>
+        <p class="normal">○	Lubricantes.</p>
+        <p class="normal">○	Bulones de seguridad para taladros adyacentes.</p>
+        <p class="normal">○	Bloques de seguridad para espesores finos.</p>
+        <p class="normal">○	Unidades de potencia hidráulica.</p>
+        <p class="normal">–	Requisitos previos al trabajo en frío.</p>
+        <p class="normal">–	Proceso de trabajo en frío de taladros:</p>
+        <p class="normal">○	Escariado.</p>
+        <p class="normal">○	Inspección del taladro.</p>
+        <p class="normal">○	Colocación del casquillo.</p>
+        <p class="normal">○	Mandrilado.</p>
+        <p class="normal">○	Inspecciones después del trabajo en frío.</p>
+        <p class="normal">○	Trabajos finales.</p>
+        <p class="parrafo">e)	Ensamblado de elementos metálicos y de materiales compuestos mediante remachado: </p>
+        <p class="normal">–	El remachado:</p>
+        <p class="normal">○	Tipos de remachado.</p>
+        <p class="normal">–	Material de constitución de los remaches.</p>
+        <p class="normal">–	Partes que constituyen los remaches.</p>
+        <p class="normal">–	Tipos de remaches en función de:</p>
+        <p class="normal">○	Longitud.</p>
+        <p class="normal">○	Diámetro.</p>
+        <p class="normal">○	Tipo de cabeza.</p>
+        <p class="normal">○	Modo de remachado.</p>
+        <p class="normal">–	Máquinas utilizadas en el remachado:</p>
+        <p class="normal">○	Manual.</p>
+        <p class="normal">○	Mecánico:</p>
+        <p class="normal">•	Eléctrico.</p>
+        <p class="normal">•	Neumático.</p>
+        <p class="normal">–	Tipos de remachado.</p>
+        <p class="parrafo">f)	Continuidad eléctrica estructural:</p>
+        <p class="normal">–	Principios e importancia de la continuidad eléctrica estructural.</p>
+        <p class="normal">–	Ley de Ohm.</p>
+        <p class="normal">–	Método Kelvin.</p>
+        <p class="normal">–	Uniones de masa.</p>
+        <p class="normal">–	Continuidad eléctrica.</p>
+        <p class="normal">–	Material utilizado para realizar las uniones de masa:</p>
+        <p class="normal">○	Terminales.</p>
+        <p class="normal">○	Cables.</p>
+        <p class="normal">○	Bornes.</p>
+        <p class="normal">–	Preparación de superficies.</p>
+        <p class="normal">–	Conexión a masa de tuberías hidráulicas. </p>
+        <p class="normal">–	Zona de masa para tornillos. </p>
+        <p class="normal">–	Tratamientos finales y de protección (sellantes, barnices, entre otros).</p>
+        <p class="normal">–	Equipos de medición de continuidad eléctrica:</p>
+        <p class="normal">○	Ohmímetro. </p>
+        <p class="normal">○	Galvanómetro.</p>
+        <p class="normal">○	Megger.</p>
+        <p class="normal">–	Métodos de medición de continuidad eléctrica:</p>
+        <p class="normal">○	Método de 4 puntos.</p>
+        <p class="normal">○	Método de 2 puntos.</p>
+        <p class="normal">○	Test de pintura antiestática.</p>
+        <p class="normal">○	Test de bucles.</p>
+        <p class="normal">–	Medición de mazos eléctricos.</p>
+        <p class="normal">–	Registro de los datos obtenidos y documentación asociada:</p>
+        <p class="normal">○	Ordenes de producción.</p>
+        <p class="normal">○	Registros de mediciones.</p>
+        <p class="normal">–	Consecuencias de una mala conexión.</p>
+        <p class="parrafo">g)	Montaje de partes fijas y móviles:</p>
+        <p class="normal">–	Principios de apriete torcométrico.</p>
+        <p class="normal">–	Par de apriete. </p>
+        <p class="normal">–	Concepto de Fuerza Aplicada.</p>
+        <p class="normal">–	Concepto de brazo de palanca.</p>
+        <p class="normal">–	Sistemas de medición:</p>
+        <p class="normal">○	Métrico.</p>
+        <p class="normal">○	Anglosajón.</p>
+        <p class="normal">–	Conversión de medidas.</p>
+        <p class="normal">–	Comportamiento de los elementos de unión sometidos a un par de apriete.</p>
+        <p class="normal">–	Torcómetros:</p>
+        <p class="normal">○	Manuales.</p>
+        <p class="normal">○	Mecánicos.</p>
+        <p class="normal">○	Eléctricos.</p>
+        <p class="normal">○	Neumáticos.</p>
+        <p class="normal">–	Calibración:</p>
+        <p class="normal">○	Dinamómetros.</p>
+        <p class="normal">–	Accesorios para torcómetros:</p>
+        <p class="normal">○	Prolongadores radiales.</p>
+        <p class="normal">○	Prolongadores axiales.</p>
+        <p class="normal">○	Prolongadores de empuñadura.</p>
+        <p class="normal">–	Factores de corrección.</p>
+        <p class="normal">–	Sistemas de frenado:</p>
+        <p class="normal">○	Pasador de aleta.</p>
+        <p class="normal">○	Arandelas.</p>
+        <p class="normal">○	Alambre de frenado.</p>
+        <p class="normal">○	Tuercas autofrenables.</p>
+        <p class="normal">–	Marcado/lacrado de fijaciones torcometreadas.</p>
+        <p class="parrafo">h)	Operaciones con máquinas de control numérico:</p>
+        <p class="normal">–	Aplicaciones de Control Numérico (CN).</p>
+        <p class="normal">–	Clasificación de las máquinas de CN.</p>
+        <p class="normal">–	Características y partes de las máquinas de CN:</p>
+        <p class="normal">○	Elementos de control.</p>
+        <p class="normal">○	Pantallas.</p>
+        <p class="normal">○	Botoneras.</p>
+        <p class="normal">○	Porta herramientas.</p>
+        <p class="normal">○	Sondas de control.</p>
+        <p class="normal">○	Sistemas de visión artificial.</p>
+        <p class="normal">–	Sistemas de ejes (cabezales).</p>
+        <p class="normal">–	Movimientos de una máquina de control numérico (CN).</p>
+        <p class="normal">–	Sistemas de referenciado. Captadores de posición.</p>
+        <p class="normal">–	Control de ejecución.</p>
+        <p class="normal">–	Procesos con máquinas de CN.</p>
+        <p class="normal">–	Mantenimiento de primer nivel.</p>
+        <p class="parrafo">i)	Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="normal">–	Identificación de riesgos en el manejo de máquinas semiautomáticas y con control numérico.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en la realización de los procesos con máquinas semiautomáticas y con control numérico.</p>
+        <p class="normal">–	Factores físicos del entorno de trabajo que influyen en los accidente durante el manejo de las máquinas.</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="normal">–	Equipos de protección individual inherentes a los procesos con máquinas semiautomáticas y con control numérico.</p>
+        <p class="normal">–	Normativa de impacto ambiental y de clasificación de residuos en los procesos con máquinas semiautomáticas y con control numérico.</p>
+        <p class="parrafo">
+          <strong>3.	Módulo Profesional: Instalaciones eléctricas y electrónicas.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1444.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Reconocimiento de materiales, elementos eléctricos y electrónicos de aeronaves:</p>
+        <p class="normal">–	Leyes y fundamentos de la electricidad utilizadas en las aeronaves. Magnitudes y unidades. Relaciones fundamentales.</p>
+        <p class="normal">–	Circuito eléctrico básico. Elementos que lo constituyen: generador. Receptor, protección y conductores. </p>
+        <p class="normal">–	Producción de electricidad: por calor, por rozamiento, por acción química, por acción de la luz, por presión y por acción magnética.</p>
+        <p class="normal">–	Efectos electromagnéticos.</p>
+        <p class="normal">–	Elementos eléctricos y electrónicos empleados en el montaje de las aeronaves. Características y función. </p>
+        <p class="normal">–	Conductores y aislantes. Características, tipos y formas comerciales utilizados en las aeronaves.</p>
+        <p class="normal">–	Elementos de conexión. Conectores. Características y tipos utilizado en el montaje de las aeronaves.</p>
+        <p class="normal">–	Identificación de cables y aislantes utilizados en aeronaves.</p>
+        <p class="normal">–	Corriente continua. </p>
+        <p class="normal">–	Corriente alterna.</p>
+        <p class="normal">–	Acumuladores. Características y tipo. Conexionado serie y paralelo.</p>
+        <p class="normal">–	Rectificación de corriente. Elementos. Tipos. Características.</p>
+        <p class="normal">–	Sistemas de carga de acumuladores utilizados en las aeronaves.</p>
+        <p class="normal">–	Simbología de los circuitos eléctricos y electrónicos de las aeronaves.</p>
+        <p class="normal">–	Identificación de los elementos eléctricos y electrónicos. Función de los componentes eléctricos y electrónicos. Códigos de colores. </p>
+        <p class="parrafo">b)	Montaje de circuitos eléctricos y electrónicos básicos:</p>
+        <p class="normal">–	Interpretación y representación de esquemas eléctricos y electrónicos en circuitos. Simbología. Planos.</p>
+        <p class="normal">–	Selección de elementos del circuito a partir del esquema o plano de montaje.</p>
+        <p class="normal">–	Montaje de elementos en serie y en paralelo. Características y precauciones.</p>
+        <p class="normal">–	Montaje de circuitos eléctricos y electrónicos. Características específicas en las aeronaves.</p>
+        <p class="normal">–	Técnicas de montaje de circuitos eléctricos y electrónicos. </p>
+        <p class="normal">–	Equipos, útiles y herramientas. </p>
+        <p class="normal">–	Comprobaciones funcionales de los circuitos y elementos.</p>
+        <p class="normal">–	Comprobación de la carga y estado de baterías.</p>
+        <p class="normal">–	Medida de magnitudes eléctricas en los circuitos. Parámetros característicos. Instrumentos de medida. Calculo en los circuitos y comprobación de magnitudes básicas.</p>
+        <p class="normal">–	Utilización y conservación de los instrumentos de medida.</p>
+        <p class="normal">–	Interpretación de manuales y catálogos.</p>
+        <p class="normal">–	Normas de prevención y seguridad en el montaje y en el manejo de aparatos de medida.</p>
+        <p class="parrafo">c)	Montaje e instalación el cableado de los circuitos eléctricos y electrónicos, según reglamentación aeronáutica:</p>
+        <p class="normal">–	Simbología y representación de instalaciones eléctricas y electrónicas en aeronáutica.</p>
+        <p class="normal">–	Planos de montaje y órdenes de producción de las instalaciones eléctricas y electrónicas de las aeronaves.</p>
+        <p class="normal">–	Estructura de circuitos eléctricos y electrónicos en aeronaves.</p>
+        <p class="normal">–	Tipos de mandos en circuitos eléctricos y electrónicos de aeronaves.</p>
+        <p class="normal">–	Componentes de las instalaciones eléctricas y electrónicas aeronáuticas. </p>
+        <p class="normal">–	Características de los elementos que constituyen las instalaciones.</p>
+        <p class="normal">–	Identificación de cables en función del tipo de señal y bandas de frecuencia transmitidas. Tipos y aplicaciones </p>
+        <p class="normal">–	Identificación de conductores que constituyen el mazo. Tipos: Termopares, radiofrecuencia, coaxiales, triaxiales, entre otros.</p>
+        <p class="normal">–	Grapado de pines.</p>
+        <p class="normal">–	Apantallamiento. Tipos.</p>
+        <p class="normal">–	Fabricación de mazos:</p>
+        <p class="normal">○	Tendido de conductores según FORM BOARD.</p>
+        <p class="normal">○	Ramificaciones. </p>
+        <p class="normal">○	Ordenación de conductores y retención previa.</p>
+        <p class="normal">○	Preparación del extremo principal: cortado, pelado, grapado, montaje de conector.</p>
+        <p class="normal">○	Operación sobre el resto de extremos de las ramificaciones del mazo.</p>
+        <p class="normal">○	Identificación del mazo: el mazo principal, zonas de regleta, zonas de masa, zonas de corte, entre otros.</p>
+        <p class="normal">○	Peinado del mazo y retención final.</p>
+        <p class="normal">–	Técnicas de montaje de los distintos elementos del circuito eléctrico y electrónico en las aeronaves: Terminales, conectores, pines, relés, placas, contactores, entre otros. </p>
+        <p class="normal">–	Elementos de sujeción de mazos. Cintas de silicona, teflón, entre otros.</p>
+        <p class="normal">–	Equipos, útiles y herramientas. </p>
+        <p class="normal">–	Tipos de mazos. </p>
+        <p class="normal">○	Mazos de distribución eléctrica.</p>
+        <p class="normal">○	Mazos de potencia.</p>
+        <p class="normal">○	Mazos de fibra óptica.</p>
+        <p class="normal">○	Mazos de antena.</p>
+        <p class="normal">○	Mazos de misión.</p>
+        <p class="normal">–	Elementos de fijación. </p>
+        <p class="normal">○	Tornillos, tuercas.</p>
+        <p class="normal">○	Abrazaderas y grapas. </p>
+        <p class="normal">○	Arandelas, pasadores, bridas y broches.</p>
+        <p class="normal">–	Técnicas de instalación de mazos de cables.</p>
+        <p class="normal">–	Normativa sobre el montaje.</p>
+        <p class="parrafo">d)	Montaje de módulos de control (cajas eléctricas y electrónicas, armarios eléctricos, cuadros de instrumentos, carátulas luminosas, entre otras):</p>
+        <p class="normal">–	Soldadura blanda de componentes eléctricos y electrónicos:</p>
+        <p class="normal">○	Soldadura de componentes electrónicos sobre cajas de equipos.</p>
+        <p class="normal">○	Soldadura de componentes electrónicos sobre circuitos impresos.</p>
+        <p class="normal">–	Carátulas luminosas. Funcionamiento. Características.</p>
+        <p class="normal">–	Técnicas de montaje.</p>
+        <p class="normal">–	Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Equipado de breakers en tableros.</p>
+        <p class="normal">–	Pruebas de continuidad eléctrica de subsistemas de la unidad de control.</p>
+        <p class="normal">–	Cajas eléctricas y electrónicas.</p>
+        <p class="normal">–	Armario eléctricos:</p>
+        <p class="normal">○	Protección de los sistemas mediante fusibles.</p>
+        <p class="normal">○	Relés cortocircuito.</p>
+        <p class="normal">○	Reguladores de voltaje.</p>
+        <p class="normal">○	Iluminación.</p>
+        <p class="normal">○	Sensores.</p>
+        <p class="normal">–	Centros de autoprotección: breakers.</p>
+        <p class="normal">–	Convertidores e inversores.</p>
+        <p class="normal">–	Contactores y relés.</p>
+        <p class="normal">–	Norma de instalación de equipos eléctricos.</p>
+        <p class="normal">–	Equipos electrónicos: caja PC.</p>
+        <p class="normal">–	Comunicación HF, VHF, UHF. </p>
+        <p class="normal">–	Pantallas IEDS y EFIS, ECAM.</p>
+        <p class="normal">–	Equipado de bastidor de equipos electrónicos.</p>
+        <p class="normal">–	Relé y filtro de antenas.</p>
+        <p class="normal">–	Cuadros de instrumentos de las aeronaves:</p>
+        <p class="normal">○	Tablero superior de cabina. </p>
+        <p class="normal">○	Cuadro de instrumentos frontal. </p>
+        <p class="normal">○	Instrumentos de consola central. </p>
+        <p class="normal">○	Instrumentos de consolas laterales.</p>
+        <p class="normal">–	Características. Funcionamiento.</p>
+        <p class="normal">–	Técnicas de montaje.</p>
+        <p class="normal">–	Equipos, útiles y herramientas.</p>
+        <p class="parrafo">e)	Verificación de la instalación de los circuitos eléctricos y electrónicos:</p>
+        <p class="normal">–	Instrumentos de medida y comprobación. Equipos, útiles y herramientas. </p>
+        <p class="normal">–	Conversión de unidades de medidas utilizadas en aeronáutica.</p>
+        <p class="normal">–	Normas y criterios de medición.</p>
+        <p class="normal">–	Valor verdadero de una magnitud. Valor convencionalmente verdadero. </p>
+        <p class="normal">–	Incertidumbre de medida. </p>
+        <p class="normal">–	Magnitud de influencia.</p>
+        <p class="normal">–	Calibración y estabilidad.</p>
+        <p class="normal">–	Patrón de referencia, patrón primario, conservación de patrón.</p>
+        <p class="normal">–	Instrucciones de manejo de instrumentos de medida y comprobación.</p>
+        <p class="normal">–	Técnicas y procedimientos de medición.</p>
+        <p class="normal">–	Mediciones de magnitudes presentes en los sistemas eléctricos y electrónicos de las aeronaves.</p>
+        <p class="normal">–	Prueba de verificación de continuidad eléctrica de mazos y equipos eléctricos.</p>
+        <p class="parrafo">f)	Normas de prevención de riesgos laborales y de protección ambiental en el montaje de circuitos eléctricos y electrónicos<em>:</em></p>
+        <p class="normal">–	Identificación de riesgos.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en las instalaciones eléctricas y electrónicas.</p>
+        <p class="normal">–	Factores físicos del entorno de trabajo.</p>
+        <p class="normal">–	Factores químicos del entorno de trabajo.</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="normal">–	Equipos de protección: </p>
+        <p class="normal">○	Equipos de protección individual.</p>
+        <p class="normal">○	Equipos de protección colectiva.</p>
+        <p class="normal">○	Equipos de protección de las máquinas.</p>
+        <p class="normal">–	Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="normal">–	Cumplimiento de la normativa de clasificación y almacenaje de residuos.</p>
+        <p class="parrafo">
+          <strong>4.	Módulo Profesional: Preparación y sellado de superficies.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1445.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Reconocimiento de los tipos de sellantes:</p>
+        <p class="normal">–	Sellantes:</p>
+        <p class="normal">○	Tipos de sellantes.</p>
+        <p class="normal">○	Propiedades de los sellantes.</p>
+        <p class="normal">○	Características de los sellantes.</p>
+        <p class="normal">○	Codificación y clasificación.</p>
+        <p class="normal">–	Caracterización de los sellantes:</p>
+        <p class="normal">○	De base de polisulfuro.</p>
+        <p class="normal">○	De base de caucho; </p>
+        <p class="normal">○	De base de elastómero de silicona.</p>
+        <p class="normal">○	De base de fluocarburo (Vitón).</p>
+        <p class="normal">–	Endurecedores.</p>
+        <p class="normal">–	Promotores de adhesión.</p>
+        <p class="normal">–	Imprimaciones.</p>
+        <p class="normal">–	Disolventes para limpieza.</p>
+        <p class="normal">–	Productos no endurecibles para uniones desmontables.</p>
+        <p class="normal">–	Etiquetado para la prevención de riesgos y la protección ambiental.</p>
+        <p class="parrafo">b)	Realización de mezclas de productos sellantes:</p>
+        <p class="normal">–	Técnicas de obtención de mezclas.</p>
+        <p class="normal">–	Relaciones de producto base/catalizador y condiciones de utilización.</p>
+        <p class="normal">–	Condiciones de temperatura y humedad relativa en la preparación de mezclas.</p>
+        <p class="normal">–	Equipos de preparación de mezclas sellantes. Características y funcionamiento.</p>
+        <p class="normal">–	Procesos de mezcla de productos.</p>
+        <p class="normal">–	Tiempos de vida y de trabajo de la mezcla.</p>
+        <p class="normal">–	Curado de las mezclas de productos.</p>
+        <p class="normal">–	Caracterización de las probetas de ensayo.</p>
+        <p class="normal">–	Condiciones de almacenaje de las mezclas sellantes.</p>
+        <p class="normal">–	Equipos de protección individual.</p>
+        <p class="normal">–	Normas de prevención de riesgos laborales y protección ambiental.</p>
+        <p class="parrafo">c)	Preparación de la superficie a sellar:</p>
+        <p class="normal">–	Pre-limpieza. Tipos.</p>
+        <p class="normal">–	Técnicas de limpieza de superficies final. Productos.</p>
+        <p class="normal">–	Características de los productos y curado.</p>
+        <p class="normal">–	Pre-tratamientos de preparación de las superficies: </p>
+        <p class="normal">○	Anodizado.</p>
+        <p class="normal">○	Ácido tartárico. TSA </p>
+        <p class="normal">–	Medios para el proceso de la preparación de las superficies.</p>
+        <p class="normal">–	Equipos, útiles y herramientas.</p>
+        <p class="parrafo">d)	Sellado de elementos y componentes de las aeronaves<em>:</em></p>
+        <p class="normal">–	Aplicación de promotores de adhesión e imprimaciones.</p>
+        <p class="normal">–	Aplicación de sellantes:</p>
+        <p class="normal">○	Aplicación de sellantes con espátulas.</p>
+        <p class="normal">○	Aplicación de sellantes con pistolas de extrusión.</p>
+        <p class="normal">○	Aplicación de sellantes con brochas.</p>
+        <p class="normal">–	Boquillas para las pistolas de extrusión.</p>
+        <p class="normal">–	Métodos de aplicación de sellantes.</p>
+        <p class="normal">–	Sellado de interposición: </p>
+        <p class="normal">○	En filete o cordón.</p>
+        <p class="normal">○	De ranuras, taladros y huecos.</p>
+        <p class="normal">○	En húmedo para elementos de unión.</p>
+        <p class="normal">○	De uniones desmontables.</p>
+        <p class="normal">○	De bordes de piezas de fibra de carbono contiguas a piezas de aluminio.</p>
+        <p class="normal">○	Con productos no endurecibles para protección de uniones.</p>
+        <p class="normal">–	Protección de zonas no selladas.</p>
+        <p class="normal">–	Máquinas y herramientas para el apriete de los elementos de fijación.</p>
+        <p class="normal">–	Procesos de sellado de estructuras de aeronaves.</p>
+        <p class="normal">–	Equipos de protección individual.</p>
+        <p class="parrafo">e)	Verificación del acabado final del sellado de superficies aeronáuticas:</p>
+        <p class="normal">–	Aparatos de medida.</p>
+        <p class="normal">–	Técnicas de comprobación de estanqueidad.</p>
+        <p class="normal">–	Dimensiones de los cordones de sellante.</p>
+        <p class="normal">–	Verificación/conformidad del sellado:</p>
+        <p class="normal">○	Verificación de los poros.</p>
+        <p class="normal">○	Verificación de la limpieza.</p>
+        <p class="normal">○	Verificación de las capas.</p>
+        <p class="normal">○	Verificación de las dimensiones.</p>
+        <p class="normal">–	Tratamiento de las no conformidades.</p>
+        <p class="normal">–	Acciones correctoras.</p>
+        <p class="normal">–	Identificación de los estados de inspección.</p>
+        <p class="normal">–	Registros y trazabilidad.</p>
+        <p class="parrafo">f)	Aplicación de las normas de prevención de los riesgos laborales y de protección ambiental: </p>
+        <p class="normal">–	Riesgos inherentes a los procesos y manejo de equipos y máquinas.</p>
+        <p class="normal">–	Prevención y protección colectiva.</p>
+        <p class="normal">–	Equipos de protección individual.</p>
+        <p class="normal">–	Señalización de seguridad en el taller y en la empresa.</p>
+        <p class="normal">–	Documentación y fichas de seguridad.</p>
+        <p class="normal">–	Gestión medioambiental.</p>
+        <p class="normal">–	Clasificación, almacenamiento y retirada de residuos.</p>
+        <p class="normal">
+          <strong>	</strong>
+        </p>
+        <p class="parrafo">
+          <strong>5.	Módulo Profesional: Sistemas mecánicos y de fluidos.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1599.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Identificación de los materiales, elementos y equipos mecánicos y de fluidos de las aeronaves:</p>
+        <p class="normal">–	Magnitudes y sistemas de unidades físicas y mecánicas.</p>
+        <p class="normal">–	Conversión de unidades de medida.</p>
+        <p class="normal">–	Fundamentos de hidráulica y neumática.</p>
+        <p class="normal">–	Magnitudes y sistemas de unidades de fluidos: Hidráulicas y neumáticas.</p>
+        <p class="normal">–	Dinámica de fluidos. Tipos de fluidos. </p>
+        <p class="normal">–	Regímenes de circulación de los fluidos:</p>
+        <p class="normal">○	Laminar, crítico, turbulento.</p>
+        <p class="normal">○	Aplicación del número de Reynolds.</p>
+        <p class="normal">○	Rozamientos. </p>
+        <p class="normal">○	Golpes de ariete.</p>
+        <p class="normal">–	Características de los fluidos:</p>
+        <p class="normal">○	Viscosidad, fluidez, densidad, estabilidad, entre otros.</p>
+        <p class="normal">–	Cinemática.</p>
+        <p class="normal">–	Leyes físicas: Fuerza, masa y presión.</p>
+        <p class="normal">–	Temperatura.</p>
+        <p class="normal">–	Elementos de sistemas mecánicos de la aeronave: (engranajes, poleas, acopladores, levas, rodamientos, cojinetes, resortes, elementos de unión, cables de mando, entre otros). Simbología.</p>
+        <p class="normal">–	Elementos de los sistemas hidráulicos y neumáticos de la aeronave. </p>
+        <p class="normal">–	Simbología asociada a los circuitos. </p>
+        <p class="parrafo">b)	Montaje de circuitos mecánicos y de fluidos básicos:</p>
+        <p class="normal">–	Interpretación de la simbología de sistemas (mecánicos y de fluidos) de las aeronaves.</p>
+        <p class="normal">–	Planos de sistemas de las aeronaves.</p>
+        <p class="normal">–	Componentes de los sistemas mecánicos aeronáuticos. </p>
+        <p class="normal">–	Componentes de los sistemas hidráulicos y neumáticos aeronáuticos.</p>
+        <p class="normal">–	Características de los elementos que constituyen los sistemas.</p>
+        <p class="normal">–	Conducciones y canalizaciones de los fluidos.</p>
+        <p class="normal">–	Normas generales de canalizaciones fluidas en aeronáutica. </p>
+        <p class="normal">–	Interpretación de manuales y catálogos.</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Técnicas de montaje de circuitos mecánicos y de fluidos:</p>
+        <p class="normal">○	Montaje de circuitos mecánicos.</p>
+        <p class="normal">○	Montaje de circuitos hidráulicos.</p>
+        <p class="normal">○	Montaje de circuitos neumáticos.</p>
+        <p class="normal">○	Técnicas de verificación de la instalación.</p>
+        <p class="normal">–	Medidas de magnitudes físicas.</p>
+        <p class="normal">–	Calculo de magnitudes físicas de la instalación.</p>
+        <p class="normal">–	Equipos de medida y control.</p>
+        <p class="normal">–	Perdidas de presión en los circuitos. Presión con carga, presión compensadora.</p>
+        <p class="parrafo">c)	Montaje e instalación de tubos y canalizaciones de fluidos (hidráulicos y neumáticos):</p>
+        <p class="normal">–	Simbología y representación de elementos de los sistemas hidráulicos.</p>
+        <p class="normal">–	Elementos hidráulicos:</p>
+        <p class="normal">○	Tuberías y canalizaciones: tipos de tuberías; rígidas/flexibles, rígidas/rígidas y flexibles/flexibles.</p>
+        <p class="normal">○	Depósitos hidráulicos.</p>
+        <p class="normal">○	Válvulas hidráulicas.</p>
+        <p class="normal">○	Actuadores hidráulicos.</p>
+        <p class="normal">○	Acumuladores hidráulicos.</p>
+        <p class="normal">○	Presión y retorno.</p>
+        <p class="normal">–	Corte manual y a máquina de tubos.</p>
+        <p class="normal">–	Abocardado, curvado y conformado de tubos.</p>
+        <p class="normal">–	Estructura de circuitos hidráulicos en aeronaves.</p>
+        <p class="normal">–	Tipos de mandos en circuitos hidráulicos de aeronaves.</p>
+        <p class="normal">–	Circuitos hidráulicos.</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Técnicas de montaje de los distintos elementos del circuito hidráulico en las aeronaves: tuberías, depósitos, bombas, racores, válvulas, actuadores, acumuladores, entre otros.</p>
+        <p class="normal">–	Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Simbología y representación de elementos de los sistemas neumáticos.</p>
+        <p class="normal">–	Elementos neumáticos:</p>
+        <p class="normal">○	Tuberías para aire comprimido. Tipos de conducciones. </p>
+        <p class="normal">○	Depósitos neumáticos o calderines.</p>
+        <p class="normal">○	Válvulas neumáticas.</p>
+        <p class="normal">○	Actuadores neumáticos.</p>
+        <p class="normal">○	Acumuladores neumáticos.</p>
+        <p class="normal">○	Presión y depresión o vacío.</p>
+        <p class="normal">–	Estructura de circuitos neumáticos en aeronaves.</p>
+        <p class="normal">–	Tipos de mandos en circuitos neumáticos de aeronaves.</p>
+        <p class="normal">–	Circuitos neumáticos secuenciales.</p>
+        <p class="normal">–	Técnicas de montaje de los distintos elementos del circuito neumático en las aeronaves: depósitos o calderines, válvulas, actuadores, tuberías, acumuladores, depresores, entre otros.</p>
+        <p class="parrafo">d)	Montaje e instalación de los sistemas de fluidos; de combustible, oxígeno, presurización, entre otros:</p>
+        <p class="normal">–	Parámetros de funcionamiento de los sistemas de combustible:</p>
+        <p class="normal">○	Simbología de los sistemas de combustible.</p>
+        <p class="normal">○	Almacenamiento de combustible.</p>
+        <p class="normal">○	Circuitos hidráulicos de combustible.</p>
+        <p class="normal">○	Bombas de extracción de combustible.</p>
+        <p class="normal">○	Válvulas de control de combustible.</p>
+        <p class="normal">–	Parámetros de funcionamiento de los sistemas de oxígeno:</p>
+        <p class="normal">○	Simbología de los sistemas s de oxígeno.</p>
+        <p class="normal">○	Almacenamiento de oxígeno.</p>
+        <p class="normal">○	Generación de oxígeno.</p>
+        <p class="normal">○	Circuitos neumáticos de oxígeno.</p>
+        <p class="normal">○	Manorreductores de oxígeno.</p>
+        <p class="normal">○	Válvulas de control de oxígeno.</p>
+        <p class="normal">–	Parámetros de funcionamiento de los sistemas de presurización:</p>
+        <p class="normal">○	Simbología de los sistemas de presurización.</p>
+        <p class="normal">○	Aire acondicionado.</p>
+        <p class="normal">○	Circuitos neumáticos de aire acondicionado.</p>
+        <p class="normal">○	Válvulas de control de salida de aire (OUT FLOW). (SAFETY).</p>
+        <p class="normal">○	Sistemas de control de presurización.</p>
+        <p class="normal">–	Técnicas de montaje de los sistemas. Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Equipos de medición y control.</p>
+        <p class="normal">–	Verificación y ajuste de los sistemas. </p>
+        <p class="normal">–	Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo">e)	Montaje e instalación de sistemas mecánicos:</p>
+        <p class="normal">–	Simbología y representación de elementos de los sistemas mecánicos.</p>
+        <p class="normal">–	Elementos mecánicos: reductores, transformadores de movimiento lineal a circular y viceversa, embragues, frenos, poleas, acopladores de ejes de transmisión, trenes de engranajes, rodamientos, cojinetes, levas, resortes, elementos de unión, cables de mando, entre otros.</p>
+        <p class="normal">–	Superficies de deslizamiento:</p>
+        <p class="normal">○	Guías.</p>
+        <p class="normal">○	Columnas.</p>
+        <p class="normal">○	Casquillos.</p>
+        <p class="normal">○	Carros.</p>
+        <p class="normal">–	Juntas de estanqueidad.</p>
+        <p class="normal">–	Funcionamiento de los conjuntos mecánicos:</p>
+        <p class="normal">○	Rampa.</p>
+        <p class="normal">○	Portalón.</p>
+        <p class="normal">○	Puertas de pilotos.</p>
+        <p class="normal">○	Puertas de pasajeros.</p>
+        <p class="normal">○	Puertas de paracaidistas.</p>
+        <p class="normal">–	Técnicas de montaje: Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Elementos de fijación mecánica:</p>
+        <p class="normal">○	Tornillos, tuercas bulones y pernos.</p>
+        <p class="normal">○	Arandelas y pasadores.</p>
+        <p class="normal">○	Bridas y broches.</p>
+        <p class="normal">○	Racores.</p>
+        <p class="normal">○	Separadores.</p>
+        <p class="parrafo">f)	Pruebas de verificación y pruebas funcionales de los sistemas mecánicos y de fluidos:</p>
+        <p class="normal">–	Conversión de unidades de medida utilizadas en aeronáutica.</p>
+        <p class="normal">–	Instrumentos de medida y comprobación.</p>
+        <p class="normal">–	Normas y criterios de medición.</p>
+        <p class="normal">–	Instrucciones de manejo de instrumentos de medida y comprobación.</p>
+        <p class="normal">–	Técnicas, métodos y procedimientos de medición y verificación.</p>
+        <p class="normal">–	Mediciones de magnitudes presentes en los sistemas de las aeronaves.</p>
+        <p class="normal">–	Medición de velocidades, rpm, par, potencia, tensiones, intensidades, vibraciones, presiones y caudales, esfuerzos dinámicos, temperatura de cojinetes.</p>
+        <p class="normal">–	Pruebas funcionales de los sistemas de fluidos:</p>
+        <p class="normal">○	Prueba funcional de estanqueidad de los sistemas y de depósitos de fluidos.</p>
+        <p class="normal">○	Prueba funcional de sobrepresión de los sistemas de fluidos.</p>
+        <p class="normal">○	Prueba funcional de llenado de depósitos de fluidos.</p>
+        <p class="normal">○	Prueba funcional de comprobación de continuidad eléctrica en los elementos de los sistemas de mecánicos y de fluidos. </p>
+        <p class="normal">–	Requisitos de calidad para las pruebas funcionales de estanqueidad, </p>
+        <p class="normal">sobrepresión y llenado de depósitos de fluidos.</p>
+        <p class="normal">–	Pruebas funcionales de los sistemas de puertas, rampas y portalón:</p>
+        <p class="normal">○	Prueba funcional de ajuste.</p>
+        <p class="normal">○	Prueba funcional de apertura y cierre hidráulico.</p>
+        <p class="normal">○	Prueba funcional de indicaciones de apertura y cierre de puertas, rampas y portalón.</p>
+        <p class="parrafo">g)	Normas de prevención de riesgos laborales y de protección ambiental en el montaje de sistemas mecánicos y de fluidos:</p>
+        <p class="normal">–	Identificación de riesgos.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en las instalaciones de sistemas.</p>
+        <p class="normal">–	Factores físicos del entorno de trabajo.</p>
+        <p class="normal">–	Factores químicos del entorno de trabajo.</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="normal">–	Equipos de protección: </p>
+        <p class="normal">○	Equipos de protección individual.</p>
+        <p class="normal">○	Equipos de protección colectiva.</p>
+        <p class="normal">○	Equipos de protección de las máquinas.</p>
+        <p class="normal">–	Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="normal">–	Cumplimiento de la normativa de clasificación y almacenaje de residuos.</p>
+        <p class="parrafo">
+          <strong>6.	Módulo Profesional: Protección y pintado de aeronaves.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1600.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Identificación de procesos de pintado de superficies de aeronaves:</p>
+        <p class="normal">–	Pintado en fabricación.</p>
+        <p class="normal">–	Pretratamientos:</p>
+        <p class="normal">○	Anodizado crómico.</p>
+        <p class="normal">○	Anodizado sulfúrico.</p>
+        <p class="normal">○	Anodizado Tartárico. </p>
+        <p class="normal">○	Pasivados de aceros inoxidables y aleaciones refractarias.</p>
+        <p class="normal">○	Alodinado. </p>
+        <p class="normal">–	Fabricación de pinturas:</p>
+        <p class="normal">○	Predispersión.</p>
+        <p class="normal">○	Molturación.</p>
+        <p class="normal">–	La pintura: </p>
+        <p class="normal">○	Composición. Contenidos<strong> básicos de la pintura.</strong></p>
+        <p class="normal">○	Clasificación.</p>
+        <p class="normal">–	Tipos de pintura:</p>
+        <p class="normal">○	Pintura de acabado de poliuretano.</p>
+        <p class="normal">○	Pintura de acabados especiales: antifricción, intumescentes, lacas y barnices, intideslizantes, anticalóricas, imprimaciones anticorrosiva, fluorescentes, antierosión, antiestática para piezas de fibra, antenas y radomes.</p>
+        <p class="normal">–	Propiedades y características de las pinturas.</p>
+        <p class="normal">–	Utilización y normativas:</p>
+        <p class="normal">○	Según programa del avión.</p>
+        <p class="normal">○	Según naturaleza de la pintura.</p>
+        <p class="normal">○	Según proceso específico.</p>
+        <p class="normal">–	Pinturas de acabado. </p>
+        <p class="normal">–	Aditivos de las pinturas de acabado.</p>
+        <p class="normal">–	Familias de pinturas según su secado: Oxidación, evaporación y reacción química.</p>
+        <p class="normal">–	Almacenamiento de pinturas.</p>
+        <p class="normal">–	Secuencia de pintado y secado de los elementos de una aeronave.</p>
+        <p class="parrafo">b)	Realización de la limpieza y decapado de la superficie de los elementos de las aeronaves:</p>
+        <p class="normal">–	Tipos de gradas, andamios, escaleras y elementos de seguridad utilizados para el anclaje de la aeronave o de sus elementos y para facilitar el acceso de las personas para efectuar el pintado.</p>
+        <p class="normal">–	Técnicas de montaje de las gradas y andamos en función de los elementos a pintar de la aeronave.</p>
+        <p class="normal">–	Instalaciones y elementos utilizados en los trabajos de pintado de aeronaves.</p>
+        <p class="normal">–	Operaciones previas al pintado:</p>
+        <p class="normal">○	Puntos de puesta a tierra de los elementos y de la aeronave.</p>
+        <p class="normal">○	Conexionado a tierra la estructura a pintar según sus dimensiones.</p>
+        <p class="normal">–	Sistemas de ventilación e iluminación: Tipos, uso en función del producto y de la superficie a iluminar, riesgos de la utilización de los equipos de iluminación.</p>
+        <p class="normal">–	Decapado y limpieza de superficies para preparar piezas a tratar:</p>
+        <p class="normal">○	Por abrasión.</p>
+        <p class="normal">○	En disolvente vapor.</p>
+        <p class="normal">○	Decapado de aleaciones de aluminio.</p>
+        <p class="normal">○	Decapado de aleaciones de titanio.</p>
+        <p class="normal">○	Decapados electrolíticos.</p>
+        <p class="normal">–	Limpieza y gestión de los residuos generados.</p>
+        <p class="parrafo">c)	Enmascarado de las zonas que nos van a ser pintadas:</p>
+        <p class="normal">–	Elementos y productos de enmascarado:</p>
+        <p class="normal">○	Papel y plástico de enmascarar.</p>
+        <p class="normal">○	Sistemas dispensadores. </p>
+        <p class="normal">○	Film de enmascarar.</p>
+        <p class="normal">○	Mascaras prediseñadas de enmascarado.</p>
+        <p class="normal">–	Cintas de enmascarar y tapones:</p>
+        <p class="normal">○	Cinta de enmascarar de baja adherencia.</p>
+        <p class="normal">○	Cinta de aluminio para enmascarado </p>
+        <p class="normal">○	Cinta de perfilar.</p>
+        <p class="normal">○	Tapones de goma de enmascarar.</p>
+        <p class="normal">–	Características, propiedades y uso de las cintas y tapones de enmascarar.</p>
+        <p class="normal">–	Sistemas dispensadores.</p>
+        <p class="normal">–	Equipamiento auxiliar.</p>
+        <p class="normal">–	Enmascarados de interiores.</p>
+        <p class="normal">–	Enmascarados exteriores.</p>
+        <p class="normal">–	Protección de contornos.</p>
+        <p class="normal">–	Equipamiento auxiliar: Utensilios de corte. Espátulas de plástico.</p>
+        <p class="normal">–	Orden y limpieza en la ejecución de las tareas. </p>
+        <p class="normal">–	Procesos de enmascarado.</p>
+        <p class="parrafo">d)	Aplicación de tratamientos de protección de superficies:</p>
+        <p class="normal">–	Pictogramas utilizados por los fabricantes de pintura para aeronaves.</p>
+        <p class="normal">–	Protecciones anticorrosivas utilizadas en las aeronaves.</p>
+        <p class="normal">–	Limpieza y decapados:</p>
+        <p class="normal">○	De aluminios y sus aleaciones.</p>
+        <p class="normal">○	De titanio y sus aleaciones.</p>
+        <p class="normal">○	De magnesio y sus aleaciones.</p>
+        <p class="normal">–	Pretratamientos:</p>
+        <p class="normal">○	Anodizado crómico. </p>
+        <p class="normal">○	Anodizado sulfúrico.</p>
+        <p class="normal">○	Anodizado TSA (Ácido tartárico).</p>
+        <p class="normal">○	Alodine.</p>
+        <p class="normal">–	Imprimaciones:</p>
+        <p class="normal">○	Imprimaciones EPOXI. </p>
+        <p class="normal">○	Imprimaciones de poliuretano.</p>
+        <p class="normal">–	Activadores y catalizadores.</p>
+        <p class="normal">–	Equipamiento para la limpieza, técnicas empleadas.</p>
+        <p class="normal">–	Tapa poros de aplicación a espátula y a pistola: Tipos, características y aplicación.</p>
+        <p class="normal">–	Instalaciones y servicios de la zona de aplicación de productos de protección de superficies.</p>
+        <p class="normal">–	Lijado:</p>
+        <p class="normal">○	Proceso de lijado.</p>
+        <p class="normal">○	Abrasivos.</p>
+        <p class="normal">○	Equipos de lijado.</p>
+        <p class="normal">○	Maquinas lijadoras.</p>
+        <p class="normal">○	Equipos de aspiración y extracción de polvo.</p>
+        <p class="normal">–	Guías de lijado: Por brillo. Por contraste.</p>
+        <p class="normal">–	Técnicas de aplicación:</p>
+        <p class="normal">○	En superficies interiores. </p>
+        <p class="normal">○	En superficies exteriores.</p>
+        <p class="normal">–	Requisitos de calidad aeronáutica en los procesos y normativa aplicable.</p>
+        <p class="parrafo">e)	Preparación de la pintura:</p>
+        <p class="normal">–	La función del color.</p>
+        <p class="normal">–	Percepción del color:</p>
+        <p class="normal">○	La luz.</p>
+        <p class="normal">○	El ojo.</p>
+        <p class="normal">○	El objeto.</p>
+        <p class="normal">–	Colores fundamentales y complementarios: combinación de los colores.</p>
+        <p class="normal">–	Influencia de la luz en la percepción de los colores.</p>
+        <p class="normal">–	Identificación de la pintura.</p>
+        <p class="normal">–	Características de los colores: Sistema CIE Lab. Tonalidad, altura de tono.</p>
+        <p class="normal">–	Brillo. Comprobación del brillo a 20º, 60º y 85º.</p>
+        <p class="normal">–	Concepto del color base en la composición de las pinturas.</p>
+        <p class="normal">–	Clasificación de los colores:</p>
+        <p class="normal">○	Colores cromáticos, acromáticos y neutros.</p>
+        <p class="normal">–	Proceso de preparación de la pintura.</p>
+        <p class="normal">–	Parámetros a tener en cuenta en la preparación de la pintura:</p>
+        <p class="normal">○	Caducidad del producto. </p>
+        <p class="normal">○	Productos de activación y catalizado.</p>
+        <p class="normal">○	Sistema de mezclado. Mecánica o manual.</p>
+        <p class="normal">○	Temperatura de los componentes y de la sala (23º).</p>
+        <p class="normal">○	Proporciones de base, catalizador y diluyente.</p>
+        <p class="normal">○	Tiempo de inducción.</p>
+        <p class="normal">○	Viscosidad: Proceso de medición.</p>
+        <p class="normal">○	Vida útil del producto después de la mezcla.</p>
+        <p class="normal">–	Documentación técnica de la preparación según normativa aplicable.</p>
+        <p class="normal">–	Útiles y equipos empleados en la preparación de la pintura.</p>
+        <p class="parrafo">f)	Pintado de elementos de la aeronave:</p>
+        <p class="normal">–	Equipos utilizados en la aplicación de pinturas: cabinas de pintura, compresores, líneas de aire, sistemas de limpieza y lubricado de aire comprimido, equipos aerográficos (electrostáticos y no electrostáticos), equipos airmix, airles, air assisted, máquina de lavado y limpieza de equipos aerográficos, entre otros.</p>
+        <p class="normal">–	Preparación de herramientas y productos.</p>
+        <p class="normal">–	Parámetros del equipo de aplicación:</p>
+        <p class="normal">○	La boquilla o paso de pintura. </p>
+        <p class="normal">○	Presión de aire. </p>
+        <p class="normal">○	Caudal del equipo. Reglaje del equipo.</p>
+        <p class="normal">–	Parámetros de desplazamiento y posicionado de la pistola durante la aplicación: distancia de aplicación, desplazamiento, paralelismo y perpendicularidad a la superficie a pintar, superposición de capas, entre otros.</p>
+        <p class="normal">–	Parámetros de aplicación: presión, abanico, caudal, distancia, tiempo de evaporación (23º), duración de la mezcla, entre otros.</p>
+        <p class="normal">–	Pintado de superficies: metálica y de materiales compuestos. </p>
+        <p class="normal">–	Técnicas de pintado en función de las capas de pintura y de las características de acabado.</p>
+        <p class="normal">–	Procesos de aplicación de las pinturas:</p>
+        <p class="normal">○	En elementos del Interior.</p>
+        <p class="normal">○	En elementos del Exterior. </p>
+        <p class="normal">○	En superficies metálicas. </p>
+        <p class="normal">○	En materiales compuestos.</p>
+        <p class="normal">–	Limpieza y desengrasado.</p>
+        <p class="normal">–	Procesos de pintado: </p>
+        <p class="normal">○	Número de capas (imprimación y acabado).</p>
+        <p class="normal">○	Condiciones ambientales: temperatura y humedad.</p>
+        <p class="normal">○	Herramientas apropiadas a utilizar según aplicación.</p>
+        <p class="normal">○	Secado y polimerización (curado).</p>
+        <p class="normal">–	Clasificación y eliminación de residuos.</p>
+        <p class="parrafo">g)	<em> </em>Identificación de defectos de pintado para su prevención o reparación:</p>
+        <p class="normal">–	Defectos y daños de la pintura por inadecuada técnica de aplicación.</p>
+        <p class="normal">–	Defectos y daños de la pintura imputables a la instalación.</p>
+        <p class="normal">–	Defectos de pintura debidos a otras causas.</p>
+        <p class="normal">–	Daños y agresiones en la pintura por factores externos.</p>
+        <p class="normal">–	Comprobación de superficies pintadas:</p>
+        <p class="normal">○	Ensayo de adherencia con cinta y corte enrejado.</p>
+        <p class="normal">○	Ensayo de determinación de la reticulación en imprimaciones.</p>
+        <p class="normal">○	Medidas de espesores.</p>
+        <p class="normal">○	Cubrición. Saturación del color.</p>
+        <p class="normal">○	Color y brillo según código de acabado.</p>
+        <p class="normal">○	Película de agua en superficies metálicas desnudas. </p>
+        <p class="normal">○	Piel de naranja.</p>
+        <p class="normal">–	Requisitos de calidad aeronáutica:</p>
+        <p class="normal">○	Certificación de materiales y herramientas a utilizar.</p>
+        <p class="normal">○	Certificación de las instalaciones (cabina de pintura).</p>
+        <p class="normal">○	Certificación del proceso a seguir.</p>
+        <p class="normal">○	Certificación de personas: técnico/a de aplicación de pintura.</p>
+        <p class="parrafo">h)	Cumplimiento de las normas de prevención de riesgos laborales y protección ambiental:</p>
+        <p class="normal">–	Identificación de riesgos en las operaciones de pintado de las aeronaves y de sus elementos.</p>
+        <p class="normal">–	Identificación de riesgos recogidos en el etiquetaje del producto.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en la realización de los procesos de pintado.</p>
+        <p class="normal">–	Factores físicos del entorno de trabajo que influyen en los accidente durante el pintado.</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las instalaciones y lugares de pintado de aeronaves.</p>
+        <p class="normal">–	Equipos de protección individual inherentes a los procesos de pintado de aeronaves.</p>
+        <p class="normal">–	Normativa de impacto ambiental y de clasificación de residuos en los procesos de pintado de elementos y aeronaves.</p>
+        <p class="parrafo">
+          <strong>7.	Módulo Profesional: Sistemas de distribución de corriente, telecomunicaciones y aviónica.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1601.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Identificación de los materiales, elementos y equipos de los sistemas de telecomunicaciones, aviónica y distribución eléctrica de las aeronaves:</p>
+        <p class="normal">–	Magnitudes y sistemas de unidades eléctricas y electrónicas.</p>
+        <p class="normal">–	Componentes de los sistemas de telecomunicaciones. Simbología. Materiales.</p>
+        <p class="normal">–	Componentes de los sistemas de aviónica. Simbología. Materiales.</p>
+        <p class="normal">–	Elementos de los sistemas de distribución eléctrica. Simbología. Materiales.</p>
+        <p class="parrafo">b)	Montaje e instalación de sistemas de telecomunicaciones:</p>
+        <p class="normal">–	Parámetros de funcionamiento de los sistemas de telecomunicaciones.</p>
+        <p class="normal">–	Magnitudes y unidades básicas de los sistemas.</p>
+        <p class="normal">–	Valores más característicos de los parámetros:</p>
+        <p class="normal">○	Comunicación por radio: HF. VHF. Comunicaciones por satélite.</p>
+        <p class="normal">○	Transmisión de datos.</p>
+        <p class="normal">○	Integración de audio.</p>
+        <p class="normal">○	Descargador estático.</p>
+        <p class="normal">○	Intercomunicación.</p>
+        <p class="normal">–	Tipos de señales y bandas de frecuencia.</p>
+        <p class="normal">–	Comunicaciones aeronáuticas.</p>
+        <p class="normal">–	Simbología.</p>
+        <p class="normal">–	Interacción y relación entre sistemas.</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Técnicas de montaje de los sistemas. Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Equipos de medición y control.</p>
+        <p class="normal">–	Verificación y ajuste de los sistemas. </p>
+        <p class="normal">–	Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo">c)	Montaje e instalación de los sistemas de aviónica:</p>
+        <p class="normal">–	Parámetros de funcionamiento de los sistemas de aviónica:</p>
+        <p class="normal">○	Sistemas de navegación independiente. Inercial.</p>
+        <p class="normal">○	Sistemas de navegación dependiente. GPS, VOR, ADF.</p>
+        <p class="normal">○	Sistemas de ayuda al aterrizaje. ILS, ETCAS, EGPW.</p>
+        <p class="normal">○	Sistemas de datos de aire.</p>
+        <p class="normal">○	Sistema de grabadores de datos. CVR. DFDR.</p>
+        <p class="normal">–	Simbología asociada a los sistemas de aviónica.</p>
+        <p class="normal">–	Elementos que constituyen los sistemas. </p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Técnicas de montaje de los sistemas. Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Equipos de medición y control.</p>
+        <p class="normal">–	Verificación y ajuste de los sistemas. </p>
+        <p class="normal">–	Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo">d)	Montaje e instalación de los sistemas de distribución eléctrica:</p>
+        <p class="normal">–	Sistemas de generación de corriente.</p>
+        <p class="normal">–	Generadores.</p>
+        <p class="normal">–	Tipos de generadores: </p>
+        <p class="normal">○	Generador de corriente alterna.</p>
+        <p class="normal">○	Generador de corriente continua.</p>
+        <p class="normal">–	Baterías. Tipos.</p>
+        <p class="normal">–	Sistemas de distribución de corriente eléctrica:</p>
+        <p class="normal">○	Transformadores de corriente.</p>
+        <p class="normal">○	Armarios de breaker.</p>
+        <p class="normal">–	Sistemas de iluminación:</p>
+        <p class="normal">○	Iluminación interior. Iluminación general. Luces integrales. Luces de cabina.</p>
+        <p class="normal">○	Función de los sistemas de luces interiores.</p>
+        <p class="normal">○	Iluminación exterior. Luces de navegación. Señalización. Luces de aterrizaje y de rodadura.</p>
+        <p class="normal">○	Función de los sistemas de luces exteriores.</p>
+        <p class="normal">–	Simbología de los sistemas de iluminación de las aeronaves.</p>
+        <p class="normal">–	Magnitudes y unidades básicas de los sistemas de iluminación.</p>
+        <p class="normal">–	Valores más característicos de los parámetros de iluminación.</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Técnicas de montaje de los sistemas. Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Equipos de medición y control.</p>
+        <p class="normal">–	Verificación y ajuste de los sistemas. </p>
+        <p class="normal">–	Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo">e)	Pruebas de verificación y pruebas funcionales de los sistemas de telecomunicaciones, aviónica y distribución eléctrica:</p>
+        <p class="normal">–	Tipos de magnitudes eléctricas y electrónicas utilizadas en aeronáutica.</p>
+        <p class="normal">–	Instrumentos de medida y comprobación.</p>
+        <p class="normal">–	Normas y criterios de medición.</p>
+        <p class="normal">–	Instrucciones de manejo de instrumentos de medida y comprobación.</p>
+        <p class="normal">–	Técnicas, métodos y procedimientos de medición.</p>
+        <p class="normal">–	Mediciones de magnitudes presentes en los sistemas de las aeronaves montados: Telecomunicaciones, aviónica y distribución eléctrica.</p>
+        <p class="normal">–	Pruebas funcionales de los sistemas de telecomunicaciones:</p>
+        <p class="normal">○	BITE TEST de los equipos de telecomunicaciones. HF. VHF. Comunicación por satélite.</p>
+        <p class="normal">○	Pruebas de transmisión.</p>
+        <p class="normal">○	Pruebas de recepción.</p>
+        <p class="normal">○	Pruebas de antena.</p>
+        <p class="normal">○	Pruebas de radio.</p>
+        <p class="normal">–	Pruebas funcional de los sistemas de aviónica:</p>
+        <p class="normal">○	BITE TEST de los equipos de aviónica.</p>
+        <p class="normal">○	Pruebas de los equipos de navegación.</p>
+        <p class="normal">○	Pruebas del piloto automático.</p>
+        <p class="normal">○	Pruebas de los grabadores de datos.</p>
+        <p class="normal">–	Pruebas de recepción.</p>
+        <p class="normal">–	Pruebas funcional del sistema de distribución eléctrica:</p>
+        <p class="normal">○	BITE TEST de los equipos de distribución eléctrica.</p>
+        <p class="normal">○	Pruebas de carga.</p>
+        <p class="normal">○	Pruebas de iluminación. Interior y exterior.</p>
+        <p class="normal">–	Prueba funcional de comprobación de continuidad eléctrica en los elementos de los sistemas de telecomunicaciones, aviónica y de distribución eléctrica.</p>
+        <p class="normal">–	Normas y criterios de medición.</p>
+        <p class="normal">–	Requisitos de calidad para las pruebas funcionales de los sistemas de telecomunicaciones, aviónica y de distribución eléctrica.</p>
+        <p class="parrafo"><em>f)</em><em>	</em>Normas de prevención de riesgos laborales y de protección ambiental<em>:</em></p>
+        <p class="normal">–	Identificación de riesgos.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en las instalaciones de sistemas.</p>
+        <p class="normal">–	Factores físicos del entorno de trabajo.</p>
+        <p class="normal">–	Factores químicos del entorno de trabajo.</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="normal">–	Equipos de protección: </p>
+        <p class="normal">○	Equipos de protección individual.</p>
+        <p class="normal">○	Equipos de protección colectiva.</p>
+        <p class="normal">○	Equipos de protección de las máquinas.</p>
+        <p class="normal">–	Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="normal">–	Cumplimiento de la normativa de clasificación y almacenaje de residuos.</p>
+        <p class="parrafo">
+          <strong>8.	Módulo Profesional: Sistemas de mandos de vuelo, trenes de aterrizaje y de propulsión.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1602.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Identificación de los materiales, elementos y equipos de los sistemas de mando de vuelo, trenes de aterrizaje y de propulsión de las aeronaves:</p>
+        <p class="normal">–	Magnitudes y sistemas de unidades físicas.</p>
+        <p class="normal">–	Componentes de los sistemas de mando de vuelo. Simbología. Materiales.</p>
+        <p class="normal">–	Componentes de los sistemas de trenes de aterrizaje y rodadura. Simbología. Materiales.</p>
+        <p class="normal">–	Elementos de los sistemas de propulsión. Simbología. Materiales.</p>
+        <p class="parrafo">b)	Montaje e instalación de sistemas de trenes de aterrizaje y de rodadura:</p>
+        <p class="normal">–	Parámetros de funcionamiento de los sistemas de trenes de aterrizaje y de rodadura:</p>
+        <p class="normal">○	Circuitos hidráulicos. </p>
+        <p class="normal">○	Actuadores de retracción, bloqueo y desbloqueo. Tipos.</p>
+        <p class="normal">○	Válvulas selectoras.</p>
+        <p class="normal">○	Tren principal y tren auxiliar.</p>
+        <p class="normal">○	Sistemas de amortiguación.</p>
+        <p class="normal">○	Sistemas de frenos: Discos. Pastillas. Bombines. Sistemas de refrigeración de frenos. Sistema antibloqueo de frenos (Antiskid).</p>
+        <p class="normal">○	Sistemas de dirección. Actuador de dirección hidráulico. Volante. Sistema de dirección por pedal.</p>
+        <p class="normal">○	Ruedas. Sistema de detección de peso en rueda (Weight-on-Wheel).</p>
+        <p class="normal">–	Técnicas de montaje de los sistemas. Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Equipos de medición y control.</p>
+        <p class="normal">–	Verificación y ajuste de los sistemas. </p>
+        <p class="normal">–	Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo">c)	Montaje e instalación de sistemas de mandos de vuelo:</p>
+        <p class="normal">–	Parámetros de funcionamiento de los sistemas de mandos de vuelo:</p>
+        <p class="normal">○	Grupo alar. Tipos. </p>
+        <p class="normal">○	Alerones. </p>
+        <p class="normal">○	Flap. </p>
+        <p class="normal">○	Slat. </p>
+        <p class="normal">○	Empenaje. Estabilizadores. Timón de dirección.</p>
+        <p class="normal">–	Winglets.</p>
+        <p class="normal">–	Técnicas de montaje de los sistemas. Equipos, útiles y herramientas.</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Equipos de medición y control.</p>
+        <p class="normal">–	Verificación y ajuste de los sistemas. </p>
+        <p class="normal">–	Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo">d)	Acople y conexionado del motor de la aeronave y las hélices:</p>
+        <p class="normal">–	Tipos de motores y funcionamiento: </p>
+        <p class="normal">○	De émbolo o pistón (explosión). </p>
+        <p class="normal">○	Radial, Lineal, Opuestos, en “V”.</p>
+        <p class="normal">○	De reacción (turbina):</p>
+        <p class="normal">•	Turborreactor o turbojet.</p>
+        <p class="normal">•	Turbofan o turboventilador.</p>
+        <p class="normal">•	Turbohélice o turbopropela.</p>
+        <p class="normal">○	Dependiendo del número de motores: Monomotor, bimotor, trimotor, tetramotor, hexamotor, entre otros.</p>
+        <p class="normal">–	Planta de potencia de la aeronave.</p>
+        <p class="normal">–	Unidad de potencia auxiliar (APU).</p>
+        <p class="normal">–	Esquemas de montaje.</p>
+        <p class="normal">–	Técnicas de acoplamiento del motor:</p>
+        <p class="normal">○	Amortiguadores de posicionamiento.</p>
+        <p class="normal">○	Equipos, útiles y herramientas.</p>
+        <p class="normal">○	Nivelación y ajuste.</p>
+        <p class="normal">○	Verificación de acoplamiento.</p>
+        <p class="normal">–	Técnicas de conexionado de los sistemas del motor:</p>
+        <p class="normal">○	Sistema de alimentación.</p>
+        <p class="normal">○	Sistema de escape.</p>
+        <p class="normal">○	Sistemas eléctricos y electrónicos del motor.</p>
+        <p class="normal">○	Sistemas mecánicos e hidráulicos del motor.</p>
+        <p class="normal">○	Equipos, útiles y herramientas.</p>
+        <p class="normal">○	Verificación de conexionado.</p>
+        <p class="normal">–	Tipos de hélices, funcionamiento, ángulos de ataque:</p>
+        <p class="normal">○	Tipos de palas. Ángulos de las palas. Velocidad y forma.</p>
+        <p class="normal">○	Cargas y fuerzas.</p>
+        <p class="normal">–	Técnicas de montaje de las hélices:</p>
+        <p class="normal">○	Equipos, útiles y herramientas.</p>
+        <p class="normal">○	Ajuste y verificación del montaje de las hélices.</p>
+        <p class="normal">–	Equipos de medición y control.</p>
+        <p class="normal">–	Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo">e)	Pruebas de verificación y pruebas funcionales de los sistemas de mandos de vuelo, trenes de aterrizaje y de propulsión:</p>
+        <p class="normal">–	Tipos de magnitudes físicas utilizadas en aeronáutica.</p>
+        <p class="normal">–	Instrumentos de medida y comprobación.</p>
+        <p class="normal">–	Normas y criterios de medición.</p>
+        <p class="normal">–	Instrucciones de manejo de instrumentos de medida y comprobación.</p>
+        <p class="normal">–	Técnicas, métodos y procedimientos de medición.</p>
+        <p class="normal">–	Mediciones de magnitudes presentes en los sistemas de las aeronaves montados. </p>
+        <p class="normal">–	Prueba funcional de estanqueidad de los sistemas y de depósitos de fluidos.</p>
+        <p class="normal">–	Pruebas funcionales de los trenes de aterrizaje:</p>
+        <p class="normal">○	Prueba de extensión/retracción.</p>
+        <p class="normal">○	Prueba de extensión en emergencia.</p>
+        <p class="normal">○	Prueba de frenos.</p>
+        <p class="normal">○	Pruebas de la unidad de dirección.</p>
+        <p class="normal">○	Pruebas de amortiguación.</p>
+        <p class="normal">–	Pruebas funcionales de los sistemas de mandos de vuelo:</p>
+        <p class="normal">○	Prueba de comprobación de recorridos.</p>
+        <p class="normal">○	Pruebas de interconexión de mandos.</p>
+        <p class="normal">○	Pruebas de extensión/retracción de Flap y Slat.</p>
+        <p class="normal">–	Pruebas funcionales del sistema de propulsión:</p>
+        <p class="normal">○	Pruebas de alimentación de combustible.</p>
+        <p class="normal">○	Pruebas de recorrido de mandos de gases.</p>
+        <p class="normal">○	Pruebas de ciclado de hélices.</p>
+        <p class="normal">○	Pruebas de la unidad FADEC.</p>
+        <p class="normal">–	Prueba funcional de comprobación de continuidad eléctrica en los elementos de los sistemas de mandos de vuelo, trenes de aterrizaje y de propulsión.</p>
+        <p class="normal">–	Normas y criterios de medición.</p>
+        <p class="normal">–	Requisitos de calidad para las pruebas funcionales de los sistemas de mandos de vuelo, trenes de aterrizaje y de propulsión.</p>
+        <p class="parrafo">f)	Normas de prevención de riesgos laborales y de protección ambiental:</p>
+        <p class="normal">–	Identificación de riesgos.</p>
+        <p class="normal">–	Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="normal">–	Prevención de riesgos laborales en las instalaciones de sistemas.</p>
+        <p class="normal">–	Factores físicos del entorno de trabajo.</p>
+        <p class="normal">–	Factores químicos del entorno de trabajo.</p>
+        <p class="normal">–	Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="normal">–	Equipos de protección: </p>
+        <p class="normal">○	Equipos de protección individual.</p>
+        <p class="normal">○	Equipos de protección colectiva.</p>
+        <p class="normal">○	Equipos de protección de las máquinas.</p>
+        <p class="normal">–	Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="normal">–	Cumplimiento de la normativa de clasificación y almacenaje de residuos.</p>
+        <p class="parrafo">
+          <strong>9. Módulo Profesional: Empresa e iniciativa emprendedora.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1603.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Iniciativa emprendedora:</p>
+        <p class="normal">–	Innovación y desarrollo económico. Principales características de la innovación en el montaje de estructuras e instalación de sistemas aeronáuticos (materiales, tecnología y organización de la producción, entre otras).</p>
+        <p class="normal">–	La cultura emprendedora como necesidad social.</p>
+        <p class="normal">–	El carácter emprendedor.</p>
+        <p class="normal">–	Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="normal">–	La colaboración entre emprendedores.</p>
+        <p class="normal">–	La actuación de las personas emprendedoras como empleadas de una pyme relacionada con el montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	La actuación de los emprendedores como empresarios en el sector del montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	El riesgo en la actividad emprendedora.</p>
+        <p class="normal">–	Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="normal">–	Objetivos personales versus objetivos empresariales.</p>
+        <p class="normal">–	Plan de empresa: la idea de negocio en el ámbito del montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Buenas prácticas de cultura emprendedora en la actividad del montaje de estructuras e instalación de sistemas aeronáuticos en el ámbito local.</p>
+        <p class="parrafo">b)	La empresa y su entorno:</p>
+        <p class="normal">–	Funciones básicas de la empresa.</p>
+        <p class="normal">–	La empresa como sistema.</p>
+        <p class="normal">–	El entorno general de la empresa.</p>
+        <p class="normal">–	Análisis del entorno general de una pyme relacionada con el montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	El entorno específico de la empresa.</p>
+        <p class="normal">–	Análisis del entorno específico de una empresa relacionada con el montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Relaciones de una pyme de montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Relaciones de una pyme de montaje de estructuras e instalación de sistemas aeronáuticos con el conjunto de la sociedad.</p>
+        <p class="normal">–	La cultura de la empresa: imagen corporativa.</p>
+        <p class="normal">–	La responsabilidad social.</p>
+        <p class="normal">–	El balance social.</p>
+        <p class="normal">–	La ética empresarial.</p>
+        <p class="normal">–	Responsabilidad social y ética de las empresas del sector del montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="parrafo">c)	Creación y puesta en marcha de una empresa:</p>
+        <p class="normal">–	Concepto de empresa.</p>
+        <p class="normal">–	Tipos de empresa.</p>
+        <p class="normal">–	La responsabilidad de los propietarios de la empresa.</p>
+        <p class="normal">–	La fiscalidad en las empresas.</p>
+        <p class="normal">–	Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="normal">–	Trámites administrativos para la constitución de una empresa.</p>
+        <p class="normal">–	Viabilidad económica y viabilidad financiera de una pyme relacionada con el montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con el montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Ayudas subvenciones e incentivos fiscales para las pymes relacionada con el montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Plan de empresa: elección de la forma jurídica, estudio de viabilidad.</p>
+        <p class="parrafo">d)	Función administrativa:</p>
+        <p class="normal">–	Concepto de contabilidad y nociones básicas.</p>
+        <p class="normal">–	Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="normal">–	La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="normal">–	Análisis de la información contable.</p>
+        <p class="normal">–	Obligaciones fiscales de las empresas.</p>
+        <p class="normal">–	Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="normal">–	Gestión administrativa de una empresa relacionada con el montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="parrafo">
+          <strong>10.	 Módulo Profesional: Formación y orientación laboral.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1604.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="parrafo">a)	Búsqueda activa de empleo:</p>
+        <p class="normal">–	Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico en montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="normal">–	Identificación de itinerarios formativos relacionados con el técnico en montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="normal">–	Definición y análisis del sector profesional del título de técnico en montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Planificación de la propia carrera.</p>
+        <p class="normal">–	Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="normal">–	Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="normal">–	Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="normal">–	Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="normal">–	Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="normal">–	Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="normal">–	El proceso de toma de decisiones.</p>
+        <p class="normal">–	Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo">b)	Gestión del conflicto y equipos de trabajo:</p>
+        <p class="normal">–	Métodos para la resolución o supresión del conflicto. Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="normal">–	Clases de equipos en el sector del montaje de estructuras e instalación de sistemas aeronáuticos, según las funciones que desempeñan.</p>
+        <p class="normal">–	Análisis de la formación de los equipos de trabajo.</p>
+        <p class="normal">–	Características de un equipo de trabajo eficaz.</p>
+        <p class="normal">–	La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="normal">–	Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="normal">–	Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo">c)	Contrato de trabajo:</p>
+        <p class="normal">–	El derecho del trabajo.</p>
+        <p class="normal">–	Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="normal">–	Análisis de la relación laboral individual.</p>
+        <p class="normal">–	Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="normal">–	Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="normal">–	Derechos y deberes derivados de la relación laboral.</p>
+        <p class="normal">–	Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="normal">–	Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="normal">–	Representación de los trabajadores.</p>
+        <p class="normal">–	Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="normal">–	Análisis de un convenio colectivo aplicable al ámbito profesional del técnico en montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Conflictos colectivos de trabajo.</p>
+        <p class="normal">–	Nuevos entornos de organización del trabajo: subcontratación, teletrabajo, entre otros.</p>
+        <p class="normal">–	Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales, entre otros.</p>
+        <p class="parrafo">d)	Seguridad Social, empleo y desempleo:</p>
+        <p class="normal">–	El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="normal">–	Estructura del sistema de la Seguridad Social.</p>
+        <p class="normal">–	Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="normal">–	La acción protectora de la Seguridad Social.</p>
+        <p class="normal">–	Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="normal">–	Concepto y situaciones protegibles por desempleo.</p>
+        <p class="normal">–	Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo">e)	Evaluación de riesgos profesionales:</p>
+        <p class="normal">–	Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="normal">–	Valoración de la relación entre trabajo y salud.</p>
+        <p class="normal">–	Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="normal">–	El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="normal">–	La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="normal">–	Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="normal">–	Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="normal">–	Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="normal">–	Riesgos específicos en el sector del montaje de estructuras e instalación de sistemas aeronáuticos.</p>
+        <p class="normal">–	Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo">f)	Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="normal">–	Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="normal">–	Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="normal">–	Gestión de la prevención en la empresa.</p>
+        <p class="normal">–	Representación de los trabajadores en materia preventiva.</p>
+        <p class="normal">–	Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="normal">–	Planificación de la prevención en la empresa.</p>
+        <p class="normal">–	Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="normal">–	Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo">g)	Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="normal">–	Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="normal">–	Protocolo de actuación ante una situación de emergencia. </p>
+        <p class="normal">–	Primeros auxilios. </p>
+        <p class="normal">–	Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="normal">–	Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo">
+          <strong>Módulo Profesional: Formación en centros de trabajo.</strong>
+        </p>
+        <p class="parrafo">
+          <strong>Código: 1605.</strong>
+        </p>
+        <p class="normal">
+          <strong>Contenidos:</strong>
+        </p>
+        <p class="pa11">a)	Identificación de la estructura y organización empresarial:</p>
+        <p class="normal">–	Estructura y organización empresarial del sector de montaje de estructuras y de sistemas aeronáuticos.</p>
+        <p class="normal">–	Actividad de la empresa y su ubicación en el sector de fabricación de aeronaves.</p>
+        <p class="normal">–	Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="normal">–	Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="normal">–	Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="normal">–	Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="normal">–	Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="normal">–	Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="pa11">b)	Aplicación de hábitos éticos y laborales:</p>
+        <p class="normal">–	Actitudes personales: empatía, puntualidad.</p>
+        <p class="normal">–	Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="normal">–	Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="normal">–	Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="normal">–	Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="normal">–	Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="pa11">c)	Realización del montaje de elementos y/o conjuntos de la estructura de la aeronave:</p>
+        <p class="normal">–	Selección e interpretación de la documentación técnica y la hoja de producción.</p>
+        <p class="normal">–	Selección y preparación de los equipos, útiles y herramientas.</p>
+        <p class="normal">–	Realización de las operaciones de mecanizado y preparación de panelería, elementos y conjuntos.</p>
+        <p class="normal">–	Realización del replanteo, nivelación, alineación e interconexión de elementos y conjuntos.</p>
+        <p class="normal">–	Aplicación de productos de protección y sellado.</p>
+        <p class="normal">–	Montaje de elementos, paneles y tabiquería.</p>
+        <p class="normal">–	Verificación de que el montaje de los elementos y conjuntos se ha realizado con la calidad requerida.</p>
+        <p class="normal">–	Utilización de los equipos de protección personal en el desarrollo de las operaciones.</p>
+        <p class="normal">–	Realización de los procesos cumpliendo la normativa de impacto ambiental.</p>
+        <p class="normal">–	Cumplimentación y entrega de la documentación estipulada.</p>
+        <p class="pa11">d)	Montaje e instalación de sistemas eléctricos y electrónicos:</p>
+        <p class="normal">–	Interpretación de los planos de montaje, esquemas y órdenes de producción </p>
+        <p class="normal">–	Selección de las herramientas, instalaciones, equipos y materiales. </p>
+        <p class="normal">–	Realización de las instalaciones de los circuitos eléctricos y electrónicos.</p>
+        <p class="normal">–	Montaje de terminales y conectores.</p>
+        <p class="normal">–	Ensamblado y montaje de mazos.</p>
+        <p class="normal">–	Efectuar la puesta a tierra de las pantallas.</p>
+        <p class="normal">–	Montaje de módulos y armarios de control eléctrico y electrónico.</p>
+        <p class="normal">–	Aplicación de productos de protección y sellado.</p>
+        <p class="normal">–	Montaje, fijación y conexionado de elementos y equipos eléctricos y electrónicos. </p>
+        <p class="normal">–	Realización de las pruebas funcionales.</p>
+        <p class="normal">–	Aplicar la normativa de seguridad personal en la realización de los procesos.</p>
+        <p class="pa11">e)	Montaje de los sistemas de mandos de vuelo, trenes de aterrizaje y propulsión de la aeronave:</p>
+        <p class="normal">–	Interpretación de los planos de montaje, esquemas y órdenes de producción. </p>
+        <p class="normal">–	Selección de las herramientas, equipos, elementos y materiales. </p>
+        <p class="normal">–	Preparación de los alojamientos y puntos de anclaje en la estructura.</p>
+        <p class="normal">–	Montaje de los elementos y equipos de los sistemas de mandos de vuelo, trenes de aterrizaje y propulsión.</p>
+        <p class="normal">–	Realizar las conexiones de los elementos mecánicos.</p>
+        <p class="normal">–	Aplicación de los pares de apriete y torcométricos.</p>
+        <p class="normal">–	Ajustar los parámetros de montaje.</p>
+        <p class="normal">–	Verificación del montaje y conexionado de los sistemas mecánicos.</p>
+        <p class="normal">–	Realización de las pruebas estáticas y dinámicas de los sistemas.</p>
+        <p class="normal">–	Ajuste del valor de los parámetros obtenidos en las pruebas estáticas y dinámicas.</p>
+        <p class="normal">–	Realización de las operaciones con la calidad implícita en los procesos y en la normativa aeronáutica.</p>
+        <p class="normal">–	Cumplimentación y entrega de la documentación estipulada.</p>
+        <p class="pa11">f)	Montaje de los sistemas de aviónica, distribución eléctrica y telecomunicaciones de la aeronave:</p>
+        <p class="normal">–	Selección e interpretación de los planos de montaje, esquemas y órdenes de producción.</p>
+        <p class="normal">–	Selección de las herramientas, equipos, elementos y materiales. </p>
+        <p class="normal">–	Aplicación de productos anticorrosivos y de aislamiento. </p>
+        <p class="normal">–	Montaje de equipos, elementos y accesorios.</p>
+        <p class="normal">–	Realización del conexionado de los elementos, conjuntos y sistemas.</p>
+        <p class="normal">–	Ajuste de los parámetros de la fase de montaje.</p>
+        <p class="normal">–	Medidas de parámetros eléctricos y electrónicos.</p>
+        <p class="normal">–	Ajuste de parámetros eléctricos y electrónicos.</p>
+        <p class="normal">–	Realización de las pruebas funcionales de los sistemas y operaciones de verificación.</p>
+        <p class="normal">–	Ejecución de las medidas de protección de los equipos.</p>
+        <p class="normal">–	Cumplimiento de la normativa de prevención de riesgos laborales y de impacto ambiental.</p>
+        <p class="pa11">g)	Monta e instala los sistemas de fluidos y mecánicos de la aeronave:</p>
+        <p class="normal">–	Selección e interpretación de los planos de montaje, esquemas y órdenes de producción de los sistemas de fluidos de combustible, oxígeno, antihielo, presurización, antiincendios, y de los mecánicos de puertas, rampa y portalón.</p>
+        <p class="normal">–	Selección de las herramientas, equipos, elementos y materiales.</p>
+        <p class="normal">–	Montaje de tuberías y canalizaciones.</p>
+        <p class="normal">–	Conexionado de tuberías y canalizaciones.</p>
+        <p class="normal">–	Cargar los fluidos de los distintos circuitos.</p>
+        <p class="normal">–	Montaje de equipos y sistemas mecánicos realizando el conexionado de los diferentes elementos.</p>
+        <p class="normal">–	Comprobación, medida de parámetros y ajuste de los mismos en los sistemas montados.</p>
+        <p class="normal">–	Verificación del correcto montaje y conexionado de los sistemas de fluidos y mecánicos.</p>
+        <p class="normal">–	Realización de las pruebas estáticas y dinámicas de los sistemas.</p>
+        <p class="normal">–	Relacionar el valor de los parámetros obtenidos en las pruebas con los especificados. </p>
+        <p class="normal">–	Utilización de los equipos de protección personal en el desarrollo de las operaciones.</p>
+        <p class="normal">–	Verificar que el montaje de los elementos y equipos de los sistemas de fluidos se ha realizado con la calidad requerida.</p>
+        <p class="pa11">h)	Realización de la protección y pintado de elementos y de la aeronave:</p>
+        <p class="normal">–	Interpretación de la documentación técnica identificando los tratamientos a aplicar, las zonas a proteger y los procedimientos a desarrollar.</p>
+        <p class="normal">–	Selección de los equipos, útiles, herramientas y productos de decapado, limpieza y pintado.</p>
+        <p class="normal">–	Sujeción, protección y puesta a tierra de la aeronave.</p>
+        <p class="normal">–	Ejecución de la limpieza, pretratamiento y/o decapado de los elementos.</p>
+        <p class="normal">–	Realización del enmascarado de las zonas a proteger.</p>
+        <p class="normal">–	Preparación de los productos a aplicar.</p>
+        <p class="normal">–	Puesta en servicio de los equipos e instalaciones para la realización de los procesos.</p>
+        <p class="normal">–	Aplicación de productos de protección y anclaje cumpliendo la normativa aeronáutica.</p>
+        <p class="normal">–	Realización del pintado de elementos de la aeronave utilizando medios aerográficos y electroestáticos.</p>
+        <p class="normal">–	Secado y curado de los productos aplicado utilizando los medios de secado estipulados.</p>
+        <p class="normal">–	Aplicación de los criterios de seguridad personal, material, y de impacto ambiental contenida en el plan de prevención de la empresa.</p>
+        <p class="normal">–	Realización de las actividades de trabajo con la calidad requerida y cumpliendo la normativa aeronáutica.</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO II</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>Secuenciación y distribución horaria semanal de los módulos profesionales</strong>
+        </h5>
+        <p class="centro_cursiva">
+          <em>Ciclo Formativo de Grado Medio: Montaje de estructuras e instalación de sistemas aeronáuticos</em>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Módulo profesional</strong></p>
+          </th>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Duración</strong></p>
+            <p class="cabeza_tabla"><strong>(horas)</strong></p>
+          </th>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Primer curso</strong></p>
+            <p class="cabeza_tabla"><strong>(h/semana)</strong></p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla"><strong>Segundo curso</strong></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>2 trimestres (h/semana)</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>1 trimestre</strong></p>
+            <p class="cabeza_tabla"><strong>(horas)</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">0260. Mecanizado básico (2).</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">90</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">3</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">0801. Montaje estructural aeronáutico.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">200</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">6</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1444. Instalaciones eléctricas y electrónicas</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">230</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">7</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1445. Preparación y sellado de superficies.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">90</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">3</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1599. Sistemas mecánicos y de fluidos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">260</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">8</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1604. Formación y orientación laboral.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">90</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">3</p>
+          </td>
+          <td/>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1600. Protección y pintado de aeronaves.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">170</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">8</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1601. Sistemas de distribución de corriente, telecomunicaciones y aviónica.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">190</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">9</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1602. Sistemas de mandos de vuelo, trenes de aterrizaje y de propulsión.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">220</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">10</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1603. Empresa e iniciativa emprendedora.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">60</p>
+          </td>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">3</p>
+          </td>
+          <td/>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">1605 Formación en centros de trabajo.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">400</p>
+          </td>
+          <td/>
+          <td/>
+          <td>
+            <p class="cuerpo_tabla_centro">400</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq"> Total en el ciclo formativo</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">2000</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">30</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">30</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">400</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="cita">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">
+          <strong>ANEXO III</strong>
+        </h5>
+        <h5 class="anexo_tit">
+          <strong>Espacios y equipamientos mínimos</strong>
+        </h5>
+        <p class="parrafo_2">
+          <strong>Espacios:</strong>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th rowspan="2">
+            <p class="cabeza_tabla"><strong>Espacio formativo</strong></p>
+          </th>
+          <th colspan="2">
+            <p class="cabeza_tabla"><strong>Superficie m²</strong></p>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>30 alumnos</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>20 alumnos</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">60</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">40</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de mecanizado y montaje estructural.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">150</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">100</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de sellado, protección y pintura.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">150</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">100</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de sistemas eléctricos y neumohidráulicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">90</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">60</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de montaje de sistemas aeronáuticos y pruebas funcionales.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">240</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_centro">160</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo">
+          <strong>Equipamientos mínimos:</strong>
+        </p>
+        <table class="tabla_b_sica">
+      <colgroup>
+        <col/>
+        <col/>
+      </colgroup>
+      <thead>
+        <tr>
+          <th>
+            <p class="cabeza_tabla"><strong>Espacio formativo</strong></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla"><strong>Equipamiento</strong></p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Ordenadores instalados en red.</p>
+            <p class="cuerpo_tabla_izq">Conexión a Internet.</p>
+            <p class="cuerpo_tabla_izq">Medios audiovisuales.</p>
+            <p class="cuerpo_tabla_izq">Programas informáticos específicos del ciclo formativo.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de mecanizado y montaje estructural.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Electroesmeriladora-doble.</p>
+            <p class="cuerpo_tabla_izq">Taladro de columna.</p>
+            <p class="cuerpo_tabla_izq">Juego de machos y terrajas.</p>
+            <p class="cuerpo_tabla_izq">Bancos de trabajo con tornillo de banco.</p>
+            <p class="cuerpo_tabla_izq">Banco de aspiración móviles.</p>
+            <p class="cuerpo_tabla_izq">Herramientas específicas para avellanado.</p>
+            <p class="cuerpo_tabla_izq">Juegos de herramientas para mecanizado y montaje.</p>
+            <p class="cuerpo_tabla_izq">Elementos para garantizar la perpendicularidad.</p>
+            <p class="cuerpo_tabla_izq">Cizalla eléctrica o manual.</p>
+            <p class="cuerpo_tabla_izq">Equipo de metrología y comprobación.</p>
+            <p class="cuerpo_tabla_izq">Mármol de trazar.</p>
+            <p class="cuerpo_tabla_izq">Sierra eléctrica de cinta.</p>
+            <p class="cuerpo_tabla_izq">Juego de extractor de espárragos.</p>
+            <p class="cuerpo_tabla_izq">Juego de reparación de roscas.</p>
+            <p class="cuerpo_tabla_izq">Máquinas neumáticas manuales y semiautomáticas (taladro de pistola, amoladora, remachadora, aprieta-pinzas, entre otras).</p>
+            <p class="cuerpo_tabla_izq">Equipo de «Cold Working» para el trabajo en frío.</p>
+            <p class="cuerpo_tabla_izq">Soldadores para soldadura blanda.</p>
+            <p class="cuerpo_tabla_izq">Aspiración centralizada con filtros de partículas.</p>
+            <p class="cuerpo_tabla_izq">Instalación de aire comprimido y compresor.</p>
+            <p class="cuerpo_tabla_izq">Armario de almacenaje de productos peligrosos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de sellado, protección y pintura.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Cabina de pintado y secado.</p>
+            <p class="cuerpo_tabla_izq">Plano aspirante.</p>
+            <p class="cuerpo_tabla_izq">Equipo de secado por infrarrojos onda corta.</p>
+            <p class="cuerpo_tabla_izq">Mezclador mecánico de sellantes.</p>
+            <p class="cuerpo_tabla_izq">Mezclador de cartuchos.</p>
+            <p class="cuerpo_tabla_izq">Pistolas para sellado normal y de inyección.</p>
+            <p class="cuerpo_tabla_izq">Cartuchos y boquillas para la contención y aplicación del sellante.</p>
+            <p class="cuerpo_tabla_izq">Carro con equipo de enmascarado.</p>
+            <p class="cuerpo_tabla_izq">Lavadora de pistolas (disolvente y agua).</p>
+            <p class="cuerpo_tabla_izq">Medidor de espesores para pintura.</p>
+            <p class="cuerpo_tabla_izq">Copas para medir viscosidad DIN, FORD.</p>
+            <p class="cuerpo_tabla_izq">Pistolas aerográfica convencional de succión y de gravedad.</p>
+            <p class="cuerpo_tabla_izq">Pistola aerográfica híbrida de succión y de gravedad.</p>
+            <p class="cuerpo_tabla_izq">Pistola aerográfica HVLP de succión y de gravedad.</p>
+            <p class="cuerpo_tabla_izq">Pistola aerográfica para aparejo de succión y de gravedad.</p>
+            <p class="cuerpo_tabla_izq">Pistola aerográfica para retoques.</p>
+            <p class="cuerpo_tabla_izq">Lijadora roto excéntrica neumática.</p>
+            <p class="cuerpo_tabla_izq">Lijadora orbital neumática.</p>
+            <p class="cuerpo_tabla_izq">Lijadora roto-orbital neumática.</p>
+            <p class="cuerpo_tabla_izq">Aspiradores portátiles.</p>
+            <p class="cuerpo_tabla_izq">Brazo de aspiración.</p>
+            <p class="cuerpo_tabla_izq">Juego de herramientas pintor.</p>
+            <p class="cuerpo_tabla_izq">Compresor rotativo.</p>
+            <p class="cuerpo_tabla_izq">Equipo de extracción de polvo portátil.</p>
+            <p class="cuerpo_tabla_izq">Lava ojos de emergencia.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de sistemas eléctricos y neumohidráulicos.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Bancos de trabajo y tornillos de bancos.</p>
+            <p class="cuerpo_tabla_izq">Banco de pruebas de componentes eléctricos.</p>
+            <p class="cuerpo_tabla_izq">Osciloscopio digital.</p>
+            <p class="cuerpo_tabla_izq">Generador de funciones.</p>
+            <p class="cuerpo_tabla_izq">Fuentes de alimentación variable.</p>
+            <p class="cuerpo_tabla_izq">Equipos didácticos de electricidad y electrónica con componentes.</p>
+            <p class="cuerpo_tabla_izq">Voltímetro-amperímetro con reóstato.</p>
+            <p class="cuerpo_tabla_izq">Pinza amperimétrica.</p>
+            <p class="cuerpo_tabla_izq">Cargador de baterías.</p>
+            <p class="cuerpo_tabla_izq">Comprobador de baterías.</p>
+            <p class="cuerpo_tabla_izq">Maqueta de instalación eléctrica.</p>
+            <p class="cuerpo_tabla_izq">Panel simulador de sistemas de distribución de corriente.</p>
+            <p class="cuerpo_tabla_izq">Panel simulador de sistemas de telecomunicaciones.</p>
+            <p class="cuerpo_tabla_izq">Panel simulador de sistemas de aviónica.</p>
+            <p class="cuerpo_tabla_izq">Maqueta de instalación de componentes neumohidráulicos.</p>
+            <p class="cuerpo_tabla_izq">Panel simulador de sistemas de mandos de vuelo.</p>
+            <p class="cuerpo_tabla_izq">Panel simulador de sistemas trenes de aterrizaje.</p>
+            <p class="cuerpo_tabla_izq">Entrenadores neumática/hidráulica con componentes.</p>
+            <p class="cuerpo_tabla_izq">Manómetros neumáticos e hidráulicos.</p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p class="cuerpo_tabla_izq">Taller de montaje de sistemas aeronáuticos y pruebas funcionales.</p>
+          </td>
+          <td>
+            <p class="cuerpo_tabla_izq">Herramientas para la instalación de los equipos y conducciones de la aeronave.</p>
+            <p class="cuerpo_tabla_izq">Medios de engrase manuales.</p>
+            <p class="cuerpo_tabla_izq">Herramientas para el frenado de componentes.</p>
+            <p class="cuerpo_tabla_izq">Eslingas y medios de izado y posicionado.</p>
+            <p class="cuerpo_tabla_izq">Plantillas de reglaje.</p>
+            <p class="cuerpo_tabla_izq">Aparatos de medida eléctricas.</p>
+            <p class="cuerpo_tabla_izq">Aparatos de medida de presión.</p>
+            <p class="cuerpo_tabla_izq">Aparatos de medida dimensional (lineal y angular).</p>
+            <p class="cuerpo_tabla_izq">Aparatos de medida de tensión de cables de acero.</p>
+            <p class="cuerpo_tabla_izq">Actuadores neumáticos e hidráulicos.</p>
+            <p class="cuerpo_tabla_izq">Sistemas servoneumáticos de posicionamiento.</p>
+            <p class="cuerpo_tabla_izq">Actuadores electromecánicos.</p>
+            <p class="cuerpo_tabla_izq">Motores y controladores.</p>
+            <p class="cuerpo_tabla_izq">Sistemas de manipulación.</p>
+            <p class="cuerpo_tabla_izq">Sensores.</p>
+            <p class="cuerpo_tabla_izq">Maqueta de montaje de los sistemas de distribución de corriente.</p>
+            <p class="cuerpo_tabla_izq">Maqueta de montaje de los sistemas de telecomunicaciones.</p>
+            <p class="cuerpo_tabla_izq">Maqueta de montaje de los sistemas de aviónica.</p>
+            <p class="cuerpo_tabla_izq">Maqueta de montaje de los sistemas de mandos de vuelo.</p>
+            <p class="cuerpo_tabla_izq">Maqueta de montaje de los sistemas de trenes de aterrizaje.</p>
+            <p class="cuerpo_tabla_izq">Bancos de pruebas.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 11/12/2019</li>
+  <li>Fecha de publicación: 18/12/2019</li>
+  <li>Fecha de entrada en vigor: 19/12/2019</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 74/2018, de 19 de febrero (Ref. <a href="/buscar/doc.php?id=BOE-A-2018-2329">BOE-A-2018-2329</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Aeronaves</li>
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Construcciones</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

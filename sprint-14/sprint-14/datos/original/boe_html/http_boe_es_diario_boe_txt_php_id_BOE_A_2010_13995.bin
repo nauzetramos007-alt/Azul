@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2010-13995 Real Decreto 1126/2010, de 10 de septiembre, por el que se modifica el Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa y se fijan sus enseñanzas mínimas." />
+    <title>BOE-A-2010-13995 Real Decreto 1126/2010, de 10 de septiembre, por el que se modifica el Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa y se fijan sus enseñanzas mínimas.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-13995"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-13995" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#date_document" content="2010-09-10" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#number" content="1126" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1627"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3926"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-13995" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2010-09-10" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#number" content="1126" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1627"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3926"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 1126/2010, de 10 de septiembre, por el que se modifica el Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa y se fijan sus enseñanzas mínimas." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2010-09-11" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2010/09/10/1126/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2010-13995" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2010-13995" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2010-13995" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2010-13995" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2010-13995" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2010-13995" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2010-13995" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2010-13995</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-13994"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-13996"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2010-13995</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 1126/2010, de 10 de septiembre, por el que se modifica el Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa y se fijan sus enseñanzas mínimas.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 221, de 11 de septiembre de 2010, páginas 77602 a 77607 (6 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2010-13995</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2010/09/10/1126" title="Permalink ELI">https://www.boe.es/eli/es/rd/2010/09/10/1126</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2010/09/11/pdfs/BOE-A-2010-13995.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2010-13995" href="/diario_boe/epub.php?id=BOE-A-2010-13995">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2010-13995">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 39.6 que el Gobierno, previa consulta a las comunidades autónomas, establecerá las titulaciones correspondientes a los estudios de formación profesional, así como los aspectos básicos del currículo de cada una de ellas.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.1 que la Administración General del Estado, de conformidad con lo dispuesto en el artículo 149.1.30.ª y 7.ª de la Constitución y previa consulta al Consejo General de la Formación Profesional, determinará los títulos y los certificados de profesionalidad, que constituirán las ofertas de formación profesional referidas al Catálogo Nacional de Cualificaciones Profesionales.</p>
+        <p class="parrafo">El Real Decreto 1538/2006, de 15 de diciembre, ha establecido la ordenación general de la formación profesional del sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">El Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa y se fijan sus enseñanzas mínimas establece en la disposición final segunda que «Las Administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2010/2011».</p>
+        <p class="parrafo">El citado título sustituye al establecido por Real Decreto 1662/1994, de 22 de julio, en desarrollo de la Ley Orgánica General del Sistema Educativo, de 3 de octubre de 1990.</p>
+        <p class="parrafo">El título establecido por Real Decreto 1662/1994, de 22 de julio, tiene una duración de mil trescientas horas lectivas incluida la formación en centros de trabajo y está implantado en más del sesenta y cuatro por ciento de los centros que imparten enseñanzas de formación profesional con más de cuarenta y siete mil alumnos, lo que supone un porcentaje superior al veinte por ciento de todos los alumnos matriculados en ciclos formativos de grado medio. El nuevo título establecido por Real Decreto 1631/2009, de 30 de octubre, incrementa las horas de formación hasta dos mil horas lectivas.</p>
+        <p class="parrafo">Todo ello, aconseja retrasar un año la implantación de este ciclo formativo para que se pueda, por parte de las diferentes administraciones educativas, realizar una planificación general de estas enseñanzas que reordene la oferta de las mismas y contemple las distintas modalidades de enseñanza, con el fin de conseguir una mejor respuesta a las expectativas de los ciudadanos, una optimización de los recursos y la satisfacción de las demandas del sector productivo.</p>
+        <p class="parrafo">No obstante, aquellas comunidades autónomas que lo deseen podrán anticipar su implantación al curso 2010-2011.</p>
+        <p class="parrafo">En el proceso de elaboración de este real decreto han sido consultadas las comunidades autónomas en el seno de la Conferencia Sectorial de Educación y han emitido informe la Comisión General de Educación de la Conferencia de Educación, el Consejo General de la Formación Profesional y el Consejo Escolar del Estado.</p>
+        <p class="parrafo">En su virtud, a propuesta del Ministro de Educación, y previa deliberación del Consejo de Ministros en su reunión del día 10 de septiembre de 2010,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="articulo">Artículo único. Modificación del Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa y se fijan sus enseñanzas mínimas.</h5>
+        <p class="parrafo">1. En el capítulo III, artículo 10, queda modificado el código del módulo profesional 0444. Inglés por 0156. Inglés.</p>
+        <p class="parrafo">2. La disposición final primera queda modificada de la siguiente forma:</p>
+        <p class="sangrado_articulo">«Disposición final primera. Título competencial.</p>
+        <p class="sangrado_2">El presente real decreto tiene carácter de norma básica al amparo de las competencias que atribuye al Estado el artículo 149.1. 1.ª y 30.ª de la Constitución. Se exceptúa de norma básica la disposición transitoria única punto 2.»</p>
+        <p class="parrafo_2">3. La disposición final segunda queda redactada en los siguientes términos:</p>
+        <p class="sangrado_articulo">«Disposición final segunda. Implantación del nuevo currículo.</p>
+        <p class="sangrado_2">Las Administraciones educativas implantarán el nuevo currículo de estas enseñanzas en el curso escolar 2011/2012. No obstante, podrán anticipar al año académico 2010/2011 la implantación de este ciclo formativo.»</p>
+        <p class="parrafo_2">4. En el anexo I, Módulos profesionales, se sustituye el módulo profesional: Inglés. Código: 0444, por el módulo profesional: Inglés. Código:0156 establecido en el anexo de este real decreto.</p>
+        <p class="parrafo">5. En los anexos III A), III C), V A) y V B) donde dice: «0444. Inglés», debe decir: «0156. Inglés».</p>
+        <h5 class="articulo">Disposición final única. Entrada en vigor.</h5>
+        <p class="parrafo">El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Dado en Madrid, el 10 de septiembre de 2010.</p>
+        <p class="firma_rey">JUAN CARLOS R.</p>
+        <p class="firma_ministro">El Ministro de Educación,</p>
+        <p class="firma_ministro">ÁNGEL GABILONDO PUJOL</p>
+        <h5 class="anexo_num">ANEXO</h5>
+        <h5 class="anexo_tit">Módulo Profesional: Inglés. Código: 0156</h5>
+        <p class="centro_cursiva">Resultados de aprendizaje y criterios de evaluación</p>
+        <p class="parrafo">1. Reconoce información profesional y cotidiana contenida en discursos orales emitidos en lengua estándar, analizando el contenido global del mensaje y relacionándolo con los recursos lingüísticos correspondientes.</p>
+        <p class="parrafo_2">a) Se ha situado el mensaje en su contexto.</p>
+        <p class="parrafo">b) Se ha identificado la idea principal del mensaje.</p>
+        <p class="parrafo">c) Se ha reconocido la finalidad del mensaje directo, telefónico o por otro medio auditivo.</p>
+        <p class="parrafo">d) Se ha extraído información específica en mensajes relacionados con aspectos cotidianos de la vida profesional y cotidiana.</p>
+        <p class="parrafo">e) Se han secuenciado los elementos constituyentes del mensaje.</p>
+        <p class="parrafo">f) Se han identificado las ideas principales de un discurso sobre temas conocidos, transmitidos por los medios de comunicación y emitidos en lengua estándar y articulado con claridad.</p>
+        <p class="parrafo">g) Se han reconocido las instrucciones orales y se han seguido las indicaciones.</p>
+        <p class="parrafo">h) Se ha tomado conciencia de la importancia de comprender globalmente un mensaje, sin entender todos y cada uno de los elementos del mismo.</p>
+        <p class="parrafo_2">2. Interpreta información profesional contenida en textos escritos, analizando de forma comprensiva sus contenidos.</p>
+        <p class="parrafo_2">a) Se han seleccionado los materiales de consulta y diccionarios.</p>
+        <p class="parrafo">b) Se ha leído de forma comprensiva textos sencillos.</p>
+        <p class="parrafo">c) Se ha interpretado el contenido global del mensaje.</p>
+        <p class="parrafo">d) Se ha relacionado el texto con el ámbito del área profesional a que se refiere.</p>
+        <p class="parrafo">e) Se ha identificado la terminología utilizada.</p>
+        <p class="parrafo">f) Se han realizado traducciones de textos sencillos utilizando material de apoyo en caso necesario.</p>
+        <p class="parrafo">g) Se ha interpretado el mensaje recibido a través de soportes telemáticos: e-mail, fax, etc.</p>
+        <p class="parrafo_2">3. Emite mensajes orales claros y bien estructurados, participando como agente activo en conversaciones profesionales.</p>
+        <p class="parrafo_2">a) Se han identificado los registros utilizados para la emisión del mensaje.</p>
+        <p class="parrafo">b) Se ha comunicado utilizando fórmulas, nexos de unión y estrategias de interacción.</p>
+        <p class="parrafo">c) Se han utilizado normas de protocolo en presentaciones.</p>
+        <p class="parrafo">d) Se han descrito hechos breves e imprevistos relacionados con su profesión.</p>
+        <p class="parrafo">e) Se ha utilizado correctamente la terminología de la profesión.</p>
+        <p class="parrafo">f) Se han expresado sentimientos, ideas u opiniones.</p>
+        <p class="parrafo">g) Se han enumerado las actividades de la tarea profesional.</p>
+        <p class="parrafo">h) Se ha descrito y secuenciado un proceso de trabajo de su competencia.</p>
+        <p class="parrafo">i) Se ha justificado la aceptación o no de propuestas realizadas.</p>
+        <p class="parrafo">j) Se ha argumentado la elección de una determinada opción o procedimiento de trabajo elegido.</p>
+        <p class="parrafo">k) Se ha solicitado la reformulación del discurso o parte del mismo cuando se ha considerado necesario.</p>
+        <p class="parrafo_2">4. Elabora textos sencillos, relacionando reglas gramaticales con el propósito del mismo.</p>
+        <p class="parrafo_2">a) Se han redactado textos breves relacionados con aspectos cotidianos y/ o profesionales.</p>
+        <p class="parrafo">b) Se ha organizado la información de manera coherente y cohesionada.</p>
+        <p class="parrafo">c) Se han realizado resúmenes de textos relacionados con su entorno profesional.</p>
+        <p class="parrafo">d) Se han cumplimentado documentación específica de su campo profesional.</p>
+        <p class="parrafo">e) Se han aplicado las fórmulas establecidas y el vocabulario específico en la cumplimentación de documentos.</p>
+        <p class="parrafo">f) Se han resumido las ideas principales de informaciones dadas, utilizando sus propios recursos lingüísticos.</p>
+        <p class="parrafo">g) Se han utilizado las fórmulas de cortesía propias del documento que se ha de elaborar.</p>
+        <p class="parrafo_2">5. Aplica actitudes y comportamientos profesionales en situaciones de comunicación, describiendo las relaciones típicas características del país de la lengua extranjera.</p>
+        <p class="parrafo_2">a) Se han definido los rasgos más significativos de las costumbres y usos de la comunidad donde se habla la lengua extranjera.</p>
+        <p class="parrafo">b) Se han descrito los protocolos y normas de relación social propios del país.</p>
+        <p class="parrafo">c) Se han identificado los valores y creencias propios de la comunidad donde se habla la lengua extranjera.</p>
+        <p class="parrafo">d) Se ha identificado los aspectos socio profesionales propios de l área profesional, en cualquier tipo de texto.</p>
+        <p class="parrafo">e) Se han aplicado los protocolos y normas de relación social propios del país de la lengua extranjera.</p>
+        <p class="parrafo_2">Duración: 90 horas.</p>
+        <p class="centro_cursiva">Contenidos básicos</p>
+        <p class="parrafo">Análisis de mensajes orales:</p>
+        <p class="parrafo_2">Comprensión de mensajes profesionales y cotidianos:</p>
+        <p class="parrafo_2">Mensajes directos, telefónicos y grabados.</p>
+        <p class="parrafo">Terminología específica del área profesional.</p>
+        <p class="parrafo">Ideas principales y secundarias.</p>
+        <p class="parrafo">Recursos gramaticales: tiempos verbales, preposiciones, locuciones, expresión de la condición y duda, uso de la voz pasiva, oraciones de relativo y estilo indirecto.</p>
+        <p class="parrafo">Otros recursos lingüísticos.: gustos y preferencias, sugerencias, argumentaciones, instrucciones.</p>
+        <p class="parrafo">Diferentes acentos de lengua oral.</p>
+        <p class="parrafo_2">Interpretación de mensajes escritos:</p>
+        <p class="parrafo_2">Comprensión de mensajes, textos, artículos básicos profesionales y cotidianos:</p>
+        <p class="parrafo_2">Soportes telemáticos: fax, e-mail, y burofax, entre otros.</p>
+        <p class="parrafo">Terminología específica del área profesional.</p>
+        <p class="parrafo">Idea principal e ideas secundarias.</p>
+        <p class="parrafo">Recursos gramaticales: tiempos verbales, preposiciones, uso de la voz pasiva, oraciones de relativo y estilo indirecto.</p>
+        <p class="parrafo_2">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad y resultado.</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad y simultaneidad.</p>
+        <p class="parrafo_2">Producción de mensajes orales:</p>
+        <p class="parrafo_2">Registros utilizados en la emisión de mensajes orales.</p>
+        <p class="parrafo">Terminología específica del área profesional.</p>
+        <p class="parrafo">Recursos gramaticales: tiempos verbales, preposiciones, locuciones, expresión de la condición y duda, uso de la voz pasiva, oraciones de relativo y estilo indirecto.</p>
+        <p class="parrafo">Otros recursos lingüísticos. Gustos y preferencias, sugerencias, argumentaciones e instrucciones.</p>
+        <p class="parrafo">Fonética. Sonidos y fonemas vocálicos y sus combinaciones y sonidos y fonemas consonánticos y sus agrupaciones.</p>
+        <p class="parrafo">Marcadores lingüísticos de relaciones sociales, normas de cortesía y diferencias de registro.</p>
+        <p class="parrafo">Mantenimiento y seguimiento del discurso oral:</p>
+        <p class="parrafo_2">Toma, mantenimiento y cesión del turno de palabra.</p>
+        <p class="parrafo">Apoyo, demostración de entendimiento, petición de aclaración, etc.</p>
+        <p class="parrafo">Entonación como recurso de cohesión del texto oral: uso de los patrones de entonación.</p>
+        <p class="parrafo_2">Emisión de textos escritos:</p>
+        <p class="parrafo_2">Expresión y cumplimentación de mensajes y textos profesionales y cotidianos.</p>
+        <p class="parrafo_2">Currículum vítae y soportes telemáticos: fax, e-mail, y burofax, entre otros.</p>
+        <p class="parrafo">Terminología específica del área profesional.</p>
+        <p class="parrafo">Idea principal e ideas secundarias.</p>
+        <p class="parrafo">Recursos gramaticales: tiempos verbales, preposiciones, locuciones, uso de la voz pasiva, oraciones de relativo y estilo indirecto.</p>
+        <p class="parrafo_2">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad y resultado.</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad y simultaneidad.</p>
+        <p class="parrafo">Coherencia textual:</p>
+        <p class="parrafo_2">Adecuación del texto al contexto comunicativo.</p>
+        <p class="parrafo">Tipo y formato de texto.</p>
+        <p class="parrafo">Variedad de lengua. Registro.</p>
+        <p class="parrafo">Selección léxica, de estructuras sintácticas y de contenido relevante.</p>
+        <p class="parrafo">Inicio del discurso e introducción del tema. Desarrollo y expansión: ejemplificación y conclusión y/ o resumen del discurso.</p>
+        <p class="parrafo">Uso de los signos de puntuación.</p>
+        <p class="parrafo_2">Identificación e interpretación de los elementos culturales más significativos de los países de lengua extranjera (inglesa):</p>
+        <p class="parrafo_2">Valoración de las normas socioculturales y protocolarias en las relaciones internacionales.</p>
+        <p class="parrafo">Uso de los recursos formales y funcionales en situaciones que requieren un comportamiento socio profesional con el fin de proyectar una buena imagen de la empresa.</p>
+        <p class="centro_cursiva">Orientaciones pedagógicas</p>
+        <p class="parrafo">Este módulo profesional contiene la formación necesaria para que el alumnado adquiera las competencias que le permitan comunicarse en inglés en el desarrollo de las actividades profesionales propias del nivel formativo de este técnico en este sector.</p>
+        <p class="parrafo">Se trata de un módulo eminentemente procedimental en el que se desarrolla la competencia comunicativa en inglés necesaria en el entorno profesional, tanto a nivel oral como a nivel escrito.</p>
+        <p class="parrafo">La competencia comunicativa en inglés tiene que ver tanto con las relaciones interpersonales como con el manejo de la documentación propia del sector.</p>
+        <p class="parrafo">La formación del módulo contribuye a alcanzar los objetivos generales a), b), c), ñ) y r) del ciclo formativo y las competencias a), b), m), p), q) y r) del título.</p>
+        <p class="parrafo">Las líneas de actuación en el proceso de enseñanza aprendizaje que permiten alcanzar los objetivos del módulo están relacionadas con:</p>
+        <p class="parrafo_2">La utilización de la lengua inglesa tanto a nivel oral como a nivel escrito, en todo el desarrollo de este módulo.</p>
+        <p class="parrafo">La introducción del vocabulario inglés correspondiente a la terminología específica del sector.</p>
+        <p class="parrafo">La selección y ejecución de estrategias didácticas que incorporen el uso del idioma ingles en actividades propias del sector profesional.</p>
+        <p class="parrafo">La utilización de las técnicas de comunicación para potenciar el trabajo en equipo.</p>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 10/09/2010</li>
+  <li>Fecha de publicación: 11/09/2010</li>
+  <li>Fecha de entrada en vigor: 12/09/2010</li>
+</ul>
+<h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>MODIFICA las disposiciones finales 1, 2, lo indicado del art. 10 y de los anexos 1, 2, y 5 del Real Decreto 1631/2009, de 30 de octubre (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-19148">BOE-A-2009-19148</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Contabilidad</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Gestión fiscal</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

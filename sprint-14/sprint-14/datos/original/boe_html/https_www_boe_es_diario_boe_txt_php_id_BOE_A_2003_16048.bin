@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2003-16048 Real Decreto 940/2003, de 18 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Joyería." />
+    <title>BOE-A-2003-16048 Real Decreto 940/2003, de 18 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Joyería.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2003-16048"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2003-16048" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#date_document" content="2003-07-18" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#number" content="940" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4554"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2003-16048" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2003-07-18" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#number" content="940" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4554"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/rd/2003/07/18/940"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Real Decreto 940/2003, de 18 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Joyería." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2003-08-12" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/rd/2003/07/18/940/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2003-16048" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2003-16048" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2003-16048" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2003-16048" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2003-16048" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2003-16048" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2003-16048" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2003-16048</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2003-16047"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2003-16049"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2003-16048</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Real Decreto 940/2003, de 18 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Joyería.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 192, de 12 de agosto de 2003, páginas 31120 a 31129 (10 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Cultura y Deporte</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2003-16048</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/rd/2003/07/18/940" title="Permalink ELI">https://www.boe.es/eli/es/rd/2003/07/18/940</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF2">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2003/08/12/pdfs/A31120-31129.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2003-16048">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 498/2003, de 2 de mayo, ha establecido el título de Técnico en Joyería y sus correspondientes enseñanzas mínimas, en consonancia con el Real Decreto 676/1993, de 7 de mayo, que a su vez fija las directrices generales sobre los títulos de formación profesional y sus enseñanzas mínimas, enseñanzas que en virtud de la disposición final tercera.2 de la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación, quedan sustituidas por el término «enseñanzas comunes».</p>
+        <p class="parrafo">De conformidad con el artículo 8 de la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación, corresponde a las Administraciones educativas establecer, en sus respectivos ámbitos de competencia, el currículo del correspondiente ciclo formativo.</p>
+        <p class="parrafo">El artículo 1.g) de la Ley Orgánica 10/2002, de 23 de diciembre, de Calidad de la Educación, establece como uno de los principios de calidad del sistema educativo la flexibilidad, para adecuar la estructura y su organización a los cambios, necesidades y demandas de la sociedad, y a las diversas aptitudes, intereses, expectativas y personalidad de los alumnos. Esta exigencia de flexibilidad es particularmente importante en los currículos de los ciclos formativos, que deben establecerse según prescribe el artículo 13 del Real Decreto 676/1993 teniendo en cuenta, además, las necesidades de desarrollo económico, social y de recursos humanos de la estructura productiva del entorno de los centros educativos.</p>
+        <p class="parrafo">El currículo establecido en este real decreto requiere, pues, un posterior desarrollo en las programaciones elaboradas por el equipo docente del ciclo formativo que concrete la referida adaptación, incorporando principalmente el diseño de actividades de aprendizaje, en particular las relativas al módulo de formación en centro de trabajo, que tengan en cuenta las posibilidades de formación que ofrecen los equipamientos y recursos del centro educativo y de los centros de producción, con los que se establezcan convenios de colaboración para realizar la formación en centro de trabajo.</p>
+        <p class="parrafo">La elaboración de estas programaciones se basará en las enseñanzas establecidas en este real decreto, tomando en todo caso como referencia la competencia profesional expresada en el correspondiente perfil profesional del título, en concordancia con la principal finalidad del currículo de la formación profesional específica, orientada a proporcionar a los alumnos la referida competencia profesional que les permita resolver satisfactoriamente las situaciones de trabajo relativas a la profesión.</p>
+        <p class="parrafo">Los objetivos de los distintos módulos profesionales, expresados en términos de capacidades terminales y definidos en el real decreto que establece el título y sus respectivas enseñanzas comunes, son una pieza clave del currículo y definen el comportamiento del alumno en términos de los resultados evaluables que se requieren para alcanzar los aspectos básicos de la competencia profesional. Estos aspectos básicos aseguran una cualificación común del titulado, garantía de la validez del título en todo el territorio del Estado.</p>
+        <p class="parrafo">Los criterios de evaluación correspondientes a cada capacidad terminal permiten comprobar el nivel de adquisición de la misma y constituyen la guía y el soporte para definir las actividades propias del proceso de evaluación.</p>
+        <p class="parrafo">Los contenidos del currículo establecidos en este real decreto son los indispensables para alcanzar las capacidades terminales y tienen por lo general un carácter interdisciplinar derivado de la naturaleza de la competencia profesional asociada al título. El valor y significado en el empleo de cada unidad de competencia y la necesidad creciente de polivalencia funcional y tecnológica del trabajo técnico determinan la inclusión en el currículo de contenidos pertenecientes a diversos campos del saber tecnológico, aglutinados por los procedimientos de producción subyacentes en cada perfil profesional.</p>
+        <p class="parrafo">Los elementos curriculares de cada módulo profesional incluyen por lo general conocimientos relativos a conceptos, procesos, situaciones y procedimientos que concretan el «saber hacer» técnico relativo a la profesión. Las capacidades actitudinales que pretenden conseguirse deben tomar como referencia fundamental las capacidades terminales del módulo de formación en centro de trabajo y las capacidades profesionales del perfil.</p>
+        <p class="parrafo">Por otro lado, los bloques de contenidos no han de interpretarse como una sucesión ordenada de unidades didácticas. Los profesores deberán desarrollarlas y organizarlas conforme a los criterios que, a su juicio, permitan que se adquiera mejor la competencia profesional. Para ello debe tenerse presente que las actividades productivas requieren de la acción, es decir, del dominio de unos modos operativos, del «saber hacer». Por esta razón, los aprendizajes de la formación profesional, y en particular de la específica, deben articularse fundamentalmente en torno a los procedimientos que tomen como referencia los procesos y métodos de producción o de prestación de servicios a los que remiten las realizaciones y el dominio profesional expresados en las unidades de competencia del perfil profesional.</p>
+        <p class="parrafo">Asimismo, para que el aprendizaje sea eficaz, debe establecerse también una secuencia precisa entre todos los contenidos que se incluyen en el período de aprendizaje del módulo profesional. Esta secuencia y organización de los demás tipos de contenido en torno a los procedimientos, deberá tener como referencia las capacidades terminales de cada módulo profesional.</p>
+        <p class="parrafo">Finalmente, la teoría y la práctica, como elementos inseparables del lenguaje tecnológico y del proceso de enseñanza-aprendizaje, que se integran en los elementos curriculares de cada módulo, según lo dispuesto en el artículo 3 del Real Decreto 676/1993, deben integrarse también en el desarrollo del currículo que realicen los profesores y en la programación del proceso educativo adoptado en el aula.</p>
+        <p class="parrafo">Estas tres orientaciones sobre la forma de organizar el aprendizaje de los contenidos resultan, por lo general, la mejor estrategia metodológica para aprender y comprender significativamente los contenidos de la formación profesional específica.</p>
+        <p class="parrafo">La competencia general del título de Técnico en Joyería es: realizar operaciones de producción de joyas, manejando y manteniendo en uso las instalaciones y equipos de taller, consiguiendo bajos costes de producción con la calidad requerida, en condiciones de seguridad y salud. Organizar, administrar y gestionar un pequeño taller de joyería. Su entorno profesional y de trabajo se ubica en cualesquiera de los sectores de joyería, bisutería y orfebrería tanto de producción global como especializada, así como en la comercialización de estos productos.</p>
+        <p class="parrafo">Este título obedece a la necesidad de formar profesionales de nivel medio en el sector de joyería debido a los cambios experimentados al unirse a la concepción tradicional, marcadamente artística, una serie de factores nuevos, tanto tecnológicos como organizativos, que suponen la potenciación de la producción en pequeñas y grandes series y la mejora de la calidad.</p>
+        <p class="parrafo">Las posibles cualificaciones derivadas del perfil del título responden a las necesidades de cualificación del trabajo de joyeros, plateros, orfebres, engastadores, fundidores de microfusión, modelistas de joyería, escultores con metales preciosos, etc.</p>
+        <p class="parrafo">Este real decreto ha sido dictaminado por el Consejo Escolar del Estado.</p>
+        <p class="parrafo">En su virtud, a propuesta de la Ministra de Educación, Cultura y Deporte y previa deliberación del Consejo de</p>
+        <p class="parrafo">Ministros en su reunión del día 18 de julio de 2003,</p>
+        <p class="centro_redonda">DISPONGO:</p>
+        <h5 class="articulo">Artículo 1. Determinación del currículo.</h5>
+        <p class="parrafo">1. Este real decreto determina el currículo para las enseñanzas de formación profesional vinculadas al título de Técnico en Joyería. A estos efectos, la referencia del sistema productivo se establece en el Real Decreto 498/2003, de 2 de mayo, por el que se aprueban las enseñanzas comunes del título. Los objetivos expresados en términos de capacidades y los criterios de evaluación del currículo del ciclo formativo son los establecidos en el citado real decreto.</p>
+        <p class="parrafo">2. Los contenidos del currículo se establecen en el anexo I de este real decreto.</p>
+        <p class="parrafo">3. En el anexo II de este real decreto se determinan los requisitos de espacios e instalaciones que deben reunir los centros educativos para la impartición del presente ciclo formativo.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">Este real decreto será de aplicación en el ámbito territorial de gestión del Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="articulo">Artículo 3. Organización modular del ciclo.</h5>
+        <p class="parrafo">Los módulos profesionales de este ciclo formativo se organizarán en dos cursos académicos:</p>
+        <p class="parrafo_2">1. Son módulos profesionales del primer curso:</p>
+        <p class="parrafo_2">a) Modelado en cera de piezas de joyería.</p>
+        <p class="parrafo">b) Microfusión.</p>
+        <p class="parrafo">c) Operaciones básicas en joyería.</p>
+        <p class="parrafo">d) Materiales empleados en fabricación de joyería.</p>
+        <p class="parrafo">e) Representación gráfica en joyería.</p>
+        <p class="parrafo">f) Relaciones en el equipo de trabajo.</p>
+        <p class="parrafo">g) Formación y orientación laboral.</p>
+        <p class="parrafo_2">2. Son módulos profesionales del segundo curso:</p>
+        <p class="parrafo_2">a) Mecanizado en joyería por CNC.</p>
+        <p class="parrafo">b) Fabricación de joyería.</p>
+        <p class="parrafo">c) Engastado.</p>
+        <p class="parrafo">d) Administración, gestión y comercialización en la pequeña empresa.</p>
+        <p class="parrafo">e) Formación en centro de trabajo.</p>
+        <h5 class="articulo">Disposición adicional única. Adaptación del currículo a la educación de adultos.</h5>
+        <p class="parrafo">De acuerdo con las exigencias de organización y metodología de la educación de adultos, tanto en la modalidad de educación presencial como en la de educación a distancia, el Ministerio de Educación, Cultura y Deporte podrá adaptar el currículo al que se refiere este real decreto conforme a las características, condiciones y necesidades de la población adulta.</p>
+        <h5 class="articulo">Disposición final primera. Horario semanal.</h5>
+        <p class="parrafo">La distribución horaria semanal de los diferentes módulos profesionales que corresponden a este ciclo formativo será establecida por el Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="articulo">Disposición final segunda. Evaluación y promoción.</h5>
+        <p class="parrafo">El Ministro de Educación, Cultura y Deporte dictará las normas pertinentes en materia de evaluación y promoción de los alumnos.</p>
+        <h5 class="articulo">Disposición final tercera. Autorización para el desarrollo normativo.</h5>
+        <p class="parrafo">Se autoriza al Ministro de Educación, Cultura y Deporte para dictar las disposiciones que sean precisas para la aplicación de lo dispuesto en este real decreto.</p>
+        <h5 class="articulo">Disposición final cuarta. Entrada en vigor.</h5>
+        <p class="parrafo">El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado». Dado en Palma de Mallorca, a 18 de julio de 2003.</p>
+        <p class="firma_rey">JUAN CARLOS R.</p>
+        <p class="firma_ministro">La Ministra de Educación, Cultura y Deporte,</p>
+        <p class="firma_ministro">PILAR DEL CASTILLO VERA</p>
+        <h5 class="anexo">ANEXO I</h5>
+        <p class="centro_negrita">Módulo profesional 1. Modelado en cera de piezas de joyería</p>
+        <p class="centro_redonda">Contenidos (duración 130 horas)</p>
+        <h5 class="articulo">Características de los modelos.</h5>
+        <p class="parrafo">Criterios operativos y económicos para la elección del tipo de modelo.</p>
+        <p class="parrafo">Criterios operativos y económicos para la elección del tipo de cera.</p>
+        <p class="parrafo">Criterios operativos y económicos para la elección del tipo de técnica.</p>
+        <h5 class="articulo">Trazados.</h5>
+        <p class="parrafo">Técnicas y procedimientos utilizados en el trazado de modelos.</p>
+        <p class="parrafo">Productos utilizados en el traslado del dibujo a la pieza en bruto.</p>
+        <h5 class="articulo">Herramientas manuales: descripción, uso y aplicaciones.</h5>
+        <p class="parrafo">De contornos.</p>
+        <p class="parrafo">De volúmenes.</p>
+        <p class="parrafo">De superficies.</p>
+        <p class="parrafo">De acabados.</p>
+        <p class="parrafo">Útiles y herramientas para el afilado.</p>
+        <p class="parrafo">Técnicas y procedimientos de afilado. Útiles preparados según necesidad.</p>
+        <h5 class="articulo">Útiles, herramientas y accesorios con accionamiento eléctrico.</h5>
+        <p class="parrafo">El baño María.</p>
+        <p class="parrafo">El soldador eléctrico: funciones, características, parámetros específicos.</p>
+        <p class="parrafo">Los accesorios del soldador: funciones, características, parámetros específicos.</p>
+        <p class="parrafo">La fresadora y las fresas: funciones, características, parámetros específicos.</p>
+        <p class="parrafo">Esmeriladora.</p>
+        <p class="parrafo">Sierra.</p>
+        <p class="parrafo">Lijadora.</p>
+        <p class="parrafo">Control numérico aplicado al modelado en cera.</p>
+        <h5 class="articulo">Productos utilizados en el modelado.</h5>
+        <p class="parrafo">Bases para modelos por aportación.</p>
+        <p class="parrafo">Ceras: elaborados comerciales. Elección.</p>
+        <p class="parrafo">Productos para el afilado de herramientas.</p>
+        <h5 class="articulo">Técnicas y procedimientos de modelado.</h5>
+        <p class="parrafo">El modelado por aportación.</p>
+        <p class="parrafo">El modelado por desbaste.</p>
+        <p class="parrafo">Técnicas mixtas.</p>
+        <p class="parrafo">Etapas, fases: grados de acabado en cada una. Estudio y colocación de los bebederos.</p>
+        <h5 class="articulo">El orden y la limpieza en el taller de modelado.</h5>
+        <p class="parrafo">Recuperación de la cera sobrante.</p>
+        <h5 class="articulo">Riesgos en las operaciones de modelado.</h5>
+        <p class="parrafo">Uso de herramientas en condiciones de seguridad. Medios de protección.</p>
+        <p class="centro_negrita">Módulo profesional 2. Microfusión</p>
+        <p class="centro_redonda">Contenidos (duración 95 horas)</p>
+        <h5 class="articulo">El proceso de fundición a la cera perdida.</h5>
+        <p class="parrafo">Objetivos, ventajas, limitaciones.</p>
+        <p class="parrafo">Diagrama del proceso: caucho, ceras, montaje, cálculos, cilindro, descere, fundición y limpieza.</p>
+        <p class="parrafo">Evaluación de riesgos en las distintas fases. Forma de tratarlos.</p>
+        <p class="parrafo">Controles de calidad de poros, bolas, rebabas, rechupes, falta o exceso de metal. Estimación de costes.</p>
+        <h5 class="articulo">Máquinas, herramientas y materiales utilizados en la microfusión.</h5>
+        <p class="parrafo">Máquinas y útiles para la preparación de moldes y modelos: vulcanizadoras, inyectoras de cera, horno, licuadora, máquina de fundir, marcos de aluminio, bisturíes.</p>
+        <p class="parrafo">Elección y selección de ceras y materiales para la matriz: parámetros a considerar.</p>
+        <p class="parrafo">El cilindro. Criterios para su elección: cantidad y tamaño de las piezas.</p>
+        <p class="parrafo">El revestimiento: criterios para su elección. Equipos para mezcla de relleno. Equipos para el llenado de los cilindros:</p>
+        <p class="parrafo_2">Proporción, características, tiempos de secado.</p>
+        <p class="parrafo_2">Máquinas, equipos y útiles para fundir el metal:</p>
+        <p class="parrafo_2">Clasificación y prestaciones.</p>
+        <p class="parrafo_2">Los hornos: tipos, características y prestaciones:</p>
+        <p class="parrafo_2">Equipos y materiales para desmoldeado y limpieza.</p>
+        <p class="parrafo">Conservación y mantenimiento de primer nivel de las máquinas utilizadas en el proceso de microfusión.</p>
+        <h5 class="articulo">Técnicas y procedimientos para obtener moldes.</h5>
+        <p class="parrafo">El proceso de vulcanización: selección de materiales; regulación y control de presiones, temperaturas y tiempos:</p>
+        <p class="parrafo_2">Clasificación.</p>
+        <p class="parrafo">Correcciones.</p>
+        <p class="parrafo">Corte y apertura de cauchos: encajes y recomendaciones.</p>
+        <h5 class="articulo">Técnicas y procedimientos para obtener piezas de cera en moldes.</h5>
+        <p class="parrafo">Funcionamiento de las inyectoras de cera:</p>
+        <p class="parrafo_2">Capacidad, presión y temperatura.</p>
+        <p class="parrafo">Apertura de cauchos y extracción de piezas.</p>
+        <p class="parrafo">Defectos en las piezas y sus causas.</p>
+        <p class="parrafo">Criterios y procedimientos para el montaje del árbol:</p>
+        <p class="parrafo_2">Número y tamaño, separación.</p>
+        <h5 class="articulo">Preparación de cilindros para fundición.</h5>
+        <p class="parrafo">Preparación de pastas para el revestimiento: tipos, características y controles.</p>
+        <p class="parrafo">Llenado de cilindros: vacío, vibración, características del endurecido.</p>
+        <p class="parrafo">Desencerado y quemado: temperaturas y tiempos del horno: su regulación.</p>
+        <h5 class="articulo">Técnicas de fundición más usuales.</h5>
+        <p class="parrafo">Cálculo de peso de metal necesario. Preparación y vertido del metal:</p>
+        <p class="parrafo_2">Ligas y leyes.</p>
+        <p class="parrafo">El centrifugado a presión atmosférica. El equilibrado. El vertido por gravedad con ayuda de cámara de vacío. Otras técnicas de fundición.</p>
+        <h5 class="articulo">Limpieza de cilindros.</h5>
+        <p class="parrafo">Por choque térmico.</p>
+        <p class="parrafo">Por chorro de agua a presión.</p>
+        <p class="parrafo">Por medio de disolventes o soluciones que debiliten el relleno.</p>
+        <p class="parrafo">Blanquimento:</p>
+        <p class="parrafo_2">Ácidos.</p>
+        <p class="parrafo_2">Por ultrasonidos.</p>
+        <p class="parrafo">El corte de las piezas del árbol. Recuperación del material sobrante:</p>
+        <p class="parrafo_2">Ventajas y recomendaciones.</p>
+        <p class="parrafo_2">Identificación, control y manipulación de las piezas para su envío al taller de fabricación.</p>
+        <p class="centro_negrita">Módulo profesional 3. Mecanizado en joyería por CNC</p>
+        <p class="centro_redonda">Contenidos (duración 155 horas)</p>
+        <h5 class="articulo">Tratamiento de la información para fabricación.</h5>
+        <p class="parrafo">Interpretación de planos de taller para la producción de piezas de joyería por arranque de viruta.</p>
+        <p class="parrafo">Relación entre planos y especificaciones con procesos y fases de fabricación, máquinas, herramientas y medios a utilizar.</p>
+        <p class="parrafo">Cálculo de tiempos de fabricación.</p>
+        <p class="parrafo">La orden de fabricación: características y elementos de que consta.</p>
+        <h5 class="articulo">Tecnología del mecanizado.</h5>
+        <p class="parrafo">Fundamento y prestaciones de las máquinas herramientas.</p>
+        <p class="parrafo">Mecanismos de transmisión y de mando de las máquinas herramientas.</p>
+        <p class="parrafo">Mecanizado por arranque de viruta.</p>
+        <p class="parrafo">Sistemas automáticos de alimentación. Mecanizados especiales.</p>
+        <h5 class="articulo">Procesos de mecanizado.</h5>
+        <p class="parrafo">Metodología para el análisis de trabajo.</p>
+        <p class="parrafo">Estudio de las fases de mecanizado del producto:</p>
+        <p class="parrafo_2">Estudio previo de las piezas.</p>
+        <p class="parrafo">Estudio del plano de mecanizado. Análisis del trabajo.</p>
+        <p class="parrafo">Ordenación de las fases y operaciones:</p>
+        <p class="parrafo_2">Modelo de la hoja de proceso. Hoja de instrucciones.</p>
+        <p class="parrafo">Determinación de los tiempos.</p>
+        <h5 class="articulo">Operaciones de amarre de piezas y herramientas.</h5>
+        <p class="parrafo">Mecanismos de sujeción en función de la máquina, pieza y trabajo a realizar:</p>
+        <p class="parrafo_2">Sistemas de sujeción de piezas.</p>
+        <p class="parrafo">Sistemas de sujeción de herramientas. Útiles especiales.</p>
+        <p class="parrafo">Centrado o tomas de referencias en los procesos de mecanizado.</p>
+        <p class="parrafo">Precauciones y observaciones en el montaje de las piezas y herramientas.</p>
+        <h5 class="articulo">Reglaje de herramientas.</h5>
+        <p class="parrafo">Puntos de referencia: cero máquina; cero pieza.</p>
+        <p class="parrafo">Tabla de herramienta.</p>
+        <p class="parrafo">Documentación de herramientas para CNC:</p>
+        <p class="parrafo_2">Nomenclatura de ejes y movimientos.</p>
+        <p class="parrafo">Correctores de herramientas.</p>
+        <h5 class="articulo">Conservación y mantenimiento de primer nivel de máquinas herramientas.</h5>
+        <p class="parrafo">Ajustes.</p>
+        <p class="parrafo">Engrase, lubricación, refrigeración:</p>
+        <p class="parrafo_2">Programas de engrase.</p>
+        <p class="parrafo">Mantenimiento preventivo.</p>
+        <p class="parrafo">Niveles de líquidos.</p>
+        <p class="parrafo">Reciclaje y aprovechamiento de residuos.</p>
+        <h5 class="articulo">Códigos y funciones de lenguajes de CNC.</h5>
+        <p class="parrafo">Códigos de programación:</p>
+        <p class="parrafo_2">Programación de máquinas de CNC.</p>
+        <p class="parrafo_2">Introducción y puesta a punto de máquinas programadas por CNC:</p>
+        <p class="parrafo_2">Operaciones de las máquinas de CNC.</p>
+        <p class="centro_negrita">Módulo profesional 4. Operaciones básicas en joyería</p>
+        <p class="centro_redonda">Contenidos (duración 385 horas)</p>
+        <h5 class="articulo">El puesto de trabajo en el taller de joyería.</h5>
+        <p class="parrafo">Características fundamentales.</p>
+        <p class="parrafo">La ergonomía.</p>
+        <p class="parrafo">Elementos de que consta.</p>
+        <p class="parrafo">El orden y la limpieza en el puesto de trabajo.</p>
+        <h5 class="articulo">Los útiles y herramientas del taller de joyería.</h5>
+        <p class="parrafo">Herramientas individuales: características y aplicaciones.</p>
+        <p class="parrafo">Herramientas colectivas: características y aplicaciones. Instrumentos de medida y verificación.</p>
+        <h5 class="articulo">Las máquinas y equipos del taller de joyería: descripción, uso y aplicaciones.</h5>
+        <p class="parrafo">Taladradora: características, accesorios.</p>
+        <p class="parrafo">Fresadoras: características, fresas para distintos usos. Laminadoras de chapa.</p>
+        <p class="parrafo">Trefiladoras.</p>
+        <p class="parrafo">Roscadoras.</p>
+        <p class="parrafo">Banco de estirar.</p>
+        <p class="parrafo">Embutidoras.</p>
+        <p class="parrafo">Cizallas.</p>
+        <p class="parrafo">Pulidoras: accesorios para distintos usos.</p>
+        <p class="parrafo">Mantenimiento preventivo y averías más frecuentes.</p>
+        <h5 class="articulo">La soldadura en los procesos de joyería.</h5>
+        <p class="parrafo">Los equipos para soldeo y elementos de que constan.</p>
+        <p class="parrafo">Los gases combustibles para soldeo.</p>
+        <p class="parrafo">Tipos de llama y aplicaciones.</p>
+        <p class="parrafo">Soldadura fuerte, media y blanda y aplicaciones.</p>
+        <p class="parrafo">La limpieza de las superficies.</p>
+        <p class="parrafo">Los fundentes.</p>
+        <p class="parrafo">Preparación de las superficies para soldar.</p>
+        <p class="parrafo">Sujeción y posicionamiento de las piezas.</p>
+        <p class="parrafo">Los materiales de aportación.</p>
+        <p class="parrafo">Técnicas y procedimientos para la soldadura por puntos.</p>
+        <p class="parrafo">Técnicas y procedimientos para la soldadura por pallones.</p>
+        <p class="parrafo">Técnicas y procedimientos para la soldadura por palleta.</p>
+        <p class="parrafo">Uso de EPIs y otros elementos de seguridad inherentes a los procesos de soldadura.</p>
+        <h5 class="articulo">Operaciones básicas en el taller de joyería.</h5>
+        <p class="parrafo">Aplanado.</p>
+        <p class="parrafo">Trazado.</p>
+        <p class="parrafo">Segueteado.</p>
+        <p class="parrafo">Afilado.</p>
+        <p class="parrafo">Limado.</p>
+        <p class="parrafo">Picado.</p>
+        <p class="parrafo">Taladrado.</p>
+        <p class="parrafo">Escariado.</p>
+        <p class="parrafo">Arrollado.</p>
+        <p class="parrafo">Entorchado.</p>
+        <p class="parrafo">Estirado de hilos.</p>
+        <p class="parrafo">Fresado.</p>
+        <p class="parrafo">Embutido.</p>
+        <p class="parrafo">Abocardado.</p>
+        <p class="parrafo">Preparación de charnelas.</p>
+        <p class="parrafo">Segueteado de bocas en bandas.</p>
+        <p class="parrafo">Bateado.</p>
+        <p class="parrafo">Pulido.</p>
+        <p class="parrafo">Operaciones combinadas.</p>
+        <p class="parrafo">Riesgos en las operaciones y formas de tratarlos.</p>
+        <p class="centro_negrita">Módulo profesional 5. Fabricación de joyería</p>
+        <p class="centro_redonda">Contenidos (duración 195 horas)</p>
+        <h5 class="articulo">Los procesos de fabricación de joyas.</h5>
+        <p class="parrafo">Objetivos, ventajas, limitaciones.</p>
+        <p class="parrafo">Criterios de calidad, operativos y económicos, para el establecimiento del proceso más adecuado. Diagrama del proceso.</p>
+        <p class="parrafo">Evaluación de riesgos en las distintas fases.</p>
+        <p class="parrafo">Controles de calidad iniciales, intermedios y finales. Estimación de costes.</p>
+        <h5 class="articulo">La fundición de metales.</h5>
+        <p class="parrafo">Útiles, equipos y herramientas.</p>
+        <p class="parrafo">Técnicas, métodos y procedimientos para la obtención de aleaciones homogéneas.</p>
+        <p class="parrafo">El aporte de calor.</p>
+        <p class="parrafo">El control de la calidad específico en la fundición.</p>
+        <p class="parrafo">Tratamiento de chatarra y limaduras. Uso del peso.</p>
+        <h5 class="articulo">Tratamientos térmicos.</h5>
+        <p class="parrafo">Objetivos generales de los tratamientos térmicos: elementos comunes; parámetros que deben ser considerados.</p>
+        <p class="parrafo">Los recocidos: velocidades, temperaturas, tiempos. Colores de recocido de los principales metales y aleaciones.</p>
+        <p class="parrafo">Eliminación de tensiones: recocidos intermedios en función de las operaciones de conformado.</p>
+        <p class="parrafo">Métodos, técnicas y procedimientos de realización de recocidos en piezas de joyería.</p>
+        <p class="parrafo">Temples: velocidades, temperaturas, tiempos. Piezas o elementos de las mismas que hay que templar en función de su uso.</p>
+        <p class="parrafo">Métodos, técnicas y procedimientos de realización de temples en piezas de joyería.</p>
+        <p class="parrafo">Envejecimiento: objeto y características.</p>
+        <p class="parrafo">Métodos, técnicas y procedimientos de envejecimiento en piezas de joyería.</p>
+        <p class="parrafo">Resudado: objetivo; métodos, técnicas y procedimientos para realizarlo.</p>
+        <h5 class="articulo">Operaciones complejas en el taller de joyería.</h5>
+        <p class="parrafo">Volteado. Calado.</p>
+        <p class="parrafo">Roscado.</p>
+        <p class="parrafo">Cincelado de hojas.</p>
+        <p class="parrafo">Apertura de bocas en cuajados.</p>
+        <p class="parrafo">Trazado y preparación de gallones.</p>
+        <p class="parrafo">Trazado y preparación de casquillas.</p>
+        <p class="parrafo">Sistemas de pendientes.</p>
+        <p class="parrafo">Cierres y elementos de seguridad.</p>
+        <p class="parrafo">Articulaciones.</p>
+        <p class="parrafo">Cuadradillos.</p>
+        <p class="parrafo">Modelado en plata para microfusión.</p>
+        <p class="parrafo">Montaje de joyas completas.</p>
+        <p class="parrafo">Protecciones previas al acabado y su eliminación posterior.</p>
+        <p class="parrafo">Riesgos en las operaciones y formas de tratarlos.</p>
+        <p class="centro_negrita">Módulo profesional 6. Engastado</p>
+        <p class="centro_redonda">Contenidos (duración 215 horas)</p>
+        <h5 class="articulo">Engaste de joyas en soportes de joyería.</h5>
+        <p class="parrafo">Engastes con granos: utilización y características.</p>
+        <p class="parrafo">Engastes en garras: cajeados y ajustes.</p>
+        <p class="parrafo">Engastes cincelados: carril y calibrados.</p>
+        <h5 class="articulo">Operaciones previas.</h5>
+        <p class="parrafo">Fijación de chapas a fustes.</p>
+        <p class="parrafo">Realización de cortes con buril.</p>
+        <h5 class="articulo">Trazado de engastes y disposición de granos.</h5>
+        <p class="parrafo">Grano cruzado.</p>
+        <p class="parrafo">Cinco granos. Vena.</p>
+        <h5 class="articulo">Métodos y procedimientos para trazar líneas paralelas y profundas con buril cuchilla sobre chapa de cobre o latón.</h5>
+        <p class="parrafo">Verticales y oblicuas.</p>
+        <p class="parrafo">Formando ángulos (escuadras encontradas, rombo, etcétera).</p>
+        <p class="parrafo">En zigzag.</p>
+        <p class="parrafo">En espiral cuadrada. En juego de damas.</p>
+        <h5 class="articulo">Métodos y procedimientos para levantar granos con el buril de abrir sobre chapa de cobre o latón.</h5>
+        <p class="parrafo">Entre dos líneas paralelas: técnica y afilado.</p>
+        <p class="parrafo">Entre círculos concéntricos: técnica de giro y afilado. Rellenado de superficies trazadas.</p>
+        <h5 class="articulo">Métodos y procedimientos para levantar y limpiar granos.</h5>
+        <p class="parrafo">Entre dos líneas paralelas.</p>
+        <p class="parrafo">Entre círculos concéntricos.</p>
+        <p class="parrafo">Rellenado de superficies trazadas.</p>
+        <h5 class="articulo">Métodos y procedimientos para levantar, limpiar y cortar filetes.</h5>
+        <p class="parrafo">Entre dos líneas paralelas. Técnica y afilado del buril de abrir.</p>
+        <p class="parrafo">Entre círculos concéntricos. Manejo del buril de lustre.</p>
+        <h5 class="articulo">Métodos para abrir bocas con el buril de ala (almendra).</h5>
+        <p class="parrafo">De menor a mayor. Manejo del taladro y del buril de ala.</p>
+        <p class="parrafo">Todos iguales.</p>
+        <h5 class="articulo">Métodos, procedimientos y parámetros a considerar en el afilado y enmangado de buriles.</h5>
+        <p class="parrafo">Ángulos de corte, destemplado de la punta.</p>
+        <h5 class="articulo">Procedimientos para engastar piedras.</h5>
+        <p class="parrafo">En cuadradillo:</p>
+        <p class="parrafo_2">Sentido de la proporción, ajuste y técnicas.</p>
+        <p class="parrafo_2">En estrella:</p>
+        <p class="parrafo_2">Estudio de la forma, técnica.</p>
+        <h5 class="articulo">Métodos, procedimientos y equipos para acabados.</h5>
+        <p class="parrafo">Banco de pulir.</p>
+        <p class="parrafo">Pastas.</p>
+        <p class="parrafo">Lapicero electrolítico.</p>
+        <p class="centro_negrita">Módulo profesional 7. Administración, gestión y comercialización en la pequeña empresa</p>
+        <p class="centro_redonda">Contenidos (duración 95 horas)</p>
+        <h5 class="articulo">La empresa y su entorno.</h5>
+        <p class="parrafo">Concepto jurídico-económico de empresa.</p>
+        <p class="parrafo">Definición de la actividad.</p>
+        <p class="parrafo">Localización, ubicación y dimensión legal de la empresa.</p>
+        <h5 class="articulo">Formas jurídicas de las empresas.</h5>
+        <p class="parrafo">El empresario individual.</p>
+        <p class="parrafo">Sociedades.</p>
+        <p class="parrafo">Análisis comparativo de los distintos tipos de empresas.</p>
+        <h5 class="articulo">Gestión de constitución de una empresa.</h5>
+        <p class="parrafo">Relación con organismos oficiales.</p>
+        <p class="parrafo">Trámites de constitución.</p>
+        <p class="parrafo">Ayudas y subvenciones al empresario. Fuentes de financiación.</p>
+        <h5 class="articulo">Gestión de personal.</h5>
+        <p class="parrafo">Convenio del sector.</p>
+        <p class="parrafo">Diferentes tipos de contratos laborales.</p>
+        <p class="parrafo">Nómina.</p>
+        <p class="parrafo">Seguros sociales.</p>
+        <h5 class="articulo">Gestión administrativa.</h5>
+        <p class="parrafo">Documentación administrativa. Contabilidad y libros contables.</p>
+        <p class="parrafo">Inventario y valoración de existencias.</p>
+        <p class="parrafo">Cálculo del coste, beneficio y precio de venta.</p>
+        <h5 class="articulo">Gestión comercial.</h5>
+        <p class="parrafo">Elementos básicos de la comercialización.</p>
+        <p class="parrafo">Técnicas de venta y negociación. Atención al cliente.</p>
+        <h5 class="articulo">Obligaciones fiscales.</h5>
+        <p class="parrafo">Calendario fiscal.</p>
+        <p class="parrafo">Impuestos más importantes que afectan a la actividad de la empresa.</p>
+        <p class="parrafo">Liquidación de IVA e IRPF.</p>
+        <h5 class="articulo">Proyecto empresarial.</h5>
+        <p class="centro_negrita">Módulo profesional 8. Materiales empleados en fabricación de joyería</p>
+        <p class="centro_redonda">Contenidos (duración 95 horas)</p>
+        <h5 class="articulo">La materia: propiedades a tener en cuenta en fabricación de joyería.</h5>
+        <p class="parrafo">Propiedades físicas.</p>
+        <p class="parrafo">Propiedades químicas.</p>
+        <p class="parrafo">Propiedades mecánicas.</p>
+        <p class="parrafo">Propiedades tecnológicas.</p>
+        <p class="parrafo">Modificación de propiedades de los materiales metálicos por tratamientos térmicos: recocidos, temples, normalizados.</p>
+        <h5 class="articulo">Microestructura de los materiales metálicos.</h5>
+        <p class="parrafo">Estado cristalino y estado amorfo; redes cristalinas; alotropía. Disoluciones sólidas:</p>
+        <p class="parrafo_2">a) Por sustitución.</p>
+        <p class="parrafo">b) Por inserción.</p>
+        <p class="parrafo_2">Leyes de Hume-Rothery.</p>
+        <p class="parrafo">Imperfecciones cristalográficas y su influencia en las propiedades de los materiales.</p>
+        <h5 class="articulo">Propiedades térmicas de metales y aleaciones.</h5>
+        <p class="parrafo">Curvas de enfriamiento.</p>
+        <p class="parrafo">La colabilidad.</p>
+        <p class="parrafo">Interpretación de diagramas de equilibrio. Aleaciones eutécticas.</p>
+        <p class="parrafo">Contracciones.</p>
+        <p class="parrafo">Rechupes.</p>
+        <p class="parrafo">Inclusiones gaseosas.</p>
+        <p class="parrafo">El fenómeno de la difusión.</p>
+        <h5 class="articulo">Ensayos e identificación.</h5>
+        <p class="parrafo">Análisis cualitativos y cuantitativos. Los reactivos.</p>
+        <p class="parrafo">Copelación.</p>
+        <p class="parrafo">Ensayos destructivos y no destructivos.</p>
+        <p class="parrafo">Los productos patrón: fundamento, preparación y criterios de comparación.</p>
+        <p class="parrafo">Ácidos de toque: fórmulas para las distintas aleaciones.</p>
+        <p class="parrafo">La piedra y la estrella de toque: fundamento, aplicaciones y procedimientos de uso.</p>
+        <p class="parrafo">Identificación de aleaciones y gemas por peso específico.</p>
+        <p class="parrafo">Identificación de metales y aleaciones por puntos o intervalos de fusión.</p>
+        <p class="parrafo">Ensayos tecnológicos de materiales metálicos: trefilado, laminado, embutición.</p>
+        <p class="parrafo">La acritud.</p>
+        <p class="parrafo">La dureza: reconocimiento de metales y piedras preciosas e imitaciones.</p>
+        <p class="parrafo">El uso de la lupa 10X y otros instrumentos ópticos para reconocimiento de gemas.</p>
+        <h5 class="articulo">Materiales utilizados en el revestimiento de árboles.</h5>
+        <p class="parrafo">Tipos de arenas: componentes y su función.</p>
+        <p class="parrafo">Cualidades de las arenas de moldeo: cohesión, finura, permeabilidad, plasticidad, resistencia al calor, nivel y humedad.</p>
+        <p class="parrafo">Carácter refractario y colabilidad de las arenas de moldeo.</p>
+        <p class="parrafo">La importancia de la proporción arena/agua.</p>
+        <p class="parrafo">Relación entre propiedades de arena y mezcla y los resultados finales en fundición.</p>
+        <p class="parrafo">Las arenas de silicato de etilo. Posibilidades de aplicación en joyería: características, ventajas e inconvenientes.</p>
+        <h5 class="articulo">Las piedras preciosas.</h5>
+        <p class="parrafo">Criterios de clasificación: material y dureza.</p>
+        <p class="parrafo">Redes cristalinas.</p>
+        <p class="parrafo">Tallas.</p>
+        <p class="parrafo">Criterios de pureza.</p>
+        <p class="parrafo">Propiedades mecánicas de las gemas y su relación con el tipo y proceso de engastado.</p>
+        <p class="parrafo">Propiedades ópticas y su relación con el valor y tipo de engastado.</p>
+        <p class="parrafo">Criterios para estimar el valor económico de las piedras preciosas.</p>
+        <p class="centro_negrita">Módulo profesional 9. Representación gráfica en joyería</p>
+        <p class="centro_redonda">Contenidos (duración 125 horas)</p>
+        <h5 class="articulo">Dibujo técnico.</h5>
+        <p class="parrafo">Geometría plana:</p>
+        <p class="parrafo_2">Trazados y formas básicas.</p>
+        <p class="parrafo">Formas poligonales.</p>
+        <p class="parrafo">Estructuras reticulares.</p>
+        <p class="parrafo">Tangencias y enlaces.</p>
+        <p class="parrafo">Curvas geométricas.</p>
+        <p class="parrafo">La filigrana y el repujado.</p>
+        <p class="parrafo_2">Rotulación:</p>
+        <p class="parrafo_2">Rotulación normalizada.</p>
+        <p class="parrafo">Rotulación artística. Grabado.</p>
+        <p class="parrafo_2">Normalización:</p>
+        <p class="parrafo_2">Representación normalizada de piezas.</p>
+        <p class="parrafo">Acotación.</p>
+        <p class="parrafo">Representación esquemática de tallas y engastes.</p>
+        <p class="parrafo">Interpretación de planos:</p>
+        <p class="parrafo_2">Interpretación de bocetos para la fabricación artesanal.</p>
+        <p class="parrafo">Lectura e interpretación de planos para la fabricación industrial de joyas.</p>
+        <p class="parrafo_2">Croquización:</p>
+        <p class="parrafo_2">Instrumentos de medida. Aplicaciones.</p>
+        <p class="parrafo">Diseño asistido por ordenador:</p>
+        <p class="parrafo_2">Análisis y manejo de formas en 2D y 3D.</p>
+        <p class="parrafo">Importación, exportación y manipulación de imágenes.</p>
+        <p class="parrafo">Elaboración de diseños.</p>
+        <p class="parrafo">Impresión y presentación de diseños.</p>
+        <h5 class="articulo">Dibujo artístico.</h5>
+        <p class="parrafo">La forma bi y tridimensional y su representación sobre el plano:</p>
+        <p class="parrafo_2">Las estructuras modulares en los diseños de joyería. Los sistemas perspectivos y sus aplicaciones.</p>
+        <p class="parrafo">Los materiales e instrumentos para dibujo y pintura. El color, la luz y la sombra:</p>
+        <p class="parrafo_2">Expresividad y simbolismo.</p>
+        <p class="parrafo">Contrastes y armonías.</p>
+        <p class="parrafo">Percepción y representación de volúmenes mediante luces y sombras.</p>
+        <p class="parrafo">Técnicas específicas para la representación de brillos sobre metales y piedras preciosas.</p>
+        <p class="parrafo_2">La proporción:</p>
+        <p class="parrafo_2">Igualdad y semejanza.</p>
+        <p class="parrafo">La representación a escala de piezas y diseños.</p>
+        <p class="parrafo_2">Análisis de formas:</p>
+        <p class="parrafo_2">Estructuración del espacio.</p>
+        <p class="parrafo">Análisis y evolución de formas y diseños.</p>
+        <p class="parrafo">Modificación de diseños.</p>
+        <p class="parrafo">Representación de proyectos.</p>
+        <p class="parrafo_2">La forma en el espacio:</p>
+        <p class="parrafo_2">El modelado.</p>
+        <p class="parrafo">El vaciado.</p>
+        <p class="centro_negrita">Módulo profesional 10. Relaciones en el equipo de trabajo</p>
+        <p class="centro_redonda">Contenidos (duración 65 horas)</p>
+        <h5 class="articulo">La comunicación en la empresa.</h5>
+        <p class="parrafo">Comunicación oral de instrucciones para la consecución de unos objetivos.</p>
+        <p class="parrafo">Tipos de comunicación y etapas de un proceso de comunicación.</p>
+        <p class="parrafo">Redes, canales y medios de comunicación.</p>
+        <p class="parrafo">Identificación de las dificultades/barreras en la comunicación.</p>
+        <p class="parrafo">Utilización de la comunicación expresiva (oratoria, escritura).</p>
+        <p class="parrafo">Utilización de la comunicación receptiva (escucha, lectura).</p>
+        <p class="parrafo">Procedimientos para lograr la escucha activa.</p>
+        <p class="parrafo">Justificación de la comunicación como generadora de comportamientos.</p>
+        <h5 class="articulo">Negociación y solución de problemas.</h5>
+        <p class="parrafo">Concepto, elementos y estrategias de negociación. Proceso de resolución de problemas.</p>
+        <p class="parrafo">Resolución de situaciones conflictivas originadas como consecuencia de las relaciones en el entorno de trabajo.</p>
+        <p class="parrafo">Aplicación de los métodos más usuales para la resolución de problemas y la toma de decisiones en grupo.</p>
+        <h5 class="articulo">Equipos de trabajo.</h5>
+        <p class="parrafo">Visión del individuo como parte del grupo.</p>
+        <p class="parrafo">Tipos de grupos y de metodologías de trabajo en grupo.</p>
+        <p class="parrafo">Aplicación de técnicas para la dinamización de grupos.</p>
+        <p class="parrafo">La reunión como trabajo en grupo. Tipos de reuniones.</p>
+        <p class="parrafo">Etapas de una reunión.</p>
+        <p class="parrafo">Identificación de la tipología de participantes en una reunión.</p>
+        <p class="parrafo">Análisis de los factores que afectan al comportamiento de un grupo.</p>
+        <h5 class="articulo">La motivación.</h5>
+        <p class="parrafo">Definición de la motivación.</p>
+        <p class="parrafo">Descripción de las principales teorías de la motivación.</p>
+        <p class="parrafo">Relación entre motivación y frustración.</p>
+        <p class="parrafo">El concepto de clima laboral.</p>
+        <p class="parrafo">El clima laboral como resultado de la interacción de la motivación de los trabajadores.</p>
+        <p class="centro_negrita">Módulo profesional 11. Formación y orientación laboral</p>
+        <p class="centro_redonda">Contenidos (duración 65 horas)</p>
+        <h5 class="articulo">Salud laboral.</h5>
+        <p class="parrafo">Condiciones de trabajo y seguridad. Salud laboral y calidad de vida.</p>
+        <p class="parrafo">Factores de riesgo: físicos, químicos, biológicos, organizativos. Medidas de prevención y protección.</p>
+        <p class="parrafo">Casos prácticos.</p>
+        <p class="parrafo">Prioridades y secuencias de actuación en caso de accidentes.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios: consciencia/inconsciencia. Reanimación cardiopulmonar. Traumatismos. Salvamento y transporte de accidentados.</p>
+        <h5 class="articulo">Legislación y relaciones laborales.</h5>
+        <p class="parrafo">Derecho laboral: nacional y comunitario.</p>
+        <p class="parrafo">La relación laboral. Modalidades de contratación. Suspensión y extinción.</p>
+        <p class="parrafo">Seguridad Social y otras prestaciones.</p>
+        <p class="parrafo">Órganos de representación.</p>
+        <p class="parrafo">Convenio colectivo. Negociación colectiva.</p>
+        <h5 class="articulo">Orientación e inserción socio-laboral.</h5>
+        <p class="parrafo">El mercado laboral. Estructura. Perspectivas del entorno.</p>
+        <p class="parrafo">El proceso de búsqueda de empleo. Fuentes de información; mecanismos de oferta-demanda y selección.</p>
+        <p class="parrafo">Iniciativas para el trabajo por cuenta propia. La empresa. Tipos de empresa. Trámites y recursos de constitución de pequeñas empresas.</p>
+        <p class="parrafo">Recursos de autoorientación. Análisis y evaluación del propio potencial profesional y de los intereses personales. Elaboración de itinerarios formativos profesionalizadores. Toma de decisiones.</p>
+        <p class="centro_negrita">Módulo profesional de formación en centro de trabajo</p>
+        <p class="centro_redonda">Contenidos (duración 380 horas)</p>
+        <h5 class="articulo">Información del centro de trabajo.</h5>
+        <p class="parrafo">Organización del centro de trabajo. Línea de responsabilidad.</p>
+        <p class="parrafo">Flujo de materias primas, semielaborados y productos. Hojas de ruta.</p>
+        <p class="parrafo">Información técnica del proceso productivo: sistema de fabricación, medios de producción. Aplicación de los procedimientos establecidos.</p>
+        <p class="parrafo">Cumplimiento de las normas de la empresa.</p>
+        <p class="parrafo">Organización del propio trabajo. Coordinación de las acciones con los miembros del equipo. Comunicación de resultados.</p>
+        <h5 class="articulo">Aplicación de las normas de seguridad y salud establecidas.</h5>
+        <p class="parrafo">Identificación de los riesgos de los procesos.</p>
+        <p class="parrafo">Protección personal y medioambiental en la aplicación de los distintos procesos de fabricación de joyería. Posiciones ergonómicas aconsejables para el trabajo.</p>
+        <p class="parrafo">Protección de equipos, maquinaria, útiles y herramientas.</p>
+        <p class="parrafo">Comportamientos preventivos.</p>
+        <p class="parrafo">Actuación en situaciones de emergencia.</p>
+        <p class="parrafo">Normativa y reglamentación específica de seguridad, salud y protección del medio ambiente en el sector de joyería.</p>
+        <h5 class="articulo">Gestión de almacén de materias primas y componentes para un taller de joyería.</h5>
+        <p class="parrafo">Control, protección e identificación de existencias.</p>
+        <p class="parrafo">Mantenimiento de «stocks» de materias primas y consumibles: stock mínimo.</p>
+        <p class="parrafo">Itinerarios de traslado interno en las operaciones de almacenaje.</p>
+        <p class="parrafo">Cumplimentación de hojas de pedido de materiales y consumibles.</p>
+        <p class="parrafo">Criterios para la compra de materiales y consumibles. Recepción, verificación y ubicación de pedidos.</p>
+        <p class="parrafo">Catálogos técnicos de materias primas y consumibles.</p>
+        <h5 class="articulo">Preparación y puesta a punto del puesto de trabajo.</h5>
+        <p class="parrafo">Interpretación de fichas técnicas. Interpretación de datos, dibujos y planos de diseño.</p>
+        <p class="parrafo">Ubicación y ordenación de herramientas, útiles, maquinaria, equipos y productos de partida para realizar el trabajo encomendado.</p>
+        <p class="parrafo">El orden y la limpieza al finalizar el trabajo encomendado.</p>
+        <h5 class="articulo">Ejecución de joyas o elementos de las mismas.</h5>
+        <p class="parrafo">Realización de modelos atendiendo a criterios técnicos, artísticos y económicos para su ejecución.</p>
+        <p class="parrafo">Realización de moldes: materiales, equipamiento y técnicas.</p>
+        <p class="parrafo">Fabricación de piezas de serie con máquinas de CNC. Las operaciones de fundición en crisol: la ley y la liga.</p>
+        <p class="parrafo">Elaboración de formas de acuerdo con especificaciones.</p>
+        <p class="parrafo">Realización de uniones fijas, móviles y desmontables. Procedimientos de engastado.</p>
+        <p class="parrafo">Operativa de los tratamientos térmicos en función de los resultados que se han de obtener.</p>
+        <p class="parrafo">Distintos acabados de joyas: baños electrolíticos, pulidos, mateados; protecciones.</p>
+        <p class="parrafo">Actuaciones para el aseguramiento de la calidad: mediciones, verificaciones, ensayos. Hitos de comprobación.</p>
+        <p class="parrafo">Control del cumplimiento de plazos de entrega.</p>
+        <h5 class="articulo">La relación externa.</h5>
+        <p class="parrafo">Atención general a clientes.</p>
+        <p class="parrafo">Identificación de demandas, gustos, necesidades y posibilidades del cliente.</p>
+        <p class="parrafo">Acuerdos contractuales con clientes y proveedores; su reflejo en documentos internos y externos.</p>
+        <p class="parrafo">Formas y condiciones de pago con clientes y proveedores.</p>
+        <p class="parrafo">Comunicación a la empresa de los acuerdos con clientes y proveedores.</p>
+        <p class="parrafo">Elaboración de facturas, recibos y albaranes.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Requisitos de espacios e instalaciones necesarios para poder impartir el currículo del ciclo formativo de Técnico en Joyería</h5>
+        <p class="parrafo_2">De conformidad con el apartado 5 del anexo del Real Decreto 498/2003, de 2 de mayo, por el que se establece el título de Técnico en Joyería, los requisitos de espacios e instalaciones de dicho ciclo formativo son:</p>
+        <table class="tabla">
+      <thead>
+        <tr>
+          <th>Espacio formativo</th>
+          <th>
+            <p class="cabeza_tabla">Superficie</p>
+            <p class="cabeza_tabla">(30 alumnos)</p>
+            <p class="cabeza_tabla">–</p>
+            <p class="cabeza_tabla">m<sup>2</sup></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Superficie</p>
+            <p class="cabeza_tabla">(20 alumnos)</p>
+            <p class="cabeza_tabla">–</p>
+            <p class="cabeza_tabla">m<sup>2</sup></p>
+          </th>
+          <th>
+            <p class="cabeza_tabla">Grado de utilización</p>
+            <p class="cabeza_tabla">–</p>
+            <p class="cabeza_tabla">%</p>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cuerpo_tabla_izq">Aula polivalente.</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">40</td>
+          <td class="cuerpo_tabla_centro">24</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Taller de joyería.</td>
+          <td class="cuerpo_tabla_centro">90</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">55</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Laboratorio de microfusión.</td>
+          <td class="cuerpo_tabla_centro">50</td>
+          <td class="cuerpo_tabla_centro">40</td>
+          <td class="cuerpo_tabla_centro">7</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Taller de CNC.</td>
+          <td class="cuerpo_tabla_centro">60</td>
+          <td class="cuerpo_tabla_centro">45</td>
+          <td class="cuerpo_tabla_centro">9</td>
+        </tr>
+        <tr>
+          <td class="cuerpo_tabla_izq">Laboratorio de baños electrolíticos.</td>
+          <td class="cuerpo_tabla_centro">50</td>
+          <td class="cuerpo_tabla_centro">40</td>
+          <td class="cuerpo_tabla_centro">5</td>
+        </tr>
+      </tbody>
+    </table>
+        <p class="parrafo_2">El grado de utilización expresa en tanto por ciento la ocupación del espacio, por un grupo de alumnos, prevista para la impartición del ciclo formativo.</p>
+        <p class="parrafo">En el margen permitido por el grado de utilización, los espacios formativos establecidos pueden ser ocupados por otros grupos de alumnos que cursen el mismo u otros ciclos formativos, u otras etapas educativas.</p>
+        <p class="parrafo">En todo caso, las actividades de aprendizaje asociadas a los espacios formativos (con la ocupación expresada por el grado de utilización) podrán realizarse en superficies utilizadas también para otras actividades formativas afines.</p>
+        <p class="parrafo">No debe interpretarse que los diversos espacios formativos identificados deban diferenciarse necesariamente mediante cerramientos.</p>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Real Decreto</li>
+  <li>Fecha de disposición: 18/07/2003</li>
+  <li>Fecha de publicación: 12/08/2003</li>
+  <li>Fecha de entrada en vigor: 13/08/2003</li>
+</ul>
+<h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>el Real Decreto 498/2003, de 2 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2003-10468">BOE-A-2003-10468</a>).</li>
+      <li>art. 8 de la Ley Orgánica 10/2002, de 23 de diciembre , (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-25037">BOE-A-2002-25037</a>).</li>
+      <li>Real Decreto 676/1993, de 7 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-1993-13322">BOE-A-1993-13322</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Joyería</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>
