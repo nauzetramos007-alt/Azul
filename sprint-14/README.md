@@ -10,7 +10,7 @@
 
 ## 1. El problema en 3 líneas
 
-* **Pregunta de negocio:** ¿Podemos ofrecer un asistente conversacional que responda **con cita a fuente oficial** a preguntas en lenguaje natural sobre los títulos oficiales de FP, sus requisitos de acceso y sus salidas profesionales, sin recomendar ni decidir por la persona usuaria y sin que tenga que cruzar manualmente el catálogo del MEFPD, TodoFP y el BOE?
+* **Pregunta de negocio:** «¿Puede un asistente responder preguntas sobre los títulos de FP usando solo documentación oficial y citando la fuente, sin inventar, y podemos medir su fiabilidad con un banco de preguntas de referencia?»
 * **Decisión que apoya y para quién:** Ayuda a personas interesadas en estudiar FP, orientadores y familias a consultar información verificada sobre ciclos formativos y cursos de especialización, y a comprobar si cumplen los requisitos de acceso. Actualmente exige revisar tres fuentes distintas y sin enlace directo entre ellas.
 * **Métrica de éxito:**
   * **Negocio:** Pasar de 3 fuentes manuales a 1 consulta con citas y reducir el tiempo medio de búsqueda un 30 %: **de `[X,X]` a `[Y,Y]` minutos** (70 % de la media medida sobre consultas tipo).
