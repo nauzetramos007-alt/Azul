@@ -1,0 +1,17 @@
+{
+  "ensenanzas": 223,
+  "modulos": 1586,
+  "relaciones_modulo": 3178,
+  "requisitos": 2501,
+  "accesos_especializacion": 281,
+  "continuacion": 1345,
+  "normativas": 200,
+  "violaciones_fk": 0,
+  "incidencias": [
+    [
+      "12441204",
+      "errata_catalogo",
+      "sinietros -> siniestros"
+    ]
+  ]
+}
