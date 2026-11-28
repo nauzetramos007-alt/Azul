@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor Markdown sencillo</title>
+<style>
+:root{font-family:system-ui,Segoe UI,Arial,sans-serif;color:#202124;background:#f4f5f7}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+header{padding:12px 18px;background:#202938;color:white;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header strong{font-size:18px;margin-right:auto}
+button,.file-label{border:0;border-radius:6px;padding:9px 13px;background:#e5e7eb;color:#17202a;font-weight:600;cursor:pointer}
+button.primary{background:#2563eb;color:white}.file-label input{display:none}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;flex:1;min-height:0}
+.panel{background:white;border:1px solid #d8dce2;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;min-height:65vh}
+.panel h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#596273;margin:0;padding:11px 14px;border-bottom:1px solid #e5e7eb}
+textarea{border:0;resize:none;outline:none;padding:16px;width:100%;flex:1;font:14px/1.6 Consolas,monospace;color:#202124}
+#preview{padding:16px 22px;overflow:auto;line-height:1.65}
+#preview h1,#preview h2,#preview h3{line-height:1.25}
+#preview pre{background:#f1f3f5;padding:12px;border-radius:6px;overflow:auto}
+#preview code{background:#f1f3f5;padding:2px 4px;border-radius:4px}
+#preview blockquote{border-left:4px solid #9ca3af;margin-left:0;padding-left:12px;color:#596273}
+#preview table{border-collapse:collapse;width:100%}#preview th,#preview td{border:1px solid #d1d5db;padding:6px;text-align:left}
+footer{padding:7px 14px;color:#626b78;font-size:12px}
+@media(max-width:750px){main{grid-template-columns:1fr}.panel{min-height:45vh}}
+</style>
+</head>
+<body>
+<header>
+<strong>Editor Markdown</strong>
+<button class="primary" id="save">Guardar .md</button>
+<label class="file-label">Abrir .md<input type="file" id="open" accept=".md,.markdown,.txt"></label>
+<button id="clear">Nuevo</button>
+</header>
+<main>
+<section class="panel"><h2>Edición Markdown</h2><textarea id="source" spellcheck="false"># Mi documento
+
+Escribe aquí en **Markdown**.
+
+## Ejemplo
+
+- Primer elemento
+- Segundo elemento
+
+[Enlace](https://www.ejemplo.com)
+
+```python
+print("Hola, mundo")
+```
+</textarea><footer id="status">Documento nuevo</footer></section>
+<section class="panel"><h2>Vista previa</h2><article id="preview"></article></section>
+</main>
+<script>
+const source=document.getElementById('source'), preview=document.getElementById('preview'), status=document.getElementById('status');
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function inline(s){
+  s=escapeHTML(s);
+  s=s.replace(/`([^`]+)`/g,'<code>$1</code>');
+  s=s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+  s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+  return s;
+}
+function render(){
+ const lines=source.value.replace(/\r/g,'').split('\n');let out=[],inCode=false,code=[],list=null;
+ const closeList=()=>{if(list){out.push('</'+list+'>');list=null;}};
+ for(const line of lines){
+  if(line.trim().startsWith('```')){closeList();if(!inCode){inCode=true;code=[];}else{out.push('<pre><code>'+escapeHTML(code.join('\n'))+'</code></pre>');inCode=false;}continue;}
+  if(inCode){code.push(line);continue;}
+  if(!line.trim()){closeList();continue;}
+  if(/^(-{3,}|\*{3,})$/.test(line.trim())){closeList();out.push('<hr>');continue;}
+  const h=line.match(/^(#{1,6})\s+(.+)$/);if(h){closeList();let n=h[1].length;out.push('<h'+n+'>'+inline(h[2])+'</h'+n+'>');continue;}
+  const ul=line.match(/^\s*[-*+]\s+(.+)$/),ol=line.match(/^\s*\d+\.\s+(.+)$/);
+  if(ul||ol){const type=ul?'ul':'ol';if(list!==type){closeList();list=type;out.push('<'+type+'>');}out.push('<li>'+inline((ul||ol)[1])+'</li>');continue;}
+  if(line.startsWith('> ')){closeList();out.push('<blockquote>'+inline(line.slice(2))+'</blockquote>');continue;}
+  closeList();out.push('<p>'+inline(line)+'</p>');
+ }
+ closeList();if(inCode)out.push('<pre><code>'+escapeHTML(code.join('\n'))+'</code></pre>');
+ preview.innerHTML=out.join('\n');status.textContent=source.value.length+' caracteres';
+}
+source.addEventListener('input',render);
+document.getElementById('save').addEventListener('click',()=>{
+ const blob=new Blob([source.value],{type:'text/markdown;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='documento.md';a.click();URL.revokeObjectURL(url);
+});
+document.getElementById('open').addEventListener('change',async e=>{
+ const f=e.target.files[0];if(!f)return;source.value=await f.text();status.textContent='Abierto: '+f.name;render();e.target.value='';
+});
+document.getElementById('clear').addEventListener('click',()=>{
+ if(confirm('¿Crear un documento nuevo? Se perderá el texto actual si no lo has guardado.')){source.value='';render();}
+});
+render();
+</script>
+</body>
+</html>
