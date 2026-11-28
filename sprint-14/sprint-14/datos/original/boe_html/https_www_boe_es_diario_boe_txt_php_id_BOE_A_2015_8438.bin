@@ -1,0 +1,2338 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2015-8438 Orden ECD/1528/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia." />
+    <title>BOE-A-2015-8438 Orden ECD/1528/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-8438"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2015-8438" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#date_document" content="2015-07-21" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#number" content="ecd1528" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/307"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1311"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5792"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/7894"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2015-8438" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2015-07-21" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#number" content="ecd1528" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/307"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1311"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5792"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/7894"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden ECD/1528/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2015-07-28" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2015/07/21/ecd1528/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2015-8438" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2015-8438" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2015-8438" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2015-8438" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2015-8438" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2015-8438" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2015-8438" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2015-8438</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2015-8437"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2015-8439"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2015-8438</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden ECD/1528/2015, de 21 de julio, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 179, de 28 de julio de 2015, páginas 64072 a 64112 (41 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Cultura y Deporte</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2015-8438</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2015/07/21/ecd1528" title="Permalink ELI">https://www.boe.es/eli/es/o/2015/07/21/ecd1528</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2015/07/28/pdfs/BOE-A-2015-8438.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2015-8438" href="/diario_boe/epub.php?id=BOE-A-2015-8438">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2015-8438">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 174/2013, de 8 de marzo, por el que se establece el título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia y se fijan sus enseñanzas mínimas, actúa de conformidad con el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, que define en el artículo 9 la estructura de los títulos de formación profesional y de los cursos de especialización, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social e implanta el mencionado título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, establece que las Administraciones educativas desarrollarán el currículo de los títulos de formación profesional, a partir del currículo básico y en las condiciones establecidas en su artículo 6 bis.4. Los centros docentes desarrollarán y completarán, en su caso y según lo establecido por las Administraciones educativas, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley Orgánica.</p>
+        <p class="parrafo">El Real Decreto 174/2013, de 8 de marzo, en su Disposición derogatoria única, deroga el Real Decreto 2433/1994, de 16 de diciembre, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Diseño y Producción Editorial, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 174/2013, de 8 de marzo, ha fijado el perfil profesional del título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia, los aspectos básicos del currículo y otros aspectos de la ordenación académica que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, Cultura y Deporte, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en este título, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros, incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en lengua inglesa, dando respuesta a lo dispuesto en el Real Decreto 1147/2011, de 29 de julio.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</p>
+        <p class="parrafo">En el proceso de elaboración de esta orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta orden tiene por objeto determinar, a partir del currículo básico establecido en el Real Decreto 174/2013, de 8 de marzo, por el que se establece el título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia y se fijan sus enseñanzas mínimas, el currículo del ciclo formativo de grado superior, correspondiente al citado título.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia, establecido en el Real Decreto 174/2013, de 8 de marzo, queda determinado en los términos fijados en esta orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia, referido en el apartado anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia, referido en el apartado 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta orden.</p>
+        <h5 class="articulo">Artículo 4. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el «diseño para todas las personas» y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 5. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación, Cultura y Deporte desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="articulo">Artículo 6. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 48.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 7. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el profesorado que ejerce la tutoría de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el último periodo del ciclo formativo, compaginando la tutoría individual y la colectiva, de forma que, al menos, el 50 % de la duración total se lleve a cabo de forma presencial y se complete con la tutoría a distancia en la que se emplearán las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">4. En todo caso y antes del inicio del módulo profesional de Formación en centros de trabajo, el profesorado responsable deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo del módulo profesional de proyecto.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de Formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 8. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada al menos en dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada, se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas, en su horario individual, al menos tres horas semanales para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria hasta el año 2020, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales, compartirá un total de tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso con un profesor o una profesora de la especialidad de inglés. En este supuesto, la programación de dichos módulos incluirán, al menos, una unidad de trabajo o didáctica que se desarrollará exclusivamente en lengua inglesa y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos o de alumnas con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua castellana. Estas adaptaciones en ningún caso se tendrán en cuenta para minorar las calificaciones obtenidas.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Profesorado, espacios y equipamientos</h5>
+        <h5 class="articulo">Artículo 9. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los anexos III A y III B del Real Decreto 174/2013, de 8 de marzo.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.6 del Real Decreto 174/2013, de 8 de marzo, para la impartición de los módulos profesionales que lo conforman, en centros de titularidad privada o de titularidad pública de otras administraciones distintas de las educativas, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 174/2013, de 8 de marzo. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que sea necesario justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="articulo">Artículo 10. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional, para permitir el desarrollo de las actividades de enseñanza, son los establecidos en el anexo IV de esta orden y deberán cumplir lo establecido en el artículo 11 del Real Decreto 174/2013, de 8 de marzo, así como la normativa sobre igualdad de oportunidades, «diseño para todas las personas» y accesibilidad universal, prevención de riesgos laborales y seguridad y salud en el puesto de trabajo.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales, las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo I del título IV del Real Decreto 1147/2011, de 29 de julio. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas para cumplir lo dispuesto en el artículo 41 del Real Decreto 1147/2011, de 29 de julio, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación, Cultura y Deporte podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación, Cultura y Deporte llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional tercera. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos y actividades de formación en lengua inglesa destinados a todo el profesorado de formación profesional que vaya a impartir docencia en módulos profesionales susceptibles de ser impartidos en lengua inglesa, quienes tendrán la obligación de asistir a los mismos hasta que consigan la habilitación requerida. Estas medidas serán aplicables, al menos, hasta el año 2020.</p>
+        <p class="parrafo">La formación que se oferte será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el periodo de realización del módulo profesional de Formación en centros de trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, que a ser posible incluirán visitas culturales y a instituciones y asistencia a conferencias, y que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2014-2015, cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico Superior en Diseño y Producción Editorial, establecido por el Real Decreto 2422/1994, de 16 de diciembre, al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2017-2018, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 174/2013, de 8 de marzo, regulado por la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2014-2015, no cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico Superior en Diseño y Producción Editorial, establecido por el Real Decreto 2422/1994, de 16 de diciembre, al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 174/2013, de 8 de marzo, regulado por la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2015-2016, no cumpla las condiciones requeridas para obtener el título de Técnico Superior en Diseño y Producción Editorial, establecido por el Real Decreto 2422/1994, de 16 de diciembre, al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de Formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 174/2013, de 8 de marzo, regulado por la Ley Orgánica 2/2006, de 3 de mayo.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta orden.</p>
+        <h5 class="articulo">Disposición final segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2015-2016 se implantará el primer curso del ciclo formativo al que hace referencia el artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Real Decreto 2422/1994, de 16 de diciembre, por el que se establece el título de Técnico Superior en Diseño y Producción Editorial.</p>
+        <p class="parrafo">2. En el curso 2016-2017 se implantará el segundo curso del ciclo formativo al que hace referencia el artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Real Decreto 2422/1994, de 16 de diciembre, por el que se establece el título de Técnico Superior en Diseño y Producción Editorial.</p>
+        <h5 class="articulo">Disposición final tercera. Entrada en vigor.</h5>
+        <p class="parrafo">Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 21 de julio de 2015.–El Ministro de Educación, Cultura y Deporte, Íñigo Méndez de Vigo y Montojo.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo_2">1. Módulo Profesional: Materiales de producción gráfica.</p>
+        <p class="parrafo">Código: 1417.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de los soportes de impresión:</p>
+        <p class="parrafo_2">Productos gráficos: Clasificación. Características físicas, estructurales y de resistencia.</p>
+        <p class="parrafo">Clasificación de los soportes de impresión.</p>
+        <p class="parrafo">Características básicas de los soportes de impresión. Clasificación de los cartones. Clasificación de los soportes plásticos.</p>
+        <p class="parrafo">Productos gráficos: características estéticas y de acabados.</p>
+        <p class="parrafo">Tipos de pruebas gráficas.</p>
+        <p class="parrafo">Técnicas de los sistemas de pruebas. Soportes para las pruebas. Normas de las pruebas gráficas ISO 12647-7.</p>
+        <p class="parrafo">Propiedades de resistencia química y mecánica de los soportes.</p>
+        <p class="parrafo">Operaciones de encuadernación y acabados del producto gráfico.</p>
+        <p class="parrafo">Necesidades estructurales del soporte.</p>
+        <p class="parrafo">Elección y cálculo de soportes de impresión.</p>
+        <p class="parrafo">Determinación del formato. Determinación de la cantidad. Determinación del gramaje, los acabados y el color.</p>
+        <p class="parrafo_2">b) Establecimiento de las características de las formas impresoras, tintas, barnices y colas:</p>
+        <p class="parrafo_2">Funcionamiento y transferencia de tinta de las formas impresoras.</p>
+        <p class="parrafo">La forma offset: Clases, partes, características y formatos. La forma flexográfica: Clases, partes, características y formatos. La forma serigráfica: Clases, partes y características. Principales defectos de las formas offset, flexo, serigrafía y hueco.</p>
+        <p class="parrafo">Tintas de impresión. Composición y clasificación de las propiedades de las tintas. Clasificación de las tintas. Comportamiento de las tintas en la impresión.</p>
+        <p class="parrafo">Barnices y aditivos: Composición y clasificación de los barnices. Aditivos y acondicionamiento de los barnices.</p>
+        <p class="parrafo">Ensayos y normativa para determinar las características de la tinta. Características y parámetros de las tintas: Reológicas y ópticas. Instrumentación y equipos de medición de las características de las tintas. Preparación de las tintas para la impresión. Normativa sobre utilización de materiales en contacto con alimentos.</p>
+        <p class="parrafo">Clasificaciones de los adhesivos según la composición química. Soporte químico o diluyente. Uso final.</p>
+        <p class="parrafo">Componentes de los principales adhesivos. Relación de las propiedades de adhesividad y secado con los soportes y tiempos de secado.</p>
+        <p class="parrafo">Estructura y clasificación de propiedades de los adhesivos.</p>
+        <p class="parrafo">Proceso de preparación de los adhesivos y colas: adhesivos en base agua, adhesivos en base disolvente, hot mel y sistemas reticulados UV.</p>
+        <p class="parrafo">Clasificación de las colas. Principales tipos de colas y fabricantes. Fichas técnicas de las colas: identificación, composición, características y métodos de aplicación.</p>
+        <p class="parrafo">Normativa relacionada con adhesivos.</p>
+        <p class="parrafo_2">c) Determinación de los tratamientos superficiales de los materiales:</p>
+        <p class="parrafo_2">Resistencia de los soportes a la luz.</p>
+        <p class="parrafo">Resistencia de los soportes a la humedad.</p>
+        <p class="parrafo">Resistencia de los soportes a las grasas, a los álcalis, a los ácidos y a los alcoholes.</p>
+        <p class="parrafo">Tratamientos superficiales en la industria gráfica: barnizado, plastificado y parafinado.</p>
+        <p class="parrafo">Plastificados: Tipos, características, utilidades y procesos.</p>
+        <p class="parrafo">Barnizado: Tipos, características y sistema de secado. Parafinado: equipos y procedimiento de aplicación.</p>
+        <p class="parrafo">Barnizado: Equipos y procedimiento de aplicación. Relación barniz-soporte.</p>
+        <p class="parrafo">Laminado: Equipos y procedimiento de aplicación.</p>
+        <p class="parrafo">Adaptación de los procesos de barnizado y laminado.</p>
+        <p class="parrafo">Costes de los procesos de laminado y barnizado.</p>
+        <p class="parrafo">Normativa relacionada con envases de alimentos.</p>
+        <p class="parrafo_2">d) Identificación de los materiales y proveedores:</p>
+        <p class="parrafo_2">Fichas técnicas u hojas de datos de los materiales.</p>
+        <p class="parrafo">Datos críticos de los materiales: papeles, soportes plásticos, tintas, barnices y colas.</p>
+        <p class="parrafo">Sistemas de clasificación de materiales gráficos.</p>
+        <p class="parrafo">Sistemas de selección de proveedores.</p>
+        <p class="parrafo">Sistemas de acreditación de proveedores.</p>
+        <p class="parrafo">Creación de catálogos de materiales utilizados.</p>
+        <p class="parrafo_2">e) Gestión del aprovisionamiento de los materiales:</p>
+        <p class="parrafo_2">Aprovisionamiento de materiales.</p>
+        <p class="parrafo">Especificaciones técnicas.</p>
+        <p class="parrafo">Realización de pedidos.</p>
+        <p class="parrafo">Valoraciones y presupuestos.</p>
+        <p class="parrafo">Plazos de entrega.</p>
+        <p class="parrafo">Sistemas de entrega.</p>
+        <p class="parrafo">Materiales en almacén: stocks, control y rotación.</p>
+        <p class="parrafo">Sistemas de información sobre compras y almacén.</p>
+        <p class="parrafo">Programación y cálculo del consumo de materiales.</p>
+        <p class="parrafo">Programación del consumo de soportes y tinta en impresión.</p>
+        <p class="parrafo">Programación del consumo de barnices y colas.</p>
+        <p class="parrafo">Identificación de materias primas.</p>
+        <p class="parrafo">Cálculo del consumo de colas y adhesivos.</p>
+        <p class="parrafo_2">f) Valoración del cumplimiento de los criterios de calidad de los materiales:</p>
+        <p class="parrafo_2">Procedimientos e instrucciones de trabajo.</p>
+        <p class="parrafo">El manual de calidad: ensayos, equipos e instrumentación y calibración.</p>
+        <p class="parrafo">Selección de muestras: métodos de muestreo. Representatividad de las muestras.</p>
+        <p class="parrafo">Registro de las muestras.</p>
+        <p class="parrafo">Equipos de medición de las características de los soportes.</p>
+        <p class="parrafo">Equipos de medición de las características de las tintas y barnices.</p>
+        <p class="parrafo">Equipos de medición de las características de los adhesivos.</p>
+        <p class="parrafo">Proceso de calibración y mantenimiento.</p>
+        <p class="parrafo">Certificación de los equipos de medida.</p>
+        <p class="parrafo">Métodos, protocolos de medición y notación de las características de los soportes.</p>
+        <p class="parrafo">Métodos, protocolos de medición y notación de las características de las tintas y barnices.</p>
+        <p class="parrafo">Métodos, protocolos de medición y notación de las características de los adhesivos.</p>
+        <p class="parrafo">Normas sobre soportes para la industria gráfica.</p>
+        <p class="parrafo">Normas sobre tintas de impresión.</p>
+        <p class="parrafo">Normas sobre barnices.</p>
+        <p class="parrafo">Normas sobre colas.</p>
+        <p class="parrafo_2">g) Planificación de las condiciones de almacenamiento de los materiales de producción:</p>
+        <p class="parrafo_2">Sistemas de almacenamiento de soportes de impresión: pliegos y bobinas.</p>
+        <p class="parrafo">Sistemas de almacenamiento de las tintas, barnices y colas.</p>
+        <p class="parrafo">Conservación de los soportes papeleros.</p>
+        <p class="parrafo">Conservación de los soportes plásticos.</p>
+        <p class="parrafo">Conservación de las tintas y barnices.</p>
+        <p class="parrafo">Conservación de las colas.</p>
+        <p class="parrafo">Control de variables: temperatura, iluminación, ventilación y humedad.</p>
+        <p class="parrafo">Propiedades críticas de los papeles.</p>
+        <p class="parrafo">Propiedades críticas de los cartones.</p>
+        <p class="parrafo">Propiedades críticas de los plásticos.</p>
+        <p class="parrafo">Propiedades críticas de las tintas.</p>
+        <p class="parrafo">Propiedades críticas de los barnices.</p>
+        <p class="parrafo">Propiedades críticas de las colas.</p>
+        <p class="parrafo_2">2. Módulo Profesional: Organización de los procesos de preimpresión digital.</p>
+        <p class="parrafo">Código: 1478.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Reconocimiento de las diferentes fases del proceso de preimpresión:</p>
+        <p class="parrafo_2">El proceso gráfico en preimpresión: objetivos, etapas y relación entre las mismas.</p>
+        <p class="parrafo">La etapa de preimpresión y sus fases.</p>
+        <p class="parrafo">Equipos, maquinaria y materiales utilizados en la preimpresión.</p>
+        <p class="parrafo">Funcionamiento y manejo de escáneres, impresoras, plotters, CTP y procesadoras.</p>
+        <p class="parrafo">Soportes de almacenamiento digital: discos duros externos, CD, DVD, «pen drives» y tarjetas de memoria.</p>
+        <p class="parrafo">Formas impresoras de offset, flexografía, serigrafía, tampografía y huecograbado.</p>
+        <p class="parrafo">Funcionamiento de sistemas operativos.</p>
+        <p class="parrafo">Software estándar en preimpresión y su funcionamiento.</p>
+        <p class="parrafo">Red informática local. Topología y componentes.</p>
+        <p class="parrafo_2">b) Elaboración de la hoja de ruta:</p>
+        <p class="parrafo_2">Flujos de trabajo en preimpresión.</p>
+        <p class="parrafo">Especificaciones técnicas. Maquetas.</p>
+        <p class="parrafo">Hojas de ruta.</p>
+        <p class="parrafo">Cálculo del rendimiento productivo de los equipos.</p>
+        <p class="parrafo">Software de gestión de la producción en preimpresión.</p>
+        <p class="parrafo">Partes de incidencias técnicas.</p>
+        <p class="parrafo_2">c) Organización del proceso de tratamiento de imágenes:</p>
+        <p class="parrafo_2">Normas de estandarización: ISO, UNE, GRACOL, SWOP, SNAP, FOGRA y CGATS.</p>
+        <p class="parrafo">Organismos de estandarización: UNI, ANSI, DIN, ECI y AENOR.</p>
+        <p class="parrafo">Tolerancias. Delta E.</p>
+        <p class="parrafo">Manual de calidad.</p>
+        <p class="parrafo">El tramado. Tramado AM, FM e híbrido. Lineatura, inclinación y forma de punto.</p>
+        <p class="parrafo">Relación de resolución de imagen y lineatura.</p>
+        <p class="parrafo">Relación entre lineatura y soporte de impresión.</p>
+        <p class="parrafo">Relación entre lineatura y sistema de impresión.</p>
+        <p class="parrafo">Tipo de tramado y separación de color.</p>
+        <p class="parrafo">Tipos de soportes de impresión.</p>
+        <p class="parrafo">Formatos de archivos de mapa de bits y vectoriales.</p>
+        <p class="parrafo">Utilización de tiras de control de color.</p>
+        <p class="parrafo">Visores, cabinas de luz normalizada y mesas de inspección.</p>
+        <p class="parrafo">Estándares de iluminación en artes gráficas. Normas ISO-UNE.</p>
+        <p class="parrafo">Software de tratamiento de imagen e ilustración vectorial: editores de píxeles y de objetos.</p>
+        <p class="parrafo">Imágenes vectoriales y de mapa de bits.</p>
+        <p class="parrafo">El reventado. Aplicación y software.</p>
+        <p class="parrafo">Digitalización de imágenes. El escáner. Resolución de digitalización.</p>
+        <p class="parrafo">Resolución de imagen digital. Profundidad de píxel.</p>
+        <p class="parrafo">Modos de color: escala de grises, bitonos, RGB, CMYK y Lab.</p>
+        <p class="parrafo">Gestión del color: hardware, software y perfiles.</p>
+        <p class="parrafo">Emulación de dispositivos de impresión mediante perfiles de color.</p>
+        <p class="parrafo">Fotomontajes.</p>
+        <p class="parrafo">Sistemas de pruebas de color. Pruebas hard y soft. Pruebas tramadas. Pruebas de contrato.</p>
+        <p class="parrafo">RIP para dispositivos de pruebas.</p>
+        <p class="parrafo">«Plotters» para pruebas de color.</p>
+        <p class="parrafo">Densitómetros, colorímetros y espectrofotómetros.</p>
+        <p class="parrafo_2">d) Organización del proceso de tratamiento de textos y compaginación:</p>
+        <p class="parrafo_2">Software de tratamiento de textos.</p>
+        <p class="parrafo">Tipos. Familias tipográficas. Series. Estilos. Catálogos tipográficos.</p>
+        <p class="parrafo">Tipometría. Unidades de medida. Tipómetros.</p>
+        <p class="parrafo">Formateo de textos.</p>
+        <p class="parrafo">Relación entre cuerpo e interlínea.</p>
+        <p class="parrafo">Relación entre longitud de línea y sangría en primera línea.</p>
+        <p class="parrafo">Líneas cortas, viudas y huérfanas.</p>
+        <p class="parrafo">Hojas de estilo. Partición y justificación.</p>
+        <p class="parrafo">Creación de normas de partición y justificación.</p>
+        <p class="parrafo">Libros de estilo.</p>
+        <p class="parrafo">Fuentes digitales: «TrueType», Tipo 1 y «OpenType».</p>
+        <p class="parrafo">Gestores de fuentes.</p>
+        <p class="parrafo">Interletraje: «Tracking» y «kerning».</p>
+        <p class="parrafo">Interlineado.</p>
+        <p class="parrafo">Alineaciones. Clases de párrafos. Sangrías.</p>
+        <p class="parrafo">Normas ortotipográficas y signos de corrección.</p>
+        <p class="parrafo">Normas de composición.</p>
+        <p class="parrafo">Software de compaginación o maquetación.</p>
+        <p class="parrafo">Márgenes de página.</p>
+        <p class="parrafo">Páginas maestras.</p>
+        <p class="parrafo">Disposición de textos e imágenes en la página. Normas de compaginación.</p>
+        <p class="parrafo">Foliación.</p>
+        <p class="parrafo">Retículas.</p>
+        <p class="parrafo">Pruebas de página.</p>
+        <p class="parrafo">Formatos de fichero: nativos y de intercambio.</p>
+        <p class="parrafo">El lenguaje PostScript.</p>
+        <p class="parrafo">Formatos PS y PDF.</p>
+        <p class="parrafo">Software de edición de archivos PDF. Perfiles. Configuración.</p>
+        <p class="parrafo">El «preflight» o comprobación previa de archivos.</p>
+        <p class="parrafo_2">e) Organización del proceso de imposición y obtención de la forma impresora:</p>
+        <p class="parrafo_2">Signaturas y pliegos.</p>
+        <p class="parrafo">Casados y trazados.</p>
+        <p class="parrafo">Pruebas de trazado.</p>
+        <p class="parrafo">Pruebas de imposición o ferros.</p>
+        <p class="parrafo">Sistemas de encuadernación.</p>
+        <p class="parrafo">Plegadoras. Funciones y tipos.</p>
+        <p class="parrafo">Guillotinas.</p>
+        <p class="parrafo">Tipos de retiración.</p>
+        <p class="parrafo">Marcas de referencia e información en el trazado.</p>
+        <p class="parrafo">Software de imposición.</p>
+        <p class="parrafo">Las formas impresoras. Formato y márgenes.</p>
+        <p class="parrafo">Formas impresoras para offset, flexografía, serigrafía, tampografía y huecograbado. Características y formas de obtención.</p>
+        <p class="parrafo">Cuñas de control para formas impresoras.</p>
+        <p class="parrafo">Densitómetros de planchas.</p>
+        <p class="parrafo">Tamaño del punto de trama. Puntos máximo y mínimo reproducibles.</p>
+        <p class="parrafo">Curvas de compensación de la ganancia de punto.</p>
+        <p class="parrafo">Dispositivos de obtención directa de la forma impresora desde el ordenador (CTP).</p>
+        <p class="parrafo">RIP de CTP. Configuración y flujos de trabajo.</p>
+        <p class="parrafo">Procesadoras y engomadoras.</p>
+        <p class="parrafo_2">f) Organización de grupos de trabajo en preimpresión:</p>
+        <p class="parrafo_2">Técnicas de coordinación de grupo.</p>
+        <p class="parrafo">Técnicas de comunicación en la empresa.</p>
+        <p class="parrafo">Análisis de puestos de trabajo en preimpresión.</p>
+        <p class="parrafo">Necesidad de la formación continua en preimpresión.</p>
+        <p class="parrafo">Actividades y recursos formativos.</p>
+        <p class="parrafo_2">g) Elaboración de un plan de mantenimiento y limpieza:</p>
+        <p class="parrafo_2">Manuales técnicos de mantenimiento de equipos y de maquinaria de preimpresión.</p>
+        <p class="parrafo">Partes de mantenimiento.</p>
+        <p class="parrafo">Contratos de mantenimiento.</p>
+        <p class="parrafo">Mantenimiento de redes.</p>
+        <p class="parrafo">Mantenimiento de ordenadores.</p>
+        <p class="parrafo">Mantenimiento de impresoras y «plotters».</p>
+        <p class="parrafo">Mantenimiento de procesadoras de formas impresoras.</p>
+        <p class="parrafo">Calibración y caracterización de monitores, escáneres, impresoras, «plotters» de pruebas y CTP.</p>
+        <p class="parrafo">Mantenimiento y calibración de densitómetros, colorímetros y espectrofotómetros.</p>
+        <p class="parrafo">Homologación y certificación de aparatos de medición.</p>
+        <p class="parrafo_2">h) Aplicación de procedimientos de prevención de riesgos laborales y de protección ambiental:</p>
+        <p class="parrafo_2">Plan de prevención. Contenido y aplicación al sector de preimpresión.</p>
+        <p class="parrafo">Fuentes de contaminación en preimpresión.</p>
+        <p class="parrafo">Identificación de los riesgos asociados a la prevención de riesgos laborales en preimpresión.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales en preimpresión.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de preimpresión.</p>
+        <p class="parrafo">Prevención y protección colectiva.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Gestión de la protección ambiental.</p>
+        <p class="parrafo">Normativa de prevención de riesgos laborales y de protección ambiental.</p>
+        <p class="parrafo">Métodos y normas de orden y limpieza.</p>
+        <p class="parrafo_2">3. Módulo Profesional: Diseño de productos gráficos.</p>
+        <p class="parrafo">Código: 1479.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Documentación del proyecto gráfico:</p>
+        <p class="parrafo_2">Características de un formulario de recogida de información.</p>
+        <p class="parrafo">La comunicación con el cliente.</p>
+        <p class="parrafo">Tipos de productos gráficos y sus características.</p>
+        <p class="parrafo">El «briefing».</p>
+        <p class="parrafo">Evolución y tendencias del diseño gráfico.</p>
+        <p class="parrafo">La identidad corporativa.</p>
+        <p class="parrafo">Técnicas de búsqueda de información.</p>
+        <p class="parrafo_2">b) Organización del proyecto gráfico:</p>
+        <p class="parrafo_2">Especificaciones de un proyecto gráfico.</p>
+        <p class="parrafo">Diferentes tipos de imagen y sus posibilidades de reproducción.</p>
+        <p class="parrafo">Bancos de imágenes y/o ilustraciones.</p>
+        <p class="parrafo">Lectura de imágenes.</p>
+        <p class="parrafo">El color en la industria gráfica. CMYK, cartas de color, Lab y RGB.</p>
+        <p class="parrafo">ISBN y depósito legal.</p>
+        <p class="parrafo">La contratación de textos.</p>
+        <p class="parrafo">Ley de envases y de residuos de envases.</p>
+        <p class="parrafo">Ley de marcas.</p>
+        <p class="parrafo">Marcado CE.</p>
+        <p class="parrafo">Etiqueta ecológica.</p>
+        <p class="parrafo">ISO 15416 código de barras.</p>
+        <p class="parrafo_2">c) Planificación de la fase de diseño:</p>
+        <p class="parrafo_2">Sistemas de impresión: características y requisitos de calidad. Volumen de la tirada.</p>
+        <p class="parrafo">Materiales de producción. Catálogos de materiales. Características técnicas y requisitos de calidad.</p>
+        <p class="parrafo">Operaciones de acabados.</p>
+        <p class="parrafo">Criterios normativos.</p>
+        <p class="parrafo">Normas medioambientales y sanitarias.</p>
+        <p class="parrafo">Fichas de producción.</p>
+        <p class="parrafo_2">d) Elaboración de bocetos digitales:</p>
+        <p class="parrafo_2">Fundamentos de dibujo. Técnicas de composición. Retículas. Simulación de textos. Rotulación.</p>
+        <p class="parrafo">Percepción visual. Principales leyes de la teoría de la Gestalt.</p>
+        <p class="parrafo">Elementos de un signo: el punto, la línea, relación entre líneas y morfología del signo.</p>
+        <p class="parrafo">Técnicas de creatividad.</p>
+        <p class="parrafo">Materiales y equipos informáticos. Software de diseño.</p>
+        <p class="parrafo">Técnicas gráficas al servicio de la expresión publicitaria.</p>
+        <p class="parrafo">El anuncio. Folletos. Catálogos.</p>
+        <p class="parrafo">Publicidad exterior.</p>
+        <p class="parrafo">Los carteles.</p>
+        <p class="parrafo">Colecciones editoriales: el periódico, la revista y el libro.</p>
+        <p class="parrafo_2">e) Creación de maquetas y artes finales digitales:</p>
+        <p class="parrafo_2">Psicología del color. Dinámica y lenguaje de los colores. Funciones y variables del color.</p>
+        <p class="parrafo">Espacios cromáticos y acromáticos. Armonía y contraste.</p>
+        <p class="parrafo">Clasificación de los caracteres tipográficos. Familias tipográficas.</p>
+        <p class="parrafo">Tipometría. Unidades. Cuerpo. Interlínea. Retícula tipográfica. Mancha tipográfica.</p>
+        <p class="parrafo">Tipografía creativa y digital.</p>
+        <p class="parrafo">Realización y montaje de maquetas. Materiales y equipos.</p>
+        <p class="parrafo">Artes finales digitales: montaje, posicionamiento, separación de colores y marcado.</p>
+        <p class="parrafo">«Preflight» con PDF. Control de calidad de un proceso gráfico.</p>
+        <p class="parrafo_2">f) Desarrollo de un proyecto gráfico:</p>
+        <p class="parrafo_2">Cálculo de originales.</p>
+        <p class="parrafo">Software de confección de presupuestos.</p>
+        <p class="parrafo">Derechos de la propiedad intelectual y derechos de autor.</p>
+        <p class="parrafo">Estándares gráficos.</p>
+        <p class="parrafo">Parámetros de un presupuesto de impresión.</p>
+        <p class="parrafo">Parámetros de un presupuesto de postimpresión.</p>
+        <p class="parrafo">Asociaciones profesionales.</p>
+        <p class="parrafo">Condiciones de mercado.</p>
+        <p class="parrafo_2">4. Módulo Profesional: Comercialización de productos gráficos y atención al cliente.</p>
+        <p class="parrafo">Código: 1480.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Aplicación de técnicas de comunicación en la empresa gráfica:</p>
+        <p class="parrafo_2">Comunicación. Concepto. Información y comunicación.</p>
+        <p class="parrafo">Objetivos de la comunicación.</p>
+        <p class="parrafo">Proceso de comunicación. Etapas: Elaboración del mensaje, transmisión, captación, comprensión y respuesta.</p>
+        <p class="parrafo">Elementos: Emisor, receptor, mensaje, canal y soporte, código y contexto.</p>
+        <p class="parrafo">Tipos de comunicación: Verbal, no verbal, presencial y no presencial.</p>
+        <p class="parrafo">La comunicación empresarial: Interna (vertical, transversal, formal e informal), externa (de entrada, de salida o inmediata, diferida, urgente, individual y colectiva).</p>
+        <p class="parrafo">Comunicación en el sector de las empresas del sector gráfico.</p>
+        <p class="parrafo">Redes de comunicación. Canales. Medios.</p>
+        <p class="parrafo">Comunicación en las redes (intra/Internet).</p>
+        <p class="parrafo">Normas de seguridad y confidencialidad.</p>
+        <p class="parrafo">Obstáculos y dificultades en la comunicación: barreras físicas, psicológicas, de percepción, código de racionalidad, arco de distorsión, estereotipos y prejuicios.</p>
+        <p class="parrafo">Comunicación oral. Principios básicos. La comunicación oral en la empresa. Normas y características. Tipos.</p>
+        <p class="parrafo">Comunicación escrita. Principios básicos. La comunicación escrita en la empresa. Normas y características. Tipos.</p>
+        <p class="parrafo">Actitudes y técnicas para una comunicación efectiva: escucha activa, actitud, mensaje, estrategias de exposición y comunicación asertiva, persuasión, empatía e inteligencia emocional, claridad y concreción.</p>
+        <p class="parrafo_2">b) Elaboración del plan de marketing de productos y servicios gráficos:</p>
+        <p class="parrafo_2">Marketing. Concepto. Objetivos.</p>
+        <p class="parrafo">La investigación comercial. Objetivos. Campos de estudio: mercado, demanda, producto, precio, distribución y comunicación (publicidad, promociones y relaciones públicas).</p>
+        <p class="parrafo">Técnicas de investigación comercial. Tipos.</p>
+        <p class="parrafo">Información. Fuentes de información. Tipos.</p>
+        <p class="parrafo">Análisis e interpretación de la información. Fases: Procesamiento, revisión, tabulación e informe de conclusiones.</p>
+        <p class="parrafo">Plan de marketing. Concepto. Características. Ventajas.</p>
+        <p class="parrafo">Elaboración del plan de marketing. Etapas: análisis de la situación, definición de objetivos, estrategias de marketing, presupuesto y control.</p>
+        <p class="parrafo">Establecimiento del plan de marketing. Fases.</p>
+        <p class="parrafo">Estrategias de marketing. Tipos: Marketing mix, clientes y competencia.</p>
+        <p class="parrafo">Marketing mix. Concepto. Elementos: producto, precio, distribución y comunicación.</p>
+        <p class="parrafo">Comunicación comercial. Concepto. Tipos: publicidad, promoción, relaciones públicas y venta directa.</p>
+        <p class="parrafo">Medios de comunicación y soportes publicitarios. Tipos.</p>
+        <p class="parrafo">Imagen corporativa. Concepto. Parámetros. Funciones.</p>
+        <p class="parrafo">Responsabilidad social corporativa. Concepto. Principios. Tipos de actuación social.</p>
+        <p class="parrafo_2">c) Organización del servicio de atención al cliente de la empresa gráfica:</p>
+        <p class="parrafo_2">Cliente. Concepto. Tipos.</p>
+        <p class="parrafo">Conocimiento del cliente. Características generales del sector gráfico.</p>
+        <p class="parrafo">Motivaciones del cliente; actitudes y comportamientos.</p>
+        <p class="parrafo">Sistema de información. Tipos. Integración y adaptación.</p>
+        <p class="parrafo">Técnicas de obtención de información.</p>
+        <p class="parrafo">Sistemas de gestión y tratamiento de la información. Herramientas de gestión de la relación con el cliente (CRM).</p>
+        <p class="parrafo">Atención al cliente. Concepto.</p>
+        <p class="parrafo">Departamento de atención al cliente en las empresas. Funciones. Estructura y organización.</p>
+        <p class="parrafo">Manual corporativo de atención al cliente.</p>
+        <p class="parrafo">Proceso de atención al cliente. Fases.</p>
+        <p class="parrafo">Canales de comunicación con el cliente. Tipos: presencial y no presencial.</p>
+        <p class="parrafo">Documentación utilizada en la atención al cliente. Tipos.</p>
+        <p class="parrafo">Protocolos de comunicación. Forma y actitud.</p>
+        <p class="parrafo">Verificación del grado de comprensión del mensaje y de la satisfacción del cliente.</p>
+        <p class="parrafo">Normativa aplicada a la atención al cliente. Legislación.</p>
+        <p class="parrafo">Dificultades y barreras en la comunicación con el cliente. Solución de conflictos.</p>
+        <p class="parrafo">Técnicas de archivo: Naturaleza. Finalidad del archivo.</p>
+        <p class="parrafo">Base de datos. Tipos. Actualización.</p>
+        <p class="parrafo">Protección de datos. Legislación.</p>
+        <p class="parrafo_2">d) Gestión del servicio gráfico y de ventas de productos gráficos:</p>
+        <p class="parrafo_2">Proceso comercial de la empresa. Fases.</p>
+        <p class="parrafo">Departamento comercial o de ventas. Funciones. Estructura y organización.</p>
+        <p class="parrafo">Evolución y tendencias de comercialización.</p>
+        <p class="parrafo">Plan de ventas. Estructura y desarrollo.</p>
+        <p class="parrafo">Posicionamiento e imagen de marca.</p>
+        <p class="parrafo">La agenda comercial. Planificación de las visitas de venta. Gestión de tiempos y rutas.</p>
+        <p class="parrafo">Estrategias comerciales.</p>
+        <p class="parrafo">El proceso de venta. Fases. Tipos: presencial y no presencial.</p>
+        <p class="parrafo">Aproximación al cliente. Detección de necesidades.</p>
+        <p class="parrafo">Desarrollo de la venta. El argumentario de ventas.</p>
+        <p class="parrafo">Herramientas informáticas de planificación comercial y de gestión de la relación con el cliente (CRM).</p>
+        <p class="parrafo">Presentación del producto o servicio. Atributos y características.</p>
+        <p class="parrafo">Venta presencial. Técnicas. Comunicación y protocolo.</p>
+        <p class="parrafo">Venta no presencial. Técnicas. Comunicación y protocolo.</p>
+        <p class="parrafo">Modelos de comercio a través de Internet en el sector gráfico: web to print.</p>
+        <p class="parrafo">Introducción a las herramientas de seguridad en Internet. Medios de pago en Internet.</p>
+        <p class="parrafo">Documentación utilizada en el proceso comercial. Tipos.</p>
+        <p class="parrafo">Normativa general sobre comercio: derechos de los consumidores.</p>
+        <p class="parrafo">Cálculo de PVP (precio de venta al público): márgenes y descuentos.</p>
+        <p class="parrafo">Fórmulas y formatos comerciales.</p>
+        <p class="parrafo_2">e) Gestión de quejas y reclamaciones en la empresa gráfica:</p>
+        <p class="parrafo_2">Quejas, reclamaciones y sugerencias. Concepto.</p>
+        <p class="parrafo">La insatisfacción del cliente. Causas.</p>
+        <p class="parrafo">Principales motivos de quejas de clientes en el sector gráfico.</p>
+        <p class="parrafo">Recogida de quejas, reclamaciones o sugerencias. Elementos.</p>
+        <p class="parrafo">Canales de comunicación en la presentación de reclamaciones.</p>
+        <p class="parrafo">Técnicas de comunicación y protocolo.</p>
+        <p class="parrafo">Documentación utilizada en la gestión de quejas y reclamaciones. Tipos. Pruebas de reclamación.</p>
+        <p class="parrafo">Documentos necesarios para la tramitación de la reclamación: facturas, contratos, presupuestos, resguardos y folletos.</p>
+        <p class="parrafo">Resolución de reclamaciones. Fases. Técnicas de resolución.</p>
+        <p class="parrafo">Normativa legal vigente relacionada con reclamaciones.</p>
+        <p class="parrafo">Mediación y arbitraje. Concepto y características.</p>
+        <p class="parrafo">Evaluación de la calidad de la gestión de quejas y reclamaciones: interna y externa. Métodos e indicadores.</p>
+        <p class="parrafo_2">f) Desarrollo del servicio postventa en la empresa gráfica:</p>
+        <p class="parrafo_2">Servicio postventa. Concepto.</p>
+        <p class="parrafo">Proceso del servicio postventa. Fases.</p>
+        <p class="parrafo">Documentación utilizada en el servicio postventa. Tipos.</p>
+        <p class="parrafo">Evaluación del servicio: interna y externa. Métodos e indicadores.</p>
+        <p class="parrafo">Métodos de optimización de la calidad del servicio.</p>
+        <p class="parrafo">La fidelización del cliente. Ventajas. Instrumentos de fidelización.</p>
+        <p class="parrafo">Relación entre la calidad del servicio y la fidelización del cliente.</p>
+        <p class="parrafo">Control de calidad postventa.</p>
+        <p class="parrafo">Calidad y mejora continua.</p>
+        <p class="parrafo">Relación interdepartamental.</p>
+        <p class="parrafo">Aplicación de medidas correctivas a los productos o servicios.</p>
+        <p class="parrafo_2">5. Módulo Profesional: Gestión de la producción en procesos de edición.</p>
+        <p class="parrafo">Código: 1481.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Planificación de la producción gráfica:</p>
+        <p class="parrafo_2">Optimización de recursos.</p>
+        <p class="parrafo">Estandarizaciones del producto. Simplificaciones de producto.</p>
+        <p class="parrafo">Materias primas. Aprovisionamiento. Optimización.</p>
+        <p class="parrafo">Sistemas de planificación.</p>
+        <p class="parrafo">Sistemas de control de producción.</p>
+        <p class="parrafo">Software de control de la producción.</p>
+        <p class="parrafo">Diagramas de producción.</p>
+        <p class="parrafo">Información de producción y seguimiento.</p>
+        <p class="parrafo">Máquinas e instalaciones de producción: prestaciones, rendimientos y disposiciones típicas.</p>
+        <p class="parrafo">Prestaciones del proceso de preimpresión. Adecuación a los distintos productos que se van a editar.</p>
+        <p class="parrafo">Prestaciones del proceso de impresión. Adecuación a los distintos productos que se van a editar.</p>
+        <p class="parrafo">Prestaciones del proceso de postimpresión. Adecuación a los distintos productos que se van a editar.</p>
+        <p class="parrafo_2">b) Control de los costes de producción:</p>
+        <p class="parrafo_2">Planificación de costes.</p>
+        <p class="parrafo">Cálculo de costes. Aplicación a los distintos procesos.</p>
+        <p class="parrafo">Programas de elaboración de costes.</p>
+        <p class="parrafo">Estudio de costes.</p>
+        <p class="parrafo">Costes según su naturaleza.</p>
+        <p class="parrafo">Técnicas de muestreo.</p>
+        <p class="parrafo">Técnicas estadísticas y gráficas.</p>
+        <p class="parrafo">Medición de materiales y estimación de tiempos.</p>
+        <p class="parrafo">Órdenes de magnitud y números índice.</p>
+        <p class="parrafo">Coste de los materiales.</p>
+        <p class="parrafo">Medición de materiales.</p>
+        <p class="parrafo">La contabilidad de costes y control presupuestario.</p>
+        <p class="parrafo_2">c) Planificación y control de los procesos de edición:</p>
+        <p class="parrafo_2">Optimización del plan del proyecto para cumplimiento de objetivos.</p>
+        <p class="parrafo">Técnicas de optimización.</p>
+        <p class="parrafo">Herramientas de planificación y gestión de proyectos.</p>
+        <p class="parrafo">Planificación de actividades.</p>
+        <p class="parrafo">Planificación de recursos.</p>
+        <p class="parrafo">Planificación según calidad y riesgos.</p>
+        <p class="parrafo">Instrumentos de planificación y seguimiento.</p>
+        <p class="parrafo">Instrumentos de comunicación.</p>
+        <p class="parrafo">Análisis de los procesos.</p>
+        <p class="parrafo">Flujos de materiales.</p>
+        <p class="parrafo">Contratos con proveedores.</p>
+        <p class="parrafo">Subcontratación de servicios.</p>
+        <p class="parrafo">Gráficos de control de la producción.</p>
+        <p class="parrafo">Herramientas informáticas de control.</p>
+        <p class="parrafo_2">d) Gestión de la producción de los procesos de preimpresión:</p>
+        <p class="parrafo_2">Comprobaciones previas. «Preflight».</p>
+        <p class="parrafo">Pruebas de maquetación.</p>
+        <p class="parrafo">Dispositivos de captura.</p>
+        <p class="parrafo">Resolución de imágenes.</p>
+        <p class="parrafo">Calibración de dispositivos.</p>
+        <p class="parrafo">Densitómetros de transmisión.</p>
+        <p class="parrafo">Densidades y generación de punto.</p>
+        <p class="parrafo">Lineaturas, ángulos y tramados.</p>
+        <p class="parrafo">Pruebas de color.</p>
+        <p class="parrafo">Control de la prueba y del impreso.</p>
+        <p class="parrafo">Pruebas de imposición.</p>
+        <p class="parrafo">Densitómetros de planchas.</p>
+        <p class="parrafo">Escalas de control.</p>
+        <p class="parrafo">Cuñas de calibración.</p>
+        <p class="parrafo">Sistemas de pruebas: prueba láser, fotográfica, química, de prensa, de inyección de tinta y contractuales.</p>
+        <p class="parrafo">Formatos de archivos.</p>
+        <p class="parrafo">Formatos de grabación.</p>
+        <p class="parrafo">Soportes de grabación.</p>
+        <p class="parrafo_2">e) Gestión de la producción de los procesos de impresión:</p>
+        <p class="parrafo_2">Imágenes de control.</p>
+        <p class="parrafo">Comportamiento de la tinta. Transferencia. Desviación monocromática. Error de tono. Grisura.</p>
+        <p class="parrafo">Densitometría.</p>
+        <p class="parrafo">Factores que afectan a la percepción del color.</p>
+        <p class="parrafo">Ganancia de punto, afinamiento y contraste.</p>
+        <p class="parrafo">Modelos de medida de la diferencia de color.</p>
+        <p class="parrafo">Colorimetría y espectrofotometría.</p>
+        <p class="parrafo">Contraste de impresión. Defectos: registro, arrancado, repintado, manchas y puntos o marcas.</p>
+        <p class="parrafo">Controles especiales a lo largo de la producción.</p>
+        <p class="parrafo">Sistemas de impresión digital.</p>
+        <p class="parrafo_2">f) Gestión de la producción de los procesos de postimpresión:</p>
+        <p class="parrafo_2">Calidad de acabados, manipulados y encuadernación.</p>
+        <p class="parrafo">Maquinaria de postimpresión.</p>
+        <p class="parrafo">Peliculado y laminado.</p>
+        <p class="parrafo">Proceso de hendido y troquelado.</p>
+        <p class="parrafo">Formas de entrega.</p>
+        <p class="parrafo">Evaluación de los tiempos.</p>
+        <p class="parrafo">Muestreo manual o automático.</p>
+        <p class="parrafo">Técnicas estadísticas y gráficas.</p>
+        <p class="parrafo">Control de la fabricación.</p>
+        <p class="parrafo">Causas que intervienen en la variabilidad de los productos.</p>
+        <p class="parrafo_2">g) Verificación de la calidad del producto editorial:</p>
+        <p class="parrafo_2">Los factores que afectan a la calidad. Diagramas causa-efecto. Relación con el control de la calidad.</p>
+        <p class="parrafo">Materias primas. Aprovisionamiento. Optimización.</p>
+        <p class="parrafo">Calidades comerciales.</p>
+        <p class="parrafo">Métodos de valoración económica de la gestión de stocks.</p>
+        <p class="parrafo">Gestión técnica del stock.</p>
+        <p class="parrafo">Mantenimiento: Planes, organización y averías.</p>
+        <p class="parrafo">Equipos para el control de los productos.</p>
+        <p class="parrafo">Criterios de calidad.</p>
+        <p class="parrafo">Controles a lo largo de la producción.</p>
+        <p class="parrafo">Realización de operaciones de calidad.</p>
+        <p class="parrafo">Fichas de evaluación de proveedores.</p>
+        <p class="parrafo_2">h) Planificación de la gestión de la calidad en los procesos de edición:</p>
+        <p class="parrafo_2">Concepto de control de calidad.</p>
+        <p class="parrafo">Modelos de gestión de la calidad en la empresa.</p>
+        <p class="parrafo">El sistema de calidad ISO.</p>
+        <p class="parrafo">El modelo de excelencia EFQM.</p>
+        <p class="parrafo">Estándares de aplicación en procesos gráficos.</p>
+        <p class="parrafo">Sistemas de gestión de calidad en empresas de artes gráficas.</p>
+        <p class="parrafo">Normas UNE 54102 (ISO 12647) y UNE 54115.</p>
+        <p class="parrafo">Auditorias de calidad.</p>
+        <p class="parrafo">Sistemas de calidad estandarizados.</p>
+        <p class="parrafo">Sistemas integrados de calidad.</p>
+        <p class="parrafo">Planificación, organización y control de la calidad.</p>
+        <p class="parrafo">Elementos de los sistemas de aseguramiento de la calidad.</p>
+        <p class="parrafo">Productos conformes y no conformes.</p>
+        <p class="parrafo">La gestión de productos conformes y no conformes en procesos de impresión.</p>
+        <p class="parrafo">Sistemas de trazabilidad.</p>
+        <p class="parrafo">Contratos con proveedores de acuerdo con la normativa de calidad.</p>
+        <p class="parrafo">Calidad y productividad.</p>
+        <p class="parrafo_2">6. Módulo Profesional: Producción editorial.</p>
+        <p class="parrafo">Código: 1482.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de la producción editorial y generación de la documentación técnica:</p>
+        <p class="parrafo_2">Productos editoriales impresos y electrónicos: Libros, publicaciones periódicas y otros impresos. Clasificación.</p>
+        <p class="parrafo">Plan o línea editorial. Criterios para la aplicación de la línea editorial.</p>
+        <p class="parrafo">Colecciones o series editoriales.</p>
+        <p class="parrafo">Sistemas nacionales o internacionales de clasificación de colecciones o series editoriales.</p>
+        <p class="parrafo">Originales de textos e imágenes. Tipos.</p>
+        <p class="parrafo">Sistemas de catalogación.</p>
+        <p class="parrafo">Control de entrega y recepción de originales.</p>
+        <p class="parrafo">Coherencia con la idea editorial.</p>
+        <p class="parrafo">Profesionales y empresas que intervienen en el proceso. Funciones que desarrollan.</p>
+        <p class="parrafo">Estructura de la empresa editorial según su tamaño y producto. Recursos internos y externos.</p>
+        <p class="parrafo">Factores de comunicación, técnicos y económicos.</p>
+        <p class="parrafo">Proveedores de recursos editoriales e imágenes: escritores, traductores, diseñadores gráficos, fotógrafos y otros.</p>
+        <p class="parrafo">Temática de las obras.</p>
+        <p class="parrafo">Continuidad gráfica en las colecciones o series.</p>
+        <p class="parrafo_2">b) Realización de presupuestos de productos editoriales:</p>
+        <p class="parrafo_2">Presupuestos y costes.</p>
+        <p class="parrafo">Clasificación de los costes: Fijos y variables.</p>
+        <p class="parrafo">Factores que afectan a los costes.</p>
+        <p class="parrafo">Programas de elaboración de presupuestos. Hojas de cálculo.</p>
+        <p class="parrafo">Propiedad intelectual: Derechos de textos e imagen.</p>
+        <p class="parrafo">Duración de los derechos.</p>
+        <p class="parrafo">Derechos de autor.</p>
+        <p class="parrafo">Soportes de impresión.</p>
+        <p class="parrafo">Soportes para obras digitales.</p>
+        <p class="parrafo">Petición y estudio de ofertas. Criterios de selección.</p>
+        <p class="parrafo">Diversificación de la oferta.</p>
+        <p class="parrafo">Conocimiento de los productos.</p>
+        <p class="parrafo">Comparación técnica y económica.</p>
+        <p class="parrafo">Estimación de tiempos.</p>
+        <p class="parrafo">Promoción y distribución.</p>
+        <p class="parrafo">Precio de venta.</p>
+        <p class="parrafo">Viabilidad de productos editoriales.</p>
+        <p class="parrafo">Estudios de mercados editoriales.</p>
+        <p class="parrafo_2">c) Elaboración de la hoja de ruta:</p>
+        <p class="parrafo_2">Hojas de ruta.</p>
+        <p class="parrafo">Programas informáticos de gestión de proyectos.</p>
+        <p class="parrafo">Características de la hoja de ruta.</p>
+        <p class="parrafo">Flujo de trabajo para la obtención de un producto impreso.</p>
+        <p class="parrafo">Fases del desarrollo de un proyecto editorial.</p>
+        <p class="parrafo">Planificación de las fases de edición.</p>
+        <p class="parrafo">Instrumentos de planificación y seguimiento.</p>
+        <p class="parrafo">Documentación técnica asociada a un producto dado.</p>
+        <p class="parrafo">Calendarios de producción. Seguimiento y control.</p>
+        <p class="parrafo">Aplicaciones informáticas para la gestión y control de la producción. Sistemas MIS/ERP.</p>
+        <p class="parrafo_2">d) Selección de los elementos gráficos:</p>
+        <p class="parrafo_2">Partes de un libro: Pliegos de principio, cuerpo y final de obra.</p>
+        <p class="parrafo">Hojas de estilo.</p>
+        <p class="parrafo">Compaginación.</p>
+        <p class="parrafo">Manuales de estilo.</p>
+        <p class="parrafo">Párrafos, tipografía y sangrías.</p>
+        <p class="parrafo">Normas editoriales.</p>
+        <p class="parrafo">Estilos literarios, gramaticales y lingüísticos.</p>
+        <p class="parrafo">Normas de composición.</p>
+        <p class="parrafo">Equilibrio de elementos gráficos.</p>
+        <p class="parrafo">Pautas sobre índices, bibliografías, pies de página, citas, anotaciones y notas del traductor, entre otros.</p>
+        <p class="parrafo">Originales revisados.</p>
+        <p class="parrafo">Niveles de corrección.</p>
+        <p class="parrafo">Fotografía y su valor de transmisión.</p>
+        <p class="parrafo">Banco de imágenes.</p>
+        <p class="parrafo">Ilustraciones e infografías.</p>
+        <p class="parrafo">Imágenes vectoriales y matriciales.</p>
+        <p class="parrafo">Programas informáticos de retoque de imágenes.</p>
+        <p class="parrafo">Programas informáticos vectoriales.</p>
+        <p class="parrafo_2">e) Especificación de las características técnicas del proyecto editorial:</p>
+        <p class="parrafo_2">Criterios de diseño gráfico en las obras.</p>
+        <p class="parrafo">Pautas para el diseño de la edición.</p>
+        <p class="parrafo">Tipología de los productos editoriales.</p>
+        <p class="parrafo">Arquitectura de la página.</p>
+        <p class="parrafo">Programas informáticos de maquetación de textos.</p>
+        <p class="parrafo">Programas de edición de libros electrónicos: «Microsoft Reader», «Adobe Acrobat», «E-Book Generator», «MS Reader» o «Adobe Acrobat».</p>
+        <p class="parrafo">Presentación múltiple de contenidos.</p>
+        <p class="parrafo">Jerarquía de los contenidos.</p>
+        <p class="parrafo">Requisitos gráficos en la maqueta:</p>
+        <p class="sangrado_2">Tipografía. Tipometría.</p>
+        <p class="sangrado">Definición y partes del tipo.</p>
+        <p class="sangrado">Familias tipográficas y campos de aplicación.</p>
+        <p class="sangrado">Aspectos que hay que considerar para la selección de tipografías.</p>
+        <p class="sangrado">Formatos y márgenes.</p>
+        <p class="sangrado">Formatos estándar.</p>
+        <p class="sangrado">Compaginación.</p>
+        <p class="parrafo_2">f) Verificación del producto editorial:</p>
+        <p class="parrafo_2">Corrección y comprobación de productos editoriales impresos.</p>
+        <p class="parrafo">Corrección y comprobación de productos editoriales electrónicos.</p>
+        <p class="parrafo">Defectos de la composición: Líneas viudas, huérfanas, cortas y calles.</p>
+        <p class="parrafo">Signos de corrección ortotipográficos.</p>
+        <p class="parrafo">Bibliotecas de color.</p>
+        <p class="parrafo">Paletas de color. Combinaciones.</p>
+        <p class="parrafo">Perfiles de color.</p>
+        <p class="parrafo">Tintas.</p>
+        <p class="parrafo">Encuadernación. Tipos.</p>
+        <p class="parrafo">Soportes de las cubiertas.</p>
+        <p class="parrafo">Soportes papeleros.</p>
+        <p class="parrafo">Normas de calidad estandarizadas.</p>
+        <p class="parrafo">Manual de calidad de la empresa.</p>
+        <p class="parrafo">Políticas de calidad y promoción del producto editorial.</p>
+        <p class="parrafo_2">7. Módulo Profesional: Diseño estructural de envase y embalaje.</p>
+        <p class="parrafo">Código: 1483.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Documentación del proyecto de diseño estructural:</p>
+        <p class="parrafo_2">Características y funciones de los envases y embalajes.</p>
+        <p class="parrafo">El pliego de condiciones generales de los envases y embalajes.</p>
+        <p class="parrafo">La comunicación con el cliente. El «briefing».</p>
+        <p class="parrafo">Diseño, rediseño y diseño existente.</p>
+        <p class="parrafo">Condicionantes de producción. Requisitos de transporte.</p>
+        <p class="parrafo">Legislación aplicable al producto/envase. Normativa nacional e internacional.</p>
+        <p class="parrafo">Técnicas de búsqueda de información.</p>
+        <p class="parrafo">Elaboración de un informe registro.</p>
+        <p class="parrafo_2">b) Desarrollo de la información del diseño estructural:</p>
+        <p class="parrafo_2">Exigencias del consumidor. Test de hábitos de los consumidores.</p>
+        <p class="parrafo">Requisitos ergonómicos.</p>
+        <p class="parrafo">Exigencias del producto.</p>
+        <p class="parrafo">Exigencias de producción.</p>
+        <p class="parrafo">Exigencias de almacenamiento.</p>
+        <p class="parrafo">Exigencias de transporte y distribución.</p>
+        <p class="parrafo">Exigencias de impresión.</p>
+        <p class="parrafo">Exigencias legales.</p>
+        <p class="parrafo">Exigencias medioambientales. Ecodiseño.</p>
+        <p class="parrafo">Métodos de búsqueda y fuentes de información. Novedades y tendencias.</p>
+        <p class="parrafo">Historia de los envases y embalajes.</p>
+        <p class="parrafo">El reciclaje de los envases y embalajes. Normativa.</p>
+        <p class="parrafo_2">c) Creación del proyecto de diseño estructural:</p>
+        <p class="parrafo_2">El proyecto de creación de un envase o embalaje.</p>
+        <p class="parrafo">Técnicas de creatividad.</p>
+        <p class="parrafo">Revisión de patentes y modelos de utilidad.</p>
+        <p class="parrafo">Bibliotecas de tipos de envase y embalaje existentes.</p>
+        <p class="parrafo">Connotación y denotación tipográfica y de color en el envase.</p>
+        <p class="parrafo">El lenguaje de la forma.</p>
+        <p class="parrafo">Dibujo a mano alzada. Croquis.</p>
+        <p class="parrafo">Dibujo industrial y normalización.</p>
+        <p class="parrafo">Legislación.</p>
+        <p class="parrafo">Código de barras EAN e ITF.</p>
+        <p class="parrafo">Simbología para manejo de envases y embalajes. Pictogramas normalizados.</p>
+        <p class="parrafo">Antropometría y ergonomía.</p>
+        <p class="parrafo_2">d) Elección de los materiales:</p>
+        <p class="parrafo_2">Materiales de envases y embalajes: papel, cartón, plásticos, compuestos, vidrio, metal y tintas, entre otros.</p>
+        <p class="parrafo">Normativa sanitaria y medio ambiental de soportes y tintas.</p>
+        <p class="parrafo">Técnicas y procesos de impresión: offset, huecograbado, flexografía, serigrafía e impresión digital.</p>
+        <p class="parrafo">Técnicas y procesos de manipulados: troquelado, plegado, barnizado y pegado.</p>
+        <p class="parrafo">Diseño y fabricación de troqueles.</p>
+        <p class="parrafo">Normas de colocación de puntos.</p>
+        <p class="parrafo">Pestañas de encolado.</p>
+        <p class="parrafo_2">e) Producción de los planos en 2D y las representaciones en 3D de los envases y embalajes:</p>
+        <p class="parrafo_2">Software de diseño bidimensional (2D).</p>
+        <p class="parrafo">Desarrollo gráfico de imágenes, texto y colores aplicados a la estructura o elementos del envase.</p>
+        <p class="parrafo">Formalización de planos técnicos.</p>
+        <p class="parrafo">Desarrollo estructural de nuevas cajas y también a partir de estándares FEFCO (cartón ondulado) y ECMA (cartoncillo).</p>
+        <p class="parrafo">Sistemas técnicos de representación.</p>
+        <p class="parrafo">Representación en plano de los envases, embalajes, expositores, PLV y otros.</p>
+        <p class="parrafo">Representación de los envases en conjunto y por elementos.</p>
+        <p class="parrafo">Representación de nuevos diseño y rediseños.</p>
+        <p class="parrafo">Software de diseño tridimensional (3D).</p>
+        <p class="parrafo">Simulaciones virtuales en el punto de venta.</p>
+        <p class="parrafo">Presentaciones virtuales.</p>
+        <p class="parrafo_2">f) Realización de la maqueta del proyecto de envase y embalaje:</p>
+        <p class="parrafo_2">Equipos utilizados. Características y prestaciones.</p>
+        <p class="parrafo">«Plotter» y equipos auxiliares. Puesta en servicio.</p>
+        <p class="parrafo">Soportes y materiales utilizados.</p>
+        <p class="parrafo">Ajustes de profundidad y presión en el proceso de corte, hendido y perforado.</p>
+        <p class="parrafo">Montaje y pegado de los prototipos. Doblado y conformación del envase.</p>
+        <p class="parrafo">Comprobación de medidas y de tolerancias de ajuste marcadas.</p>
+        <p class="parrafo">Etiquetado de los prototipos: datos del cliente, referencia, especificaciones del prototipo y otras.</p>
+        <p class="parrafo">Pruebas de percepción, legibilidad, psicológicas y ergonómicas.</p>
+        <p class="parrafo">Evaluación de comportamiento ante el almacenaje y distribución.</p>
+        <p class="parrafo">Ensayos virtuales de envasado.</p>
+        <p class="parrafo">Comprobación de fuerza de apertura de envases y embalajes.</p>
+        <p class="parrafo">Deformaciones producidas. Estudio de hermeticidad de envases y embalajes.</p>
+        <p class="parrafo">Pruebas de producción. Hojas de especificaciones técnicas.</p>
+        <p class="parrafo">Test ciegos.</p>
+        <p class="parrafo_2">8. Módulo Profesional: Diseño y planificación de proyectos editoriales multimedia.</p>
+        <p class="parrafo">Código: 1484.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Elaboración de las especificaciones iniciales del proyecto editorial multimedia:</p>
+        <p class="parrafo_2">Tipos de proyectos editoriales multimedia.</p>
+        <p class="parrafo">Fases de la elaboración un proyecto editorial multimedia.</p>
+        <p class="parrafo">Metodologías de desarrollo: clásica o en cascada, ágil, iterativa, por subsistemas o incremental, por prototipo, evolutiva o híbrida.</p>
+        <p class="parrafo">El ciclo de vida de un proyecto editorial multimedia.</p>
+        <p class="parrafo">El equipo editorial y los participantes en los distintos procesos.</p>
+        <p class="parrafo">Las especificaciones iniciales de proyectos editoriales multimedia.</p>
+        <p class="parrafo">La captura de requerimientos y el documento de visión o guía.</p>
+        <p class="parrafo">Los objetivos, extensión o alcance y dependencias del proyecto.</p>
+        <p class="parrafo">Tipos de requisitos: funcionales y no funcionales.</p>
+        <p class="parrafo">La obtención, definición y verificación de requisitos.</p>
+        <p class="parrafo">El catálogo de requisitos del producto.</p>
+        <p class="parrafo">Establecimiento y control de la trazabilidad de requisitos.</p>
+        <p class="parrafo">Técnicas y herramientas para la gestión de requisitos.</p>
+        <p class="parrafo">La especificación de los requisitos software (SRE) del producto.</p>
+        <p class="parrafo">Análisis de requisitos desde la perspectiva del usuario.</p>
+        <p class="parrafo">Descripciones y representaciones del comportamiento esperado.</p>
+        <p class="parrafo">Referencias, estándares, exigencias y restricciones.</p>
+        <p class="parrafo_2">b) Definición de la arquitectura de información, las plataformas y los entornos tecnológicos de desarrollo:</p>
+        <p class="parrafo_2">Arquitecturas de productos editoriales multimedia.</p>
+        <p class="parrafo">Arquitecturas de información, hardware, software y de red.</p>
+        <p class="parrafo">Plataformas, entornos de utilización y distribución de productos.</p>
+        <p class="parrafo">Definición de la arquitectura de información.</p>
+        <p class="parrafo">Diagramas para comunicar arquitectura de información.</p>
+        <p class="parrafo">Técnicas gráficas y notaciones estándar.</p>
+        <p class="parrafo">Herramientas informáticas de diagramación técnica.</p>
+        <p class="parrafo">Evaluación de alternativas para el desarrollo de productos.</p>
+        <p class="parrafo">Soluciones a medida, soluciones basadas en la adopción de productos software estándar del mercado o soluciones mixtas.</p>
+        <p class="parrafo">Definición de arquitectura de un producto editorial multimedia.</p>
+        <p class="parrafo">Tecnologías del lado del cliente y del lado del servidor.</p>
+        <p class="parrafo">Representación de los componentes: Diagramas de despliegue.</p>
+        <p class="parrafo">Alojamiento y planes de hospedaje para productos en línea.</p>
+        <p class="parrafo">Planes de seguridad, prevención de riesgos y protección ambiental.</p>
+        <p class="parrafo_2">c) Elaboración del libro de estilo de productos editoriales multimedia:</p>
+        <p class="parrafo_2">Libros de estilo de productos editoriales multimedia.</p>
+        <p class="parrafo">Definición de libro de estilo y su objetivo.</p>
+        <p class="parrafo">Características técnicas de los elementos gráficos.</p>
+        <p class="parrafo">Formatos, resolución y profundidad de color, entre otros.</p>
+        <p class="parrafo">La especificación del color con tripletas hexadecimales.</p>
+        <p class="parrafo">Características de los formatos vectoriales y de mapa de bits.</p>
+        <p class="parrafo">Los formatos de archivo de imagen digital: JPG, GIF y PNG, entre otros.</p>
+        <p class="parrafo">El formato de archivo vectorial SVG.</p>
+        <p class="parrafo">Software de diseño gráfico, creación, tratamiento y edición.</p>
+        <p class="parrafo">Creación de elementos gráficos, tipografías y contenidos textuales.</p>
+        <p class="parrafo">Los gráficos: Semiótica, color, tamaño y otros.</p>
+        <p class="parrafo">Los textos: Tipografías, color, tamaño y otros.</p>
+        <p class="parrafo">El texto y su codificación.</p>
+        <p class="parrafo">La tipografía: Estilos y características.</p>
+        <p class="parrafo">Características técnicas y de legibilidad de las tipografías.</p>
+        <p class="parrafo">La especificación de fuentes tipográficas alternativas.</p>
+        <p class="parrafo">Factores que pueden comprometer el rendimiento del producto.</p>
+        <p class="parrafo">Técnicas de optimización del rendimiento y de la visualización.</p>
+        <p class="parrafo">Las paletas de color adaptadas y el tramado de difusión.</p>
+        <p class="parrafo">Algoritmos, formatos de archivo y técnicas de compresión.</p>
+        <p class="parrafo">Símbolos gráficos e interactivos: características y diferencias.</p>
+        <p class="parrafo">Principios de diseño de la interfaz de usuario.</p>
+        <p class="parrafo">Directrices de diseño de la interfaz humana (HCI).</p>
+        <p class="parrafo">El catálogo de controles y elementos de la interfaz.</p>
+        <p class="parrafo_2">d) Especificación de los estándares de calidad que debe cumplir el producto editorial multimedia:</p>
+        <p class="parrafo_2">Estándares de calidad de productos editoriales multimedia.</p>
+        <p class="parrafo">Actividades y procesos de calidad.</p>
+        <p class="parrafo">Definición y descripción de estándares de calidad.</p>
+        <p class="parrafo">Normativa nacional e internacional aplicable.</p>
+        <p class="parrafo">Estándares web y especificaciones oficiales del W3C.</p>
+        <p class="parrafo">Estándares y principios de usabilidad, ergonomía y accesibilidad.</p>
+        <p class="parrafo">Parámetros, métricas y criterios de calidad.</p>
+        <p class="parrafo">Revisiones: Formales y técnicas. Aseguramiento de la calidad.</p>
+        <p class="parrafo">Incumplimientos, defectos, desviaciones y medidas correctivas.</p>
+        <p class="parrafo">Definición del plan de pruebas.</p>
+        <p class="parrafo">Tipos de pruebas: Unitarias, integración, aceptación y regresión.</p>
+        <p class="parrafo">Normas de seguridad, salud y protección ambiental.</p>
+        <p class="parrafo_2">e) Realización de la planificación, seguimiento y control de proyectos editoriales multimedia:</p>
+        <p class="parrafo_2">Proceso de planificación.</p>
+        <p class="parrafo">Evaluación de alternativas de solución.</p>
+        <p class="parrafo">Análisis coste/beneficio: Selección de alternativas y oportunidades.</p>
+        <p class="parrafo">Viabilidad de proyectos editoriales multimedia.</p>
+        <p class="parrafo">Técnicas de planificación de proyectos: Diagramas Gantt y Pert.</p>
+        <p class="parrafo">Estimación de duraciones de las tareas con análisis hipotéticos.</p>
+        <p class="parrafo">Asignación y distribución de recursos.</p>
+        <p class="parrafo">Hitos, recursos, costes y plazos.</p>
+        <p class="parrafo">Herramientas de planificación y seguimiento de proyectos.</p>
+        <p class="parrafo">Estimación del coste de los recursos técnicos, humanos y materiales.</p>
+        <p class="parrafo">Realización de presupuestos.</p>
+        <p class="parrafo">Procesos de seguimiento y control de proyectos.</p>
+        <p class="parrafo">Consecuencias de los incumplimientos de plazos.</p>
+        <p class="parrafo">Reasignaciones, costes y disponibilidad de recursos.</p>
+        <p class="parrafo">Desviaciones y medidas de corrección.</p>
+        <p class="parrafo">Optimización de recursos y mejora de los procesos.</p>
+        <p class="parrafo">Elementos de la gestión de la configuración.</p>
+        <p class="parrafo">Mecanismos de salvaguarda y control de riesgos en las actividades.</p>
+        <p class="parrafo">Plan de contingencia para la gestión de riesgos.</p>
+        <p class="parrafo_2">f) Elaboración de bocetos y esquemas para visualizar la estructura de productos editoriales multimedia:</p>
+        <p class="parrafo_2">Diseño de productos editoriales multimedia.</p>
+        <p class="parrafo">Comunicación del equipo editorial con el equipo de programación.</p>
+        <p class="parrafo">Casos de uso, descripciones, actores y escenarios.</p>
+        <p class="parrafo">Descomposición funcional en diálogos de los procesos interactivos.</p>
+        <p class="parrafo">Catálogo de excepciones: Comportamientos secundarios o anómalos.</p>
+        <p class="parrafo">Diagramas de las secuencias de la interfaz y la navegación.</p>
+        <p class="parrafo">Bocetos de productos editoriales multimedia.</p>
+        <p class="parrafo">Estructura gráfica. Formato y contenido de las interfaces de pantalla.</p>
+        <p class="parrafo">Especificación del comportamiento dinámico.</p>
+        <p class="parrafo">Estados de los elementos de la interfaz.</p>
+        <p class="parrafo">Especificación de formatos individuales de las interfaces de pantalla.</p>
+        <p class="parrafo">Especificación de los espacios gráficos de las pantallas.</p>
+        <p class="parrafo">Principios del diseño, de composición y de asociación psicológica.</p>
+        <p class="parrafo">Contenidos textuales y los dispositivos de visualización.</p>
+        <p class="parrafo">Acceso multilingüe a productos multimedia.</p>
+        <p class="parrafo">Expansión del texto y los requisitos de internacionalización (i18n).</p>
+        <p class="parrafo">Diseño de la interfaz interactiva y de la interfaz de impresión.</p>
+        <p class="parrafo">Presentaciones de propuestas, avances, conclusiones o resultados.</p>
+        <p class="parrafo_2">g) Determinación de los elementos multimedia necesarios para su integración en el producto editorial multimedia:</p>
+        <p class="parrafo_2">Tipos de contenidos multimedia: textos, imágenes, sonidos, vídeos, animaciones 2D y 3D y otros.</p>
+        <p class="parrafo">Características de los elementos multimedia.</p>
+        <p class="parrafo">Formatos, tamaños y dimensiones espaciales y temporales.</p>
+        <p class="parrafo">Selección y localización de los elementos multimedia.</p>
+        <p class="parrafo">Etiquetado de los elementos multimedia: metadatos y repositorios.</p>
+        <p class="parrafo">Búsqueda, organización, indexación y catalogación de elementos.</p>
+        <p class="parrafo">Herramientas de administración de medios digitales (DAM).</p>
+        <p class="parrafo">Normativa sobre propiedad intelectual.</p>
+        <p class="parrafo">Agencias de negociación de derechos de autor.</p>
+        <p class="parrafo">Gestión de los derechos legales de uso de contenidos multimedia.</p>
+        <p class="parrafo">Comunicación del equipo editorial con otros participantes.</p>
+        <p class="parrafo">Comunicación con el equipo de desarrollo de contenidos multimedia.</p>
+        <p class="parrafo">Comunicación con el equipo de gestión de contenidos multimedia.</p>
+        <p class="parrafo">Registro de las incidencias relativas a la gestión de los derechos.</p>
+        <p class="parrafo">Fichas técnicas de registro de las incidencias.</p>
+        <p class="parrafo_2">9. Módulo Profesional: Desarrollo y publicación de productos editoriales multimedia.</p>
+        <p class="parrafo">Código: 1485.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Desarrollo de prototipos de productos editoriales multimedia:</p>
+        <p class="parrafo_2">Configuración del entorno de producción o desarrollo.</p>
+        <p class="parrafo">Clasificación de las herramientas de autor.</p>
+        <p class="parrafo">Desarrollo mediante herramientas autor.</p>
+        <p class="parrafo">Lenguajes semánticos basados en etiquetas (tags).</p>
+        <p class="parrafo">Características de los lenguajes de marcas.</p>
+        <p class="parrafo">El protocolo HTTP.</p>
+        <p class="parrafo">Los lenguajes XML, XHTML y HTML5.</p>
+        <p class="parrafo">Separación de la estructura, el contenido y la presentación.</p>
+        <p class="parrafo">Modificación de la presentación con hojas de estilo.</p>
+        <p class="parrafo">Utilización de hojas de estilo CSS.</p>
+        <p class="parrafo">Características de las hojas de estilo.</p>
+        <p class="parrafo">El modelo de caja («box model») de CSS.</p>
+        <p class="parrafo">Los elementos, las cajas y el flujo de maquetación.</p>
+        <p class="parrafo">Utilización de hojas de estilo para impresión y otros dispositivos.</p>
+        <p class="parrafo">Transformación de documentos.</p>
+        <p class="parrafo">Tipos de transformaciones.</p>
+        <p class="parrafo">Utilización de transformaciones XSLT.</p>
+        <p class="parrafo">Ensamblado e integración de elementos gráficos y multimedia.</p>
+        <p class="parrafo">Atributos obligatorios por requisitos de accesibilidad (WAI-W3C).</p>
+        <p class="parrafo">Descripciones textuales de elementos gráficos y multimedia.</p>
+        <p class="parrafo">Utilización de contenido de alternativo.</p>
+        <p class="parrafo">Simulación de la funcionalidad y control en prototipos.</p>
+        <p class="parrafo">Simulación de la acción de componentes invocados.</p>
+        <p class="parrafo">Participación del usuario final en el proceso de desarrollo.</p>
+        <p class="parrafo">Verificación de la facilidad de uso (evaluación de la usabilidad).</p>
+        <p class="parrafo_2">b) Desarrollo de la funcionalidad prevista para los elementos de navegación, interacción y control, de productos editoriales multimedia:</p>
+        <p class="parrafo_2">Funcionalidad para el acceso y la presentación de información.</p>
+        <p class="parrafo">Secuencia y tipo de acceso a los datos persistentes.</p>
+        <p class="parrafo">Acceso a ficheros o bases de datos.</p>
+        <p class="parrafo">Integración de bases de datos en páginas web.</p>
+        <p class="parrafo">Gestión de los eventos y acciones.</p>
+        <p class="parrafo">Las respuestas a eventos desencadenados por el usuario.</p>
+        <p class="parrafo">Las respuestas a eventos independientes de la acción del usuario.</p>
+        <p class="parrafo">Materialización de la navegación entre páginas o pantallas.</p>
+        <p class="parrafo">Navegación, URL y enlaces. Rutas relativas y absolutas.</p>
+        <p class="parrafo">Desarrollo de la funcionalidad de la interfaz de usuario.</p>
+        <p class="parrafo">Desarrollo de la funcionalidad de los elementos de interacción.</p>
+        <p class="parrafo">Desarrollo de la funcionalidad de los controles.</p>
+        <p class="parrafo">Empleo y modificación de guiones de interacción o comportamientos.</p>
+        <p class="parrafo">Librerías de comportamientos y colecciones de código.</p>
+        <p class="parrafo">Las herramientas de depuración del código.</p>
+        <p class="parrafo">Interpretación y ejecución de código en el lado del cliente.</p>
+        <p class="parrafo">El lenguaje «JavaScript» y la comunicación asíncrona (AJAX).</p>
+        <p class="parrafo">Parametrización y el tratamiento de las excepciones.</p>
+        <p class="parrafo">Ayuda al usuario en el contexto del diálogo.</p>
+        <p class="parrafo">Ayuda en contexto («tooltips»), pantallas y mensajes de ayuda.</p>
+        <p class="parrafo">Información de operación y realimentación («feedback»).</p>
+        <p class="parrafo">Comentarios y documentación del código fuente.</p>
+        <p class="parrafo_2">c) Realización de la publicación, actualización y mantenimiento de productos editoriales multimedia:</p>
+        <p class="parrafo_2">Configuración del entorno de utilización o despliegue.</p>
+        <p class="parrafo">Las copias de seguridad y respaldo.</p>
+        <p class="parrafo">Procedimientos manuales y automáticos.</p>
+        <p class="parrafo">Validación de productos editoriales multimedia.</p>
+        <p class="parrafo">Revisión sintáctica y validación del código.</p>
+        <p class="parrafo">Revisión y validación de los requisitos de accesibilidad.</p>
+        <p class="parrafo">Herramientas de validación automática.</p>
+        <p class="parrafo">Revisión de falsos positivos y falsos negativos.</p>
+        <p class="parrafo">Publicación en soportes físicos de almacenamiento digital.</p>
+        <p class="parrafo">Tipos de soportes de almacenamiento digital.</p>
+        <p class="parrafo">Formatos de grabación de datos en soportes digitales.</p>
+        <p class="parrafo">Formatos de distribución: CD-ROM y DVD, entre otros.</p>
+        <p class="parrafo">Herramientas para la publicación en soportes físicos digitales.</p>
+        <p class="parrafo">Publicación y actualización de productos en Internet.</p>
+        <p class="parrafo">Protocolo FTP.</p>
+        <p class="parrafo">Herramientas de transferencia de información.</p>
+        <p class="parrafo">Verificación de productos editoriales multimedia publicados.</p>
+        <p class="parrafo">Registro de peticiones de cambios, actualización y mantenimiento.</p>
+        <p class="parrafo">Verificación de las peticiones de cambio y mantenimiento.</p>
+        <p class="parrafo_2">d) Verificación de productos editoriales multimedia:</p>
+        <p class="parrafo_2">Revisión de productos intermedios.</p>
+        <p class="parrafo">Análisis, evaluación y chequeo de las características esperadas.</p>
+        <p class="parrafo">Comprobación de los requisitos especificados.</p>
+        <p class="parrafo">Realización de pruebas unitarias.</p>
+        <p class="parrafo">Pruebas de enfoque estructural (caja blanca) y funcional (caja negra).</p>
+        <p class="parrafo">Evaluación de componentes individuales.</p>
+        <p class="parrafo">Verificación de la funcionalidad, comportamiento y estructura.</p>
+        <p class="parrafo">Realización de pruebas de integración.</p>
+        <p class="parrafo">Evaluación del ensamblaje e interacción entre los componentes.</p>
+        <p class="parrafo">Verificación de requisitos no funcionales.</p>
+        <p class="parrafo">Análisis de pruebas de integración del sistema completo.</p>
+        <p class="parrafo">Evaluación de las interfaces y comunicación.</p>
+        <p class="parrafo">Verificación del funcionamiento correcto.</p>
+        <p class="parrafo">Análisis de pruebas funcionales, de comunicaciones, de rendimiento, volumen, sobrecarga, disponibilidad, operación, entorno y seguridad.</p>
+        <p class="parrafo">Análisis de pruebas de implantación.</p>
+        <p class="parrafo">Evaluación del funcionamiento en el entorno real de operación.</p>
+        <p class="parrafo">Verificación del rendimiento, seguridad, operación y coexistencia.</p>
+        <p class="parrafo">Realización de pruebas de aceptación.</p>
+        <p class="parrafo">Evaluación de la funcionalidad y rendimiento.</p>
+        <p class="parrafo">Aseguramiento de la satisfacción de los requisitos especificados.</p>
+        <p class="parrafo">Realización de pruebas de regresión.</p>
+        <p class="parrafo">Verificación de que no se introducen errores de efecto onda.</p>
+        <p class="parrafo">Corrección de los errores o defectos encontrados.</p>
+        <p class="parrafo">Evaluación de otros requisitos no funcionales.</p>
+        <p class="parrafo">Verificación de los requisitos de internacionalización (i18n).</p>
+        <p class="parrafo_2">e) Elaboración de manuales de usuario, técnicos y de mantenimiento de productos editoriales multimedia:</p>
+        <p class="parrafo_2">Documentación de productos editoriales multimedia.</p>
+        <p class="parrafo">Formato, estructura y soporte de la documentación.</p>
+        <p class="parrafo">Elaboración de manuales de usuario en soporte digital.</p>
+        <p class="parrafo">Aplicaciones de edición de sistemas interactivos de ayuda.</p>
+        <p class="parrafo">Integración de manuales de ayuda para la eficiencia del usuario final.</p>
+        <p class="parrafo">Ventajas e inconvenientes de la documentación en línea.</p>
+        <p class="parrafo">Revisión de los manuales de usuario.</p>
+        <p class="parrafo">Mantenimiento y actualización de versiones.</p>
+        <p class="parrafo">Elaboración del dossier de aseguramiento de la calidad.</p>
+        <p class="parrafo">Balance final y actualización del histórico de proyectos.</p>
+        <p class="parrafo">La gestión del conocimiento de la organización.</p>
+        <p class="parrafo">La mejora de la productividad.</p>
+        <p class="parrafo">Archivo de la documentación técnica del proyecto.</p>
+        <p class="parrafo_2">10. Módulo Profesional: Proyecto de diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">Código: 1486.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guion de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad del proyecto.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="parrafo_2">11. Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo">Código: 1487.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico Superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="sangrado_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="sangrado">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. «Europass», «Ploteus».</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector del diseño y la edición de publicaciones impresas y multimedia, según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en Diseño y Edición de Publicaciones Impresas y Multimedia.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector del diseño y la edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">12. Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo">Código: 1488.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de diseño y edición de publicaciones impresas y multimedia (materiales, tecnología y organización de la producción, entre otras).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con el diseño y la edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector del diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: La idea de negocio en el ámbito del diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de diseño y edición de publicaciones impresas y multimedia en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con el diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con el diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">Relaciones de una empresa de diseño y edición de publicaciones impresas y multimedia con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de diseño y edición de publicaciones impresas y multimedia con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: Imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con el diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con el diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con el diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo">Plan de empresa: Elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: Registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con el diseño y edición de publicaciones impresas y multimedia.</p>
+        <p class="parrafo_2">13. Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo">Código: 1489.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector del diseño y la edición de publicaciones.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector del diseño y la edición de publicaciones.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: Empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: Orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: Métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Realización de diseños de productos gráficos:</p>
+        <p class="parrafo_2">Características de un formulario de recogida de información.</p>
+        <p class="parrafo">Tipos de productos gráficos y sus características.</p>
+        <p class="parrafo">El manual de identidad corporativa.</p>
+        <p class="parrafo">Realización de imágenes y/o ilustraciones.</p>
+        <p class="parrafo">ISBN y depósito legal.</p>
+        <p class="parrafo">Condiciones generales de los envases y embalajes.</p>
+        <p class="parrafo">Especificaciones de un proyecto gráfico.</p>
+        <p class="parrafo">Materiales de producción. Catálogos de materiales. Características técnicas y requisitos de calidad.</p>
+        <p class="parrafo">Compaginación de libros, revistas y periódicos.</p>
+        <p class="parrafo">Técnicas de creatividad.</p>
+        <p class="parrafo">El anuncio. Folletos. Encartes.</p>
+        <p class="parrafo">Publicidad exterior.</p>
+        <p class="parrafo">Publicidad directa (cartas, catálogos y folletos) y en prensa (diarios, revistas y encartes).</p>
+        <p class="parrafo">Los carteles.</p>
+        <p class="parrafo">Las colecciones editoriales: el periódico, la revista y el libro.</p>
+        <p class="parrafo">Fundamentos de dibujo. Composición. Retículas. Texto. Rotulación. Ampliación. Representación de fotografías. Representación de ilustraciones.</p>
+        <p class="parrafo">Materiales y equipos informáticos. Software de diseño.</p>
+        <p class="parrafo">Vectores y mapas de bits.</p>
+        <p class="parrafo">Técnicas de composición. Ritmo. Simetría. Equilibrio. Repetición. Contraste. Armonía.</p>
+        <p class="parrafo">Psicología del color. Dinámica y lenguaje de los colores. Funciones y variables del color.</p>
+        <p class="parrafo">Espacios cromáticos y acromáticos. Armonía y contraste.</p>
+        <p class="parrafo">Normalización del color. Medida del color: densitometría y colorimetría.</p>
+        <p class="parrafo">Tipometría. Unidades. Cuerpo. Interlínea. Retícula tipográfica. Mancha tipográfica.</p>
+        <p class="parrafo">Tipografía creativa y digital.</p>
+        <p class="parrafo">Artes finales digitales: Montaje, posicionamiento, separación de colores y marcado.</p>
+        <p class="parrafo">Estándares gráficos. «Preflight» con PDF. Control de calidad de un proceso gráfico.</p>
+        <p class="parrafo">Derechos de la propiedad intelectual y derechos de autor.</p>
+        <p class="parrafo">Estándares gráficos.</p>
+        <p class="parrafo">Software de diseño bidimensional (2D).</p>
+        <p class="parrafo">Desarrollo estructural de nuevas cajas.</p>
+        <p class="parrafo">Representación en plano de los envases, embalajes, expositores, PLV y otros.</p>
+        <p class="parrafo">Representación de los envases en conjunto y por elementos.</p>
+        <p class="parrafo">Software de diseño tridimensional (3D).</p>
+        <p class="parrafo">Presentaciones virtuales.</p>
+        <p class="parrafo">Ajustes de profundidad y presión en el proceso de corte, hendido y perforado.</p>
+        <p class="parrafo">Montaje y pegado de los prototipos. Doblado y conformación del envase.</p>
+        <p class="parrafo">Comprobación de medidas y de tolerancias de ajuste marcadas.</p>
+        <p class="parrafo">Comprobación de fuerza de apertura de envases y embalajes. Deformaciones producidas. Estudio de hermeticidad de envases y embalajes.</p>
+        <p class="parrafo_2">d) Organización de los procesos de preimpresión digital:</p>
+        <p class="parrafo_2">El proceso gráfico en preimpresión: objetivos, etapas y relación entre las mismas.</p>
+        <p class="parrafo">La etapa de preimpresión y sus fases.</p>
+        <p class="parrafo">Equipos, maquinaria y materiales utilizados en la preimpresión.</p>
+        <p class="parrafo">Software estándar en preimpresión y su funcionamiento.</p>
+        <p class="parrafo">Flujos de trabajo en preimpresión.</p>
+        <p class="parrafo">Especificaciones técnicas. Maquetas.</p>
+        <p class="parrafo">Hojas de ruta.</p>
+        <p class="parrafo">Software de gestión de la producción en preimpresión.</p>
+        <p class="parrafo">Partes de incidencias técnicas.</p>
+        <p class="parrafo">Normas de estandarización: ISO, UNE, GRACOL, SWOP, SNAP, FOGRA y CGATS.</p>
+        <p class="parrafo">Software de tratamiento de imagen e ilustración vectorial: editores de píxeles y de objetos.</p>
+        <p class="parrafo">Digitalización de imágenes. El escáner. Resolución de digitalización.</p>
+        <p class="parrafo">Resolución de imagen digital. Profundidad de píxel.</p>
+        <p class="parrafo">Gestión del color: hardware, software y perfiles.</p>
+        <p class="parrafo">Sistemas de pruebas de color. Pruebas «hard» y «soft». Pruebas tramadas. Pruebas de contrato.</p>
+        <p class="parrafo">Libros de estilo.</p>
+        <p class="parrafo">Gestores de fuentes.</p>
+        <p class="parrafo">Normas de composición.</p>
+        <p class="parrafo">Formatos PS y PDF.</p>
+        <p class="parrafo">Software de edición de archivos PDF. Perfiles. Configuración.</p>
+        <p class="parrafo">El «preflight» o comprobación previa de archivos.</p>
+        <p class="parrafo">Signaturas y pliegos.</p>
+        <p class="parrafo">Casados y trazados.</p>
+        <p class="parrafo">Pruebas de imposición.</p>
+        <p class="parrafo">Software de imposición.</p>
+        <p class="parrafo">Formas impresoras. Características y formas de obtención.</p>
+        <p class="parrafo">Cuñas de control para formas impresoras.</p>
+        <p class="parrafo">Densitómetros de planchas.</p>
+        <p class="parrafo">Curvas de compensación de la ganancia de punto.</p>
+        <p class="parrafo">RIP de CTP. Configuración y flujos de trabajo.</p>
+        <p class="parrafo">Manuales técnicos de mantenimiento de equipos y maquinaria de preimpresión.</p>
+        <p class="parrafo">Mantenimiento de redes.</p>
+        <p class="parrafo">Mantenimiento de impresoras y plotters.</p>
+        <p class="parrafo">Mantenimiento de procesadoras de formas impresoras.</p>
+        <p class="parrafo">Calibración y caracterización de monitores, escáneres, impresoras, «plotters» de pruebas y CTP.</p>
+        <p class="parrafo">Mantenimiento y calibración de densitómetros, colorímetros y espectrofotómetros.</p>
+        <p class="parrafo">Plan de prevención. Contenido y aplicación al sector de preimpresión.</p>
+        <p class="parrafo">Fuentes de contaminación en preimpresión.</p>
+        <p class="parrafo">Identificación de los riesgos asociados a la prevención de riesgos laborales en preimpresión.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales en preimpresión.</p>
+        <p class="parrafo_2">e) Planificación de los materiales necesarios para un producto gráfico:</p>
+        <p class="parrafo_2">Productos gráficos: Clasificación, características físicas, estructurales y de resistencia. Características estéticas y de acabados.</p>
+        <p class="parrafo">Propiedades de resistencia química y mecánica de los soportes.</p>
+        <p class="parrafo">Operaciones de encuadernación y acabados del producto gráfico.</p>
+        <p class="parrafo">Elección y cálculo de soportes de impresión.</p>
+        <p class="parrafo">Comportamiento de las tintas en la impresión.</p>
+        <p class="parrafo">Barnices y aditivos.</p>
+        <p class="parrafo">Ensayos y normativa para determinar las características de la tinta.</p>
+        <p class="parrafo">Clasificaciones de los adhesivos según:</p>
+        <p class="sangrado_2">Laminado: equipos y procedimiento de aplicación.</p>
+        <p class="sangrado">Costes.</p>
+        <p class="parrafo_2">Normativa relacionada con envases de alimentos.</p>
+        <p class="parrafo">Las fichas técnicas u hojas de datos de los materiales.</p>
+        <p class="parrafo">Sistemas de clasificación de materiales gráficos.</p>
+        <p class="parrafo">Sistemas de selección de proveedores.</p>
+        <p class="parrafo">Sistemas de acreditación de proveedores.</p>
+        <p class="parrafo">Creación de catálogos de materiales utilizados.</p>
+        <p class="parrafo">Aprovisionamiento de materiales.</p>
+        <p class="parrafo">Especificaciones técnicas.</p>
+        <p class="parrafo">Realización de pedidos.</p>
+        <p class="parrafo">Valoraciones y presupuestos.</p>
+        <p class="parrafo">Plazos de entrega.</p>
+        <p class="parrafo">Sistemas de entrega.</p>
+        <p class="parrafo">Materiales en almacén: Stocks, control y rotación.</p>
+        <p class="parrafo">Sistemas de información sobre compras y almacén.</p>
+        <p class="parrafo">Programación y cálculo del consumo de materiales.</p>
+        <p class="parrafo">Procedimientos e instrucciones de trabajo.</p>
+        <p class="parrafo">El manual de calidad: ensayos, equipos e instrumentación y calibración.</p>
+        <p class="parrafo">Selección de muestras: Métodos de muestreo. Representatividad de la muestras.</p>
+        <p class="parrafo">Registro de las muestras.</p>
+        <p class="parrafo">Equipos de medición de las características de los soportes.</p>
+        <p class="parrafo">Equipos de medición de las características de las tintas y barnices.</p>
+        <p class="parrafo">Equipos de medición de las características de los adhesivos.</p>
+        <p class="parrafo">Proceso de calibración y mantenimiento.</p>
+        <p class="parrafo">Sistemas de almacenamiento de soportes de impresión: pliegos y bobinas.</p>
+        <p class="parrafo_2">f) Planificación de la producción editorial:</p>
+        <p class="parrafo_2">Productos editoriales. Impresos y electrónicos: libros, publicaciones periódicas y otros impresos. Clasificación.</p>
+        <p class="parrafo">Plan o línea editorial. Criterios para la aplicación de la línea editorial.</p>
+        <p class="parrafo">Colecciones o series editoriales.</p>
+        <p class="parrafo">Control de entrega y recepción de originales.</p>
+        <p class="parrafo">Coherencia con la idea editorial.</p>
+        <p class="parrafo">Proveedores de recursos editoriales e imágenes: escritores, traductores, diseñadores gráficos, fotógrafos y otros.</p>
+        <p class="parrafo">Temática de las obras.</p>
+        <p class="parrafo">Presupuestos.</p>
+        <p class="parrafo">Programas de elaboración de presupuestos. Hojas de cálculo.</p>
+        <p class="parrafo">Propiedad intelectual: derechos de textos e imagen.</p>
+        <p class="parrafo">Duración de los derechos.</p>
+        <p class="parrafo">Derechos de autor.</p>
+        <p class="parrafo">Soportes para obras digitales.</p>
+        <p class="parrafo">Petición y estudio de ofertas. Criterios de selección.</p>
+        <p class="parrafo">Programas informáticos de gestión de proyectos.</p>
+        <p class="parrafo">Fases del desarrollo de un proyecto editorial.</p>
+        <p class="parrafo">Planificación de las fases de edición.</p>
+        <p class="parrafo">Documentación técnica asociada a un producto dado.</p>
+        <p class="parrafo">Equilibrio de elementos gráficos.</p>
+        <p class="parrafo">Pautas sobre índices, bibliografías, pie de páginas, citas, anotaciones y notas del traductor.</p>
+        <p class="parrafo">Tipología de los productos editoriales.</p>
+        <p class="parrafo">Programas de edición de libros electrónicos.</p>
+        <p class="parrafo">Jerarquía de los contenidos.</p>
+        <p class="parrafo">Corrección y comprobación de productos editoriales impresos.</p>
+        <p class="parrafo">Corrección y comprobación de productos editoriales electrónicos.</p>
+        <p class="parrafo">Normas de calidad estandarizadas.</p>
+        <p class="parrafo">Manual de calidad de la empresa.</p>
+        <p class="parrafo">Políticas de calidad y promoción del producto editorial.</p>
+        <p class="parrafo_2">g) Control de la producción de los procesos de edición:</p>
+        <p class="parrafo_2">Optimización de recursos.</p>
+        <p class="parrafo">Estandarizaciones del producto. Simplificaciones de producto.</p>
+        <p class="parrafo">Sistemas de planificación.</p>
+        <p class="parrafo">Sistemas de control de producción.</p>
+        <p class="parrafo">Software de control de la producción.</p>
+        <p class="parrafo">Diagramas de producción.</p>
+        <p class="parrafo">Información de producción y seguimiento.</p>
+        <p class="parrafo">Máquinas e instalaciones de producción: prestaciones, rendimientos y disposiciones típicas.</p>
+        <p class="parrafo">Planificación de costes.</p>
+        <p class="parrafo">Cálculo de costes. Aplicación a los distintos procesos.</p>
+        <p class="parrafo">Programas de elaboración de costes.</p>
+        <p class="parrafo">Estudio de costes.</p>
+        <p class="parrafo">Costes según su naturaleza.</p>
+        <p class="parrafo">Técnicas de muestreo.</p>
+        <p class="parrafo">Técnicas estadísticas y gráficas.</p>
+        <p class="parrafo">Técnicas de optimización.</p>
+        <p class="parrafo">Herramientas de planificación y gestión de proyectos.</p>
+        <p class="parrafo">Planificación de actividades.</p>
+        <p class="parrafo">Planificación de recursos.</p>
+        <p class="parrafo">Instrumentos de planificación y seguimiento.</p>
+        <p class="parrafo">Instrumentos de comunicación.</p>
+        <p class="parrafo">Flujos de materiales.</p>
+        <p class="parrafo">Gráficos de control de la producción.</p>
+        <p class="parrafo">Herramientas informáticas de control.</p>
+        <p class="parrafo">Muestreo manual o automático.</p>
+        <p class="parrafo">Control de la fabricación.</p>
+        <p class="parrafo">Causas que intervienen en la variabilidad de los productos.</p>
+        <p class="parrafo">Los factores que afectan a la calidad. Diagramas causa-efecto. Relación con el control de la calidad.</p>
+        <p class="parrafo">Métodos de valoración económica de la gestión de stocks.</p>
+        <p class="parrafo">Gestión técnica del stock.</p>
+        <p class="parrafo">Equipos para el control de los productos.</p>
+        <p class="parrafo">Criterios de calidad.</p>
+        <p class="parrafo">Controles a lo largo de la producción.</p>
+        <p class="parrafo">Realización de operaciones de calidad.</p>
+        <p class="parrafo">Modelos de gestión de la calidad en la empresa.</p>
+        <p class="parrafo">El sistema de calidad ISO.</p>
+        <p class="parrafo">El modelo de excelencia EFQM.</p>
+        <p class="parrafo">Estándares de aplicación en procesos gráficos.</p>
+        <p class="parrafo">Sistemas de gestión de calidad en empresas de artes gráficas.</p>
+        <p class="parrafo">Normas UNE 54102 (ISO 12647) y UNE 54115.</p>
+        <p class="parrafo">Auditorías de calidad.</p>
+        <p class="parrafo">Sistemas de calidad estandarizados.</p>
+        <p class="parrafo">Sistemas integrados de calidad.</p>
+        <p class="parrafo">Planificación, organización y control de la calidad.</p>
+        <p class="parrafo">Elementos de los sistemas de aseguramiento de la calidad.</p>
+        <p class="parrafo_2">h) Diseño y desarrollo de publicaciones editoriales multimedia:</p>
+        <p class="parrafo_2">Diseño de productos editoriales multimedia.</p>
+        <p class="parrafo">Comunicación del equipo editorial con el equipo de programación.</p>
+        <p class="parrafo">Catálogo de excepciones: comportamientos secundarios o anómalos.</p>
+        <p class="parrafo">Diagramas de las secuencias de la interfaz y la navegación.</p>
+        <p class="parrafo">Estructura gráfica, el formato y contenido las interfaces de pantalla.</p>
+        <p class="parrafo">Comportamiento dinámico.</p>
+        <p class="parrafo">Elementos del interfaz.</p>
+        <p class="parrafo">Los contenidos textuales y los dispositivos de visualización.</p>
+        <p class="parrafo">Acceso multilingüe a productos multimedia.</p>
+        <p class="parrafo">La expansión del texto y los requisitos de internacionalización.</p>
+        <p class="parrafo">Diseño de la interfaz interactiva y de la interfaz de impresión.</p>
+        <p class="parrafo">Presentaciones de propuestas, avances, conclusiones o resultados.</p>
+        <p class="parrafo">Tipos de contenidos multimedia: textos, imágenes, sonidos, vídeos y animaciones 2D y 3D.</p>
+        <p class="parrafo">Características de los elementos multimedia.</p>
+        <p class="parrafo">Formatos, tamaños y dimensiones espaciales y temporales.</p>
+        <p class="parrafo">Selección y localización de los elementos multimedia.</p>
+        <p class="parrafo">Etiquetado de los elementos multimedia: metadatos y repositorios.</p>
+        <p class="parrafo">La funcionalidad para el acceso y la presentación de información.</p>
+        <p class="parrafo">Integración de bases de datos en páginas web.</p>
+        <p class="parrafo">La materialización de la navegación entre páginas o pantallas.</p>
+        <p class="parrafo">Navegación, URL y enlaces. Rutas relativas y absolutas.</p>
+        <p class="parrafo">El desarrollo de la funcionalidad de la interfaz de usuario.</p>
+        <p class="parrafo">El desarrollo de la funcionalidad de los elementos de interacción.</p>
+        <p class="parrafo">El desarrollo de la funcionalidad de los controles.</p>
+        <p class="parrafo">Empleo y modificación de guiones de interacción o comportamientos.</p>
+        <p class="parrafo">El lenguaje «JavaScript» y la comunicación asíncrona.</p>
+        <p class="parrafo">Validación de productos editoriales multimedia.</p>
+        <p class="parrafo">Revisión y validación de los requisitos de accesibilidad.</p>
+        <p class="parrafo">Herramientas de validación automática.</p>
+        <p class="parrafo">Publicación en soportes físicos de almacenamiento digital.</p>
+        <p class="parrafo">Los formatos de distribución: CD-ROM y DVD, entre otros.</p>
+        <p class="parrafo">Herramientas para la publicación en soportes físicos digitales.</p>
+        <p class="parrafo">Publicación y actualización de productos en Internet.</p>
+        <p class="parrafo">Herramientas de transferencia de información.</p>
+        <p class="parrafo">Verificación de productos editoriales multimedia publicados.</p>
+        <p class="parrafo">Registro de peticiones de cambios, actualización y mantenimiento.</p>
+        <p class="parrafo">Verificación de las peticiones de cambio y mantenimiento.</p>
+        <p class="parrafo">Análisis, evaluación y chequeo de las características esperadas.</p>
+        <p class="parrafo">Pruebas de integración.</p>
+        <p class="parrafo">El análisis de pruebas de integración del sistema completo.</p>
+        <p class="parrafo">El análisis de pruebas funcionales, comunicaciones, rendimiento, volumen, sobrecarga, disponibilidad, operación, entorno y seguridad.</p>
+        <p class="parrafo">Análisis de pruebas de implantación.</p>
+        <p class="parrafo">Realización de pruebas de aceptación.</p>
+        <p class="parrafo">Realización de pruebas de regresión.</p>
+        <p class="parrafo">Corrección de los errores o defectos encontrados.</p>
+        <p class="parrafo">Evaluación de otros requisitos no funcionales.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Superior: Diseño y Edición de Publicaciones Impresas y Multimedia</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso </p>
+          <p class="cabeza_tabla">(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1417. Materiales de producción gráfica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">145</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1478. Organización de los procesos de preimpresión digital.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">265</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1479. Diseño de productos gráficos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">265</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1480. Comercialización de productos gráficos y atención al cliente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">105</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1487. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1481. Gestión de la producción en procesos de edición.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1482. Producción editorial.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1483. Diseño estructural de envase y embalaje.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1484. Diseño y planificación de proyectos editoriales multimedia.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">110</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1485. Desarrollo y publicación de productos editoriales multimedia.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1488. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1489. Formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1486. Proyecto de diseño y edición de publicaciones impresas y multimedia.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">440</p>
+        </td>
+      </tr>
+    </table>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa.</h5>
+        <p class="parrafo_2">1417. Materiales de producción gráfica.</p>
+        <p class="parrafo">1478. Organización de los procesos de preimpresión digital.</p>
+        <p class="parrafo">1479. Diseño de productos gráficos.</p>
+        <p class="parrafo">1481. Gestión de la producción en procesos de edición.</p>
+        <p class="parrafo">1482. Producción editorial.</p>
+        <p class="parrafo">1484. Diseño y planificación de proyectos editoriales multimedia.</p>
+        <p class="parrafo">1485. Desarrollo y publicación de productos editoriales multimedia.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo.</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Superficie m²</p>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Superficie m²</p>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula de diseño y preimpresión digital.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">80</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula de aplicaciones multimedia.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">80</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica de imposición digital y obtención de la forma impresora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">80</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de materiales.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">80</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores instalados en red, sistema de proyección e internet.</p>
+          <p class="cuerpo_tabla_izq">Medios audiovisuales.</p>
+          <p class="cuerpo_tabla_izq">Programas informáticos de aplicación</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="2">
+          <p class="cuerpo_tabla_izq">Aula de diseño y preimpresión digital.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores técnicamente preparados para ejecutar a la vez, en hardware, varios sistemas operativos estándar de la industria gráfica, y capaces de ejecutar software de diseño gráfico, preimpresión y gestión y producción editorial.</p>
+          <p class="cuerpo_tabla_izq">Conexiones inalámbricas.</p>
+          <p class="cuerpo_tabla_izq">Monitores de 21” LCD-LED (1920 × 1200 píxeles).</p>
+          <p class="cuerpo_tabla_izq">Impresoras láser e inkjet PostScript a color, formato A3 (1.800 × 600 dpi).</p>
+          <p class="cuerpo_tabla_izq">Tabletas digitalizadoras de formato DIN-A4.</p>
+          <p class="cuerpo_tabla_izq">Ordenador servidor de ficheros.</p>
+          <p class="cuerpo_tabla_izq">Escáner plano de sobremesa de alta resolución óptica (6.400 × 9.600 ppp.).</p>
+          <p class="cuerpo_tabla_izq">«Plotter» de color con opción de corte.</p>
+          <p class="cuerpo_tabla_izq">Software RIP para el «plotter».</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Dispositivo de medición de pruebas con funciones de densitómetro, colorímetro y espectrofotómetro.</p>
+          <p class="cuerpo_tabla_izq">Mesa de inspección de pruebas con luz normalizada.</p>
+          <p class="cuerpo_tabla_izq">Ordenador servidor de impresión.</p>
+          <p class="cuerpo_tabla_izq">Switchs con 34 tomas.</p>
+          <p class="cuerpo_tabla_izq">Armario mural para switch.</p>
+          <p class="cuerpo_tabla_izq">Pizarra digital.</p>
+          <p class="cuerpo_tabla_izq">Proyector digital RGB con pantalla.</p>
+          <p class="cuerpo_tabla_izq">Tipómetros y cuentahílos.</p>
+          <p class="cuerpo_tabla_izq">Catálogos tipográficos.</p>
+          <p class="cuerpo_tabla_izq">Manuales de identidad corporativa y bancos de imágenes.</p>
+          <p class="cuerpo_tabla_izq">Bibliotecas de color homologadas.</p>
+          <p class="cuerpo_tabla_izq">Calibradores de monitores.</p>
+          <p class="cuerpo_tabla_izq">Software de maquetación/compaginación.</p>
+          <p class="cuerpo_tabla_izq">Software de digitalización y reconocimiento óptico de caracteres (OCR).</p>
+          <p class="cuerpo_tabla_izq">Software de gestión de fuentes.</p>
+          <p class="cuerpo_tabla_izq">Software de verificación de la producción o chequeo.</p>
+          <p class="cuerpo_tabla_izq">Software de impresión virtual.</p>
+          <p class="cuerpo_tabla_izq">Software de pruebas de impresión para pantalla.</p>
+          <p class="cuerpo_tabla_izq">Software de diseño gráfico.</p>
+          <p class="cuerpo_tabla_izq">Software de diseño de envases y embalajes CAD en 2D y 3D.</p>
+          <p class="cuerpo_tabla_izq">Software de edición de PDF.</p>
+          <p class="cuerpo_tabla_izq">Software de elaboración de presentaciones.</p>
+          <p class="cuerpo_tabla_izq">Software de impresión virtual.</p>
+          <p class="cuerpo_tabla_izq">Software de conversión de formatos.</p>
+          <p class="cuerpo_tabla_izq">Software de tratamiento de imagen «bitmap» y vectorial.</p>
+          <p class="cuerpo_tabla_izq">Software vectorial de imagen.</p>
+          <p class="cuerpo_tabla_izq">Software específico para la administración de color.</p>
+          <p class="cuerpo_tabla_izq">Software de elaboración de presupuestos y hojas de ruta.</p>
+          <p class="cuerpo_tabla_izq">Software de gestión para Artes Gráficas.</p>
+          <p class="cuerpo_tabla_izq">Software y licencias para chequeo de ficheros informáticos («preflight»).</p>
+          <p class="cuerpo_tabla_izq">Software y licencias para normalización de ficheros informáticos.</p>
+          <p class="cuerpo_tabla_izq">Software de planificación y control de la producción (SPCP).</p>
+          <p class="cuerpo_tabla_izq">Software estadístico.</p>
+          <p class="cuerpo_tabla_izq">Mesas y sillas ergonómicas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula de aplicaciones multimedia.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores técnicamente preparados para ejecutar a la vez, en hardware, varios sistemas operativos estándar de la industria, y compatibles con software de diseño y desarrollo de productos editoriales multimedia.</p>
+          <p class="cuerpo_tabla_izq">Monitor de 21” LCD-LED (1920 × 1200 píxeles).</p>
+          <p class="cuerpo_tabla_izq">Grabadora de doble capa LPI CD+DVD integrada en el equipo.</p>
+          <p class="cuerpo_tabla_izq">Conexión inalámbrica.</p>
+          <p class="cuerpo_tabla_izq">Dos servidores: Uno de impresión y uno de archivos, páginas web y bases de datos.</p>
+          <p class="cuerpo_tabla_izq">Impresoras láser. Color. Formato A3. Impresión doble cara automático.</p>
+          <p class="cuerpo_tabla_izq">Hardware de digitalización de textos e imágenes.</p>
+          <p class="cuerpo_tabla_izq">Armario mural para 2 switch con 34 tomas, para 10/100/1000 Mbps.</p>
+          <p class="cuerpo_tabla_izq">Ethernet de par trenzado (UTP) categoría 6.</p>
+          <p class="cuerpo_tabla_izq">Conexiones RJ 45.</p>
+          <p class="cuerpo_tabla_izq">Software de tratamiento de texto. Estándar de la Industria Gráfica.</p>
+          <p class="cuerpo_tabla_izq">Software de digitalización y reconocimiento óptico de caracteres (OCR).</p>
+          <p class="cuerpo_tabla_izq">Software de tratamiento digital de imágenes.</p>
+          <p class="cuerpo_tabla_izq">Software de edición de tipografías y maquetación.</p>
+          <p class="cuerpo_tabla_izq">Software de creación gráfica y edición vectorial.</p>
+          <p class="cuerpo_tabla_izq">Software de diagramación técnica.</p>
+          <p class="cuerpo_tabla_izq">Software de gestión de fuentes.</p>
+          <p class="cuerpo_tabla_izq">Software de impresión virtual.</p>
+          <p class="cuerpo_tabla_izq">Software de planificación y seguimiento de proyectos.</p>
+          <p class="cuerpo_tabla_izq">Software de ofimática.</p>
+          <p class="cuerpo_tabla_izq">Software de presentaciones.</p>
+          <p class="cuerpo_tabla_izq">Software de hojas de cálculo.</p>
+          <p class="cuerpo_tabla_izq">Software de administración de medios digitales (DAM).</p>
+          <p class="cuerpo_tabla_izq">Software de autor para generación de productos multimedia.</p>
+          <p class="cuerpo_tabla_izq">Software creación, edición y publicación de documentos web.</p>
+          <p class="cuerpo_tabla_izq">Software específico de programación.</p>
+          <p class="cuerpo_tabla_izq">Software de creación de elementos multimedia y vídeos.</p>
+          <p class="cuerpo_tabla_izq">Pizarra digital.</p>
+          <p class="cuerpo_tabla_izq">Vídeo-proyector: 1024 × 768 mínimo, entrada RGB, HDMI y conexión VGA.</p>
+          <p class="cuerpo_tabla_izq">Catálogos tipográficos.</p>
+          <p class="cuerpo_tabla_izq">Catálogos de bancos de imágenes y de elementos multimedia.</p>
+          <p class="cuerpo_tabla_izq">Directorio de agencias nacionales e internacionales de gestión de derechos.</p>
+          <p class="cuerpo_tabla_izq">Manuales de identidad corporativa.</p>
+          <p class="cuerpo_tabla_izq">Mesas y sillas ergonómicas y sonido.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica de imposición digital y obtención de la forma impresora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores técnicamente preparados para ejecutar a la vez, en hardware, varios sistemas operativos estándar de la industria gráfica, y capaces de ejecutar software de imposición y flujos de trabajo.</p>
+          <p class="cuerpo_tabla_izq">Monitores de 21” LCD-LED (1920 × 1200 pixels).</p>
+          <p class="cuerpo_tabla_izq">Ordenador-servidor.</p>
+          <p class="cuerpo_tabla_izq">«Plotter» de color.</p>
+          <p class="cuerpo_tabla_izq">Dos «switchs».</p>
+          <p class="cuerpo_tabla_izq">Armario mural para «switchs».</p>
+          <p class="cuerpo_tabla_izq">Software de imposición digital y flujo de trabajo.</p>
+          <p class="cuerpo_tabla_izq">Software de edición de PDF.</p>
+          <p class="cuerpo_tabla_izq">Proyector digital RGB con pantalla de proyección.</p>
+          <p class="cuerpo_tabla_izq">Pizarra digital.</p>
+          <p class="cuerpo_tabla_izq">CTP para Offset con resolución mínima de 2.540 dpi y formato mínimo de 35 × 50 cms.</p>
+          <p class="cuerpo_tabla_izq">Ordenador con función de RIP.</p>
+          <p class="cuerpo_tabla_izq">Dispositivo de medición de planchas offset.</p>
+          <p class="cuerpo_tabla_izq">Pila de lavado de componentes de las procesadoras.</p>
+          <p class="cuerpo_tabla_izq">Estanterías para materiales (planchas, fotopolímeros, pantallas, papel y cartuchos de tinta).</p>
+          <p class="cuerpo_tabla_izq">Armario para productos químicos.</p>
+          <p class="cuerpo_tabla_izq">Mesas y sillas ergonómicas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de materiales.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Densitómetros de reflexión.</p>
+          <p class="cuerpo_tabla_izq">Espectofotómetros.</p>
+          <p class="cuerpo_tabla_izq">Bibliotecas de color.</p>
+          <p class="cuerpo_tabla_izq">Micrómetros.</p>
+          <p class="cuerpo_tabla_izq">Balanzas de gramaje.</p>
+          <p class="cuerpo_tabla_izq">Peachímetros y conductímetros.</p>
+          <p class="cuerpo_tabla_izq">Viscosímetros laray.</p>
+          <p class="cuerpo_tabla_izq">Grindómetros.</p>
+          <p class="cuerpo_tabla_izq">Alcoholímetros.</p>
+          <p class="cuerpo_tabla_izq">Higrómetros espada e higrómetros-termómetros de ambiente.</p>
+          <p class="cuerpo_tabla_izq">Microscopios.</p>
+          <p class="cuerpo_tabla_izq">Lupas de aumento o cuentahílos.</p>
+          <p class="cuerpo_tabla_izq">Equipos informáticos con monitores certificados para pruebas de color.</p>
+          <p class="cuerpo_tabla_izq">Impresora «inkjet» para pruebas de color.</p>
+          <p class="cuerpo_tabla_izq">Software para análisis de los colores, calidad de color y formulación de tintas.</p>
+          <p class="cuerpo_tabla_izq">Brillómetro, «cobb tester» y «microcontour test».</p>
+          <p class="cuerpo_tabla_izq">Dispositivo de iluminación normalizada.</p>
+          <p class="cuerpo_tabla_izq">Equipo de examen de visión de matices de color.</p>
+          <p class="cuerpo_tabla_izq">Cámara de vídeo adaptable a microscopio.</p>
+          <p class="cuerpo_tabla_izq">Transpaleta, carrito de transporte y apilador manual.</p>
+          <p class="cuerpo_tabla_izq">Normas ISO y UNE relativas a los materiales para la impresión, sus características y su determinación.</p>
+          <p class="cuerpo_tabla_izq">IGT-offset.</p>
+          <p class="cuerpo_tabla_izq">IGT-flexografía.</p>
+          <p class="cuerpo_tabla_izq">Mesas y sillas ergonómicas.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 21/07/2015</li>
+  <li>Fecha de publicación: 28/07/2015</li>
+  <li>Fecha de entrada en vigor: 29/07/2015</li>
+  <li>Aplicable en la forma indicada en la disposición final 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con:
+    <ul class="bullet-boe">
+      <li>Real Decreto 174/2013, de 8 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2013-3703">BOE-A-2013-3703</a>).</li>
+      <li>Real Decreto 1147/2011, de 29 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-13118">BOE-A-2011-13118</a>).</li>
+    </ul>
+  </li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Artes Gráficas</li>
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Comunicación Audiovisual</li>
+  <li>Comunicaciones electrónicas</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Publicaciones</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>
