@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2009-13394 Orden EDU/2227/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Química Industrial." />
+    <title>BOE-A-2009-13394 Orden EDU/2227/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Química Industrial.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2009-13394"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13394" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#number" content="edu2227" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4156"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2009-13394" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2009-07-03" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#number" content="edu2227" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4156"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/2227/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Química Industrial." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2009-08-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2009/07/03/edu2227/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2009-13394" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2009-13394" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2009-13394" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2009-13394" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2009-13394" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2009-13394" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2009-13394" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2009-13394</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2009-13393"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2009-13395"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2009-13394</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/2227/2009, de 3 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Química Industrial.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 195, de 13 de agosto de 2009, páginas 68807 a 68834 (28 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2009-13394</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2009/07/03/edu2227" title="Permalink ELI">https://www.boe.es/eli/es/o/2009/07/03/edu2227</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2009/08/13/pdfs/BOE-A-2009-13394.pdf">PDF</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2009-13394">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 175/2008, de 8 de febrero, establece el título de Técnico Superior en Química Industrial y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 175/2008, de 8 de febrero, en su disposición derogatoria única, deroga el Real Decreto 1067/1993, de 2 de julio, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Industrias de Proceso Químico, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 175/2008, de 8 de febrero, ha fijado el perfil profesional del título de Técnico Superior en Química Industrial, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Química Industrial, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico Superior en Química Industrial.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Química Industrial establecido en el Real Decreto 175/2008, de 8 de febrero.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Química Industrial establecido en el Real Decreto 175/2008, de 8 de febrero, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Química Industrial referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Química Industrial referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo señalados como tales en el anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Química Industrial</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el tutor de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de formación en centros de trabajo. El profesor responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.</p>
+        <p class="parrafo">4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutorización individual y colectiva. En cualquier caso, al menos el 50% de la duración total se llevará a cabo de forma presencial, completándose con la tutorización a distancia empleando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada en al menos dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas en su horario individual, al menos tres horas semanales, para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales compartirá, un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso, con un profesor de la especialidad de inglés. En este supuesto, la programación de dicho módulo incluirá unidades de trabajo o didácticas que se desarrollen exclusivamente en lengua inglesa, y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo IV de esta Orden.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 175/2008, de 8 de febrero, por el que se establece el título de Técnico Superior en Química Industrial.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.3 del Real Decreto 175/2008, de 8 de febrero, por el que se establece el título de Técnico Superior en Química Industrial, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 175/2008, de 8 de febrero citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por el interesado, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral de que, al menos tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por el interesado. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de trabajadores por cuenta propia, declaración del interesado de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2009-2010 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Industrias de Proceso Químico.</p>
+        <p class="parrafo">En el curso 2010-2011 se implantará el segundo curso del ciclo formativo al que hace referencia el artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Industrias de Proceso Químico.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos de formación intensiva de lengua inglesa destinados a todos los profesores de formación profesional que vayan a impartir docencia en dicha lengua, quienes tendrán la obligación de asistir a los mismos. La formación que se oferte a estas especialidades de profesorado será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el período de realización del módulo profesional de Formación en Centros de Trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, visitas culturales y a instituciones y asistencia a conferencias, que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumno que, al finalizar el curso escolar 2008-2009, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Industrias de Proceso Químico amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2011-2012, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 175/2008, de 8 de febrero, por el que se establece el Título de Técnico Superior en Química Industrial, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumno que, al finalizar el curso escolar 2008-2009, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Industrias de Proceso Químico amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 175/2008, de 8 de febrero, por el que se establece el Título de Técnico Superior en Química Industrial, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumno que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para obtener el Título de Técnico Superior en Industrias de Proceso Químico amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumno que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 175/2008, de 8 de febrero, por el que se establece el Título de Técnico Superior en Química Industrial, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 3 de julio de 2009.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="capitulo_num">ANEXO I</h5>
+        <h5 class="capitulo">Módulos profesionales</h5>
+        <p class="parrafo">Módulo Profesional: Organización y gestión en industrias químicas.</p>
+        <p class="parrafo">Código: 0185.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Aplicación de sistemas de gestión de calidad:</p>
+        <p class="parrafo_2">Procesos de fabricación química. Principales procesos de fabricación química: fertilizantes, pinturas, pasta y papel, productos farmacéuticos, plásticos y caucho, otros.</p>
+        <p class="parrafo">Diagramas de procesos. Realización e Interpretación.</p>
+        <p class="parrafo">Estructura organizativa y funcional de la industria de procesos. Organigramas de empresas químicas.</p>
+        <p class="parrafo">Relaciones funcionales del departamento de producción. Descripción.</p>
+        <p class="parrafo">Objetivos, funciones y subfunciones de la producción. Características del entorno productivo.</p>
+        <p class="parrafo">Conceptos generales sobre calidad. Herramientas de la calidad.</p>
+        <p class="parrafo">Sistemas de gestión de la calidad (ISO, EFQM y otros).</p>
+        <p class="parrafo_2">Aseguramiento de los programas de producción:</p>
+        <p class="parrafo_2">Estudio y organización del trabajo en planta química. Métodos de trabajo.</p>
+        <p class="parrafo">Procedimientos normalizados de operación Técnicas de fabricación en procesos químicos: fertilizantes, pinturas, pasta y papel, productos farmacéuticos, plásticos y caucho, otros.</p>
+        <p class="parrafo">Equipos e instalaciones utilizados en los procesos de fabricación química: fertilizantes, pinturas, pasta y papel, productos farmacéuticos, plásticos y caucho, otros.</p>
+        <p class="parrafo">Disposición en planta de las instalaciones y equipos.</p>
+        <p class="parrafo">Planificación y control de la producción continua y discontinua.</p>
+        <p class="parrafo_2">Cumplimentación de documentación y registros:</p>
+        <p class="parrafo_2">Aplicaciones informáticas para manejo de información y simulación del proceso. Programas informáticos para el tratamiento de la documentación y los registros y para la realización de cálculos, tablas y gráficas en el proceso y en el control del mismo.</p>
+        <p class="parrafo">Métodos de gestión de la información y la documentación empleada en la organización de la producción.</p>
+        <p class="parrafo">Sistemas de control y aseguramiento de la trazabilidad y custodia de la documentación. Descripción de los sistemas.</p>
+        <p class="parrafo_2">Coordinación de equipos de trabajo en planta química:</p>
+        <p class="parrafo_2">Dinámica de grupo.</p>
+        <p class="parrafo">Las relaciones humanas.</p>
+        <p class="parrafo">Técnicas de dinámica de grupo.</p>
+        <p class="parrafo">El trabajo en equipo.</p>
+        <p class="parrafo">Tratamiento de conflictos.</p>
+        <p class="parrafo">Técnicas de mando y motivación.</p>
+        <p class="parrafo">Liderazgo. Modelos de actuación. Clima laboral.</p>
+        <p class="parrafo">Eficacia de las reuniones. Preparación y coordinación de reuniones. Desarrollo de una reunión en función de los objetivos. Toma de decisiones.</p>
+        <p class="parrafo">Métodos de comunicación y formación.</p>
+        <p class="parrafo_2">Módulo Profesional: Transporte de sólidos y fluidos.</p>
+        <p class="parrafo">Código: 0186.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Control del transporte de líquidos:</p>
+        <p class="parrafo_2">Estado de agregación de la materia. Cambios de estado. Diagrama de fases Gibbs.</p>
+        <p class="parrafo">Diagrama de fases: diagramas de fase de una sustancia pura, diagrama binario.</p>
+        <p class="parrafo">Estática de fluidos. Propiedades de un fluido estático, concepto de presión, temperatura, densidad. Compresibilidad e incompresibilidad de los fluidos. Relación temperatura-viscosidad.</p>
+        <p class="parrafo">Dinámica de fluidos. Regímenes de operación. Pérdidas de carga. Número de Reynols. Teorema de Bernoulli.</p>
+        <p class="parrafo">Condiciones de impulsión de un fluido.</p>
+        <p class="parrafo">Bombas. Tipos de bombas: bombas centrífugas y alternativas. Descripción y elementos constructivos Curvas características.</p>
+        <p class="parrafo">Válvulas. Tipos de válvulas: compuerta, globo, ángulo, aguja, mariposas, diafragma. Válvulas de seguridad y válvulas de alivio. Descripción y detalles mecánicos.</p>
+        <p class="parrafo">Filtros. Tipos de filtros.</p>
+        <p class="parrafo">Simbología, representación y nomenclatura de máquinas y equipos de transporte de fluidos.</p>
+        <p class="parrafo">Simbología y representación de elementos de tubería: codos, elementos de unión, soportes de unión, soportes, juntas de expansión.</p>
+        <p class="parrafo_2">Control del transporte de gases:</p>
+        <p class="parrafo_2">Leyes y comportamiento de los gases. Propiedades de los gases.</p>
+        <p class="parrafo">El aire y otros gases industriales. Características y aplicaciones.</p>
+        <p class="parrafo">Redes de distribución de vapor, agua y otros gases industriales.</p>
+        <p class="parrafo">Filtros. Características de los filtros. Tipos de filtros.</p>
+        <p class="parrafo">Etapas de compresión. Compresores. Tipos de compresores: compresores centrífugos y alternativos. Elementos básicos de un compresor. Aplicaciones del aire comprimido. Elementos básicos en una instalación de aire comprimido.</p>
+        <p class="parrafo">Soplantes y ventiladores. Principios y especificaciones.Axiales y Centrífugos. Elementos mecánicos.</p>
+        <p class="parrafo_2">Control del transporte de sólidos:</p>
+        <p class="parrafo_2">Características de los sólidos: tamaño, humedad, sensibilidad al calor, estructura química, entre otras.</p>
+        <p class="parrafo">Sistemas de transporte de sólidos: hidráulicos, mecánicos, neumáticos, entre otros. Aplicaciones.</p>
+        <p class="parrafo_2">Ciclones e hidrociclones.</p>
+        <p class="parrafo">Clasificación de los transportadores neumáticos.</p>
+        <p class="parrafo">Capacidad: densidad del producto, el diámetro y longitud de la línea de transporte.</p>
+        <p class="parrafo_2">Equipos de transporte de sólidos: cintas, norias, equipos vibratorios u oscilantes.</p>
+        <p class="parrafo_2">Clasificación.</p>
+        <p class="parrafo">Condiciones de operación.</p>
+        <p class="parrafo">Potencia.</p>
+        <p class="parrafo">Capacidad.</p>
+        <p class="parrafo">Velocidad.</p>
+        <p class="parrafo_2">Organización de las operaciones de transporte:</p>
+        <p class="parrafo_2">Principios de organización del transporte en la industria química.</p>
+        <p class="parrafo">Principio de operación para la puesta en marcha y parada de las instalaciones de transporte en el proceso químico.</p>
+        <p class="parrafo">Organización del mantenimiento en las operaciones de transporte.</p>
+        <p class="parrafo">Supervisión del mantenimiento básico en las instalaciones de transporte de materiales.</p>
+        <p class="parrafo">Normativa de seguridad y protección ambiental en las operaciones de transporte de sólidos y fluidos.</p>
+        <p class="parrafo_2">Módulo Profesional: generación y recuperación de energía.</p>
+        <p class="parrafo">Código: 0187.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Control de la generación de energía térmica:</p>
+        <p class="parrafo_2">Recursos energéticos.</p>
+        <p class="parrafo">Principio de conservación de la energía.</p>
+        <p class="parrafo">Combustión. Aditivos para combustibles.</p>
+        <p class="parrafo">Calderas. Partes principales de las calderas de vapor. Tipos de calderas: detalles constructivos.</p>
+        <p class="parrafo">Hornos: partes principales de un horno; tipos de hornos; detalles constructivos.</p>
+        <p class="parrafo">Mecheros.</p>
+        <p class="parrafo">Refractarios.</p>
+        <p class="parrafo">Supervisión de las operaciones de mantenimiento específico.</p>
+        <p class="parrafo">Tiro y tiro forzado.</p>
+        <p class="parrafo">Redes de distribución de vapor.</p>
+        <p class="parrafo">Purgadores de vapor: mecánicos, termoestáticos, termodinámicos.</p>
+        <p class="parrafo">Vapor: saturado y recalentado.</p>
+        <p class="parrafo">Tratamiento de aguas para calderas.</p>
+        <p class="parrafo_2">Optimización del rendimiento energético de procesos químicos:</p>
+        <p class="parrafo_2">Principios de transmisión de calor en fluidos y sólidos: conducción, convección, radiación.</p>
+        <p class="parrafo">Intercambiadores de calor: intercambiadores de tubos. Intercambiadores de placas. Intercambiadores multitubulares. Condensadores. Rehervidores. Economizadores. Refrigerantes. Aerorefrigerantes.</p>
+        <p class="parrafo">Torres de refrigeración: principios y especificación.</p>
+        <p class="parrafo">Diseños (tiro natural, inducido y forzado) y detalles constructivos de torres de refrigeración.</p>
+        <p class="parrafo">Aspectos legales de legionelosis.</p>
+        <p class="parrafo">Balances de materia y energía.</p>
+        <p class="parrafo">Energías alternativas.</p>
+        <p class="parrafo">Redes de distribución de energía.</p>
+        <p class="parrafo">Supervisón de las operaciones de mantenimiento específico en intercambiadores y torres de refrigeración.</p>
+        <p class="parrafo_2">Control de la cogeneración de energía:</p>
+        <p class="parrafo_2">Eficiencia energética.</p>
+        <p class="parrafo">Equipos de cogeneración.</p>
+        <p class="parrafo">Turbinas.</p>
+        <p class="parrafo">Principios de funcionamiento, operaciones de puesta en marcha y parada, operaciones de marcha normal.</p>
+        <p class="parrafo">Problemas usuales en turbinas: condensación de vapor, torsión del eje, efectos de calentamiento y enfriamiento no uniformes, vibraciones, velocidad crítica, suciedad en el empaletado.</p>
+        <p class="parrafo">Reguladores: de bolas de acción directa, hidráulico, de relé de aceite.</p>
+        <p class="parrafo">Lubricación en turbinas.</p>
+        <p class="parrafo">Mecanismo de disparo por sobrevelocidad.</p>
+        <p class="parrafo">Supervisión de las operaciones de mantenimiento específico en turbinas.</p>
+        <p class="parrafo_2">Control de parámetros de agua afluente y efluente:</p>
+        <p class="parrafo_2">Tipos de aguas.</p>
+        <p class="parrafo">Tratamientos de aguas afluentes y efluentes.</p>
+        <p class="parrafo">Parámetros físico-químicos y microbiológicos del agua.</p>
+        <p class="parrafo">Características de las aguas de uso industrial: alcalinidad, dureza, sedimentos.</p>
+        <p class="parrafo">Características de las aguas residuales: sedimentos, pH, presencia de metales pesados, contaminación térmica, DBO, DQO, características organolépticas.</p>
+        <p class="parrafo">Redes de distribución de aguas afluentes y efluentes en la industria.</p>
+        <p class="parrafo">Ósmosis.</p>
+        <p class="parrafo">Descalcificación por resinas.</p>
+        <p class="parrafo_2">Control de la producción de frío industrial:</p>
+        <p class="parrafo_2">Equipos de frío industrial: evaporación, absorción, comprensión-expansión.</p>
+        <p class="parrafo">Rendimiento energético.</p>
+        <p class="parrafo">Redes de distribución de frío industrial. Aislamiento.</p>
+        <p class="parrafo">Operaciones de puesta en marcha y parada de los equipos.</p>
+        <p class="parrafo">Mantenimiento de equipos.</p>
+        <p class="parrafo_2">Módulo Profesional: operaciones básicas en la industria química.</p>
+        <p class="parrafo">Código: 0188.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Secuenciación de operaciones básicas en planta química:</p>
+        <p class="parrafo_2">Clasificación de las operaciones básicas.</p>
+        <p class="parrafo_2">Operaciones de separación mecánica.</p>
+        <p class="parrafo">Operaciones de separación difusional.</p>
+        <p class="parrafo_2">Simbología de equipos y elementos: válvulas y conexiones. Manejo de fluidos. Mezcladores. Transportadores de sólidos. Separadores mecánicos. Reactores. Diagramas de flujo. Tipos.</p>
+        <p class="parrafo">Las operaciones unitarias en la práctica.</p>
+        <p class="parrafo">Balances de materia y energía.</p>
+        <p class="parrafo_2">Balances de materia y energía sin reacción química.</p>
+        <p class="parrafo">Balances de materia y energía con reacción química.</p>
+        <p class="parrafo_2">Procesos principales en la industria química.</p>
+        <p class="parrafo_2">Control de operaciones de separación mecánica:</p>
+        <p class="parrafo_2">Tamizado. Tamices Industriales.</p>
+        <p class="parrafo">Separaciones hidráulicas.</p>
+        <p class="parrafo">Sedimentación. Formas de sedimentación. Aparatos sedimentadores.</p>
+        <p class="parrafo">Clasificación y concentración hidráulica. Ventajas de la separación en corriente de fluidos. Aparatos utilizados.</p>
+        <p class="parrafo">Fluidización. Fenómenos de transferencia. Equipos utilizados.</p>
+        <p class="parrafo">Concentración por flotación. Fundamentos, reactivos y aparatos.</p>
+        <p class="parrafo">Centrifugación. Fundamentos. Cálculo de la fuerza centrífuga, relación entre la sedimentación por centrifugación y por gravedad. Índice de Fraude. Aparatos.</p>
+        <p class="parrafo">Filtración. Tipos de filtros. Coadyuvantes. Regímenes de filtración. Cálculo de filtros.</p>
+        <p class="parrafo">Control de operaciones de separación difusional:</p>
+        <p class="parrafo_2">Extracción con disolventes.</p>
+        <p class="parrafo_2">Extracción de líquidos con sólidos.</p>
+        <p class="parrafo">Extracción de sólidos con líquidos.</p>
+        <p class="parrafo_2">Evaporación. Tipos de evaporadores. Termocompresión.</p>
+        <p class="parrafo">Destilación y rectificación. Equilibrios de vaporización y condensación. Destilación simple. Destilación por arrastre de vapor. Destilaciones extractiva y azeotrópica.</p>
+        <p class="parrafo">Cristalización. Equipos de cristalización en sistemas binarios y en sistemas de tres o más componentes. Cristalización fraccionada.</p>
+        <p class="parrafo">Secado. Velocidad de secado.</p>
+        <p class="parrafo">Absorción. Columnas de absorción.</p>
+        <p class="parrafo">Adsorción. Adsorbentes industriales. Cromatografía. Hipersorción.</p>
+        <p class="parrafo">Intercambio iónico. Aplicaciones.</p>
+        <p class="parrafo_2">Organización de procesos de separación mecánica y difusional:</p>
+        <p class="parrafo_2">Principios de organización de operaciones de separación en la industria química.</p>
+        <p class="parrafo">Principios de operación para la puesta en marcha, conducción y parada de las instalaciones de separación.</p>
+        <p class="parrafo">Organización del mantenimiento en las operaciones de separación.</p>
+        <p class="parrafo">Supervisión del mantenimiento básico en las instalaciones de separación.</p>
+        <p class="parrafo_2">Módulo Profesional: Reactores químicos.</p>
+        <p class="parrafo">Código: 0189.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Control de procesos de reacción:</p>
+        <p class="parrafo_2">Principios de reacción química. Tipos de reacciones químicas inorgánicas y orgánicas.</p>
+        <p class="parrafo">Cinética química. Velocidad de reacción.</p>
+        <p class="parrafo">Equilibrio químico. Equilibrios entre gases. Equilibrios heterogéneos: precipitación y solubilidad.</p>
+        <p class="parrafo">Balances de materia y energía en reacciones.</p>
+        <p class="parrafo_2">Estequiometría de los procesos industriales.</p>
+        <p class="parrafo">Ley de Hess.</p>
+        <p class="parrafo">Calor de reacción.</p>
+        <p class="parrafo">Ley de Kirchoff.</p>
+        <p class="parrafo">Temperatura de reacción.</p>
+        <p class="parrafo_2">Reactores. Clasificación. Diseño de reactores.</p>
+        <p class="parrafo">Variables de reacción.</p>
+        <p class="parrafo">Operaciones de puesta en marcha, y parada de reacciones.</p>
+        <p class="parrafo_2">Selección de catalizadores:</p>
+        <p class="parrafo_2">Tipos de catalizadores.</p>
+        <p class="parrafo">Regeneración de catalizadores.</p>
+        <p class="parrafo">Rendimiento de la reacción.</p>
+        <p class="parrafo_2">Control de procesos de separación electroquímica:</p>
+        <p class="parrafo_2">Reacciones electroquímicas. Velocidad de las reacciones electroquímicas.</p>
+        <p class="parrafo">Celdas electroquímicas.</p>
+        <p class="parrafo">Aplicaciones industriales de las técnicas de separación electroquímicas.</p>
+        <p class="parrafo_2">Control de biorreactores:</p>
+        <p class="parrafo_2">Biorreacciones.</p>
+        <p class="parrafo_2">Procesos biotecnológicos: generalidades. Clasificación.</p>
+        <p class="parrafo">Reacciones y reactores enzimáticos.</p>
+        <p class="parrafo">Reacciones y reactores con microorganismos.</p>
+        <p class="parrafo_2">Tipos de biorreactores. Clasificación de los biorreactores.</p>
+        <p class="parrafo">Factores que influyen los procesos biológicos industriales.</p>
+        <p class="parrafo">Aplicaciones de los biorreactores en la industria química: procesos farmacéuticos, tratamientos de vertidos y otras aplicaciones.</p>
+        <p class="parrafo_2">Módulo Profesional: regulación y control de proceso químico.</p>
+        <p class="parrafo">Código: 0190.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Determinación de ensayos fisicoquímicos:</p>
+        <p class="parrafo_2">Medidas de parámetros fisicoquímicos: densidad, pH, viscosidad, color, índice de refracción, entre otras.</p>
+        <p class="parrafo">Normas de calidad: API, ISO, DIN y otras.</p>
+        <p class="parrafo">Medidas sobre líquidos: densidad, color humedad, conductividad, corrosión, poder calorífico, viscosidad.</p>
+        <p class="parrafo">Medidas sobre gases: densidad, opacidad, humedad, poder calorífico, concentración de O2, entre otras.</p>
+        <p class="parrafo">Medidas sobre sólidos: color, humedad, granulometría y otras.</p>
+        <p class="parrafo">Analizadores en continuo (on-line). Tipos de análisis on-line más frecuentes: calibración y contraste.</p>
+        <p class="parrafo">Casetas de analizadores.</p>
+        <p class="parrafo">Herramientas informáticas de tratamiento estadístico de datos y representación gráfica de resultados.</p>
+        <p class="parrafo_2">Organización del plan de muestreo:</p>
+        <p class="parrafo_2">Toma de muestras.</p>
+        <p class="parrafo">Nivel de calidad aceptable (NCA).</p>
+        <p class="parrafo">Muestras de gases, líquidos y sólidos: procedimiento de tomas de muestras, instrumental y recipientes.</p>
+        <p class="parrafo">Plan de análisis. Establecimiento de ensayos a realizar.</p>
+        <p class="parrafo">Establecimiento de las frecuencias de muestreo.</p>
+        <p class="parrafo">Procedimiento normalizado de muestreo.</p>
+        <p class="parrafo">Normas oficiales para la realización de tomas de muestra.</p>
+        <p class="parrafo">Manipulación, conservación, transporte y almacenamiento de la muestra.</p>
+        <p class="parrafo">Preparación de material y equipos de muestreo. Manejo y mantenimiento.</p>
+        <p class="parrafo_2">Medición de parámetros de proceso químico:</p>
+        <p class="parrafo_2">Concepto y unidades de nivel, presión, temperatura y caudal.</p>
+        <p class="parrafo">Características generales de los instrumentos de medida (rango, span, sensibilidad, precisión, error, exactitud, fiabilidad, repetibilidad, linealidad, histéresis, zona muerta, entre otras).</p>
+        <p class="parrafo">Errores en los instrumentos de medida.</p>
+        <p class="parrafo">Principios físicos de funcionamiento de los medidores de nivel, presión, temperatura y caudal.</p>
+        <p class="parrafo">Clasificación de instrumentos:</p>
+        <p class="parrafo_2">Por su función.</p>
+        <p class="parrafo">Por su respuesta.</p>
+        <p class="parrafo_2">Tipos de instrumentos de medida de nivel, presión, temperatura y caudal.</p>
+        <p class="parrafo_2">Temperatura: termómetro de dilatación, de resistencia eléctrica, termopares, pirómetros.</p>
+        <p class="parrafo">Presión: elementos mecánicos y electromecánicos.</p>
+        <p class="parrafo">Nivel: Medida continua y medida puntual. Visuales. Mecánicos. Por presión hidrostática. Electrónicos.</p>
+        <p class="parrafo">Caudal: Medición directa y medición indirecta. Por presión diferencial. De área variable, turbina, vórtex, magnéticos, ultrasonidos, másicos.</p>
+        <p class="parrafo_2">Regulación de lazos de control:</p>
+        <p class="parrafo_2">Simbología de instrumentos y lazos de control, normas y estándares (ISA, IEEE y otros).</p>
+        <p class="parrafo">Lazo abierto y cerrado.</p>
+        <p class="parrafo">Transmisores.</p>
+        <p class="parrafo">Transductores.</p>
+        <p class="parrafo">Controladores.</p>
+        <p class="parrafo">Convertidores IP.</p>
+        <p class="parrafo">Alarmas.</p>
+        <p class="parrafo">Registros.</p>
+        <p class="parrafo">Elementos finales: Válvulas de regulación.</p>
+        <p class="parrafo">Enclavamientos.</p>
+        <p class="parrafo">Tipos de control: Control manual y control automático; control todo-o-nada, control proporcional, control proporcional-integral, control PID y otros.</p>
+        <p class="parrafo">Aplicaciones de un lazo de control en destilación, reactores, hornos y calderas, preparación de mezclas.</p>
+        <p class="parrafo_2">Programación de controladores lógicos (PLC):</p>
+        <p class="parrafo_2">Simbología en PLC’s: convención de símbolos y colores.</p>
+        <p class="parrafo">Principios de lógica.</p>
+        <p class="parrafo">Lenguaje de programación.</p>
+        <p class="parrafo">Aplicación al control de motores.</p>
+        <p class="parrafo">Aplicación a los sistemas de alarma y seguridad.</p>
+        <p class="parrafo">Aplicaciones en el control de procesos químicos: regeneraciones, arranques, paradas y otras.</p>
+        <p class="parrafo_2">Optimización del proceso por sistemas de control avanzado:</p>
+        <p class="parrafo_2">Sistemas de regulación avanzado (cascada, partición, multivariable, distribuido).</p>
+        <p class="parrafo">Sistemas de control digital: sistemas analógicos y sistemas digitales. Sistemas comerciales de SCD. Elementos principales: alimentación eléctrica, conexiones de entrada de señal, salidas de señal, módulos de control, módulos de cálculos, registros y almacenamiento, pantallas de visualización y sistemas de operación.</p>
+        <p class="parrafo">Sistemas de optimización de procesos: programación lineal. Optimización no lineal. Ordenadores aplicados a la optimización de procesos. Optimización off-line y optimización en tiempo real. Las redes neuronales y los sistemas expertos.</p>
+        <p class="parrafo">Salas de control: descripción general. Entradas y salidas de información. Instalación eléctrica. Acondicionamiento del local. Ergonomía (iluminación, trabajo con pantallas de visualización). Comunicación con el exterior. Vigilancia remota.</p>
+        <p class="parrafo">Aplicaciones del control avanzado en destilación, reactores, hornos y calderas, preparación de mezclas.</p>
+        <p class="parrafo_2">Módulo Profesional: Mantenimiento electromecánico en industrias de proceso.</p>
+        <p class="parrafo">Código: 0191.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Identificación de los materiales componentes de equipos e instalaciones:</p>
+        <p class="parrafo_2">Materiales y propiedades. Tipos de materiales.</p>
+        <p class="parrafo">Nomenclatura y siglas comerciales de los materiales.</p>
+        <p class="parrafo">Propiedades físicas y fisicoquímicas: dureza, tenacidad, fragilidad, estabilidad, elasticidad, maleabilidad, conductividad térmica y eléctrica, densidad, viscosidad, etc.</p>
+        <p class="parrafo">Tratamientos y ensayos de los materiales: ensayos no destructivos y ensayos destructivos.</p>
+        <p class="parrafo">Corrosión de los metales. Tipos de corrosión.</p>
+        <p class="parrafo">Oxidación.</p>
+        <p class="parrafo">Degradación de los materiales no metálicos.</p>
+        <p class="parrafo_2">Caracterización de los elementos mecánicos:</p>
+        <p class="parrafo_2">Principios de mecánica. Cinemática y dinámica de las máquinas.</p>
+        <p class="parrafo">Técnicas de mecanizado. Torneado, fresado y rectificado.</p>
+        <p class="parrafo">Materiales constructivos de los elementos mecánicos. Tipos. Propiedades (ópticas, térmicas, mecánicas, químicas, magnéticas, sensoriales). Fuerzas/esfuerzos (tracción, compresión, flexión, torsión, cortadura, pandeo).</p>
+        <p class="parrafo">Elementos de las máquinas y mecanismos.</p>
+        <p class="parrafo">Elementos de transmisión del movimiento (directo e indirecto): descripción, funcionamiento, simbología, mantenimiento de primer nivel.</p>
+        <p class="parrafo">Elementos transformadores del movimiento (circular en rectilíneo y viceversa): descripción, funcionamiento, simbología.</p>
+        <p class="parrafo">Elementos de unión (desmontables y fijos): descripción, funcionamiento, mantenimiento de primer nivel.</p>
+        <p class="parrafo">Elementos auxiliares (acumuladores y disipadores de energía, embragues, soportes, cojinetes). Descripción, funcionamiento, mantenimiento de primer nivel.</p>
+        <p class="parrafo">Técnicas de lubricación: lubricación por niebla.</p>
+        <p class="parrafo">Elementos de transmisión.</p>
+        <p class="parrafo">Normativa de seguridad e higiene.</p>
+        <p class="parrafo">Valoración del desgaste de los elementos mecánicos: lubricación y mantenimiento preventivo.</p>
+        <p class="parrafo_2">Caracterización de las máquinas hidráulicas y neumáticas:</p>
+        <p class="parrafo_2">Fundamentos de neumática.</p>
+        <p class="parrafo">Propiedades del aire comprimido.</p>
+        <p class="parrafo">Instalaciones de neumáticas: características, campo de aplicación.</p>
+        <p class="parrafo">Circuitos de producción y tratamiento del aire comprimido. Características y materiales constructivos.</p>
+        <p class="parrafo">Elementos neumáticos de regulación y control. Descripción, funcionamiento, simbología y mantenimiento de primer nivel.</p>
+        <p class="parrafo">Elementos neumáticos de accionamiento o actuadores. Descripción, funcionamiento, simbología y mantenimiento de primer nivel.</p>
+        <p class="parrafo">Interpretación de la documentación y los esquemas. Simbología.</p>
+        <p class="parrafo">Análisis de las distintas secciones que componen las instalaciones neumáticas.</p>
+        <p class="parrafo">Uso eficiente del aire comprimido en los procesos de elaboración de productos alimentarios.</p>
+        <p class="parrafo">Fundamentos de hidráulica.</p>
+        <p class="parrafo">Fluidos hidráulicos: tipos y propiedades.</p>
+        <p class="parrafo">Principios fundamentales de la hidráulica.</p>
+        <p class="parrafo">Unidad hidráulica: fundamentos, elementos (depósito, bomba, motor de accionamiento, válvulas de seguridad, manómetro, filtro y radiador), funcionamiento, mantenimiento de primer nivel y medidas de seguridad.</p>
+        <p class="parrafo">Elementos hidráulicos de trabajo (cilindro y motor): descripción, funcionamiento, simbología y mantenimiento de primer nivel.</p>
+        <p class="parrafo">Instalaciones de hidráulica: características, campo de aplicación.</p>
+        <p class="parrafo">Interpretación de la documentación y los esquemas. Simbología.</p>
+        <p class="parrafo">Distintos funcionamiento del sistema hidráulico y características.</p>
+        <p class="parrafo">Normativa de seguridad e higiene en instalaciones hidráulicas y neumáticas.</p>
+        <p class="parrafo">Impacto medioambiental de las instalaciones neumáticas e hidráulicas.</p>
+        <p class="parrafo_2">Identificación de las máquinas eléctricas:</p>
+        <p class="parrafo_2">Principios de electricidad. Corriente continua y alterna.</p>
+        <p class="parrafo">Magnitudes eléctricas fundamentales (intensidad e corriente, resistencia eléctrica, voltaje o diferencia de potencial, energía y potencia eléctrica): definición, unidades.</p>
+        <p class="parrafo">Principios de magnetismo y electromagnetismo.</p>
+        <p class="parrafo">Componentes electromagnéticos.</p>
+        <p class="parrafo">Instalaciones de producción y transporte de energía eléctrica. Tipos. Redes de alta tensión: subestaciones.</p>
+        <p class="parrafo">Circuitos eléctricos. Elementos de control y maniobra, de protección y receptores. Descripción y funcionamiento.</p>
+        <p class="parrafo">Máquinas eléctricas, estáticas y rotativas. Tipología y características</p>
+        <p class="parrafo">Clasificación de las máquinas eléctricas: generadores, transformadores y motores. Tipos.</p>
+        <p class="parrafo">Redes de alta tensión: subestaciones.</p>
+        <p class="parrafo">Equipos de maniobra en alta y baja tensión: seccionadores e interruptores.</p>
+        <p class="parrafo">Relés.</p>
+        <p class="parrafo">Equipos de protección: sistemas de protección ininterrumpida (SAI).</p>
+        <p class="parrafo">Armarios de maniobra. Tipología. Características.</p>
+        <p class="parrafo">Simbología eléctrica. Normalización. Interpretación de esquemas eléctricos.</p>
+        <p class="parrafo">Normativa de seguridad e higiene en máquinas eléctricas.</p>
+        <p class="parrafo">Normativa de seguridad de los circuitos eléctricos de baja, media y alta tensión.</p>
+        <p class="parrafo_2">Caracterización de las acciones de mantenimiento:</p>
+        <p class="parrafo_2">Funciones y objetivos del mantenimiento.</p>
+        <p class="parrafo">Tipos de mantenimiento. Mantenimiento preventivo, de primer nivel y correctivo. Documentación técnica.</p>
+        <p class="parrafo">Organización del mantenimiento de primer nivel.</p>
+        <p class="parrafo">Equipos, útiles y herramientas empleados en el mantenimiento de primer nivel.</p>
+        <p class="parrafo">Señalización del área para el mantenimiento. Protocolos de aplicación.</p>
+        <p class="parrafo">Supervisión del mantenimiento específico. Responsabilidad.</p>
+        <p class="parrafo">Señales de disfunción de los equipos e instalaciones.</p>
+        <p class="parrafo">Documentación de las intervenciones. Registros.</p>
+        <p class="parrafo">Repercusión de un incorrecto mantenimiento de equipos e instalación.</p>
+        <p class="parrafo_2">Módulo Profesional: formulación y preparación de mezclas.</p>
+        <p class="parrafo">Código: 0192.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Clasificación de productos en la química transformadora:</p>
+        <p class="parrafo_2">Química transformadora.</p>
+        <p class="parrafo">Materias primas en la fabricación de productos químicos: clasificación, características, funciones y aplicaciones.</p>
+        <p class="parrafo">Productos elaborados: propiedades y aplicaciones.</p>
+        <p class="parrafo">Documentación del producto.</p>
+        <p class="parrafo">Presentación de los productos.</p>
+        <p class="parrafo">Excipientes: tipos y funciones.</p>
+        <p class="parrafo">Precaución en el manejo de productos. Normas de seguridad.</p>
+        <p class="parrafo">Formulación de productos químicos.</p>
+        <p class="parrafo">Formulaciones ecológicas de productos.</p>
+        <p class="parrafo_2">Obtención de sistemas dispersos:</p>
+        <p class="parrafo_2">Tipos. Características fisicoquímicas. Composición.</p>
+        <p class="parrafo">Preparación.</p>
+        <p class="parrafo">Diagrama de equilibrio de fases de tres componentes.</p>
+        <p class="parrafo">Estabilidad de los sistemas dispersos.</p>
+        <p class="parrafo">Disoluciones. Tipos.</p>
+        <p class="parrafo">Expresión de la concentración.</p>
+        <p class="parrafo">Tablas de conversión de concentraciones.</p>
+        <p class="parrafo">Disolventes. Tipos.</p>
+        <p class="parrafo">Técnicas de solubilización</p>
+        <p class="parrafo">Preparación de disoluciones y mezclas.</p>
+        <p class="parrafo">Coadyuvantes: tipos. Función. Características fisicoquímicas.</p>
+        <p class="parrafo">Formulación y dosificación de emulsionantes, antiespumantes, espesantes, fluidificantes y otros.</p>
+        <p class="parrafo_2">Selección de técnicas de mezclado:</p>
+        <p class="parrafo_2">Mezclas. Tipos.</p>
+        <p class="parrafo">Mezclado. Teoría.</p>
+        <p class="parrafo">Reglas de mezclado.</p>
+        <p class="parrafo">Grado de mezcla. Índice de mezclado.</p>
+        <p class="parrafo">Velocidad de mezclado.</p>
+        <p class="parrafo">Técnicas. Equipos e instrumentos.</p>
+        <p class="parrafo">Mezcladora discontinua y continua.</p>
+        <p class="parrafo">Tanques de mezclado.</p>
+        <p class="parrafo">Elementos constructivos. Aplicaciones. Principios físicos.</p>
+        <p class="parrafo_2">Control de las operaciones de mezclado:</p>
+        <p class="parrafo_2">Parámetros de control del proceso de mezclado.</p>
+        <p class="parrafo">Análisis del resultado. Rendimiento del proceso.</p>
+        <p class="parrafo">Puesta en marcha y parada de equipos e instalaciones.</p>
+        <p class="parrafo">Contaminación cruzada.</p>
+        <p class="parrafo">Trazabilidad de lotes.</p>
+        <p class="parrafo">Mantenimiento básico de equipos e instalaciones.</p>
+        <p class="parrafo">Requisitos higiénicos generales de instalaciones y equipos.</p>
+        <p class="parrafo">Limpieza física, química y microbiológica. Sistemas y equipos de limpieza.</p>
+        <p class="parrafo">Seguridad en los equipos e instalaciones.</p>
+        <p class="parrafo">Tratamiento de residuos.</p>
+        <p class="parrafo_2">Módulo Profesional: Acondicionado y almacenamiento de productos químicos.</p>
+        <p class="parrafo">Código: 0193.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Control de equipos de envasado y etiquetado:</p>
+        <p class="parrafo_2">Envasado. Procedimiento.</p>
+        <p class="parrafo">Elementos de envasado y embolsado de productos químicos.</p>
+        <p class="parrafo">Envases: clasificación, características y funciones.</p>
+        <p class="parrafo">Preparación de envases. Llenado y cerrado.</p>
+        <p class="parrafo">Señalización de seguridad en el envasado y etiquetado. Prevención de fugas y derrames.</p>
+        <p class="parrafo">Procedimientos de embolado. Formación de paquetes unitarios. Paletizado.</p>
+        <p class="parrafo">Métodos de identificación.</p>
+        <p class="parrafo">Etiquetado. Técnicas de etiquetado. Normativa.</p>
+        <p class="parrafo">Etiquetado de productos químicos: peligrosidad, distribución, caducidad y almacenaje.</p>
+        <p class="parrafo">Sistemas de generación y pegado de etiquetas.</p>
+        <p class="parrafo">Técnicas y medios de codificación.</p>
+        <p class="parrafo">Tratamiento de residuos del envasado.</p>
+        <p class="parrafo">Maquinaria y equipo de envasado. Mantenimiento de primer nivel.</p>
+        <p class="parrafo_2">Control del almacenamiento de productos químicos:</p>
+        <p class="parrafo_2">Áreas de almacenamiento. Aspectos especiales: climatización, esterilización.</p>
+        <p class="parrafo">Técnicas de almacenamiento.</p>
+        <p class="parrafo">Condiciones de almacenamiento. Control de parámetros. Documentación interna. Registro de entrada y salida.</p>
+        <p class="parrafo">Sólidos: temperatura, humedad, nivel o altura.</p>
+        <p class="parrafo">Líquidos: temperatura de almacenamiento, presión de vapor, nivel, estabilidad de líquidos.</p>
+        <p class="parrafo">Gases: presión máxima, relación presión temperatura.</p>
+        <p class="parrafo">Gases licuados: diagrama de equilibrio.</p>
+        <p class="parrafo">Control de almacén.</p>
+        <p class="parrafo">Gestión y Logística.</p>
+        <p class="parrafo">Caducidad de productos almacenados.</p>
+        <p class="parrafo">Aplicación de criterios de trazabilidad.</p>
+        <p class="parrafo">Aplicaciones informáticas en el control de almacén.</p>
+        <p class="parrafo">Seguridad en el acondicionamiento y almacenado de productos químicos.</p>
+        <p class="parrafo_2">Organización de líneas de acondicionamiento de productos químicos:</p>
+        <p class="parrafo_2">Líneas de envasado y acondicionamiento de productos.</p>
+        <p class="parrafo">Elementos constituyentes de las líneas de envasado y acondicionamiento.</p>
+        <p class="parrafo">Equipos y maquinaría de acondicionamiento de productos químicos.</p>
+        <p class="parrafo">Mantenimiento de primer nivel de los equipos.</p>
+        <p class="parrafo">Desviaciones en el proceso de envasado y acondicionamiento.</p>
+        <p class="parrafo_2">Control de las operaciones de carga y descarga de productos químicos y materias auxiliares:</p>
+        <p class="parrafo_2">Fichas de seguridad de productos químicos y materias auxiliares.</p>
+        <p class="parrafo">Carga, descarga y movimiento de productos químicos sólidos.</p>
+        <p class="parrafo_2">Equipos e instalaciones.</p>
+        <p class="parrafo">Estabilidad de la carga.</p>
+        <p class="parrafo">Básculas.</p>
+        <p class="parrafo">Condiciones de seguridad aplicable.</p>
+        <p class="parrafo_2">Carga, descarga y movimiento de productos químicos líquidos.</p>
+        <p class="parrafo_2">Equipos e instalaciones.</p>
+        <p class="parrafo">Bombeo. Operación con bombas.</p>
+        <p class="parrafo">Básculas.</p>
+        <p class="parrafo">Condiciones de seguridad.</p>
+        <p class="parrafo_2">Carga, descarga y movimiento de gases y gases licuados.</p>
+        <p class="parrafo_2">Equipos e instalaciones.</p>
+        <p class="parrafo">Licuación de gases.</p>
+        <p class="parrafo">Condiciones de seguridad aplicable.</p>
+        <p class="parrafo">Control de transporte.</p>
+        <p class="parrafo_2">Prevención de fugas y derrames en las operaciones de carga y descarga de productos.</p>
+        <p class="parrafo_2">Módulo Profesional: Prevención de riesgos en industrias químicas.</p>
+        <p class="parrafo">Código: 0194.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Supervisión de la aplicación de normas de seguridad en el sector químico:</p>
+        <p class="parrafo_2">Prevención de riesgos de aplicación en el sector químico. Normativa vigente. Detección, evaluación y control.</p>
+        <p class="parrafo">Supervisión de los sistemas de control: detectores de seguridad de proceso y alarmas.</p>
+        <p class="parrafo">Normas sobre limpieza y orden en el entorno de trabajo y sobre higiene en planta química.</p>
+        <p class="parrafo">Clasificación de los productos químicos según su seguridad o agresividad.</p>
+        <p class="parrafo">Aplicación de reglas de orden y limpieza en el manejo de productos químicos.</p>
+        <p class="parrafo">Prevención y actuación frente a fugas y derrames.</p>
+        <p class="parrafo">Exigencias legales y normativas asociadas a los casos de emergencia.</p>
+        <p class="parrafo">Legislación en seguridad: directiva de substancias peligrosas. Directiva de accidentes mayores (Seveso II). Directiva de biocidas y plaguicidas. Etiqueta de substancias y preparados; Pictogramas de peligrosidad; frases de riesgo; frases de precaución. Códigos de colores, numeración de tuberías y anagramas.</p>
+        <p class="parrafo">Verificación del uso correcto de las instalaciones industriales y redes de servicio (agua, gases, electricidad, calefacción, refrigeración, etc.).</p>
+        <p class="parrafo">Riesgos en plantas químicas y auxiliares: principales riesgos en plantas químicas. Riesgos de los productos químicos. Incompatibilidades en almacenamiento, manejo y envasado; precauciones contra corrosión, contaminación y derrames. Límites de toxicidad, inflamabilidad y otras. Formas de intoxicación: ingestión, cutánea, ocular, gases y respiración, sensibilización. Ficha de seguridad de materiales. Reactividad química y tabla de inter-reactividad.</p>
+        <p class="parrafo">Nubes tóxicas (Dispersión, persistencia, actuación colectiva, medidas de protección). Ambiente de trabajo (grado de exposición, límites, protección, medida y monitorización).</p>
+        <p class="parrafo_2">Supervisión de la aplicación de normas ambientales en el proceso químico:</p>
+        <p class="parrafo_2">Sistemas de prevención y protección del ambiente de trabajo.</p>
+        <p class="parrafo">Clasificación de los contaminantes físicos, químicos y biológicos por su naturaleza, composición y posibles efectos sobre el medio ambiente y sobre los organismos vivos.</p>
+        <p class="parrafo">Factores del entorno de trabajo: físicos, químicos y biológicos.</p>
+        <p class="parrafo">Aspectos ambientales. Normas de evaluación ante situaciones de riesgos ambientales. Normativa vigente sobre seguridad ambiental.</p>
+        <p class="parrafo">Contaminación: Partículas en el aire. Gases contaminantes. Contaminantes en agua. Residuos sólidos.</p>
+        <p class="parrafo">Identificación, evaluación y control de los efectos de las emisiones a la atmósfera, aguas residuales, residuos sólidos de las instalaciones de producción química en el entorno medioambiental próximo.</p>
+        <p class="parrafo">Medidas y monitorización de contaminantes. Utilización y análisis de los dispositivos de detección y medida de contaminantes.</p>
+        <p class="parrafo">Legislación y gestión medioambiental: aspectos básicos de la gestión medioambiental. Producción y desarrollo sostenible; evaluación del impacto ambiental. Certificados y auditorias medioambientales: ISO 14000, IPPC (Reglamento de Prevención y Control Integrado de la Contaminación), Directiva de residuos; Directiva de envases y residuos de envases).</p>
+        <p class="parrafo">Realización de mediciones de los contaminantes químicos, biológicos y físicos, interpretando los resultados en relación con la normativa.</p>
+        <p class="parrafo_2">Prevención de riesgos personales en la industria química:</p>
+        <p class="parrafo_2">Factores y situaciones de riesgo en industrias químicas.</p>
+        <p class="parrafo">Riesgos más comunes en el sector químico: riesgo de trabajo con productos químicos, riesgos industriales y riesgos del proceso.</p>
+        <p class="parrafo">Medidas de seguridad en producción, preparación de instalaciones y mantenimiento.</p>
+        <p class="parrafo">Aplicación de medidas de seguridad al mantenimiento de equipos e instalaciones.</p>
+        <p class="parrafo">Realización de esquemas de planta química con las diferentes señalizaciones de seguridad.</p>
+        <p class="parrafo">Prevenciones más frecuentes: incendios, explosiones, aparatos de presión y vacío, escapes de fluidos y humos, derrames, electrocuciones, cortes y quemaduras.</p>
+        <p class="parrafo">Aplicación de los planes de emergencia contra incendios, explosiones, intoxicaciones, fugas y derrames.</p>
+        <p class="parrafo">Identificación de la simbología de seguridad.</p>
+        <p class="parrafo">Medios, equipos y técnicas de prevención de riesgos. Ropas y equipos de protección personal. Señales y alarmas. Equipos contra incendios.</p>
+        <p class="parrafo">Límites de toxicidad, inflamabilidad y otras. Formas de intoxicación: ingestión, cutánea, ocular, gases y respiración, sensibilización. Ficha de seguridad de materiales. Reactividad química y tabla de inter-reactividad.</p>
+        <p class="parrafo">Estudio de medidas para la prevención frente a las diferentes incidencias (cortes, quemaduras, electrocuciones, humos, gases, incendios, explosiones....) de un proceso químico.</p>
+        <p class="parrafo_2">Aplicación de planes de emergencia y técnicas de evacuación:</p>
+        <p class="parrafo_2">Categorías de accidentes, criterios de activación de planes de emergencia. Accidentes más frecuentes y reacción ante incidentes.</p>
+        <p class="parrafo">Organización en el plan de emergencia interior; estructura del plan de emergencia exterior; planes de ayuda mutua.</p>
+        <p class="parrafo">Análisis de un plan de emergencia específico.</p>
+        <p class="parrafo">Planes de emergencia por contaminación ambiental.</p>
+        <p class="parrafo">Elaboración de protocolos de actuación de emergencias.</p>
+        <p class="parrafo">Medidas, equipos y medios de protección y respuesta a la emergencia. Primeros auxilios. Técnicas de evacuación. Extinción de incendios. Valoración de daños.</p>
+        <p class="parrafo">Aplicación de técnicas simuladas de primeros auxilios.</p>
+        <p class="parrafo">Simulacros y entrenamiento para casos de emergencia.</p>
+        <p class="parrafo_2">Módulo Profesional: Proyecto de industrias de proceso químico.</p>
+        <p class="parrafo">Código: 0195.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guión de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad de proyectos.</p>
+        <p class="parrafo_2">Definición de procedimientos de control y evaluación de la ejecución de proyectos:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="parrafo_2">Módulo Profesional: Formación y orientación laboral</p>
+        <p class="parrafo">Código: 0196.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico Superior en Química Industrial.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico Superior en Química Industrial.</p>
+        <p class="parrafo">Responsabilidad del propio aprendizaje. Conocimiento de los requerimientos y de las expectativas previstas.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del Técnico Superior en Química Industrial.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la industria química según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del Técnico Superior en Química Industrial.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">Seguridad Social, Empleo y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social, afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la industria química.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo">Código: 0197.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de industria química (materiales, tecnología, organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la industria química.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector químico.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito industria química y el ámbito local</p>
+        <p class="parrafo_2">La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la industria química.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con la industria química.</p>
+        <p class="parrafo">Relaciones de una empresa de química con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de química con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector químico.</p>
+        <p class="parrafo_2">Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la industria química.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con e sector químico.</p>
+        <p class="parrafo">Ayudas subvenciones e incentivos fiscales para las pymes relacionada con la química.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con química.</p>
+        <p class="parrafo_2">Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo">Código: 0198.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector químico.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector químico.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">Organización de las operaciones de la planta química:</p>
+        <p class="parrafo_2">Procedimientos e instrucciones de trabajo.</p>
+        <p class="parrafo">Productos de fabricación, régimen y condiciones de equipos y tiempos de trabajo.</p>
+        <p class="parrafo">Optimización del proceso, recursos humanos y medios materiales.</p>
+        <p class="parrafo">Gestión de la documentación, el registro de datos y la elaboración de informes técnicos.</p>
+        <p class="parrafo">Planes de gestión de calidad.</p>
+        <p class="parrafo_2">Supervisión de operaciones de preparación de equipos e instalaciones de proceso químico y servicios auxiliares:</p>
+        <p class="parrafo_2">Equipos e instalaciones: preparación, y análisis de anomalías.</p>
+        <p class="parrafo">Supervisión de las operaciones de mantenimiento y preparación de una sección o área para ser reparada.</p>
+        <p class="parrafo">Operaciones de puesta en marcha, conducción y parada de los equipos máquinas e instalaciones.</p>
+        <p class="parrafo">Plan de mantenimiento de los equipos e instalaciones.</p>
+        <p class="parrafo_2">Verificación de la formulación y preparación de mezclas de los productos químicos:</p>
+        <p class="parrafo_2">Interpretar la formulación de las mezclas.</p>
+        <p class="parrafo">Condiciones y materiales de trabajo para la preparación de las mezclas.</p>
+        <p class="parrafo">Preparación de mezclas y disoluciones. Verificación de equipos de mezcla.</p>
+        <p class="parrafo">Organización de actuaciones en situaciones imprevistas surgidas en el proceso de preparación de muestras.</p>
+        <p class="parrafo">Supervisión del registro de las formulaciones obtenidas.</p>
+        <p class="parrafo">Supervisión de operaciones de limpieza e higiene de los equipos e instalaciones.</p>
+        <p class="parrafo">Supervisión de las operaciones de mantenimiento.</p>
+        <p class="parrafo_2">Control del régimen de operación del proceso químico y relación con los planes de calidad:</p>
+        <p class="parrafo_2">Plan de toma de muestra: Operaciones y análisis fisicoquímicos.</p>
+        <p class="parrafo">Control de operaciones de puesta en marcha, conducción y parada del proceso.</p>
+        <p class="parrafo">Optimización del proceso mediante sistemas de avanzado.</p>
+        <p class="parrafo">Supervisión de variables y toma de medidas correctoras en función de anomalías.</p>
+        <p class="parrafo">Registro del comportamiento de equipos e instrumentos para establecer necesidades de mantenimiento.</p>
+        <p class="parrafo">Supervisión de operaciones de limpieza e higiene de equipos e instalaciones de control.</p>
+        <p class="parrafo">Periodicidad y supervisión en operaciones de mantenimiento.</p>
+        <p class="parrafo_2">Control de acondicionamiento y almacenamiento de los productos químicos:</p>
+        <p class="parrafo_2">Supervisión de la calidad en la recepción de materias primas y expedición de productos.</p>
+        <p class="parrafo">Supervisión del material de acondicionamiento.</p>
+        <p class="parrafo">Identificación de materias primas y productos de expedición.</p>
+        <p class="parrafo">Orden y condiciones de almacenamiento de materias primas, productos y material.</p>
+        <p class="parrafo">Optimización de tiempo y espacios en el almacén.</p>
+        <p class="parrafo">Cumplimiento de las normas de trazabilidad, calidad y seguridad en obtención, envasado, etiquetado, embalado, flujo y transporte de productos.</p>
+        <p class="parrafo">Registro de datos y elaboración de informes.</p>
+        <p class="parrafo_2">Supervisión del cumplimiento de las normas de seguridad y ambientales:</p>
+        <p class="parrafo_2">Identificación de los planes de seguridad y ambientales de la empresa.</p>
+        <p class="parrafo">Formación de los trabajadores y control de los equipos.</p>
+        <p class="parrafo">Supervisión de equipos de protección individual para prevenir los riesgos personales propios y ajenos.</p>
+        <p class="parrafo">Organización de prácticas, simulacros y emergencias según los protocolos y planes de seguridad establecidos y participación activa de todos los operarios.</p>
+        <p class="parrafo">   </p>
+        <h5 class="capitulo_num">ANEXO II</h5>
+        <h5 class="capitulo">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <h5 class="seccion">Ciclo Formativo de Grado Superior: Química Industrial</h5>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Duración <br/>(horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Primer curso <br/>(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="t_cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">2 trimestres <br/>(h/semana)</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">1 trimestre <br/>(horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0187. Generación y recuperación de energía</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">210</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0188. Operaciones básicas en la industria química</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0190. Regulación y control de proceso químico .</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">250</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0192. Formulación y preparación de mezclas</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0196. Formación y Orientación Laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés en el primer curso</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0185. Organización y gestión en industrias químicas</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0186. Transporte de sólidos y fluidos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0189 Reactores químicos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0191. Mantenimiento electromecánico en industrias de proceso (1) (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0193. Acondicionado y almacenamiento de productos químicos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">80</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0194. Prevención de riesgos en industrias químicas</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0197. Empresa e iniciativa emprendedora</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés en el segundo curso</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0198. Formación en centros de trabajo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0195. Proyecto de industrias de proceso químico</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo">(1) Módulos profesionales soporte.</p>
+        <p class="parrafo">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="capitulo_num">ANEXO III</h5>
+        <h5 class="capitulo">Módulos susceptibles de ser impartidos en lengua inglesa</h5>
+        <p class="parrafo">0187. Generación y recuperación de energía.</p>
+        <p class="parrafo">0188. Operaciones básicas en la industria química.</p>
+        <p class="parrafo">0190. Regulación y control de proceso químico.</p>
+        <p class="parrafo">0186. Transporte de sólidos y fluidos.</p>
+        <p class="parrafo">0189. Reactores químicos</p>
+        <p class="parrafo">0191. Mantenimiento electromecánico en industrias de proceso.</p>
+        <p class="parrafo">0193. Acondicionado y almacenamiento de productos químicos</p>
+        <h5 class="capitulo_num">ANEXO IV</h5>
+        <h5 class="capitulo">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="t_cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de instrumentación y automatismo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de química industrial y análisis</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">300</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">200</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="t_cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="t_cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>PCs instalados en red. <br/>Cañón de proyección. <br/>Internet. <br/>Programas informáticos para el tratamiento de la información, control y supervisión del proceso.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de instrumentación y automatismos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Sistemas de instrumentación y control de equipos. <br/>Instrumentos de medida (manómetro, termómetro, Phmetro, higrómetro, viscosímetro, densímetro, analizadores en línea). <br/>Elementos de regulación (válvulas). <br/>Banco de pruebas de regulación de presión, temperatura, nivel y caudal, con tarjeta de adquisición de datos. <br/>Termopares. <br/>Termoresistencias. <br/>Lazos de control. <br/>Autómata programable PLCs. <br/>Controladores. <br/>Transmisores. <br/>Transductores. <br/>Mecanismos de transmisión de movimiento: manivela, biela, engranajes, rodamientos. <br/>Equipos didácticos de instalaciones hidráulicas y neumáticas. <br/>Equipos didácticos de electricidad y electrónica. <br/>Equipo de herramientas de electromecánica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de química industrial y análisis.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Material básico de laboratorio de química. <br/>Tamizadota. <br/>Centrifugadora. <br/>Equipos de estudios fluidodinámicos. <br/>Equipos de filtración industrial con control desde el computador. <br/>Columnas de destilación de plato y de relleno computerizadas. <br/>Columnas de absorción de gases de platos y de relleno. <br/>Calibres. <br/>Intercambiador iónico. <br/>Sistemas de entrenamiento para plantas de proceso. <br/>Unidad de demostración de ciclo de refrigeración. <br/>Banco de pruebas para bombas. <br/>Purgadores. <br/>Reactores: Tubular y TAC. <br/>Sistemas de transporte de fluidos (bombas, compresores, válvulas manuales y automáticas, etc.). <br/>Sistemas de transporte de sólidos. <br/>Sistemas de almacenamiento. (tanques, silos, contenedores, etc.). <br/>Programas de simulación aplicados a las instalaciones de transporte y almacenamiento de materias. <br/>Elementos de control en las instalaciones de transporte y almacenamiento de materiales. <br/>Documentación y diagramas de los sistemas de transporte de materia. <br/>Normas de seguridad y protección ambiental aplicadas al transporte y almacenamiento de productos. <br/>Banco de pruebas de intercambiadores de calor. <br/>Banco de pruebas de refrigeración. <br/>Caldera de vapor: Tipo C. <br/>Analizadores de aire de combustión <br/>Simuladores de: turbinas, calderas, hornos y equipos de cogeneración.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 03/07/2009</li>
+  <li>Fecha de publicación: 13/08/2009</li>
+  <li>Fecha de entrada en vigor: 14/08/2009</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 175/2008, de 8 de febrero (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-3419">BOE-A-2008-3419</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Industria química</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

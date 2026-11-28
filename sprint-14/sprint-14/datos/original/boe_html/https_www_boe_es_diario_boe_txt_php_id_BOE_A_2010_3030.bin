@@ -1,0 +1,1951 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2010-3030 Orden EDU/394/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica." />
+    <title>BOE-A-2010-3030 Orden EDU/394/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-3030"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-3030" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#date_document" content="2010-01-20" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#number" content="edu394" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3111"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3191"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6806"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-3030" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2010-01-20" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#number" content="edu394" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3111"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3191"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6806"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/394/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2010-02-25" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu394/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2010-3030" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2010-3030" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2010-3030" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2010-3030" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2010-3030" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2010-3030" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2010-3030" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2010-3030</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-3029"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-3031"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2010-3030</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/394/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 49, de 25 de febrero de 2010, páginas 18267 a 18295 (29 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2010-3030</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2010/01/20/edu394" title="Permalink ELI">https://www.boe.es/eli/es/o/2010/01/20/edu394</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2010/02/25/pdfs/BOE-A-2010-3030.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2010-3030" href="/diario_boe/epub.php?id=BOE-A-2010-3030">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2010-3030">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1177/2008, de 11 de julio, establece el título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional del sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1177/2008, de 11 de julio, ha fijado el perfil profesional del título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica. Establecido en el Real Decreto 1177/2008, de 11 de julio.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica establecido en el Real Decreto 1177/2008, de 11 de julio, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluido en el mismo, señalados como tales en el anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el tutor de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de formación en centros de trabajo. El profesor responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.</p>
+        <p class="parrafo">4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutoría individual y colectiva. En cualquier caso, al menos el 50% de la duración total se llevará a cabo de forma presencial, completándose con la tutoría a distancia empleando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada en al menos dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas en su horario individual, al menos tres horas semanales, para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales compartirá, un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso, con un profesor de la especialidad de inglés. En este supuesto, la programación de dicho módulo incluirá unidades de trabajo o didácticas que se desarrollen exclusivamente en lengua inglesa, y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartida exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo IV de esta Orden.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 1177/2008, de 11 de julio, por el que se establece el título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.3 del Real Decreto 1177/2008, de 11 de julio, por el que se establece el título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 1177/2008, de 11 de julio citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por el interesado, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por el interesado. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de trabajadores por cuenta propia, declaración del interesado de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2009-2010 se implantará el primer curso del ciclo formativo al que hace referencia el artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <p class="parrafo">2. En el curso 2010-2011 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos de formación intensiva de lengua inglesa destinados a todos los profesores de formación profesional que vayan a impartir docencia en dicha lengua, quienes tendrán la obligación de asistir a los mismos. La formación que se oferte a estas especialidades de profesorado será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el período de realización del módulo profesional de Formación en Centros de Trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, visitas culturales y a instituciones y asistencia a conferencias, que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 20 de enero de 2010.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos profesionales</h5>
+        <p class="centro_cursiva">1. Módulo profesional: Equipos e instalaciones térmicas. Código: 0121</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Cálculo de instalaciones térmicas:</p>
+        <p class="parrafo_2">Aplicación de termotecnia a instalaciones térmicas:</p>
+        <p class="parrafo_2">Magnitudes, unidades y conversión entre los sistemas de unidades.</p>
+        <p class="parrafo">Energía y calor. Transmisión de calor. Calor específico, sensible y latente.</p>
+        <p class="parrafo">Comportamiento de los gases perfectos.</p>
+        <p class="parrafo">Termodinámica y procesos térmicos. Conceptos de entalpía y entropía.</p>
+        <p class="parrafo">Cálculo de aislamiento térmico y características de los aislamientos. Calorifugado de tuberías.</p>
+        <p class="parrafo">Cálculo de cargas térmicas de instalaciones de frío, climatización y calefacción.</p>
+        <p class="parrafo">Programas informáticos de cálculo de instalaciones térmicas.</p>
+        <p class="parrafo_2">Identificación de los parámetros para la generación de calor:</p>
+        <p class="parrafo_2">Teoría de la combustión. Generación de calor.</p>
+        <p class="parrafo">Clasificación de los combustibles. Almacenamiento y redes de combustibles sólidos, líquidos y gaseosos.</p>
+        <p class="parrafo">Características de los combustibles. Poder calorífico.</p>
+        <p class="parrafo_2">Determinación de las condiciones de calidad del aire interior y confort en instalaciones térmicas:</p>
+        <p class="parrafo_2">Identificación de las propiedades del aire húmedo.</p>
+        <p class="parrafo">Uso del diagrama psicrométrico.</p>
+        <p class="parrafo">Representación de mezclas de aire en el diagrama psicrométrico.</p>
+        <p class="parrafo">Cálculo de necesidades de ventilación.</p>
+        <p class="parrafo">Medida de los parámetros del aire.</p>
+        <p class="parrafo">Programas informáticos de aplicación.</p>
+        <p class="parrafo_2">Interpretación de los ciclos frigoríficos:</p>
+        <p class="parrafo_2">Identificación en diagramas frigoríficos de los parámetros característicos de las instalaciones. Compresión simple y múltiple. Absorción.</p>
+        <p class="parrafo">Tablas de refrigerantes y su uso: presentación general de las tablas. Utilización en ciclos de refrigeración.</p>
+        <p class="parrafo">Estudio de los ciclos frigoríficos y sus parámetros de funcionamiento.</p>
+        <p class="parrafo">Incidencia de la modificación de las variables del ciclo sobre la eficiencia energética y otros factores.</p>
+        <p class="parrafo_2">Aplicación de los fluidos refrigerantes y lubricantes:</p>
+        <p class="parrafo_2">Clasificación de refrigerantes en función de sus características.</p>
+        <p class="parrafo">Uso de fluidos secundarios sin cambio de estado.</p>
+        <p class="parrafo">Lubricantes según el tipo de refrigerante. Miscibilidad y solubilidad.</p>
+        <p class="parrafo">Mezclas de refrigerantes, características y deslizamiento.</p>
+        <p class="parrafo">Factores de protección medioambiental, ODP, GWP, TEWI.</p>
+        <p class="parrafo_2">Representación gráfica de esquemas frigoríficos, de climatización (calefacción, refrigeración y ventilación) y ACS:</p>
+        <p class="parrafo_2">Simbología normalizada utilizada en instalaciones frigoríficas, de climatización, ACS y de ventilación.</p>
+        <p class="parrafo">Interpretación y realización de esquemas de instalaciones frigoríficas, de climatización, ACS y de ventilación.</p>
+        <p class="parrafo">Normalización.</p>
+        <p class="parrafo">Aplicación de programas informáticos para la realización de esquemas de instalaciones.</p>
+        <p class="parrafo_2">b) Identificación y cálculo de los componentes de instalaciones de producción de calor y ACS:</p>
+        <p class="parrafo_2">Clasificación de las instalaciones frigoríficas según aplicación.</p>
+        <p class="parrafo">Generadores de calor. Calderas y quemadores. Bombas de calor. Tipología, cálculo y selección.</p>
+        <p class="parrafo">Elementos de instalaciones de producción de calor por combustión. Calderas y quemadores. Vasos de expansión. Chimeneas. Bombas y circuladores. Depósitos acumuladores. Elementos auxiliares. Cálculo y selección.</p>
+        <p class="parrafo">Emisores, intercambiadores de calor y elementos terminales. Cálculo y selección.</p>
+        <p class="parrafo">Dispositivos de control y seguridad.</p>
+        <p class="parrafo">Reglamentación.</p>
+        <p class="parrafo_2">c) Descripción y cálculo de los componentes de instalaciones frigoríficas:</p>
+        <p class="parrafo_2">Cámaras frigoríficas. Tipos y aplicaciones.</p>
+        <p class="parrafo">Clasificación y características de los compresores frigoríficos. Selección. Variación de capacidad.</p>
+        <p class="parrafo">Condensadores y torres de enfriamiento de agua. Clasificación y funcionamiento. Cálculo y selección.</p>
+        <p class="parrafo">Evaporadores e intercambiadores de calor. Clasificación y funcionamiento. Sistemas de desescarche. Cálculo y selección.</p>
+        <p class="parrafo">Dispositivos de expansión (válvula de expansión termostática, válvula de expansión electrónica, tubo capilar, entre otros). Cálculo y selección.</p>
+        <p class="parrafo">Valvulería, (válvulas de presión constante, válvulas de retención, válvulas de seguridad, válvulas motorizadas, entre otros). Cálculo y selección.</p>
+        <p class="parrafo">Cálculo de tuberías de refrigerante.</p>
+        <p class="parrafo">Elementos anexos al circuito. Filtros. Separadores de aceite. Recipientes de líquido. Silenciadores. Separadores de aspiración.</p>
+        <p class="parrafo">Sistemas de ahorro energético.</p>
+        <p class="parrafo">Reglamentación.</p>
+        <p class="parrafo_2">d) Identificación y cálculo de componentes y equipos en instalaciones de climatización y ventilación:</p>
+        <p class="parrafo_2">Clasificación de las instalaciones de climatización y ventilación.</p>
+        <p class="parrafo">Partes y elementos constituyentes.</p>
+        <p class="parrafo">Dimensionado y selección de equipos.</p>
+        <p class="parrafo">Plantas enfriadoras. Bombas de calor.</p>
+        <p class="parrafo">Equipos de absorción.</p>
+        <p class="parrafo">Unidades de tratamiento de aire.</p>
+        <p class="parrafo">Distribución de aire en los locales. Rejillas y difusores. Unidades terminales.</p>
+        <p class="parrafo">Reglamentación.</p>
+        <p class="parrafo_2">e) Cálculo de redes de transporte de fluidos en instalaciones térmicas y de ventilación:</p>
+        <p class="parrafo_2">Mecánica de fluidos aplicada al cálculo de instalaciones.</p>
+        <p class="parrafo">Identificación y análisis de las características de los materiales utilizados en tuberías para instalaciones térmicas.</p>
+        <p class="parrafo">Bombas y ventiladores. Clasificación, características y selección.</p>
+        <p class="parrafo">Diseño y cálculo de redes de conductos. Pérdida de carga, velocidad y caudal.</p>
+        <p class="parrafo">Diseño y cálculo de redes de tuberías. Pérdida de carga, velocidad y caudal.</p>
+        <p class="parrafo">Tipos de bombas para fluidos. Campo de aplicación. Curva característica de una bomba.</p>
+        <p class="parrafo_2">f) Configuración de instalaciones de protección contra incendios:</p>
+        <p class="parrafo_2">Comportamiento del fuego.</p>
+        <p class="parrafo">Cálculo de la carga de incendio de un local o edificio y clasificación del mismo.</p>
+        <p class="parrafo">Clasificación de los sistemas de detección y de alarma de incendio.</p>
+        <p class="parrafo">Clasificación de los sistemas de extinción portátil.</p>
+        <p class="parrafo">Clasificación y cálculo de los sistemas de extinción automática.</p>
+        <p class="centro_cursiva">2. Módulo profesional: Procesos de montaje de instalaciones. Código: 0122</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Identificación de materiales y tratamientos anticorrosivos y antioxidantes:</p>
+        <p class="parrafo_2">Propiedades generales de materiales.</p>
+        <p class="parrafo">Tratamientos térmicos.</p>
+        <p class="parrafo">Materiales utilizados en instalaciones térmicas. Ventajas e inconvenientes.</p>
+        <p class="parrafo">Tuberías. Materiales, características y dimensiones.</p>
+        <p class="parrafo">Corrosión y oxidación. Protección de materiales.</p>
+        <p class="parrafo">Accesorios para tubería utilizada en instalaciones térmicas y de fluidos.</p>
+        <p class="parrafo_2">b) Mecanizado y conformado de materiales aplicados en los procesos de montaje de instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo_2">Equipos y herramientas de mecanizado (clasificación, utilización).</p>
+        <p class="parrafo">Instrumentos de medición y comparación.</p>
+        <p class="parrafo">Operaciones de trazado según documentación gráfica.</p>
+        <p class="parrafo">Operaciones de marcado según documentación gráfica.</p>
+        <p class="parrafo">Operaciones de cortado, taladrado y roscado (interior y exterior).</p>
+        <p class="parrafo">Curvado, abocardado y ensanchado en tuberías.</p>
+        <p class="parrafo">Trazado, corte y construcción de conductos de aire a partir de plancha (método del tramo recto y por tapas).</p>
+        <p class="parrafo">Mecanizado en conductos de chapa y de otros materiales rígidos para ventilación y extracción.</p>
+        <p class="parrafo">Medidas de seguridad en operaciones de mecanizado y conformado.</p>
+        <p class="parrafo_2">c) Ejecución de uniones no soldadas:</p>
+        <p class="parrafo_2">Uniones no soldadas y tipos de materiales.</p>
+        <p class="parrafo">Secuencia de operaciones.</p>
+        <p class="parrafo">Preparación de las zonas de unión.</p>
+        <p class="parrafo">Elección y manejo de herramientas.</p>
+        <p class="parrafo">Operaciones de roscado, atornillado, pegado, engatillado, remachado, abocardado y ensanchado.</p>
+        <p class="parrafo">Medidas de seguridad en operaciones de uniones no soldadas.</p>
+        <p class="parrafo">Normas de utilización de medios, equipos y espacios.</p>
+        <p class="parrafo_2">d) Soldadura aplicada en los procesos de montaje de instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo_2">Materiales base según tipo de soldadura.</p>
+        <p class="parrafo">Tipos de soldadura y simbología utilizada.</p>
+        <p class="parrafo">Selección de soldadura en función de los materiales.</p>
+        <p class="parrafo">Soldadura eléctrica (principios, procedimientos y herramientas).</p>
+        <p class="parrafo">Soldadura MIG, TIG (principios, procedimientos, herramientas).</p>
+        <p class="parrafo">Soldadura por termofusión (procedimientos, componentes).</p>
+        <p class="parrafo">Soldadura por llama (oxiacetileno, butano, entre otros).</p>
+        <p class="parrafo">Parámetros para la ejecución de la soldadura.</p>
+        <p class="parrafo">Procedimientos de soldadura.</p>
+        <p class="parrafo">Medidas de seguridad en operaciones de soldadura.</p>
+        <p class="parrafo">Normas de utilización de medios, equipos y espacios.</p>
+        <p class="parrafo_2">e) Montaje básico de equipos frigoríficos:</p>
+        <p class="parrafo_2">Técnicas de replanteo y ubicación de equipos, líneas, entre otros.</p>
+        <p class="parrafo">Cimentaciones y bancadas de compresores herméticos y unidades condensadoras.</p>
+        <p class="parrafo">Soportes y fijaciones de equipos y líneas de fluidos en general.</p>
+        <p class="parrafo">Asentamiento, fijación, nivelación y montaje de antivibradores en compresores y de pequeñas máquinas en general.</p>
+        <p class="parrafo">Montaje de líneas de refrigerantes y circuitos asociados.</p>
+        <p class="parrafo">Montaje de elementos asociados (filtros, visores, válvulas de expansión, válvulas, entre otros).</p>
+        <p class="parrafo">Calorifugado de líneas y elementos asociados.</p>
+        <p class="parrafo">Medidas de seguridad en operaciones de montaje de instalaciones.</p>
+        <p class="parrafo_2">f) Montaje básico de equipos y elementos de instalaciones de producción de calor y de fluidos:</p>
+        <p class="parrafo_2">Técnicas de replanteo y ubicación de equipos, líneas, entre otros.</p>
+        <p class="parrafo">Cimentaciones y bancadas de calderas individuales, calentadores, entre otros.</p>
+        <p class="parrafo">Soportes y fijaciones de equipos y líneas de fluidos en general.</p>
+        <p class="parrafo">Asentamiento, fijación, nivelación de calderas individuales, calentadores y elementos de la instalación.</p>
+        <p class="parrafo">Montaje de líneas de calefacción, ACS y combustibles.</p>
+        <p class="parrafo">Montaje de elementos asociados (unidades terminales, purgadores, detentores, válvulas de reglaje, tapones, válvulas, entre otros).</p>
+        <p class="parrafo">Medidas de seguridad en operaciones de montaje de instalaciones.</p>
+        <p class="parrafo_2">g) Realización de pruebas de estanqueidad de instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo_2">Pruebas de estanqueidad. Equipos e instrumentos de medida de presión.</p>
+        <p class="parrafo">Normativa de aplicación.</p>
+        <p class="parrafo">Medidas de seguridad.</p>
+        <p class="parrafo_2">h) Montaje de sistemas eléctricos asociados a instalaciones térmicas básicas:</p>
+        <p class="parrafo_2">Protecciones eléctricas en la instalación térmica.</p>
+        <p class="parrafo">Tipos de arranque de compresores monofásicos.</p>
+        <p class="parrafo">Elaboración e interpretación de los esquemas eléctricos de la instalación.</p>
+        <p class="parrafo">Montaje y conexión de elementos de las instalaciones (presostatos, termostatos, sondas de presión y temperatura, termopares, entre otros).</p>
+        <p class="parrafo_2">i) Puesta en marcha de instalaciones térmicas:</p>
+        <p class="parrafo_2">Secuencia de puesta en funcionamiento.</p>
+        <p class="parrafo">Técnicas de localización y reparación de fugas de fluido en las instalaciones.</p>
+        <p class="parrafo">Verificación del conexionado eléctrico previos a la puesta en funcionamiento.</p>
+        <p class="parrafo">Puentes manométricos.</p>
+        <p class="parrafo">Deshidratado, vacío y carga de circuito frigorífico.</p>
+        <p class="parrafo">Llenado, purgado de instalaciones de calefacción y ACS.</p>
+        <p class="parrafo">Parámetros de funcionamiento de instalaciones térmicas.</p>
+        <p class="parrafo">Ajustes y correcciones posteriores a la puesta en funcionamiento de la instalación según criterios de eficiencia energética.</p>
+        <p class="parrafo">Medidas de seguridad en operaciones de puesta en funcionamiento.</p>
+        <p class="centro_cursiva">3. Módulo profesional: Representación gráfica de instalaciones. Código: 0123</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Representación de elementos y equipos de instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo">Documentación gráfica. Normas generales de representación.</p>
+        <p class="parrafo_2">Planos de edificación. Plano de situación. Plantas. Alzados. Secciones. Detalles constructivos.</p>
+        <p class="parrafo">Sistemas de representación.</p>
+        <p class="parrafo">Simbología: neumática, hidráulica, eléctrica, entre otros.</p>
+        <p class="parrafo">Especificaciones técnicas.</p>
+        <p class="parrafo">Terminología y simbología de instalaciones: caloríficas, frigoríficas, climatización-ventilación, redes de fluidos y sistemas asociados.</p>
+        <p class="parrafo">Utilización de TIC.</p>
+        <p class="parrafo_2">b) Elaboración de esquemas de instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo_2">Programas informáticos de aplicación.</p>
+        <p class="parrafo">Diagramas de bloques. Jerarquía. Conexiones.</p>
+        <p class="parrafo">Bibliotecas de símbolos.</p>
+        <p class="parrafo">Utilización de herramientas de edición.</p>
+        <p class="parrafo">Esquemas de principio.</p>
+        <p class="parrafo">Esquemas eléctricos.</p>
+        <p class="parrafo">Sistemas de automatización y control.</p>
+        <p class="parrafo">Esquemas de regulación y control.</p>
+        <p class="parrafo_2">c) Elaboración de planos generales de instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo_2">Programas informáticos de aplicación.</p>
+        <p class="parrafo">Dibujo en 2D.</p>
+        <p class="parrafo">Elaboración e inserción de bloques.</p>
+        <p class="parrafo">Utilización de capas.</p>
+        <p class="parrafo">Normas generales de representación gráfica:</p>
+        <p class="parrafo_2">Formatos.</p>
+        <p class="parrafo">Escalas.</p>
+        <p class="parrafo">Tipos de líneas.</p>
+        <p class="parrafo">Vistas.</p>
+        <p class="parrafo">Acotación.</p>
+        <p class="parrafo_2">Planos de conjuntos de máquinas.</p>
+        <p class="parrafo">Normativa específica de aplicación a las instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo_2">Disposición de elementos.</p>
+        <p class="parrafo">Trazado de redes.</p>
+        <p class="parrafo">Ubicación de equipos.</p>
+        <p class="parrafo">Elementos singulares.</p>
+        <p class="parrafo_2">d) Elaboración de planos de detalle e isometrías de instalaciones térmicas y de fluidos:</p>
+        <p class="parrafo_2">Programas informáticos de aplicación.</p>
+        <p class="parrafo">Dibujo en 3D.</p>
+        <p class="parrafo">Elementos estructurales.</p>
+        <p class="parrafo">Isometrías de redes de fluidos.</p>
+        <p class="parrafo">Isometrías para el montaje de instalaciones.</p>
+        <p class="parrafo">Adaptación de normas tecnológicas de aplicación.</p>
+        <p class="parrafo">Normas de representación gráfica:</p>
+        <p class="parrafo_2">Identificación de materiales.</p>
+        <p class="parrafo">Cortes, secciones y roturas.</p>
+        <p class="parrafo">Indicaciones y leyendas.</p>
+        <p class="parrafo_2">Elaboración de detalles constructivos. Indicaciones para el montaje.</p>
+        <p class="centro_cursiva">4. Módulo profesional: Eficiencia energética de instalaciones. Código: 0349</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Evaluación energética de sistemas de generación de calor:</p>
+        <p class="parrafo_2">Explotación energética de instalaciones. Contabilización de consumos. Medidas de combustible. Medidas de energía útil. Energía suministrada. Equivalencia energética y de emisiones de CO<sub>2</sub> de combustibles.</p>
+        <p class="parrafo">Generación de calor, combustión y combustibles. Termodinámica de los gases. Análisis de humos. Rendimiento de la combustión. Demanda de combustible. Autonomía de uso.</p>
+        <p class="parrafo">Instalaciones y equipos de calefacción y producción de agua caliente: procedimientos reconocidos para la obtención del rendimiento instantáneo y rendimiento estacional. Determinación de consumos. Exigencias reglamentarias.</p>
+        <p class="parrafo">Técnicas de medición en instalaciones de generación de calor.</p>
+        <p class="parrafo">Riesgos asociados a la manipulación de generadores de calor.</p>
+        <p class="parrafo_2">b) Evaluación energética de sistemas de generación de frío:</p>
+        <p class="parrafo_2">Explotación energética de instalaciones frigoríficas. Contabilización de consumos. Medidas de combustible. Medidas de energía útil. Energía suministrada.</p>
+        <p class="parrafo">Higrometría. Operaciones de tratamiento del aire. Humectación y deshumectación del aire. Consumos previstos.</p>
+        <p class="parrafo">Producción de frío por compresión mecánica: Principio termodinámico, balance energético, rendimiento energético. Reversibilidad del sistema. Rendimientos y balances energéticos en otros tipos de producción frigorífica.</p>
+        <p class="parrafo">Instalaciones y equipos de acondicionamiento de aire y ventilación: obtención de rendimientos. Exigencias reglamentarias.</p>
+        <p class="parrafo">Técnicas de medición en instalaciones de generación de frío.</p>
+        <p class="parrafo">Riesgos asociados a los equipos generadores de frío.</p>
+        <p class="parrafo_2">c) Cálculo del ahorro energético de los sistemas de recuperación de energía:</p>
+        <p class="parrafo_2">Energía, calor y transmisión de calor. Dinámica de fluidos. El aire y el agua como medios caloportadores.</p>
+        <p class="parrafo">Permeabilidad al vapor de agua. Limitación de las pérdidas de calor y control de condensaciones en tuberías. Exigencias reglamentarias.</p>
+        <p class="parrafo">Circuitos de agua. Elementos de regulación y equilibrado.</p>
+        <p class="parrafo">Bombas circuladotas: control de rendimiento.</p>
+        <p class="parrafo">Intercambiadores de calor. Balances energéticos, eficacia y rendimiento.</p>
+        <p class="parrafo">Unidades terminales. Características y capacidades sensible y latente. Sistemas de control. Eficacia y rendimiento.</p>
+        <p class="parrafo">Redes de aire: elementos de regulación y equilibrado. Determinación y limitación de las pérdidas de calor y control de condensaciones en conductos. Exigencias reglamentarias.</p>
+        <p class="parrafo">Ventiladores: control de rendimiento.</p>
+        <p class="parrafo_2">d) Cálculo del ahorro energético de los sistemas de recuperación de energía:</p>
+        <p class="parrafo_2">Recuperación de energía. Principios funcionales.</p>
+        <p class="parrafo">Sistemas de recuperación de calor sensible y de entalpía. Características de cada uno y aplicaciones. Eficacia y rendimiento. Exigencias reglamentarias.</p>
+        <p class="parrafo">Sistemas de recuperación del medio de condensación: anillos de condensación, torres de enfriamiento y aeroenfriadores. Tipos y características. Eficacia y rendimiento. Aplicaciones. Exigencias reglamentarias.</p>
+        <p class="parrafo">Utilización del subsuelo como forma de recuperación. Sistemas geotérmicos de intercambio con el subsuelo.</p>
+        <p class="parrafo_2">e) Valoración del ahorro energético de los sistemas de control de instalaciones:</p>
+        <p class="parrafo_2">Regulación, control, medición y contabilización de consumos para instalaciones térmicas.</p>
+        <p class="parrafo">Interpretación y elaboración de esquemas.</p>
+        <p class="parrafo">Instrumentos de medida: Termómetros, termohigrómetros, anemómetros, barómetros, hidrómetros, manómetros, vacuómetros, caudalímetros, contadores de calorías, polímetro, pinza amperimétrica, entre otros.</p>
+        <p class="parrafo">Puntos de control de una instalación. Variables analógicas y digitales.</p>
+        <p class="parrafo">Elementos captadores-actuadores de regulación y control: termostatos, higrostatos, presostatos, sondas, pirostatos, flujostatos, finales de carrera, servomotores, entre otros.</p>
+        <p class="parrafo">Elementos de control proporcional. Tipos, funciones de transferencia, lazos, algoritmos de control.</p>
+        <p class="parrafo">Configuración de un sistema de regulación y control centralizado. Sistemas de regulación preconfigurados y programables. Sistemas SCADA. CPU, módulos de salidas y entradas A/D, tarjetas de relés, interface de comunicación con PC. Telegestión.</p>
+        <p class="parrafo_2">f) Evaluación de los sistemas eléctricos de las instalaciones térmicas:</p>
+        <p class="parrafo_2">Interpretación y elaboración de esquemas.</p>
+        <p class="parrafo">Componentes eléctricos de protección, mando y medida en la instalación: protecciones magnetotérmicas, diferenciales, contactores, térmicos disyuntores, relés de mando, selectores, temporizadores, programadores horarios, equipos de medida, transformadores de tensión e intensidad. Funciones. Adecuación de su calibración. Clases de precisión.</p>
+        <p class="parrafo">Líneas eléctricas de alimentación de equipos. Cumplimiento de reglamentación.</p>
+        <p class="parrafo">Comportamiento de los circuitos receptores. Factor de potencia y su mejora. Determinación y medida del mismo. Influencia en la factura.</p>
+        <p class="parrafo">Técnicas de medición de variables eléctricas: interpretación de resultados.</p>
+        <p class="parrafo">El polímetro, vatímetro, contadores, analizadores de redes.</p>
+        <p class="parrafo">Características eléctricas, mecánicas y conexionado de las máquinas eléctricas de c.c. y de c.a. monofásicas y trifásicas.</p>
+        <p class="parrafo">Puesta en servicio, sistemas de arranque de los motores.</p>
+        <p class="parrafo">Transformadores y motores: Tipos y características. Eficiencia y rendimiento.</p>
+        <p class="parrafo">Equipos y cuadros de control de máquinas eléctricas de c.c. y de c.a.</p>
+        <p class="parrafo">Seguridad en las instalaciones eléctricas. Contactos directos e indirectos. Medidas de protección.</p>
+        <p class="parrafo">Aplicación del Reglamento electrotécnico para baja tensión.</p>
+        <p class="parrafo_2">g) Cálculo de la eficiencia energética de las instalaciones de iluminación en edificios:</p>
+        <p class="parrafo_2">Técnicas de medición de variables de iluminación.</p>
+        <p class="parrafo">Unidades. Valor de eficiencia energética de la instalación (VEEI). Rendimiento.</p>
+        <p class="parrafo">Iluminación de interior: alumbrado directo e indirecto. Requerimientos de iluminación, tipos de luminarias y eficiencia energética. Consumos, cálculo de luminarias, distribución de luminarias. Cumplimiento de reglamentación.</p>
+        <p class="parrafo">Iluminación exterior: requerimientos de iluminación, tipos de luminarias y eficiencia energética. Consumos, cálculo de luminarias, distribución de luminarias. Cumplimiento de reglamentación.</p>
+        <p class="parrafo">Sistemas de control y regulación de la iluminación. Sensores y reguladores. Aprovechamiento de la luz natural. Cumplimiento de reglamentación. Código técnico de la edificación.</p>
+        <p class="parrafo">Mantenimiento y conservación. Influencia del mantenimiento en el rendimiento.</p>
+        <p class="parrafo">Seguridad en las instalaciones de iluminación.</p>
+        <p class="parrafo_2">h) Elaboración de propuestas para la mejora de la eficiencia energética de instalaciones:</p>
+        <p class="parrafo_2">Recopilación de datos y medidas de instalaciones térmicas y de iluminación.</p>
+        <p class="parrafo">Histórico de consumos, facturas, información de usuarios, criterios de uso.</p>
+        <p class="parrafo">Técnicas de registro de datos.</p>
+        <p class="parrafo">Interpretación de los datos y parámetros característicos obtenidos en las inspecciones y pruebas de eficiencia energética de las instalaciones térmicas y de iluminación.</p>
+        <p class="parrafo">Dictamen de diagnóstico del estado actual de la instalación.</p>
+        <p class="parrafo">Equipos eficientes. Clasificación y etiqueta de eficiencia energética.</p>
+        <p class="parrafo">Alternativas de mejora a los sistemas de generación, distribución y control de instalaciones térmicas.</p>
+        <p class="parrafo">Sistemas de recuperación de energía: ventilación controlada, enfriamiento gratuito (free-cooling), recuperación de calor sensible, recuperación de entalpía.</p>
+        <p class="parrafo">Sistemas eficientes en la configuración de instalaciones de iluminación. Sistemas de regulación y control. Aprovechamiento de la luz natural.</p>
+        <p class="parrafo">Técnicas de aprovechamiento de energías renovables.</p>
+        <p class="parrafo">Limitación del uso de energía convencional en las instalaciones.</p>
+        <p class="parrafo">Exigencias reglamentarias sobre eficiencia energética. Reglamento de instalaciones térmicas en los edificios. Código técnico de la edificación.</p>
+        <p class="parrafo">Criterios de mantenimiento preventivo para la eficiencia energética de las instalaciones térmicas.</p>
+        <p class="parrafo">Análisis y propuesta de soluciones.</p>
+        <p class="parrafo">Cálculos justificativos de los elementos constituyentes de la instalación propuesta.</p>
+        <p class="parrafo">Documentación gráfica y técnica, reflejando el estado actual de la instalación y la propuesta de mejora.</p>
+        <p class="parrafo">Memoria o informe técnico, aportando los cálculos, planos y demás documentos justificativos. Análisis y propuesta de soluciones.</p>
+        <p class="parrafo">Cálculos justificativos.</p>
+        <p class="parrafo">Documentación gráfica.</p>
+        <p class="parrafo">Estudio de ahorro energético previsto con la mejora.</p>
+        <p class="parrafo">Presupuesto económico de la mejora propuesta y amortización.</p>
+        <p class="parrafo">Valoración económica de soluciones propuestas y previsión de amortización con el ahorro previsto.</p>
+        <p class="centro_cursiva">5. Módulo profesional: Certificación energética de edificios. Código: 0350</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Evaluación del aislamiento en cerramientos de edificios:</p>
+        <p class="parrafo_2">Tipos de cerramientos: cubiertas, particiones interiores, en contacto con el aire, en contacto con el terreno.</p>
+        <p class="parrafo">Tipos de aislantes, características térmicas, de comportamiento frente al incendio y de degradación higroscópica.</p>
+        <p class="parrafo">Transmisión de calor en un elemento unidimensional de varias capas.</p>
+        <p class="parrafo">Puentes térmicos tipos y comportamiento ante las pérdidas de calor.</p>
+        <p class="parrafo">Características térmicas de distintos materiales utilizados en construcción.</p>
+        <p class="parrafo">Manejo básico del diagrama psicométrico.</p>
+        <p class="parrafo">Tipos de condensaciones.</p>
+        <p class="parrafo">Permeabilidad al aire e infiltraciones. Renovaciones de aire.</p>
+        <p class="parrafo">Colocación capas en un cerramiento.</p>
+        <p class="parrafo">Balance energético de un edificio para obtener la demanda energética.</p>
+        <p class="parrafo">Soluciones para disminuir la demanda energética.</p>
+        <p class="parrafo_2">b) Determinación de la limitación de la demanda energética de edificación:</p>
+        <p class="parrafo_2">Distribución del consumo de energía en edificios según su uso.</p>
+        <p class="parrafo">Fundamentos técnicos de la limitación de demanda energética.</p>
+        <p class="parrafo">Aplicación práctica de la opción simplificada. Método de tablas.</p>
+        <p class="parrafo">Zonificación climática. Severidad climática.</p>
+        <p class="parrafo">Clasificación de los espacios, envolvente térmica y cerramientos. Parámetros.</p>
+        <p class="parrafo">Limitación de la demanda energética.</p>
+        <p class="parrafo">Cumplimiento de las limitaciones de permeabilidad al aire de las carpinterías de los huecos y lucernarios.</p>
+        <p class="parrafo">Control de las condensaciones intersticiales y superficiales</p>
+        <p class="parrafo">Código técnico de la edificación. Sección ahorro de energía. HE1</p>
+        <p class="parrafo_2">c) Cálculo de la demanda energética en edificación:</p>
+        <p class="parrafo_2">Aplicación de la opción general en el cálculo de la demanda energética.</p>
+        <p class="parrafo">Manejo del programa informático reconocido en la normativa vigente. (LIDER).</p>
+        <p class="parrafo">Definición y características de la envolvente térmica. Criterios de zonificación.</p>
+        <p class="parrafo">Características del edificio de referencia.</p>
+        <p class="parrafo">Condiciones ambientales interiores y climáticas exteriores.</p>
+        <p class="parrafo">Control solar, factor de sombra, factor solar, factor solar modificado, voladizos, dispositivos de lamas.</p>
+        <p class="parrafo">Elementos de sombra y obstáculos remotos.</p>
+        <p class="parrafo">Informe de resultados. Variaciones para distintos escenarios.</p>
+        <p class="parrafo">Técnicas de mejora de resultados. Sistemas de orientación, protección solar, aumento de aislantes y otros.</p>
+        <p class="parrafo">Radiación solar y temperatura. Ficheros climáticos.</p>
+        <p class="parrafo_2">d) Calificación energética de los edificios:</p>
+        <p class="parrafo_2">Instalaciones energéticas. ACS, climatización, iluminación.</p>
+        <p class="parrafo">Contribución a la calificación de sistemas de calefacción, refrigeración, ventilación y producción de agua caliente sanitaria.</p>
+        <p class="parrafo">Contribución a la calificación de los sistemas de iluminación.</p>
+        <p class="parrafo">Contribución a la calificación de los sistemas de control telemático y domótico.</p>
+        <p class="parrafo">Contribución a la calificación de los sistemas solares y de cogeneración.</p>
+        <p class="parrafo">Calificación energética: Aplicación opción simplificada.</p>
+        <p class="parrafo">Identificación de datos a utilizar procedentes del proyecto.</p>
+        <p class="parrafo">Horarios de funcionamiento.</p>
+        <p class="parrafo">Cargas internas</p>
+        <p class="parrafo">Temperaturas de consigna y control.</p>
+        <p class="parrafo">Calificación energética: Aplicación opción simplificada. Método de tablas. Aplicación opción general.</p>
+        <p class="parrafo">Manejo del programa informático reconocido en la normativa vigente.</p>
+        <p class="parrafo">Reglamento de Instalaciones Térmicas en los Edificios (RITE) y sus guías técnicas. Instalaciones energéticas: ACS, climatización, iluminación.</p>
+        <p class="parrafo">Contribución a la calificación de sistemas de calefacción, refrigeración, ventilación y producción de agua caliente sanitaria.</p>
+        <p class="parrafo">Contribución a la calificación de los sistemas de iluminación.</p>
+        <p class="parrafo">Contribución a la calificación de los sistemas de control telemático y domótico.</p>
+        <p class="parrafo">Contribución a la calificación de los sistemas solares y de cogeneración.</p>
+        <p class="parrafo">Aplicación de la opción general.</p>
+        <p class="parrafo">Manejo del programa informático reconocido en la normativa vigente (CALENER GT).</p>
+        <p class="parrafo">Reglamento de Instalaciones Térmicas en los Edificios (RITE) y sus guías técnicas.</p>
+        <p class="parrafo_2">e) Documentación para la certificación energética de edificios:</p>
+        <p class="parrafo_2">Proceso de certificación energética de edificios. Ámbito de aplicación y requerimientos legales de la normativa.</p>
+        <p class="parrafo">Calificación energética: opción simplificada.</p>
+        <p class="parrafo">Calificación energética: opción general.</p>
+        <p class="parrafo">Documentos reconocidos de apoyo a la certificación energética.</p>
+        <p class="parrafo">Programas informáticos oficiales y alternativos de aplicación.</p>
+        <p class="parrafo">Proceso de certificación energética de proyecto.</p>
+        <p class="parrafo">Proceso de certificación energética de edificio terminado.</p>
+        <p class="parrafo">Proceso de certificación energética de edificios existentes.</p>
+        <p class="parrafo">Etiqueta energética.</p>
+        <p class="parrafo">Real decreto de Certificación. Actualización y renovación de la certificación.</p>
+        <p class="parrafo">Cumplimentación de la etiqueta energética.</p>
+        <p class="parrafo">Normativa básica europea y estatal sobre certificación energética de edificios.</p>
+        <p class="parrafo">Normativa local y autonómica. Procedimiento de control de la certificación.</p>
+        <p class="parrafo">Documentos administrativos y su registro. Procedimiento de registro de la certificación.</p>
+        <p class="parrafo">Normativa local y autonómica.</p>
+        <p class="parrafo">Directivas europeas de certificación.</p>
+        <p class="centro_cursiva">6. Módulo profesional: Gestión eficiente del agua en edificación. Código: 0351</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Medición de los parámetros característicos de redes de agua en edificación:</p>
+        <p class="parrafo_2">Tipología de instalaciones de suministro de agua y saneamiento. Tipos de demanda y usos del agua.</p>
+        <p class="parrafo">Condiciones de diseño y dimensionado de instalaciones de suministro de agua y evacuación. Elementos que componen las instalaciones. Condiciones de ejecución. Condiciones exigidas reglamentariamente a los materiales.</p>
+        <p class="parrafo">Características de diseño y dimensionado de redes de agua caliente sanitaria (ACS).</p>
+        <p class="parrafo">Tipología de usos del agua y saneamiento.</p>
+        <p class="parrafo">Magnitudes y unidades físicas que intervienen en las instalaciones de agua de edificios. Sistemas de unidades.</p>
+        <p class="parrafo">Aparatos receptores. Tipología.</p>
+        <p class="parrafo">Sistemas e instrumentos de medida y control. Tipología y características. Contadores.</p>
+        <p class="parrafo">Instrumentos de medida y control. Tipología y características.</p>
+        <p class="parrafo">Técnicas de medición. Interpretación de los resultados de la medida.</p>
+        <p class="parrafo">Normativa y recomendaciones sobre la calidad, eficiencia y ahorro de agua aplicable a las instalaciones de agua en edificación.</p>
+        <p class="parrafo">Normas de utilización de equipos, materiales e instalaciones,</p>
+        <p class="parrafo_2">b) Evaluación de la eficiencia de aparatos receptores en las instalaciones hidráulicas en edificación:</p>
+        <p class="parrafo_2">Facturación de agua y energía. Comprobación de consumos individuales y colectivos. Históricos de demanda y facturación.</p>
+        <p class="parrafo">Características de eficiencia de aparatos receptores.</p>
+        <p class="parrafo">Tipología y características de eficiencia de aparatos receptores.</p>
+        <p class="parrafo">Electrodomésticos.</p>
+        <p class="parrafo">Dispositivos para la mejora de eficiencia de aparatos receptores.</p>
+        <p class="parrafo">Sistemas de control en aparatos.</p>
+        <p class="parrafo">Pruebas de funcionamiento y de consumo de receptores. Pruebas de presión en puntos desfavorables de la instalación.</p>
+        <p class="parrafo_2">c) Configuración de instalaciones hidráulicas en edificación:</p>
+        <p class="parrafo_2">Análisis de la demanda de suministro de agua y saneamiento. Pruebas de presión en puntos desfavorables de la instalación.</p>
+        <p class="parrafo">Procedimientos de comprobación de caudales y calidad de agua proveniente de plantas potabilizadoras o depósitos de distribución.</p>
+        <p class="parrafo">Diseño de instalaciones y eficiencia. Exigencias reglamentarias y recomendaciones.</p>
+        <p class="parrafo">Sistemas de control de instalaciones.</p>
+        <p class="parrafo">Aprovechamiento de aguas pluviales. Cálculo y diseño de sistemas de recogida, almacenamiento y utilización de aguas pluviales para riegos de jardinería y otros usos.</p>
+        <p class="parrafo">Pruebas y comprobaciones en las instalaciones de suministro de agua y saneamiento.</p>
+        <p class="parrafo">Recomendaciones para el ahorro de agua a nivel usuario.</p>
+        <p class="parrafo_2">d) Elaboración de planes de mantenimiento de instalaciones hidráulicas:</p>
+        <p class="parrafo_2">Tipología y frecuencia de operaciones de mantenimiento en instalaciones de suministro de agua.</p>
+        <p class="parrafo">Procedimientos para el control y tratamiento de la legionela. Revisión del estado de conservación y limpieza de la instalación.</p>
+        <p class="parrafo">Tipología y frecuencia de operaciones de mantenimiento en instalaciones de saneamiento.</p>
+        <p class="parrafo">Búsqueda de fugas e identificación de gastos excesivos.</p>
+        <p class="parrafo">Registro de las operaciones de mantenimiento. Libro de mantenimiento de edificio, libro de edificio.</p>
+        <p class="parrafo">Inspecciones.</p>
+        <p class="parrafo_2">e) Evaluación de la eficiencia de instalaciones hidráulicas en edificación:</p>
+        <p class="parrafo_2">Recopilación de información. Histórico de consumos, facturas, información de usuarios y criterios de uso. Ratios de contadores, comparación con los edificios y sus análogos.</p>
+        <p class="parrafo">Evaluación global de la instalación. Puntos críticos.</p>
+        <p class="parrafo">Informe de diagnóstico de la instalación.</p>
+        <p class="parrafo">Memoria o informe técnico.</p>
+        <p class="parrafo">Análisis y cálculos justificativos de las propuestas de mejora de las instalaciones de agua.</p>
+        <p class="parrafo">Valoración económica de la mejora propuesta. Presupuesto. Amortización.</p>
+        <p class="parrafo">Presupuesto económico de la mejora propuesta. Amortización.</p>
+        <p class="centro_cursiva">7. Módulo profesional: Configuración de instalaciones solares térmicas. Código: 0352</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Evaluación del potencial solar e implantación de instalaciones solares:</p>
+        <p class="parrafo_2">Factores de emplazamiento de instalaciones solares: análisis de sombreamiento y repercusión de la orientación e inclinación de captadores térmicos o fotovoltaicos.</p>
+        <p class="parrafo">El sol como fuente de energía. Modelos de radiación solar medios mensuales y horarios.</p>
+        <p class="parrafo">Potencial solar de una zona. Tablas y sistemas de medidas. Adquisición y tratamiento estadístico de datos meteorológicos para la generación de datos climáticos medios mensuales u horarios. Ficheros climáticos de datos horarios.</p>
+        <p class="parrafo">Parámetros básicos para la determinación del potencial solar de una zona.</p>
+        <p class="parrafo">Variables climáticas que afectan al rendimiento de las instalaciones solares: insolación, radiación global y temperatura ambiente.</p>
+        <p class="parrafo">Estudios técnicos de ubicación y orientación para la realización de instalaciones solares.</p>
+        <p class="parrafo">Necesidades energéticas en una vivienda. Consumos energéticos. Consumos eléctricos, energía eléctrica, potencia eléctrica, factor de simultaneidad. Consumo de agua. Consumo de gas. Necesidades energéticas de calefacción, climatización y ACS en edificios, climatización de piscinas e implantación de instalaciones solares térmicas en procesos industriales.</p>
+        <p class="parrafo">Factores de emplazamiento de instalaciones solares.</p>
+        <p class="parrafo">El sol como fuente de energía.</p>
+        <p class="parrafo">Potencial solar de una zona. Tablas y sistemas de medidas.</p>
+        <p class="parrafo">Parámetros básicos para la determinación del potencial solar de una zona.</p>
+        <p class="parrafo">Estudios técnicos de ubicación y orientación para la realización de instalaciones solares.</p>
+        <p class="parrafo">Normativas de aplicación de instalaciones solares.</p>
+        <p class="parrafo_2">b) Elaboración de anteproyectos de instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Instalación solar térmica. Componentes de la misma. Descripción de las diferentes partes.</p>
+        <p class="parrafo">Tipos de instalaciones solares térmicas. Instalación solar para refrigeración.</p>
+        <p class="parrafo">Tipos de instalaciones solares térmicas. Instalación solar para producción de ACS, calefacción y para refrigeración.</p>
+        <p class="parrafo">Instalación solar fotovoltaica. Elementos que la componen.</p>
+        <p class="parrafo">Tipos de instalación solar fotovoltaica. Aisladas y conectada a red.</p>
+        <p class="parrafo">Estudios económicos y financieros de una instalación solar.</p>
+        <p class="parrafo">Normativas de aplicación de instalaciones solares. Normativa autonómica y Ordenanzas Municipales. Reglamentación sobre productores de energía eléctrica en régimen especial.</p>
+        <p class="parrafo">Trámites administrativos. Documentación administrativa.</p>
+        <p class="parrafo">Ayudas financieras. Convocatorias.</p>
+        <p class="parrafo_2">c) Configuración de instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Conceptos y magnitudes básicas.</p>
+        <p class="parrafo">Partes de una instalación solar térmica.</p>
+        <p class="parrafo">Descripción de equipos y elementos constituyentes de una instalación solar térmica: Captadores, circuito primario y secundario, intercambiadores, depósitos de acumulación, depósitos de expansión, bombas de circulación, tuberías, purgadores, caudalímetros, válvulas y elementos de regulación.</p>
+        <p class="parrafo">Ensayos de homologación de captadores y módulos. Variables y parámetros que modifican su rendimiento.</p>
+        <p class="parrafo">Instalaciones térmicas auxiliares y de apoyo. Distribución y recirculación de ACS, pérdidas energéticas asociadas.</p>
+        <p class="parrafo">Proceso de cálculo de una instalación solar térmica.</p>
+        <p class="parrafo">Técnicas para la protección de las instalaciones solares térmicas frente a las vaporizaciones: disipación nocturna, aerotermos, modificación del ángulo de inclinación, sistemas de vaciado y llenado automático.</p>
+        <p class="parrafo">Tipos de anclajes de los captadores y condicionantes estructurales de las cubiertas de los edificios.</p>
+        <p class="parrafo">Medición y registro de la producción de instalaciones solares.</p>
+        <p class="parrafo">Memorias e informes técnicos.</p>
+        <p class="parrafo_2">d) Elaboración de documentación técnica de las instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Proyectos. Documentos y partes.</p>
+        <p class="parrafo">Memorias e informes técnicos. Criterios estratégicos y tecnológicos. Puntos críticos.</p>
+        <p class="parrafo">Manuales de seguridad y protección.</p>
+        <p class="parrafo">Manual de mantenimiento.</p>
+        <p class="parrafo_2">e) Representación gráfica de instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Datos que intervienen.</p>
+        <p class="parrafo">Planos. Diferentes tipos.</p>
+        <p class="parrafo">Simbología hidráulica y eléctrica.</p>
+        <p class="parrafo">Dibujo asistido por ordenador.</p>
+        <p class="parrafo">Pliegos de condiciones. Normativas de aplicación.</p>
+        <p class="parrafo_2">f) Elaboración de presupuestos de instalaciones solares térmicas.</p>
+        <p class="parrafo_2">Definición de partidas.</p>
+        <p class="parrafo">Referencias y códigos comerciales.</p>
+        <p class="parrafo">Concepto de precio unitario de materiales y mano de obra.</p>
+        <p class="parrafo">Concepto de presupuesto de ejecución material.</p>
+        <p class="parrafo">Concepto de gasto general, beneficio industrial e Impuesto sobre el valor Añadido.</p>
+        <p class="parrafo_2">g) Elaboración de estudios de seguridad para el montaje de instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Técnicas de seguridad.</p>
+        <p class="parrafo">Riesgo. Definición e identificación.</p>
+        <p class="parrafo">Evaluación de riesgos. Elección de medidas.</p>
+        <p class="parrafo">Implantación de medidas.</p>
+        <p class="parrafo">Normativa de aplicación.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Técnicas de protección ambiental.</p>
+        <p class="parrafo">Legislación ambiental.</p>
+        <p class="parrafo">Calidad. Sistemas, criterios y control.</p>
+        <p class="parrafo">Redacción del estudio de seguridad.</p>
+        <p class="parrafo">Normativa de aplicación. Legislación ambiental.</p>
+        <p class="centro_cursiva">8. Módulo profesional: Gestión del montaje y mantenimiento de instalaciones solares térmicas. Código: 0353</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Planificación del montaje de instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Interpretación de proyectos de instalaciones solares térmicas.</p>
+        <p class="parrafo">Organización y preparación del montaje. Técnicas de planificación estratégica.</p>
+        <p class="parrafo">Estructuras, bancadas y soportes. Geometría y esfuerzos, cálculos básicos. Acciones de viento y nieve. Sistemas de anclaje y fijación. Técnicas de montaje de estructuras. Integración arquitectónica.</p>
+        <p class="parrafo">Especificaciones metodológicas para el montaje de captadores, intercambiadores y equipos hidráulicos.</p>
+        <p class="parrafo">Especificaciones metodológicas para el montaje de tuberías, circuladores y resto de componentes del sistema de distribución.</p>
+        <p class="parrafo">Especificaciones metodológicas para el montaje de estructuras, soportes, bancadas y captadores.</p>
+        <p class="parrafo">Aprovisionamiento de materiales y puesta en obra de estructuras.</p>
+        <p class="parrafo">Manuales de montaje de estructuras y soportes.</p>
+        <p class="parrafo_2">b) Técnicas de montaje de instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Maquinaria y herramientas empleadas en el montaje.</p>
+        <p class="parrafo">Preparación y replanteo de las instalaciones.</p>
+        <p class="parrafo">Estructuras, bancadas y soportes. Geometría y esfuerzos, cálculos básicos. Acciones de viento y nieve. Sistemas de anclaje y fijación. Técnicas de montaje de estructuras. Integración arquitectónica.</p>
+        <p class="parrafo">Obra civil: desplazamiento e izado de materiales y equipos.</p>
+        <p class="parrafo">Técnicas y operaciones de ensamblado, asentamiento, alineación y sujeción.</p>
+        <p class="parrafo">Aplicación de las técnicas y operaciones de mecanizado, conformado y unión, roscado, abocardado y uniones soldadas en el montaje de equipos e instalaciones.</p>
+        <p class="parrafo">Técnicas y operaciones de orientación, inclinación y alineación de captadores.</p>
+        <p class="parrafo">Montaje de los diferentes elementos de una instalación solar térmica.</p>
+        <p class="parrafo">Calidad en el montaje. Pliegos de prescripciones técnicas.</p>
+        <p class="parrafo">Documentación técnica del trabajo. Documentación de los materiales.</p>
+        <p class="parrafo">Partes e informes. Mantenimiento de estructuras. Organización y preparación del montaje. Técnicas de planificación estratégica.</p>
+        <p class="parrafo">Especificaciones metodológicas para el montaje de captadores, intercambiadores y equipos hidráulicos. Revisión de tipos de unión de captadores y sus técnicas de montaje.</p>
+        <p class="parrafo">Especificaciones metodológicas para el montaje de los sistemas de control. Cuadros de protección y mando. Programación de los sistemas de control, ajuste eficiente de los parámetros diferenciales y de limitaciones de seguridad.</p>
+        <p class="parrafo">Presupuestos de montaje.</p>
+        <p class="parrafo_2">c) Procedimientos para la puesta en servicio de instalaciones solares térmicas:</p>
+        <p class="parrafo_2">Metodología en la puesta en servicio de instalaciones.</p>
+        <p class="parrafo">Organización y ejecución de pruebas de estanquidad.</p>
+        <p class="parrafo">Organización y ejecución de pruebas de libre dilatación.</p>
+        <p class="parrafo">Puesta en servicio de instalaciones solares térmicas.</p>
+        <p class="parrafo">Pruebas de ajuste y equilibrado. Control de puntos críticos.</p>
+        <p class="parrafo">Interconexión de la instalación de apoyo.</p>
+        <p class="parrafo">Documentación técnica relacionada con la puesta en servicio.</p>
+        <p class="parrafo_2">d) Planificación del mantenimiento de instalaciones solares térmicas.</p>
+        <p class="parrafo_2">Mantenimiento. Función, objetivos y tipos. Mantenimiento preventivo y correctivo.</p>
+        <p class="parrafo">Planificación y programación del mantenimiento. Planes de mantenimiento. Interpretación de proyectos de instalaciones solares térmicas.</p>
+        <p class="parrafo">Tareas del mantenimiento preventivo.</p>
+        <p class="parrafo">Sistemas automáticos de tele medida y telecontrol.</p>
+        <p class="parrafo">Cálculo de necesidades. Planificación de cargas.</p>
+        <p class="parrafo">Determinación de tiempos.</p>
+        <p class="parrafo">Gestión económica de mantenimiento de instalaciones solares térmicas. El coste del mantenimiento. Análisis de costes.</p>
+        <p class="parrafo">Documentación para la planificación y programación.</p>
+        <p class="parrafo">La orden de trabajo.</p>
+        <p class="parrafo">Planes de seguridad, protección ambiental y calidad en el mantenimiento de instalaciones solares térmicas.</p>
+        <p class="parrafo_2">e) Procedimientos de mantenimiento de instalaciones solares térmicas.</p>
+        <p class="parrafo_2">Maquinaria y herramientas empleadas en el mantenimiento.</p>
+        <p class="parrafo">Diagnóstico de averías.</p>
+        <p class="parrafo">Técnicas de mantenimiento correctivo y preventivo.</p>
+        <p class="parrafo">Telegestión de instalaciones solares térmicas.</p>
+        <p class="parrafo">Almacén y materiales de mantenimiento de instalaciones solares térmicas. Recepción y codificación de suministros. Organización del almacén. Gestión del stock. Homologación de proveedores.</p>
+        <p class="parrafo">Gestión del mantenimiento de instalaciones solares térmicas asistido por ordenador:</p>
+        <p class="parrafo">Optimización del mantenimiento. Calidad en la prestación del servicio.</p>
+        <p class="parrafo">Documentación económica y administrativa en el mantenimiento. Facturas y presupuestos.</p>
+        <p class="parrafo">Manual de uso y mantenimiento. Libro del edificio y otros documentos oficiales relacionados con el registro, la inspección y el control.</p>
+        <p class="centro_cursiva">9. Módulo profesional: Promoción del uso eficiente de la energía y del agua. Código: 0354</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Documentación para la promoción y venta de productos y servicios energéticos:</p>
+        <p class="parrafo_2">Marketing. Mercado. Productos. Precio. Promoción. Distribución.</p>
+        <p class="parrafo">Autoorganización del trabajo. Ventajas.</p>
+        <p class="parrafo">Técnicas de comunicación. Comunicaciones. Manual de ventas. Argumentación. Fichero de clientes.</p>
+        <p class="parrafo">Visitas.</p>
+        <p class="parrafo">Técnicas de ventas. Conferencia. Demostración, ensayo y prueba. Tratamiento de objeciones.</p>
+        <p class="parrafo">Cierre de ventas.</p>
+        <p class="parrafo_2">b) Planificación de acciones divulgativas sobre el uso eficiente de la energía y el agua.</p>
+        <p class="parrafo_2">Planes nacionales de uso eficiente de la energía y el uso del agua.</p>
+        <p class="parrafo">Campañas de comunicación sobre la eficiencia energética y el uso del agua.</p>
+        <p class="parrafo">Tipología de destinatarios.</p>
+        <p class="parrafo">Ajuste entre las necesidades manifestadas y las necesidades reales.</p>
+        <p class="parrafo">Objetivos y recomendaciones sobre el uso eficiente de la energía y el agua.</p>
+        <p class="parrafo">Salas de reunión.</p>
+        <p class="parrafo">Recursos tecnológicos y didácticos.</p>
+        <p class="parrafo">Cálculo del coste de la actuación.</p>
+        <p class="parrafo">Organización de actividades divulgativas.</p>
+        <p class="parrafo">Planes de divulgación. Destinatarios. Objetivos. Duración. Recursos necesarios.</p>
+        <p class="parrafo">Contenidos. Secuenciación de los contenidos.</p>
+        <p class="parrafo">Presupuesto.</p>
+        <p class="parrafo">Documentos anexos: folletos, catálogos técnicos, esquemas.</p>
+        <p class="parrafo">Elaboración de documentación. Informes, folletos, presentaciones, propuestas.</p>
+        <p class="parrafo_2">c) Programación de acciones divulgativas sobre el uso eficiente de la energía y el agua.</p>
+        <p class="parrafo_2">Preparación de la intervención y uso de recursos. Elaboración y selección de documentación. Informes, folletos, presentaciones, propuestas.</p>
+        <p class="parrafo">Exposición de planes de divulgación.</p>
+        <p class="parrafo">Conferencias técnicas sobre energía y agua.</p>
+        <p class="parrafo">Argumentación: características, ventajas y beneficios.</p>
+        <p class="parrafo">Tratamiento de las preguntas y objeciones.</p>
+        <p class="parrafo">Actitud durante la intervención.</p>
+        <p class="parrafo">d) Evaluación de las acciones divulgativas sobre el uso eficiente de la energía y el agua.</p>
+        <p class="parrafo_2">Modelos de evaluación.</p>
+        <p class="parrafo">Criterios de evaluación.</p>
+        <p class="parrafo">Instrumentos de evaluación.</p>
+        <p class="parrafo">Repercusiones de las acciones.</p>
+        <p class="parrafo">Grado de cumplimiento de los objetivos</p>
+        <p class="parrafo">Posibles causas de la desviación resultados/objetivos</p>
+        <p class="parrafo">Medidas correctoras.</p>
+        <p class="parrafo">Informes de resultados y mejoras propuestas.</p>
+        <p class="centro_cursiva">10. Módulo Profesional: Proyecto de Eficiencia Energética y Energía Solar Térmica. Código: 0355</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Identificación de necesidades de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guión de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad de proyectos</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="centro_cursiva">11. Módulo profesional: Formación y orientación laboral. Código: 0356</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de las expectativas previstas.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo">Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Equipos en el sector de instalaciones energéticas según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del Técnico Superior en Eficiencia Energética y Energía Solar Térmica.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materias de Seguridad Social, afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de instalaciones térmicas, eléctricas y mecánicas.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="centro_cursiva">12. Módulo profesional: Empresa e iniciativa emprendedora. Código: 0357</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de eficiencia energética en instalaciones (materiales, tecnología, organización de la producción, normas, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con el sector de las instalaciones energéticas de edificios.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de las instalaciones energéticas de edificios.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">El empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la gestión y aplicación de normas en eficiencia.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad gestión de la eficiencia energética y en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la actividad gestión de la eficiencia energética.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con la actividad gestión de la eficiencia energética.</p>
+        <p class="parrafo">Relaciones de una empresa de la actividad gestión de la eficiencia energética con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa la actividad gestión de la eficiencia energética con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector la actividad gestión de la eficiencia energética.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la actividad gestión de la eficiencia energética.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la actividad gestión de la eficiencia energética.</p>
+        <p class="parrafo">Ayudas subvenciones e incentivos fiscales para las pymes relacionada con la actividad gestión de la eficiencia energética.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la actividad gestión de la eficiencia energética.</p>
+        <p class="centro_cursiva">13. Módulo profesional: Formación en centros de trabajo. Código: 0358</p>
+        <p class="centro_redonda">Contenidos</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la eficiencia energética en instalaciones.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector eficiencia energética en instalaciones.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">c) Supervisar y/o montar instalaciones térmicas y de agua:</p>
+        <p class="parrafo_2">Definir las características de las instalaciones térmicas.</p>
+        <p class="parrafo">Realizar la documentación pertinente en este tipo de instalaciones.</p>
+        <p class="parrafo">Proponer procedimiento de montaje.</p>
+        <p class="parrafo">Realizar el acopio y gestión del material necesario.</p>
+        <p class="parrafo">Atender a la reglamentación competente en este tipo de instalaciones.</p>
+        <p class="parrafo">Poner en servicio instalaciones térmicas.</p>
+        <p class="parrafo_2">d) Montar instalaciones eficazmente energéticas:</p>
+        <p class="parrafo_2">Reconocer la reglamentación nacional e internacional referente a la eficiencia energética.</p>
+        <p class="parrafo">Conocer las tecnologías eléctricas aplicadas a la eficiencia de instalaciones.</p>
+        <p class="parrafo">Conocer las tecnologías mecánicas aplicadas a la eficiencia energética.</p>
+        <p class="parrafo">Aplicación de distintas tecnologías en instalaciones diferentes.</p>
+        <p class="parrafo">Implementación de tecnologías y aplicaciones.</p>
+        <p class="parrafo_2">e) Gestionar la certificación y promoción del uso de la eficiencia de la energía:</p>
+        <p class="parrafo_2">Conocer la documentación necesaria para tramitar instalaciones de todo tipo.</p>
+        <p class="parrafo">Participar en la certificación de instalaciones.</p>
+        <p class="parrafo">Participar en la promoción de instalaciones eficientes.</p>
+        <p class="parrafo">Participar en la promoción de edificios eficientes.</p>
+        <p class="parrafo">Comunicación y análisis de la información recogida.</p>
+        <p class="parrafo">Elaboración de informes de mejora en instalaciones ya realizadas.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo formativo de Grado Superior: Eficiencia Energética y Energía Solar Térmica</p>
+        <table class="tabla_ancha">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0121 Equipos e instalaciones térmicas (1)(2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0349 Eficiencia energética de instalaciones</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0353 Gestión del montaje y mantenimiento de instalaciones solares térmicas</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">135</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0354 Promoción del uso eficiente de la energía y del agua</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0350 Certificación energética de edificios</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">195</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0356 Formación y orientación laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0122 Procesos de montaje de instalaciones(1)(2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">10</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0123 Representación gráfica de instalaciones(1)(2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0352 Configuración de instalaciones solares térmicas</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">110</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0351Gestión eficiente del agua en edificación</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">70</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0357 Empresa e iniciativa emprendedora</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0358 Formación en centros de trabajo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0355 Proyecto de eficiencia energética y energía solar</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1) Módulos profesionales soporte.</p>
+        <p class="cita">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa.</h5>
+        <p class="parrafo">0121 Equipos e instalaciones térmicas.</p>
+        <p class="parrafo">0349 Eficiencia energética de instalaciones.</p>
+        <p class="parrafo">0350 Certificación energética de edificios.</p>
+        <p class="parrafo">0351 Gestión eficiente del agua en edificación.</p>
+        <p class="parrafo">0352 Configuración de instalaciones solares térmicas.</p>
+        <p class="parrafo">0353 Gestión del montaje y mantenimiento de instalaciones solares térmicas.</p>
+        <p class="parrafo">0354 Promoción del uso eficiente de la energía y del agua.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula Técnica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de instalaciones térmicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">100</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de instalaciones solares.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">100</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie exterior para instalaciones solares térmicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">–</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">–</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PCs instalados en red con conexión a internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cañón de proyección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos e instrumentos de medida:</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Multímetros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Pinzas amperimétricas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Osciloscopios.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Fuentes de alimentación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PCs instalados en red, cañón de proyección e internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Impresora conectada en red.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Software de CAD y de cálculo de instalaciones y elementos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Herramientas y útiles específicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de protección personal</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de instalaciones térmicas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Compresor de aire.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Herramientas de mecanizado en general.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de conformado de tubo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Balanzas de carga de refrigerante.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Bombas de agua.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Bombas de vacío.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cámaras frigoríficas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cuchillas de corte de conductos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Elementos de las instalaciones. (Intercambiadores, presostatos, válvulas, equipos eléctricos, entre otros.).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Enfriadora de agua.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipo de recuperación de refrigerante</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de medida e intervención de magnitudes frigoríficas (manómetros, vacuómetros, termómetros, anemómetros, puente de manómetros, entre otros.)</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Herramientas específicas para climatización.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Herramientas específicas para refrigeración.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Unidad de tratamiento de aire.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Unidad VRV.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de instalaciones solares.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de medida de magnitudes eléctricas (polímetros, pinzas amperimétricas, medidores de aislamiento, entre otros.).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Herramientas y útiles específicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PCs instalados en red.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Motores eléctricos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Aparatos de medidas eléctricas específicas al REBT.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Dispositivos de medida de energía.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Entrenador de vivienda.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Entrenador de elementos de protección para viviendas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Aparatos de medida específicos para equipos fotovoltaicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Células y paneles solares</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Baterías</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Reguladores de instalación aislada y a la red.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Simulador de líneas de enlace y distribución.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 20/01/2010</li>
+  <li>Fecha de publicación: 25/02/2010</li>
+  <li>Fecha de entrada en vigor: 26/02/2010</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1177/2008, de 11 de julio (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-12846">BOE-A-2008-12846</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Edificaciones</li>
+  <li>Energía solar</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Suministro de energía</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

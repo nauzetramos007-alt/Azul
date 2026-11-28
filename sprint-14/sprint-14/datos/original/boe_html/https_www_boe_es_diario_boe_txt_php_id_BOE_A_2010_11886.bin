@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2010-11886 Orden EDU/1998/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Elaboración de Productos Alimenticios." />
+    <title>BOE-A-2010-11886 Orden EDU/1998/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Elaboración de Productos Alimenticios.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-11886"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-11886" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#date_document" content="2010-07-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#number" content="edu1998" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4158"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5723"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5729"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-11886" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2010-07-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#number" content="edu1998" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4158"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5723"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5729"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/1998/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Elaboración de Productos Alimenticios." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2010-07-26" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1998/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2010-11886" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2010-11886" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2010-11886" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2010-11886" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2010-11886" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2010-11886" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2010-11886" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2010-11886</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-11885"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-11887"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2010-11886</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/1998/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Elaboración de Productos Alimenticios.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 180, de 26 de julio de 2010, páginas 65072 a 65098 (27 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2010-11886</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2010/07/13/edu1998" title="Permalink ELI">https://www.boe.es/eli/es/o/2010/07/13/edu1998</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2010/07/26/pdfs/BOE-A-2010-11886.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2010-11886" href="/diario_boe/epub.php?id=BOE-A-2010-11886">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2010-11886">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 452/2010, de 16 de abril, establece el título de Técnico Elaboración de Productos Alimenticios y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 452/2010, de 16 de abril en su Disposición derogatoria única, deroga el Real Decreto 1141/1997, de 11 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Conservería Vegetal, Cárnica y de Pescado; el Real Decreto 1140/1997, de 11 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Matadero y Carnicería-Charcutería y el Real Decreto 1143/1997, de 11 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Elaboración de Productos Lácteos, establecidos al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 452/2010, de 16 de abril, ha fijado el perfil profesional del título de Técnico en Elaboración de Productos Alimenticios, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Elaboración de Productos Alimenticios, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico en Elaboración de Productos Alimenticios.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Elaboración de Productos Alimenticios establecido en el Real Decreto 452/2010, de 16 de abril.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Elaboración de Productos Alimenticios establecido en el Real Decreto 452/2010, de 16 de abril, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Elaboración de Productos Alimenticios referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico en Elaboración de Productos Alimenticios referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el Anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el Anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, y señalados como tales en el Anexo II. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el Anexo III de esta Orden.</p>
+        <h5 class="articulo">Artículo 6. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los Anexos III A y III B del Real Decreto 452/2010, de 16 de abril, por el que se establece el título de Técnico en Elaboración de Productos Alimenticios.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 3 del Real Decreto 452/2010, de 16 de abril, por el que se establece el título de Técnico en Elaboración de Productos Alimenticios, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el Anexo III C del Real Decreto 452/2010, de 16 de abril citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de quienes trabajan por cuenta propia, declaración la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 7. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 8. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2010-2011 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes a los Títulos de Técnico en Conservería Vegetal, Cárnica y de Pescado; de Técnico en Matadero y Carnicería-Charcutería y de Técnico en Elaboración de Productos Lácteos.</p>
+        <p class="parrafo">2. En el curso 2011-2012 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes a los Títulos de Técnico en Conservería Vegetal, Cárnica y de Pescado; de Técnico en Matadero y Carnicería-Charcutería y de Técnico en Elaboración de Productos Lácteos.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2009-2010, cumpla las condiciones requeridas para cursar el segundo curso de los Títulos de Técnico en Conservería Vegetal, Cárnica y de Pescado; de Técnico en Matadero y Carnicería-Charcutería y de Técnico en Elaboración de Productos Lácteos amparados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso de los mencionados títulos, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2012-2013, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 14 del Real Decreto 452/2010, de 16 de abril, por el que se establece el Título de Técnico en Elaboración de Productos Alimenticios, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para cursar el segundo curso de los Títulos de Técnico en Conservería Vegetal, Cárnica y de Pescado; de Técnico en Matadero y Carnicería-Charcutería y de Técnico en Elaboración de Productos Lácteos amparados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 14 del Real Decreto 452/2010, de 16 de abril, por el que se establece el Título de Técnico en Elaboración de Productos Alimenticios, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2010-2011, no cumpla las condiciones requeridas para obtener los Títulos de Técnico en Conservería Vegetal, Cárnica y de Pescado; de Técnico en Matadero y Carnicería-Charcutería y de Técnico en Elaboración de Productos Lácteos amparados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 14 del Real Decreto 452/2010, de 16 de abril, por el que se establece el Título de Técnico en Elaboración de Productos Alimenticios, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 13 de julio de 2010.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos profesionales</h5>
+        <p class="centro_cursiva">1. Módulo profesional: Materias primas en la industria alimentaria</p>
+        <p class="centro_redonda">Código: 0141</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de materias primas de origen animal:</p>
+        <p class="parrafo_2">Clasificación de las principales materias primas de origen animal utilizadas en la industria alimentaria. Carnes, pescados, huevos, leche.</p>
+        <p class="parrafo">Relación de las características de las materias primas de origen animal con sus aplicaciones en la industria alimentaria.</p>
+        <p class="parrafo">Condiciones de almacenamiento y conservación de cada tipo de materia prima de origen animal (temperatura, humedad, vida útil).</p>
+        <p class="parrafo">Valoración de la repercusión sobre la salud de los consumidores de los posibles defectos higiénico-sanitarios que pudiese presentar la materia prima de origen animal.</p>
+        <p class="parrafo">Identificación de las posibles medidas correctivas a aplicar cuando la materia prima de origen animal no cumpla con las especificaciones establecidas.</p>
+        <p class="parrafo_2">b) Caracterización de materias primas de origen vegetal:</p>
+        <p class="parrafo_2">Clasificación de las principales materias primas de origen vegetal utilizadas en la industria alimentaria. Frutas, verduras, cereales, legumbres.</p>
+        <p class="parrafo">Relación de las características de las materias primas de origen vegetal con sus aplicaciones en la industria alimentaria.</p>
+        <p class="parrafo">Condiciones de almacenamiento y conservación de cada tipo de materia prima de origen vegetal. Temperatura, humedad, vida útil.</p>
+        <p class="parrafo">Valoración de la repercusión, sobre la salud de los consumidores, de los posibles defectos higiénico-sanitarios que pudiese presentar la materia prima de origen vegetal.</p>
+        <p class="parrafo">Identificación de las posibles medidas correctivas a aplicar cuando la materia prima de origen vegetal no cumpla con las especificaciones establecidas.</p>
+        <p class="parrafo_2">c) Descripción de los aditivos y coadyuvantes utilizados en la industria alimentaria:</p>
+        <p class="parrafo_2">Clasificación de los principales grupos que componen los aditivos en función de su actividad. Colorantes, antioxidantes, conservantes.</p>
+        <p class="parrafo">Función de los aditivos y coadyuvantes sobre los alimentos.</p>
+        <p class="parrafo">Condiciones de almacenamiento y conservación de los aditivos y coadyuvantes.</p>
+        <p class="parrafo">Legislación y normativa vigente que regula la utilización de aditivos y coadyuvantes en la industria alimentaria.</p>
+        <p class="parrafo_2">d) Caracterización del agua utilizada como materia prima y como efluente en la industria alimentaria:</p>
+        <p class="parrafo_2">Tipos de agua: Clasificación y características básicas.</p>
+        <p class="parrafo">Parámetros y límites legales que debe cumplir el agua para ser considerada como apta para el consumo humano.</p>
+        <p class="parrafo">Tratamientos para la potabilización del agua.</p>
+        <p class="parrafo">Depuración de aguas residuales. Tratamientos primarios, secundarios, terciarios y específicos.</p>
+        <p class="parrafo">Operaciones y control de depuradoras.</p>
+        <p class="parrafo">Relación de las propiedades del agua utilizada como materia prima con las características del producto final.</p>
+        <p class="parrafo">Relación de los tratamientos primarios, secundarios y terciarios con la calidad precisa del agua de vertido.</p>
+        <p class="parrafo">Legislación y normativa vigente sobre las aguas de vertido de las industrias agroali-mentarias.</p>
+        <p class="parrafo">El agua como recurso natural limitado: Uso racional.</p>
+        <p class="parrafo_2">e) Reconocimiento de los componentes nutricionales de los alimentos:</p>
+        <p class="parrafo_2">Nutrición y alimentación. Influencia en la salud humana y animal.</p>
+        <p class="parrafo">Nutrientes de las materias primas de origen animal y origen vegetal.</p>
+        <p class="parrafo">Papel biológico de los alimentos. Función plástica, energética y de regulación.</p>
+        <p class="parrafo">Legislación y normativa vigente para el etiquetado nutricional de los alimentos.</p>
+        <p class="parrafo">Modificación química de los nutrientes durante el procesado de los alimentos.</p>
+        <p class="parrafo">Valor nutricional y energético de los alimentos. Tablas de composición nutricional.</p>
+        <p class="parrafo">Grupos, pirámides o ruedas de los alimentos.</p>
+        <p class="parrafo">Requerimientos nutricionales y energéticos de los consumidores según la edad y estado de salud.</p>
+        <p class="parrafo">Colectivos especiales. Características y particularidades alimenticias.</p>
+        <p class="parrafo">Requerimientos específicos en la fabricación industrial de productos alimenticios destinados a colectivos especiales. Diabéticos, celiacos, intolerantes a la lactosa y otros.</p>
+        <p class="parrafo">Información obligatoria en el etiquetado de productos alimenticios destinados a colectivos especiales.</p>
+        <p class="centro_cursiva">2. Módulo profesional: Operaciones de acondicionado de materias primas</p>
+        <p class="centro_redonda">Código: 0142</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Selección de materias primas:</p>
+        <p class="parrafo_2">Necesidad de uniformizar las características de calidad de las materias primas: Fundamentos básicos y finalidad.</p>
+        <p class="parrafo">Propiedades físicas y funcionales de las materias primas que permiten su selección y clasificación. Características y conceptos básicos.</p>
+        <p class="parrafo">Selección y clasificación de las materias primas. Características y conceptos básicos.</p>
+        <p class="parrafo">Métodos de selección. Características básicas, parámetros de control, controles básicos. Aplicaciones.</p>
+        <p class="parrafo">Factores y métodos de clasificación. Características básicas. Estándares de calidad.</p>
+        <p class="parrafo">Equipos de selección y clasificación. Descripción, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo_2">b) Limpieza de las materias primas:</p>
+        <p class="parrafo_2">Operaciones de limpieza por vía seca. Finalidad, conceptos básicos, métodos, condiciones de desarrollo, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Operaciones de limpieza por vía húmeda. Finalidad, conceptos básicos, métodos, condiciones de desarrollo, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Ventajas e inconvenientes del empleo de métodos de limpieza por vía seca y húmeda.</p>
+        <p class="parrafo">Equipos de limpieza de materias primas por vía seca y por vía húmeda. Descripción, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Repercusión de los contaminantes en la calidad higiénico-sanitaria de las materias primas.</p>
+        <p class="parrafo">Aplicación de normas de higiene y seguridad alimentaria, de prevención de riesgos laborales y de protección ambiental durante la limpieza de las materias primas.</p>
+        <p class="parrafo_2">c) Acondicionado de las materias primas:</p>
+        <p class="parrafo_2">Métodos de pelado. Objetivos, características, principios básicos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos de pelado de las materias primas. Descripción, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Métodos y técnicas para la reducción de tamaño de las materias primas. Finalidad, conceptos básicos, condiciones de desarrollo, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos para la reducción de tamaño. Componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Métodos para la separación de componentes (filtración, centrifugación). Objetivos, principios básicos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos para la separación de componentes. Elementos, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Inactivación enzimática. Objetivos, características básicas de las enzimas. Parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos de escaldado. Componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Impacto medio ambiental de las operaciones de acondicionado: medidas preventivas y procedimientos de actuación.</p>
+        <p class="parrafo_2">d) Mezclado/ conformado de productos alimenticios:</p>
+        <p class="parrafo_2">Distribución homogénea de los componentes. Objetivos. Características básicas, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos de mezclado, batido y amasado. Componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Ventajas e inconvenientes de los equipos con dispositivos múltiples de batido, mezclado y amasado.</p>
+        <p class="parrafo">Función tecnológica de los ingredientes en la formulación de productos alimenticios.</p>
+        <p class="parrafo">Operaciones de moldeado y conformado de masas. Fundamentos básicos, tipos, secuencia de ejecución, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos de moldeado y conformado de masas. Componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Secuenciación de las operaciones de acondicionado según el producto a elaborar.</p>
+        <p class="centro_cursiva">3. Módulo profesional: Tratamientos de transformación y conservación</p>
+        <p class="centro_redonda">Código: 0143</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Transformación de productos alimenticios:</p>
+        <p class="parrafo_2">Características físicas, químicas y organolépticas de los productos alimenticios cocidos. Conceptos básicos.</p>
+        <p class="parrafo">Métodos de cocción. Objetivos, descripción, parámetros de control, controles básicos, anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos para la cocción de productos alimenticios. Componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Métodos de separación de componentes. Objetivos, principios básicos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos de separación de componentes. Elementos, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo_2">b) Conservación por tratamientos térmicos:</p>
+        <p class="parrafo_2">Alteración de los alimentos. Fundamentos, causas y factores que intervienen.</p>
+        <p class="parrafo">Tratamientos de conservación por acción del calor. Fundamentos básicos, tipos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos de pasteurización y esterilización de productos alimenticios. Componentes, funcionamiento, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Tratamientos de conservación por acción del frío. Fundamentos básicos, tipos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Sistemas de producción de frío. Fundamentos, circuitos frigoríficos, fluidos criogénicos.</p>
+        <p class="parrafo">Equipos de producción de frío. Componentes, funcionamiento, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Repercusión medioambiental de los fluidos criogénicos clorocarbonados: Protocolo de Montreal.</p>
+        <p class="parrafo">Interpretación de los gráficos de control de los tratamientos de conservación por efecto del calor.</p>
+        <p class="parrafo">Selección de los tratamientos térmicos de conservación según el producto a elaborar.</p>
+        <p class="parrafo_2">c) Conservación basada en la reducción del agua disponible:</p>
+        <p class="parrafo_2">Importancia del agua en el crecimiento de los microorganismos.</p>
+        <p class="parrafo">El agua de los alimentos. Conceptos básicos, tipos de agua.</p>
+        <p class="parrafo">Tratamientos de conservación por reducción del contenido en agua. Fundamentos básicos, tipos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Secaderos. Tipos, componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Liofilizadores. Tipos, componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Evaporadores. Tipos, componentes, funcionamiento, mantenimiento de primer nivel, regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Selección del tratamiento de conservación según el producto a elaborar.</p>
+        <p class="parrafo_2">d) Conservación de productos alimenticios mediante otros tratamientos:</p>
+        <p class="parrafo_2">Tratamientos basados en la disminución del pH o aumento de la acidez. Fundamentos y conceptos básicos.</p>
+        <p class="parrafo">Fermentación de productos alimenticios. Características básicas, tipos, parámetros de control y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Conservación por ahumado. Fundamentos, características básicas, tipos, parámetros de control y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Transformaciones físicas, químicas y organolépticas de los productos fermentados y ahumados.</p>
+        <p class="parrafo">Tratamientos de conservación por incorporación y recubrimiento de sustancias inhibidoras. Fundamentos básicos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Tratamientos de conservación por radiaciones ionizantes y equipos de proceso. Fundamentos básicos, fuentes de radiación, tipos.</p>
+        <p class="parrafo">Tecnologías emergentes de conservación de los alimentos. Presurización, pulsos eléctricos y otros. Fundamentos.</p>
+        <p class="parrafo">Unidades climáticas. Cámaras de fermentación, secado y ahumado. Componentes, funcionamiento, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Tratamientos de conservación por acción de sustancias inhibidoras. Fundamentos básicos, tipos, parámetros de control, controles básicos y anomalía. Aplicaciones.</p>
+        <p class="parrafo">Agentes conservantes de uso alimentario. Conceptos básicos, descripción, simbología europea y nacional.</p>
+        <p class="parrafo_2">e) Envasado de productos alimenticios:</p>
+        <p class="parrafo_2">Funciones del envasado: fundamentos básicos.</p>
+        <p class="parrafo">Envases de productos alimenticios. Materiales, propiedades, clasificación, formatos, conservación y normativa.</p>
+        <p class="parrafo">Incompatibilidades de los materiales de envasado y los productos alimenticios.</p>
+        <p class="parrafo">Productos adhesivos y otros auxiliares de envasado.</p>
+        <p class="parrafo">Dosificación y llenado de envases. Técnicas y procedimientos operativos.</p>
+        <p class="parrafo">Elementos y sistemas de cerrado de los envases. Descripción. Control de cierres.</p>
+        <p class="parrafo">Equipos y líneas de envasado. Funcionamiento, secuenciación, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Empleo de atmósferas pobres en oxígeno como tratamientos de conservación. Fundamentos básicos, parámetros de control, controles básicos y anomalías. Aplicaciones.</p>
+        <p class="parrafo">Equipos que modifican la atmósfera de los envases. Componentes, funcionamiento, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Operaciones y procedimientos de envasado aséptico. Características, requerimientos y secuenciación de las operaciones.</p>
+        <p class="parrafo">Envasado «in situ». Características básicas. Materiales de envasado y elementos de cierre. Formatos.</p>
+        <p class="parrafo">Equipos de envasado «in situ». Componentes, funcionamiento, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Controles básicos a realizar durante el envasado de los productos alimenticios.</p>
+        <p class="parrafo">Adopción de buenas prácticas de manipulación en el envasado y su repercusión en la salubridad.</p>
+        <p class="parrafo">Avances tecnológicos de los equipos y técnicas de envasado.</p>
+        <p class="parrafo_2">f) Etiquetado y embalaje de productos alimenticios:</p>
+        <p class="parrafo_2">Embalajes de productos alimenticios. Función, materiales, propiedades, clasificación, formatos, elementos de cerrado, conservación y normativa.</p>
+        <p class="parrafo">Métodos de embalaje. Características básicas, parámetros de control.</p>
+        <p class="parrafo">Equipos de embalaje. Funcionamiento, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Etiquetas y rótulos de los productos alimenticios. Caracterización, información obligatoria y complementaria según la normativa vigente.</p>
+        <p class="parrafo">Operaciones de etiquetado y rotulado. Descripción, secuenciación y técnicas.</p>
+        <p class="parrafo">Equipos de etiquetado y rotulación. Funcionamiento, mantenimiento de primer nivel y regulación. Medidas de seguridad y limpieza.</p>
+        <p class="parrafo">Reconocimiento del potencial de las nuevas tecnologías y su aplicación en el etiquetado y rotulado.</p>
+        <p class="centro_cursiva">4. Módulo profesional: Procesado de productos alimenticios</p>
+        <p class="centro_redonda">Código: 0144</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Puesta a punto del proceso de elaboración:</p>
+        <p class="parrafo_2">Limpieza y desinfección en la industria alimentaria. Productos y técnicas de aplicación. Sistemas y equipos de limpieza.</p>
+        <p class="parrafo">Instalaciones de elaboración. Distribución del espacio y equipos. Servicios auxiliares. Maquinaria y equipos. Secuenciación de operaciones de arranque-parada.</p>
+        <p class="parrafo">Reglamentaciones técnico-sanitarias y normativa vigente. Normas de calidad.</p>
+        <p class="parrafo">Mantenimiento de primer nivel en la industria alimentaria. Puesta en marcha, regulación y manejo de equipos. Seguridad en la utilización de maquinaria y equipos.</p>
+        <p class="parrafo_2">b) Elaboración de productos alimenticios:</p>
+        <p class="parrafo_2">Documentación técnica sobre ejecución de procesos. Diagramas de flujo. Fichas técnicas de elaboración. Manual de procedimientos.</p>
+        <p class="parrafo">Caracterización del producto que se va a elaborar.</p>
+        <p class="parrafo">Identificación y secuenciación de las operaciones de proceso.</p>
+        <p class="parrafo">Selección y descripción de los ingredientes.</p>
+        <p class="parrafo">Cálculo de ingredientes.</p>
+        <p class="parrafo">Preparación, dosificación y mezclado de ingredientes.</p>
+        <p class="parrafo">Tratamientos físicos y térmicos para la elaboración de productos alimenticios.</p>
+        <p class="parrafo">Aplicación de sistemas de autocontrol. Metodología APPCC. Registros.</p>
+        <p class="parrafo">Trazabilidad. Documentación.</p>
+        <p class="parrafo">Recogida selectiva de residuos. Aplicación de las técnicas de recogida, clasificación y eliminación o vertido de residuos.</p>
+        <p class="parrafo">Aplicación de normas de higiene y seguridad alimentaria.</p>
+        <p class="parrafo">Adopción de medidas de prevención y protección laboral.</p>
+        <p class="parrafo">Eficiencia en el uso de los recursos hídricos y energéticos.</p>
+        <p class="parrafo_2">c) Aplicación de técnicas de envasado y embalaje de los productos elaborados:</p>
+        <p class="parrafo_2">Selección de técnicas de envasado según el producto elaborado.</p>
+        <p class="parrafo">Manipulación y preparación de envases. Técnicas de manejo de envases y métodos de limpieza.</p>
+        <p class="parrafo">Manejo, regulación y mantenimiento de primer nivel de la maquinaria que se va a utilizar en el envasado.</p>
+        <p class="parrafo">Llenado y cierre de envases. Parámetros de control. Controles básicos.</p>
+        <p class="parrafo">Colocación de etiquetas. Aplicación de normativa sobre etiquetado. Identificación del lote y trazabilidad del producto.</p>
+        <p class="parrafo">Composición de paquetes. Técnicas de aplicación.</p>
+        <p class="parrafo">Uso racional de los materiales de envasado y embalaje.</p>
+        <p class="parrafo_2">d) Control de las operaciones de elaboración:</p>
+        <p class="parrafo_2">Análisis sensorial y físico-químico de la materia prima. Temperatura, acidez, densidad, extracto seco, grasa). Comprobación de las especificaciones.</p>
+        <p class="parrafo">Selección y regulación de parámetros. Medición de variables. Presión, nivel, caudal, temperatura y otros. Registro de parámetros durante el proceso de elaboración.</p>
+        <p class="parrafo">Aplicación del autocontrol durante el proceso de elaboración y envasado. Hojas de control.</p>
+        <p class="parrafo">Agentes y factores de impacto ambiental en el proceso de elaboración y envasado. Tipología de los residuos generados. Aplicación de técnicas de protección y prevención.</p>
+        <p class="parrafo">Control de procesos. Componentes. Sistemas de control. Control en lazo abierto y en lazo cerrado.</p>
+        <p class="parrafo">Autómatas programables. Características. Componentes. Lenguajes de programación. Manejo y aplicaciones.</p>
+        <p class="parrafo">Identificación de los factores y situaciones de riesgo para la seguridad durante el proceso de elaboración y envasado.</p>
+        <p class="parrafo">Adopción de medidas de prevención y protección.</p>
+        <p class="parrafo">Actuación en caso de situaciones de emergencia.</p>
+        <p class="parrafo_2">e) Control del producto en curso y elaborado:</p>
+        <p class="parrafo_2">Aplicación del APPCC en el proceso de elaboración referenciado.</p>
+        <p class="parrafo">Toma de muestras. Técnicas y procedimientos.</p>
+        <p class="parrafo">Análisis sensorial y físico-químico del producto en curso y elaborado.</p>
+        <p class="parrafo">Controles básicos del producto en curso y de los productos elaborados. Temperatura, pH, humedad, viscosidad y otros.</p>
+        <p class="parrafo">Aplicación de buenas prácticas de fabricación, higiene y manipulación.</p>
+        <p class="centro_cursiva">5. Módulo profesional: Principios de mantenimiento electromecánico</p>
+        <p class="centro_redonda">Código: 0116</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de elementos mecánicos:</p>
+        <p class="parrafo_2">Materiales. Comportamiento y propiedades de los principales materiales de los equipos e instalaciones.</p>
+        <p class="parrafo">Nomenclatura y siglas de comercialización.</p>
+        <p class="parrafo">Cinemática y dinámica de las máquinas. Conceptos básicos y fundamentos.</p>
+        <p class="parrafo">Elementos mecánicos transmisores del movimiento: descripción, funcionamiento, simbología, mantenimiento de primer nivel.</p>
+        <p class="parrafo">Elementos mecánicos transformadores del movimiento: descripción, funcionamiento, simbología.</p>
+        <p class="parrafo">Elementos mecánicos de unión: descripción, funcionamiento, mantenimiento de primer nivel.</p>
+        <p class="parrafo">Elementos mecánicos auxiliares: descripción, funcionamiento, mantenimiento de primer nivel.</p>
+        <p class="parrafo">Normas de prevención y seguridad en el manejo de elementos mecánicos.</p>
+        <p class="parrafo">Valoración del desgaste de los elementos mecánicos: lubricación y mantenimiento preventivo.</p>
+        <p class="parrafo">Identificación de los elementos mecánicos en equipos de proceso.</p>
+        <p class="parrafo_2">b) Reconocimiento de elementos de las instalaciones neumáticas:</p>
+        <p class="parrafo_2">Neumática. Conceptos básicos y fundamentos.</p>
+        <p class="parrafo">Propiedades del aire comprimido.</p>
+        <p class="parrafo">Circuitos de producción y tratamiento del aire comprimido: descripción, elementos, funcionamiento, simbología, mantenimiento y medidas de seguridad.</p>
+        <p class="parrafo">Redes de distribución del aire comprimido: características y materiales constructivos.</p>
+        <p class="parrafo">Elementos neumáticos de regulación y control: descripción, funcionamiento, simbología, mantenimiento y medidas de seguridad.</p>
+        <p class="parrafo">Elementos neumáticos de accionamiento o actuadores: descripción, funcionamiento, simbología, mantenimiento y medidas de seguridad.</p>
+        <p class="parrafo">Lectura de los esquemas de circuitos neumáticos manuales, semiautomáticos y automáticos.</p>
+        <p class="parrafo">Uso eficiente del aire comprimido en los procesos del sector.</p>
+        <p class="parrafo">Identificación de los componentes neumáticos en equipos de proceso.</p>
+        <p class="parrafo">Aplicaciones del aire comprimido en la automatización de los procesos.</p>
+        <p class="parrafo_2">c) Reconocimiento de elementos de las instalaciones hidráulicas:</p>
+        <p class="parrafo_2">Hidráulica. Fundamentos y principios básicos.</p>
+        <p class="parrafo">Fluidos hidráulicos. Propiedades.</p>
+        <p class="parrafo">Unidad hidráulica: fundamentos, elementos, funcionamiento, mantenimiento de primer nivel y medidas de seguridad.</p>
+        <p class="parrafo">Elementos hidráulicos de distribución y regulación: descripción, funcionamiento, simbología, mantenimiento y medidas de seguridad.</p>
+        <p class="parrafo">Elementos hidráulicos de trabajo: descripción, funcionamiento, simbología y mantenimiento.</p>
+        <p class="parrafo">Lectura de esquemas de circuitos hidráulicos.</p>
+        <p class="parrafo">Impacto ambiental de las instalaciones hidráulicas.</p>
+        <p class="parrafo">Anomalías más frecuentes de las instalaciones hidráulicas y medidas correctoras.</p>
+        <p class="parrafo">Identificación de los componentes hidráulicos en equipos de proceso.</p>
+        <p class="parrafo">Aplicaciones de la hidráulica en la automatización de los procesos.</p>
+        <p class="parrafo_2">d) Identificación de elementos de las instalaciones eléctricas:</p>
+        <p class="parrafo_2">Circuito eléctrico. Concepto y características.</p>
+        <p class="parrafo">Elementos de los circuitos eléctricos.</p>
+        <p class="parrafo">Sistema eléctrico. Corriente trifásica y monofásica.</p>
+        <p class="parrafo">Magnitudes eléctricas fundamentales: definición, unidades.</p>
+        <p class="parrafo">Relaciones fundamentales. Cálculo de magnitudes básicas de las instalaciones.</p>
+        <p class="parrafo">Elementos de control y maniobra de circuitos eléctricos: descripción, simbología y funcionamiento.</p>
+        <p class="parrafo">Elementos de protección de circuitos eléctricos: descripción, simbología y funcionamiento.</p>
+        <p class="parrafo">Normativa sobre instalaciones eléctricas (REBT) y de prevención de riesgos laborales.</p>
+        <p class="parrafo">Fuentes renovables y no renovables para la obtención de energía eléctrica.</p>
+        <p class="parrafo_2">e) Identificación de máquinas eléctricas y su acoplamiento en equipos industriales:</p>
+        <p class="parrafo_2">Magnetismo y campo magnético. Concepto.</p>
+        <p class="parrafo">Relación entre el magnetismo y la electricidad. Inducción magnética.</p>
+        <p class="parrafo">Fundamento de las máquinas eléctricas.</p>
+        <p class="parrafo">Máquinas eléctricas estáticas y rotativas. Tipología y características.</p>
+        <p class="parrafo">Clasificación de las máquinas eléctricas: generadores, transformadores y motores.</p>
+        <p class="parrafo">Partes constructivas. Funcionamiento.</p>
+        <p class="parrafo">Placa de características. Cálculo de magnitudes de las instalaciones de alimentación y arranque de las máquinas.</p>
+        <p class="parrafo">Acoplamientos y sujeciones de las máquinas a sus equipos industriales.</p>
+        <p class="parrafo">Normativa sobre instalaciones eléctricas (REBT) y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">f) Aplicación de técnicas de mantenimiento de primer nivel:</p>
+        <p class="parrafo_2">Objetivos del mantenimiento de primer nivel.</p>
+        <p class="parrafo">Mantenimiento preventivo y mantenimiento correctivo. Concepto y diferencias.</p>
+        <p class="parrafo">Operaciones de mantenimiento preventivo: limpieza de filtros, cambio de discos ciegos, apretado de cierres, acondicionamiento de balsas, limpieza de mecheros, engrases, purgas, revisiones reglamentarias.</p>
+        <p class="parrafo">Operaciones de mantenimiento correctivo (sustitución de elementos).</p>
+        <p class="parrafo">Normativa sobre instalaciones eléctricas (REBT) y de prevención de riesgos laborales.</p>
+        <p class="parrafo">Legislación y normativa vigente sobre el mantenimiento de los equipos.</p>
+        <p class="parrafo">El factor humano en el mantenimiento de primer nivel.</p>
+        <p class="centro_cursiva">6. Módulo profesional: Procesos tecnológicos en la industria alimentaria</p>
+        <p class="centro_redonda">Código: 0145</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Descripción de los procesos de fabricación de productos vegetales:</p>
+        <p class="parrafo_2">Productos vegetales de 4.ª gama. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Zumos, néctares y jugos vegetales. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Cremogenados, mermeladas, confituras y otros productos compuestos. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Productos vegetales congelados y ultracongelados. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Conservas vegetales, encurtidos, platos cocinados y precocinados. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Productos vegetales de mayor consumo. Tendencias actuales.</p>
+        <p class="parrafo">Influencia de los hábitos culturales en el consumo de productos vegetales de fabricación industrial.</p>
+        <p class="parrafo_2">b) Reconocimiento de los procesos de fabricación de productos cárnicos:</p>
+        <p class="parrafo_2">El tejido muscular. Composición y características.</p>
+        <p class="parrafo">Características de la carne de las especies animales de mayor uso industrial.</p>
+        <p class="parrafo">Embutidos cárnicos crudos y frescos. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Embutidos cárnicos curados. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Conservas cárnicas, pastas finas, fiambres, platos cocinados y precocinados cárnicos. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Productos cárnicos de mayor consumo. Tendencias actuales.</p>
+        <p class="parrafo">Influencia de los hábitos culturales en el consumo de productos cárnicos de fabricación industrial.</p>
+        <p class="parrafo_2">c) Identificación de los procesos de fabricación de productos de la pesca y acuicultura:</p>
+        <p class="parrafo_2">El tejido muscular. Composición y características.</p>
+        <p class="parrafo">Características y aprovechamiento industrial de los peces, mariscos y otros productos de la pesca.</p>
+        <p class="parrafo">Productos de la pesca y acuicultura congelados. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos</p>
+        <p class="parrafo">Salazones, conservas y semiconservas de pescado. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Platos cocinados y precocinados de pescado. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Productos de la pesca y acuicultura de mayor consumo. Tendencias actuales.</p>
+        <p class="parrafo">Influencia de los hábitos culturales en el consumo de productos de la pesca y acuicultura de fabricación industrial.</p>
+        <p class="parrafo_2">d) Reconocimiento de los procesos de fabricación de diferentes productos lácteos:</p>
+        <p class="parrafo_2">Leches de consumo, en polvo y evaporadas. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Yogures y leches fermentadas. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Postres lácteos y helados. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas. Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Quesos frescos y curados. Clasificación. Características físicas, químicas, biológicas, organolépticas y nutricionales. Procesos de fabricación tipo. Operaciones y equipos de proceso. Legislación y normativa vigente de aplicación. Condiciones de almacenamiento y conservación. Principales no conformidades y acciones correctivas.</p>
+        <p class="parrafo">Determinaciones básicas de control de la calidad de los productos elaborados y de los subproductos.</p>
+        <p class="parrafo">Productos lácteos de mayor consumo. Tendencias actuales.</p>
+        <p class="parrafo">Influencia de los hábitos culturales en el consumo de productos lácteos de fabricación industrial.</p>
+        <p class="parrafo_2">e) Descripción de los controles básicos del producto:</p>
+        <p class="parrafo_2">Fundamentos físicos y químicos de los controles básicos. Análisis de control de calidad de los productos elaborados y subproductos.</p>
+        <p class="parrafo">Equipos e instrumentación básica. Descripción.</p>
+        <p class="parrafo">Métodos y procedimientos de muestreo. Aplicaciones.</p>
+        <p class="parrafo">Análisis básicos para el control del proceso de elaboración de productos alimenticios. Intervalos óptimos.</p>
+        <p class="parrafo">Registro de resultados. Formularios.</p>
+        <p class="parrafo">Medidas de higiene, seguridad y prevención de riesgos laborales en la toma de muestras y en la realización de los ensayos.</p>
+        <p class="parrafo">Importancia del orden, rigor y limpieza.</p>
+        <p class="centro_cursiva">7. Módulo profesional: Venta y comercialización de productos alimentarios</p>
+        <p class="centro_redonda">Código: 0146</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Establecimiento de precios de los productos alimentarios:</p>
+        <p class="parrafo_2">Costes y beneficios. Conceptos básicos y tipos.</p>
+        <p class="parrafo">Cálculo del coste de las materias primas. Variables. Registro documental.</p>
+        <p class="parrafo">Componentes del precio de venta y sus condicionantes.</p>
+        <p class="parrafo">Métodos de fijación de precios.</p>
+        <p class="parrafo">Márgenes y descuentos. Escandallo. Ratios.</p>
+        <p class="parrafo">Cálculo de precios.</p>
+        <p class="parrafo">Cálculo comercial del interés, descuento y márgenes.</p>
+        <p class="parrafo">Criterios para la actualización de los precios.</p>
+        <p class="parrafo_2">b) Aplicación de las técnicas de venta:</p>
+        <p class="parrafo_2">Posicionamiento e imagen de marca.</p>
+        <p class="parrafo">Canales de venta. Métodos de búsqueda.</p>
+        <p class="parrafo">Organización de la venta. Agenda comercial.</p>
+        <p class="parrafo">Fases de la venta presencial y no presencial.</p>
+        <p class="parrafo">Necesidades y gustos del cliente. Motivación, frustración y mecanismos de defensa.</p>
+        <p class="parrafo">Habilidades de comunicación. Barreras. Comunicación verbal y no verbal.</p>
+        <p class="parrafo">Técnicas que facilitan la empatía con los clientes de productos alimentarios.</p>
+        <p class="parrafo">Comunicación a través de medios no presenciales.</p>
+        <p class="parrafo">Venta de productos alimentarios mediante el teléfono, a través de Internet, por teléfono, a través del correo electrónico y otros.</p>
+        <p class="parrafo_2">c) Realización de la operación de venta:</p>
+        <p class="parrafo_2">Fases de la operación de venta.</p>
+        <p class="parrafo">Precio de venta. Conceptos básicos y variables.</p>
+        <p class="parrafo">Cálculo comercial en las operaciones de venta. Interés simple y compuesto. Descuentos. Aplicaciones.</p>
+        <p class="parrafo">Medios de pago. Transferencias, tarjeta de crédito/débito, pago contra reembolso, pago en efectivo y otros.</p>
+        <p class="parrafo">Documentación del cobro y del pago. Anulación de las operaciones.</p>
+        <p class="parrafo">Aplicación de las nuevas tecnologías en las operaciones de venta.</p>
+        <p class="parrafo">Impuestos que gravan las operaciones de venta.</p>
+        <p class="parrafo">Terminal del punto de venta (TPV).</p>
+        <p class="parrafo">Lenguajes comerciales e intercambio de datos electrónicos (EDI).</p>
+        <p class="parrafo_2">d) Atención al cliente:</p>
+        <p class="parrafo_2">Variables que intervienen. Caracterización.</p>
+        <p class="parrafo">Proceso de comunicación. Elementos y tipos de comunicación.</p>
+        <p class="parrafo">Técnicas de aplicación en la atención al cliente. Naturaleza. Efectos.</p>
+        <p class="parrafo">Información suministrada por el cliente. Análisis. Naturaleza de la información.</p>
+        <p class="parrafo">Aplicación de las nuevas tecnologías en la atención al cliente.</p>
+        <p class="parrafo">Estrategias de fidelización de clientes. Aplicaciones.</p>
+        <p class="parrafo">Importancia de que los consumidores se fidelicen con la imagen de producto y de marca.</p>
+        <p class="parrafo_2">e) Resolución de reclamaciones y quejas:</p>
+        <p class="parrafo_2">Técnicas para prever conflictos.</p>
+        <p class="parrafo">Técnicas para afrontar quejas y reclamaciones.</p>
+        <p class="parrafo">Procedimiento de recogida de las reclamaciones/quejas presenciales y no presenciales.</p>
+        <p class="parrafo">Elementos formales que contextualizan la reclamación.</p>
+        <p class="parrafo">Configuración documental de la reclamación.</p>
+        <p class="parrafo">Resolución de quejas y reclamaciones. Repercusiones económicas.</p>
+        <p class="parrafo">Procedimientos utilizados en el servicio post-venta.</p>
+        <p class="parrafo">Ley General de Defensa de los Consumidores y Usuarios.</p>
+        <p class="parrafo">Leyes autonómicas de protección del consumidor.</p>
+        <p class="parrafo">Ley Orgánica de Protección de datos.</p>
+        <p class="parrafo">Valoración de la repercusión sobre la imagen de marca por la no resolución de quejas y reclamaciones.</p>
+        <p class="centro_cursiva">8. Módulo profesional: Operaciones y control de almacén en la industria alimentaria</p>
+        <p class="centro_redonda">Código: 0030</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Aprovisionamiento del almacén:</p>
+        <p class="parrafo_2">Sistemas de reaprovisionamiento. Revisión continua y revisión periódica.</p>
+        <p class="parrafo">Documentación técnica relacionada con el aprovisionamiento.</p>
+        <p class="parrafo">Tipos de stock. Definición, características, variables que intervienen.</p>
+        <p class="parrafo">Costes de gestión y rotación del stock.</p>
+        <p class="parrafo">Control de existencias. Concepto, normas contables y criterios de valoración.</p>
+        <p class="parrafo">Inventario y sus tipos. Procedimiento de realización y registros.</p>
+        <p class="parrafo">Transporte interno. Condiciones y requerimientos. Medios de manipulación y de transporte interno.</p>
+        <p class="parrafo">Procedimientos y medidas de seguridad en el manejo de equipos. Manejo de cargas.</p>
+        <p class="parrafo">Tendencias logísticas en la distribución y almacenamiento de los productos alimentarios.</p>
+        <p class="parrafo_2">b) Recepción de mercancías:</p>
+        <p class="parrafo_2">Operaciones y comprobaciones generales.</p>
+        <p class="parrafo">Organización de la recepción. Procedimientos operativos.</p>
+        <p class="parrafo">Medición y pesaje de cantidades. Aplicaciones de cálculo.</p>
+        <p class="parrafo">Documentación de entrada. Características y preparación de la documentación.</p>
+        <p class="parrafo">Sistemas de protección de las mercancías y alteraciones en el transporte.</p>
+        <p class="parrafo_2">c) Almacenamiento:</p>
+        <p class="parrafo_2">Sistemas de almacenaje y tipos de almacén. Clasificación y características.</p>
+        <p class="parrafo">Clasificación y codificación de mercancías. Criterios de clasificación. Técnicas de codificación. Aplicaciones prácticas.</p>
+        <p class="parrafo">Ubicación de mercancías y señalización. Tipos y características. Criterios de selección.</p>
+        <p class="parrafo">Reconocimiento de las normas y señales de seguridad.</p>
+        <p class="parrafo">Condiciones generales de conservación.</p>
+        <p class="parrafo">Condiciones operativas de los almacenes de las industrias alimentarias.</p>
+        <p class="parrafo">Documentación de gestión del almacén.</p>
+        <p class="parrafo">d) Expedición de mercancías:</p>
+        <p class="parrafo_2">Operaciones y comprobaciones generales.</p>
+        <p class="parrafo">Organización de la expedición. Procedimientos operativos.</p>
+        <p class="parrafo">Embalajes y etiquetas de productos alimentarios a expedir. Información logístico-comercial y ambiental.</p>
+        <p class="parrafo">Documentación de salida. Características y preparación de la documentación.</p>
+        <p class="parrafo">Transporte externo. Tipos. Características. Normativa e identificación.</p>
+        <p class="parrafo_2">e) Aplicación de las TIC en la gestión de almacén:</p>
+        <p class="parrafo_2">Operaciones básicas en el manejo del ordenador. Procedimiento operativo. Requerimientos básicos.</p>
+        <p class="parrafo">Aplicaciones informáticas (hojas de cálculo, procesadores de texto y aplicaciones específicas). Características. Manejo. Supuestos prácticos de simulación.</p>
+        <p class="parrafo">Transmisión de la información: redes de comunicación y correo electrónico. Requerimientos básicos. Envío de archivos. Protección de la información. Vulnerabilidades.</p>
+        <p class="centro_cursiva">9. Módulo profesional: Seguridad e higiene en la manipulación de alimentos</p>
+        <p class="centro_redonda">Código: 0031</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Limpieza y desinfección de equipos e instalaciones:</p>
+        <p class="parrafo_2">Conceptos y niveles de limpieza.</p>
+        <p class="parrafo">Legislación y requisitos de limpieza generales de utillaje, equipos e instalaciones.</p>
+        <p class="parrafo">Tratamientos DDD. Características. Productos utilizados y condiciones de empleo.</p>
+        <p class="parrafo">Peligros sanitarios asociados a aplicaciones de limpieza y desinfección o desratización y desinsectación inadecuados.</p>
+        <p class="parrafo">Procesos y productos de limpieza. Características y parámetros de control del nivel de limpieza y desinfección asociados.</p>
+        <p class="parrafo">Peligros asociados a la manipulación de productos de limpieza y desinfección.</p>
+        <p class="parrafo">Procedimientos para la recogida y retirada de residuos.</p>
+        <p class="parrafo_2">b) Mantenimiento de Buenas Prácticas Higiénicas:</p>
+        <p class="parrafo_2">Normativa general de higiene aplicable a la actividad.</p>
+        <p class="parrafo">Alteración y contaminación de los alimentos debido a hábitos inadecuados de los manipuladores.</p>
+        <p class="parrafo">Guías de Prácticas Correctas de Higiene (GPCH).</p>
+        <p class="parrafo">Enfermedades de obligada declaración.</p>
+        <p class="parrafo">Medios de protección de cortes, quemaduras y heridas en el manipulador.</p>
+        <p class="parrafo">Vestimenta de trabajo y sus requisitos de limpieza.</p>
+        <p class="parrafo_2">c) Aplicación de las Buenas Prácticas de Manipulación de alimentos:</p>
+        <p class="parrafo_2">Normativa general de manipulación de alimentos.</p>
+        <p class="parrafo">Alteración y contaminación de los alimentos debido a prácticas de manipulación inadecuadas.</p>
+        <p class="parrafo">Peligros sanitarios asociados a prácticas de manipulación inadecuadas.</p>
+        <p class="parrafo">Métodos de conservación de los alimentos.</p>
+        <p class="parrafo">Alergias e intolerancias alimentarias. Procedimientos de eliminación de los alérgenos. Implicaciones.</p>
+        <p class="parrafo">Procedimientos de actuación frente alertas alimentarias.</p>
+        <p class="parrafo_2">d) Aplicación de sistemas de autocontrol:</p>
+        <p class="parrafo_2">Gestión de la calidad. Conceptos. Plan de calidad. Manual de calidad. Documentación.</p>
+        <p class="parrafo">Medidas de control relacionadas con los peligros sanitarios en la manipulación de los alimentos.</p>
+        <p class="parrafo">Pasos previos a los siete principios del sistema de autocontrol APPCC.</p>
+        <p class="parrafo">Los siete principios del sistema de autocontrol APPCC.</p>
+        <p class="parrafo">Trazabilidad. Seguridad alimentaria. Características, relación y procedimientos de aplicación.</p>
+        <p class="parrafo">Puntos críticos de control, límite crítico, medidas de control y medidas correctivas. Concepto y supuestos prácticos de aplicación.</p>
+        <p class="parrafo">Principales normas voluntarias en el sector alimentario (BRC, IFS, UNE-EN ISO 9001:2000, UNE-EN ISO 22000:2005 y otras). Análisis e interpretación.</p>
+        <p class="parrafo_2">e) Utilización eficiente de recursos:</p>
+        <p class="parrafo_2">Impacto ambiental provocado por el uso.</p>
+        <p class="parrafo">Concepto de las 3 R-s: Reducción, reutilización y reciclado.</p>
+        <p class="parrafo">Metodologías para la reducción del consumo de los recursos.</p>
+        <p class="parrafo">No conformidades y acciones relacionadas con el consumo de los recursos. Concepto y aplicaciones prácticas.</p>
+        <p class="parrafo_2">f) Recogida selectiva de residuos:</p>
+        <p class="parrafo_2">Legislación ambiental. Normativa europea, nacional y autonómica.</p>
+        <p class="parrafo">Descripción de los residuos generados y sus efectos ambientales.</p>
+        <p class="parrafo">Técnicas de recogida, clasificación y eliminación o vertido de residuos.</p>
+        <p class="parrafo">Parámetros para el control ambiental en los procesos de producción de los alimentos.</p>
+        <p class="parrafo">No conformidades y acciones correctivas relacionadas con la gestión de residuos. Concepto y aplicaciones prácticas.</p>
+        <p class="centro_cursiva">10. Módulo profesional: Formación y orientación laboral</p>
+        <p class="centro_redonda">Código: 0147</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico en Elaboración de productos alimenticios.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico en Elaboración de productos alimenticios.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del Técnico en Elaboración de productos alimenticios.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en empresas del sector</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la industria alimentaria según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico en Elaboración de productos alimenticios.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, tele trabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, Empleo y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social, afiliación, alta, baja y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la industria alimentaria.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="centro_cursiva">11. Módulo profesional: Empresa e iniciativa emprendedora</p>
+        <p class="centro_redonda">Código: 0148</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la elaboración de productos alimenticios (materiales, tecnología y organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad alimentaria en el ámbito local.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una pequeña y mediana empresa relacionada con la elaboración de productos alimenticios.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la elaboración de productos alimenticios.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la elaboración de productos alimenticios.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad alimentaria.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básica de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una pequeña y mediana empresa del sector de la elaboración de productos alimenticios.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una pequeña y mediana empresa del sector de la elaboración de productos alimenticios.</p>
+        <p class="parrafo">Relaciones de una pequeña y mediana empresa del sector de la elaboración de productos alimenticios con su entorno.</p>
+        <p class="parrafo">Relaciones de una pequeña y mediana empresa del sector de la elaboración de productos alimenticios con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social corporativa.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la elaboración de productos alimenticios.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una pequeña y mediana empresa relacionada con la elaboración de productos alimenticios.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una pequeña y mediana empresa relacionada con la elaboración de productos alimenticios.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para empresas del sector alimentario.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa alimentaria.</p>
+        <p class="centro_cursiva">12. Módulo profesional: Formación en Centros de Trabajo</p>
+        <p class="centro_redonda">Código: 0149</p>
+        <p class="parrafo">Contenidos</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector alimentario.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector alimentario.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros de la empresa.</p>
+        <p class="parrafo_2">c) Recepción y almacenamiento de las materias primas y auxiliares de producción:</p>
+        <p class="parrafo_2">Reconocimiento de los procedimientos, instrucciones y documentación desarrollados por la empresa para la recepción, almacenamiento y control de existencias.</p>
+        <p class="parrafo">Identificación y manejo de los equipos de traslado interno existentes en la empresa.</p>
+        <p class="parrafo">Verificación de la idoneidad del transporte externo de los suministros recibidos.</p>
+        <p class="parrafo">Comprobación de las cantidades y el estado de los envases y embalajes las materias primas y auxiliares a recepcionar.</p>
+        <p class="parrafo">Aplicación del procedimiento de la recogida selectiva de los materiales de envasado y embalaje establecido por la empresa.</p>
+        <p class="parrafo">Identificación y realización de los controles básicos y verificaciones de entrada desarrollados por la empresa.</p>
+        <p class="parrafo">Cumplimentación de los registros.</p>
+        <p class="parrafo">Interpretación de los resultados obtenidos en los controles básicos y verificaciones de entrada.</p>
+        <p class="parrafo">Requisitos establecidos por la empresa para la conservación y almacenamiento de los suministros recepcionados.</p>
+        <p class="parrafo">Operaciones de traslado y almacenamiento de las materias primas y auxiliares establecidas por la empresa.</p>
+        <p class="parrafo">Comprobación periódica del estado y caducidad de los suministros almacenados según lo establecido.</p>
+        <p class="parrafo">Realización del control de existencias y cumplimentación de los registros según las instrucciones recibidas.</p>
+        <p class="parrafo_2">d) Puesta a punto de los equipos de proceso:</p>
+        <p class="parrafo_2">Identificación de los equipos y servicios auxiliares en función del producto a elaborar.</p>
+        <p class="parrafo">Reconocimiento de las instrucciones de trabajo desarrolladas por la empresa.</p>
+        <p class="parrafo">Verificación de la limpieza de los equipos según las instrucciones y procedimientos establecidos.</p>
+        <p class="parrafo">Selección, montaje y ajuste de los dispositivos, accesorios y utillajes requeridos.</p>
+        <p class="parrafo">Realización del mantenimiento de primer nivel establecido por la empresa.</p>
+        <p class="parrafo">Adecuación de los parámetros de control según las especificaciones del proceso.</p>
+        <p class="parrafo">Adopción de medidas de prevención de riesgos laborales y de protección ambiental.</p>
+        <p class="parrafo_2">e) Elaboración de productos alimenticios:</p>
+        <p class="parrafo_2">Caracterización del producto a elaborar.</p>
+        <p class="parrafo">Reconocimiento del proceso productivo, su sistema de control y la secuencia de operaciones de elaboración según el producto a obtener.</p>
+        <p class="parrafo">Identificación de las materias primas y auxiliares de producción según la ficha de fabricación.</p>
+        <p class="parrafo">Identificación y aplicación de los parámetros de control establecidos por la empresa.</p>
+        <p class="parrafo">Cálculo y ajuste de cantidades de cada ingrediente según la ficha de fabricación.</p>
+        <p class="parrafo">Dosificación de ingredientes y aplicación de las operaciones de acondicionamiento, formulación y transformación según las instrucciones recibidas.</p>
+        <p class="parrafo">Tratamientos de conservación aplicados según la ficha de fabricación.</p>
+        <p class="parrafo">Realización de los controles básicos establecidos durante el proceso productivo.</p>
+        <p class="parrafo">Manejo de los sistemas de control del proceso.</p>
+        <p class="parrafo">Cumplimentación de los registros establecidos.</p>
+        <p class="parrafo">Corrección de las desviaciones del proceso o comunicación de las mismas según las instrucciones recibidas.</p>
+        <p class="parrafo">Realización de las operaciones de limpieza y mantenimiento de las máquinas, utillajes y accesorios según las instrucciones recibidas.</p>
+        <p class="parrafo">Adopción durante el proceso productivo de medidas de higiene, seguridad alimentaria, prevención de riesgos laborales y de protección ambiental.</p>
+        <p class="parrafo_2">f) Envasado, etiquetado, embalado, almacenamiento y expedición de productos:</p>
+        <p class="parrafo_2">Interpretación de los procedimientos e instrucciones desarrolladas por la empresa.</p>
+        <p class="parrafo">Selección y descripción de los envases y embalajes necesarios.</p>
+        <p class="parrafo">Identificación y aplicación de las operaciones de envasado y embalaje y de sus parámetros de control según las instrucciones recibidas.</p>
+        <p class="parrafo">Rótulos y etiquetas de los productos alimenticios a expedir.</p>
+        <p class="parrafo">Ubicación de los productos en almacén aplicando las condiciones de conservación establecidas.</p>
+        <p class="parrafo">Comprobación de las características y del estado del transporte externo establecido según las instrucciones recibidas.</p>
+        <p class="parrafo">Cumplimentación de la documentación y registros durante el envasado, etiquetado, embalado, almacenamiento y la expedición.</p>
+        <p class="parrafo">Actualización de las existencias en almacén de productos terminados.</p>
+        <p class="parrafo">Corrección de las desviaciones del proceso o comunicación de las mismas según las instrucciones recibidas.</p>
+        <p class="parrafo">Aplicación de las operaciones de limpieza y mantenimiento de los equipos según las instrucciones establecidas por la empresa.</p>
+        <p class="parrafo">Comprobación de la trazabilidad del producto durante todo el proceso productivo.</p>
+        <p class="parrafo">Técnicas publicitarias de promoción y comercialización de los productos alimenticios que la empresa utiliza.</p>
+        <p class="parrafo">Protocolos de resolución de quejas y reclamaciones establecidos por la empresa.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Medio: Elaboración de productos alimenticios</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0141 Materias primas en la industria alimentaria.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0142 Operaciones de acondicionado de materias primas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0143 Tratamientos de transformación y conservación.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">290</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0145 Procesos tecnológicos en la industria alimentaria.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0322 Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0144 Procesado de productos alimenticios s.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">295</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">13</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0146 Venta y comercialización de productos alimen-tarios (1) (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">65</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0116 Principios de mantenimiento electromecánico (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0030 Operaciones y control de almacén en la industria alimentaria (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">65</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0031 Seguridad e higiene en la manipulación de alimentos (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">65</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0148 Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0149 Formación en Centros de Trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo ............................</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1) Módulos profesionales soporte.</p>
+        <p class="cita">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Espacios y Equipamientos mínimos</h5>
+        <p class="centro_cursiva">Espacios</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Planta de elaboración de productos alimenticios</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">180</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Almacén</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">20</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de análisis de alimentos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+      </tr>
+    </table>
+        <p class="centro_cursiva">Equipamientos</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>PCs instalados en red. <br/>Cañón de proyección. <br/>Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Planta de elaboración de productos alimenticios.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicios auxiliares de agua, energía eléctrica y aire comprimido. <br/>Suelos, paredes, techos, protección de ventanas y desagües según la normativa técnico-sanitaria vigente. <br/>Mesas de trabajo y fregaderos de acero inoxidable. <br/>Armarios y estanterías de acero inoxidable. <br/>Balanzas de precisión y báscula. <br/>Instrumentos de medida para controles básicos. <br/>Utillaje variado, de acero inoxidable, para cocina. <br/>Gavetas y recipientes de plástico. <br/>Tablas de corte. <br/>Equipos de selección, limpieza y acondicionado de materias primas vegetales y animales. <br/>Equipos para la reducción de tamaño. <br/>Equipos para la distribución homogénea de componentes. <br/>Equipos para la cocción, extracción y destilación. <br/>Equipos para la reducción del contenido de agua. <br/>Equipo de filtración esterilizante. <br/>Intercambiadores de frío y de calor. <br/>Horno por calor seco y/ o húmedo. <br/>Equipos para la separación de componentes. <br/>Cámara de refrigeración y de congelación. <br/>Carros de acero inoxidable. <br/>Moldes y recipientes. <br/>Equipos para el envasado. <br/>Equipos para el embalaje. <br/>Equipos para el etiquetado y rotulado. <br/>Equipos de protección individual. <br/>Equipos para el transporte interno. <br/>Equipos de limpieza de instalaciones y máquinas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Almacén.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Suministro de energía eléctrica. <br/>Estanterías de acero inoxidable. <br/>Carretilla. <br/>Cámaras de refrigeración y de congelación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de análisis de ali-mentos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Material básico de laboratorio para análisis físico-químico y microbiológico. <br/>Autoclave. <br/>Espectrofotómetro UV/vis. <br/>Centrífuga. <br/>pH-metro. <br/>Nefelómetro. <br/>Estufas de cultivo. <br/>Destiladores y desionizadores de agua. <br/>Baño térmico con refrigeración. <br/>Baño maría. <br/>Baño de ultrasonidos. <br/>Placas calefactoras con agitación. <br/>Refractómetros. <br/>Estufa y desecador de infrarrojos para la determinación de humedad. <br/>Calibres. <br/>Desecadores. <br/>Horno mufla. <br/>Rotavapor. <br/>Equipo para la determinación de proteínas, grasas. <br/>Equipo para determinación de acidez, del grado alcohólico. <br/>Equipo semiautomático para determinar anhídrido sulfuroso por medición del potencial redox. <br/>Campana de gases.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 13/07/2010</li>
+  <li>Fecha de publicación: 26/07/2010</li>
+  <li>Fecha de entrada en vigor: 27/07/2010</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 452/2010, de 16 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2010-8069">BOE-A-2010-8069</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Industria agraria</li>
+  <li>Producción alimentaria</li>
+  <li>Productos alimenticios</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

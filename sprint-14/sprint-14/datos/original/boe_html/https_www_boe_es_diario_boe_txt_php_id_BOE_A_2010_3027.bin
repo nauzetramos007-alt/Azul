@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2010-3027 Orden EDU/391/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Instalaciones de Telecomunicaciones." />
+    <title>BOE-A-2010-3027 Orden EDU/391/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Instalaciones de Telecomunicaciones.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-3027"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-3027" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#date_document" content="2010-01-20" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#number" content="edu391" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3140"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6854"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-3027" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2010-01-20" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#number" content="edu391" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3140"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3142"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6854"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/391/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Instalaciones de Telecomunicaciones." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2010-02-25" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu391/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2010-3027" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2010-3027" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2010-3027" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2010-3027" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2010-3027" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2010-3027" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2010-3027" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2010-3027</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-3026"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-3028"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2010-3027</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/391/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Instalaciones de Telecomunicaciones.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 49, de 25 de febrero de 2010, páginas 18175 a 18204 (30 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2010-3027</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2010/01/20/edu391" title="Permalink ELI">https://www.boe.es/eli/es/o/2010/01/20/edu391</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2010/02/25/pdfs/BOE-A-2010-3027.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2010-3027" href="/diario_boe/epub.php?id=BOE-A-2010-3027">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2010-3027">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1632/2009, de 30 de octubre, establece el título de Técnico en Instalaciones de Telecomunicaciones y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1632/2009, de 30 de octubre ha fijado el perfil profesional del título de Técnico en Instalaciones de Telecomunicaciones, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Instalaciones de Telecomunicaciones, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico en Instalaciones de Telecomunicaciones.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo_2">Por todo lo anterior, en su virtud, dispongo</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Instalaciones de Telecomunicaciones establecido en el Real Decreto 1632/2009, de 30 de octubre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Instalaciones de Telecomunicaciones establecido en el Real Decreto 1632/2009, de 30 de octubre, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico en Instalaciones de Telecomunicaciones referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico en Instalaciones de Telecomunicaciones referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, y señalados como tales en el Anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo III de esta Orden.</p>
+        <h5 class="articulo">Artículo 6. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 1632/2009, de 30 de octubre, por el que se establece el título de Técnico en Instalaciones de Telecomunicaciones.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 3 del Real Decreto 1632/2009, de 30 de octubre, por el que se establece el título de Técnico en Instalaciones de Telecomunicaciones, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 1632/2009, de 30 de octubre citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por el interesado, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por el interesado. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de trabajadores por cuenta propia, declaración del interesado de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 7. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 8. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2010-2011 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <p class="parrafo">2. En el curso 2011-2012 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 20 de enero de 2010.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="centro_redonda">1. Módulo Profesional: Infraestructuras comunes de telecomunicación en viviendas y edificios</p>
+        <p class="centro_redonda">Código: 0237</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de los elementos de infraestructuras de telecomunicaciones:</p>
+        <p class="parrafo_2">Normativa sobre infraestructuras comunes para servicios de telecomunicación en edificios (ICT).</p>
+        <p class="parrafo">Instalaciones de ICT. Recintos y registros. Canalizaciones y redes.</p>
+        <p class="parrafo">Antenas y líneas de transmisión. Antenas de radio. Antenas de TV. Tipos y elementos.</p>
+        <p class="parrafo">Telefonía interior e intercomunicación.</p>
+        <p class="parrafo">Sistemas de telefonía: conceptos y ámbito de aplicación.</p>
+        <p class="parrafo">Centrales telefónicas: tipología, características y jerarquías.</p>
+        <p class="parrafo">Simbología en las instalaciones de ICT.</p>
+        <p class="parrafo">Sistemas de interfonía y videoportería: conceptos básicos y ámbito de aplicación.</p>
+        <p class="parrafo">Control de accesos y seguridad.</p>
+        <p class="parrafo">Redes digitales y tecnologías emergentes.</p>
+        <p class="parrafo_2">b) Configuración de pequeñas instalaciones de infraestructuras de telecomunicaciones en edificios:</p>
+        <p class="parrafo_2">Normativa sobre Infraestructuras comunes para servicios de telecomunicación en edificios (ICT).</p>
+        <p class="parrafo">Configuración de las instalaciones de antenas. Parábolas, mástiles, torres y accesorios de montaje. Equipo de cabecera. Elementos para la distribución.</p>
+        <p class="parrafo">Redes: cables, fibra óptica y elementos de interconexión.</p>
+        <p class="parrafo">Instalaciones de antena de TV y radio individuales y en ICT. Elementos y partes. Tipología. Características.</p>
+        <p class="parrafo">Simbología en las instalaciones de antenas.</p>
+        <p class="parrafo">Configuración de instalaciones de telefonía e intercomunicación.</p>
+        <p class="parrafo">Equipos y elementos.</p>
+        <p class="parrafo">Medios de transmisión: cables, fibra óptica y elementos de interconexión en instalaciones de telefonía e intercomunicación.</p>
+        <p class="parrafo">Simbología en las instalaciones de telefonía e intercomunicación.</p>
+        <p class="parrafo_2">c) Montaje de instalaciones de infraestructuras de telecomunicaciones en edificios:</p>
+        <p class="parrafo_2">Documentación y planos de instalaciones de ICT.</p>
+        <p class="parrafo">Montaje de instalaciones de antenas. Técnicas específicas de montaje. Herramientas y útiles para el montaje.</p>
+        <p class="parrafo">Normas de seguridad personal y de los equipos.</p>
+        <p class="parrafo">Montaje de instalaciones de telefonía e intercomunicación. Técnicas específicas de montaje. Herramientas y útiles para el montaje.</p>
+        <p class="parrafo">Normas de seguridad personal y de los equipos.</p>
+        <p class="parrafo">Calidad en el montaje de instalaciones de ICT.</p>
+        <p class="parrafo_2">d) Verificación, ajuste y medida de los elementos y parámetros de las instalaciones de infraestructuras de telecomunicaciones:</p>
+        <p class="parrafo_2">Instrumentos y procedimientos de medida en instalaciones de ICT.</p>
+        <p class="parrafo">Parámetros de funcionamiento en las instalaciones de ICT. Ajustes y puesta a punto.</p>
+        <p class="parrafo">Puesta en servicio de la instalación de ICT.</p>
+        <p class="parrafo_2">e) Localización de averías y disfunciones en equipos e instalaciones de infraestructuras de telecomunicaciones:</p>
+        <p class="parrafo_2">Averías típicas en instalaciones de ICT.</p>
+        <p class="parrafo">Criterios y puntos de revisión.</p>
+        <p class="parrafo">Operaciones programadas.</p>
+        <p class="parrafo">Equipos y medios. Instrumentos de medida.</p>
+        <p class="parrafo">Diagnóstico y localización de averías.</p>
+        <p class="parrafo">Normativa de seguridad. Equipos y elementos. Medidas de protección, señalización y seguridad.</p>
+        <p class="parrafo_2">f) Reparación de instalaciones de infraestructuras de telecomunicaciones en edificios:</p>
+        <p class="parrafo_2">Herramientas y útiles para reparación y mantenimiento de ICT.</p>
+        <p class="parrafo">Reparación de averías.</p>
+        <p class="parrafo">Calidad.</p>
+        <p class="parrafo_2">g) Seguridad, prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo">Normas de seguridad en el montaje de instalaciones de ICT.</p>
+        <p class="parrafo">Medios y equipos de seguridad en el montaje de instalaciones de ICT.</p>
+        <p class="centro_redonda">2. Módulo Profesional: Instalaciones domóticas</p>
+        <p class="centro_redonda">Código: 0238</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Instalaciones domóticas, áreas de utilización:</p>
+        <p class="parrafo_2">Sistemas domóticos aplicados a las viviendas.</p>
+        <p class="parrafo">Transducción de las principales magnitudes físicas (temperatura, presión y velocidad e iluminación, entre otras).</p>
+        <p class="parrafo">Áreas de aplicación de las instalaciones domésticas.</p>
+        <p class="parrafo">Elementos fundamentales de una instalación domótica: sensores, actuadores, dispositivos de control y elementos auxiliares.</p>
+        <p class="parrafo_2">b) Sistemas técnicos aplicados en la automatización de viviendas:</p>
+        <p class="parrafo_2">Sistemas de automatización con autómata programable.</p>
+        <p class="parrafo">Sistemas con cableado específico bus de campo.</p>
+        <p class="parrafo">Sistemas por corrientes portadoras.</p>
+        <p class="parrafo">Sistemas inalámbricos.</p>
+        <p class="parrafo_2">c) Montaje de instalaciones electrotécnicas automatizadas de viviendas:</p>
+        <p class="parrafo">Planos y esquemas eléctricos normalizados. Tipología.</p>
+        <p class="parrafo">Emplazamiento y montaje de los elementos de las instalaciones domóticas en viviendas según el área de aplicación.</p>
+        <p class="parrafo">Preinstalación de sistemas automáticos: canalizaciones, tubos, cajas y estructura, entre otros.</p>
+        <p class="parrafo">Ejecución del montaje: cableado, conexionado de dispositivos, instalación de dispositivos, configuración de sensores y actuadores.</p>
+        <p class="parrafo">Programación y configuración de elementos.</p>
+        <p class="parrafo_2">d) Montaje y configuración de las áreas de control en viviendas:</p>
+        <p class="parrafo_2">Instalaciones con distintas áreas de control.</p>
+        <p class="parrafo">Coordinación entre sistemas distintos.</p>
+        <p class="parrafo">Cableados específicos y comunes en las instalaciones de viviendas domóticas.</p>
+        <p class="parrafo">Programación y puesta en servicios de áreas de control en viviendas.</p>
+        <p class="parrafo">Planificación de las áreas de control de una vivienda domótica.</p>
+        <p class="parrafo">e) Mantenimiento de instalaciones electrotécnicas automatizadas de viviendas:</p>
+        <p class="parrafo">Instrumentos de medida específicos en los sistemas domóticos.</p>
+        <p class="parrafo">Ajustes de elementos de control.</p>
+        <p class="parrafo">Mantenimientos correctivo y preventivo en las instalaciones domóticas.</p>
+        <p class="parrafo">Mantenimiento de áreas en sistemas domóticos.</p>
+        <p class="parrafo">Mantenimiento de sistemas en instalaciones domóticas.</p>
+        <p class="parrafo">Medios y equipos de seguridad.</p>
+        <p class="parrafo_2">f) Averías en las instalaciones electrotécnicas automatizadas de viviendas:</p>
+        <p class="parrafo_2">Averías tipo en las instalaciones automatizadas: síntomas y efectos.</p>
+        <p class="parrafo">Diagnóstico de averías: pruebas, medidas, procedimientos y elementos de seguridad.</p>
+        <p class="parrafo">Reparación de averías en instalaciones domóticas.</p>
+        <p class="parrafo">Reposición de mecanismos y receptores de sistemas domóticos.</p>
+        <p class="parrafo">Informes de incidencias en las instalaciones domóticas.</p>
+        <p class="parrafo_2">g) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de montaje y mantenimiento.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="centro_redonda">3. Módulo Profesional: Electrónica aplicada</p>
+        <p class="centro_redonda">Código: 0359</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Cálculos y medidas en corriente continua (CC):</p>
+        <p class="parrafo_2">Generación y consumo de electricidad.</p>
+        <p class="parrafo">Efectos de la electricidad.</p>
+        <p class="parrafo">Aislantes, conductores y semiconductores.</p>
+        <p class="parrafo">Cargas eléctricas.</p>
+        <p class="parrafo">Circuito eléctrico.</p>
+        <p class="parrafo">Movimiento de cargas.</p>
+        <p class="parrafo">Intensidad de corriente.</p>
+        <p class="parrafo">Mantenimiento de la corriente: d.d.p.</p>
+        <p class="parrafo">Generadores: f.e.m.</p>
+        <p class="parrafo">Sentido real y convencional de la corriente.</p>
+        <p class="parrafo">Tipos de corriente.</p>
+        <p class="parrafo">Sistema Internacional de unidades.</p>
+        <p class="parrafo">Unidades de intensidad y tensión eléctricas.</p>
+        <p class="parrafo">Simbología.</p>
+        <p class="parrafo">Instrumentos para la medida de la corriente y la tensión.</p>
+        <p class="parrafo">Resistencia: Tipos y características.</p>
+        <p class="parrafo">Ley de Ohm. Resistencia de un conductor. Resistencia interna de un generador. Unidades de resistencia y resistividad.</p>
+        <p class="parrafo">Potencia eléctrica.</p>
+        <p class="parrafo">Energía eléctrica.</p>
+        <p class="parrafo">Rendimiento.</p>
+        <p class="parrafo">Efecto químico de la electricidad.</p>
+        <p class="parrafo">Electrolisis.</p>
+        <p class="parrafo">Pilas. Acumuladores.</p>
+        <p class="parrafo">Efecto térmico de la electricidad.</p>
+        <p class="parrafo">Ley de Joule. Aplicaciones e inconvenientes.</p>
+        <p class="parrafo">Lámparas de incandescencia. Otros tipos de lámparas.</p>
+        <p class="parrafo">Medidas de resistencia.</p>
+        <p class="parrafo">Ley de Ohm generalizada para circuitos de CC.</p>
+        <p class="parrafo">Asociación de resistencias. Asociación de generadores. Circuitos con asociaciones serie-paralelo. Resolución de circuitos.</p>
+        <p class="parrafo">Medidas de tensión e intensidad en circuitos de CC.</p>
+        <p class="parrafo">Materiales aislantes.</p>
+        <p class="parrafo">Rigidez dieléctrica.</p>
+        <p class="parrafo">Características y funcionamiento de un condensador. Capacidad. Carga y descarga de un condensador. Asociación de condensadores. Medidas de capacidad.</p>
+        <p class="parrafo_2">b) Reconocimiento de los principios básicos del electromagnetismo:</p>
+        <p class="parrafo_2">Magnetismo.</p>
+        <p class="parrafo">Campo magnético producido por un imán.</p>
+        <p class="parrafo">Campo magnético creado por una corriente eléctrica.</p>
+        <p class="parrafo">Materiales magnéticos.</p>
+        <p class="parrafo">Magnitudes magnéticas.</p>
+        <p class="parrafo">Curvas de magnetización.</p>
+        <p class="parrafo">Histéresis magnética.</p>
+        <p class="parrafo">Interacciones entre campos magnéticos y corrientes eléctricas.</p>
+        <p class="parrafo">Fuerzas sobre corrientes situadas en el interior de campos magnéticos.</p>
+        <p class="parrafo">Definición de amperio.</p>
+        <p class="parrafo">Fuerzas electromotrices inducidas.</p>
+        <p class="parrafo">Experiencias de Faraday.</p>
+        <p class="parrafo">Ley de Faraday.</p>
+        <p class="parrafo">Sentido de la fuerza electromotriz inducida: ley de Lenz.</p>
+        <p class="parrafo">Fuerzas electromotrices autoinducidas.</p>
+        <p class="parrafo">Compatibilidad electromagnética: inmunidad y emisividad.</p>
+        <p class="parrafo_2">c) Cálculos y medidas en corriente alterna (CA):</p>
+        <p class="parrafo_2">Tipos de corrientes alternas.</p>
+        <p class="parrafo">Ventajas frente a la CC.</p>
+        <p class="parrafo">Generación de corrientes alternas.</p>
+        <p class="parrafo">Valores característicos.</p>
+        <p class="parrafo">Comportamiento de los receptores elementales (resistencia, bobina pura, condensador) en CA monofásica.</p>
+        <p class="parrafo">Potencia en CA monofásica.</p>
+        <p class="parrafo">Factor de potencia.</p>
+        <p class="parrafo">Resonancia.</p>
+        <p class="parrafo">Resolución de circuitos de CA monofásica.</p>
+        <p class="parrafo">Cálculos en instalaciones monofásicas.</p>
+        <p class="parrafo">Medidas de tensión, intensidad y potencia en circuitos monofásicos.</p>
+        <p class="parrafo">Medidas de frecuencia y factor de potencia.</p>
+        <p class="parrafo">Armónicos: causas y efectos.</p>
+        <p class="parrafo">Filtrado de armónicos.</p>
+        <p class="parrafo_2">d) Montaje de circuitos analógicos básicos:</p>
+        <p class="parrafo_2">Ventajas frente a los sistemas monofásicos.</p>
+        <p class="parrafo">Conexión de receptores trifásicos.</p>
+        <p class="parrafo">Potencia en sistemas trifásicos.</p>
+        <p class="parrafo">Corrección del factor de potencia de una instalación.</p>
+        <p class="parrafo">Medidas de tensiones e intensidades en sistemas trifásicos.</p>
+        <p class="parrafo">Medidas de potencia activa en sistemas trifásicos.</p>
+        <p class="parrafo">Medidas de energía en sistemas trifásicos.</p>
+        <p class="parrafo_2">e) Caracterización de fuentes de alimentación:</p>
+        <p class="parrafo_2">Fuentes lineales. Aplicaciones de fuentes de alimentación.</p>
+        <p class="parrafo">Transformador. Transformador monofásico. Transformador trifásico. Conexionado. Utilidades eléctricas y electrónicas. Cálculo y conexionado.</p>
+        <p class="parrafo">Rectificador. Tipos de rectificación. Rectificación a media onda y onda completa. Puente de Graez. Cálculo de rectificadores.</p>
+        <p class="parrafo">Filtrado. Utilización del filtrado en circuitos electrónicos. Tipos de filtrado. Cálculo y dimensionamiento.</p>
+        <p class="parrafo">Regulación. Tipos de reguladores. Cálculo y dimensionamiento. Características especiales.</p>
+        <p class="parrafo">Fuentes conmutadas. Características. Fundamentos. Bloques funcionales.</p>
+        <p class="parrafo">Medidas y visualización de señales.</p>
+        <p class="parrafo_2">f) Montaje de circuitos con amplificadores operacionales:</p>
+        <p class="parrafo_2">Tipologías. Uso y aplicación.</p>
+        <p class="parrafo">Características fundamentales. Conexionado y esquemas.</p>
+        <p class="parrafo">Montaje y simulación de circuitos básicos. Aplicaciones básicas de circuitos operacionales. Circuitos de aplicación en telecomunicaciones de circuitos operacionales.</p>
+        <p class="parrafo_2">g) Montaje de circuitos digitales:</p>
+        <p class="parrafo_2">Introducción a las técnicas digitales: sistemas de numeración. Codificación, entre otros.</p>
+        <p class="parrafo">Puertas lógicas: tipos. Puestas AND, OR, entre otros.</p>
+        <p class="parrafo">Circuitos combinacionales: tipologías. Aplicaciones básicas</p>
+        <p class="parrafo">Circuitos secuenciales: tipologías. Aplicaciones básicas.</p>
+        <p class="parrafo">Circuitos convertidores digital-analógicos (D/A). Aplicaciones básicas. Aplicaciones en telecomunicaciones.</p>
+        <p class="parrafo">Montaje y simulación de circuitos básicos. Precauciones con circuitos digitales. Tecnologías de implementación de circuitos (MOS y FET, entre otros).</p>
+        <p class="parrafo_2">h) Aplicación de circuitos microprogramables:</p>
+        <p class="parrafo_2">Estructura de microprocesadores y microcontroladores. Diagramas de bloque de microprocesadores.</p>
+        <p class="parrafo">Lógica asociada. Lenguajes de programación (código máquina).</p>
+        <p class="parrafo">Memorias. Tipos de memorias. Aplicación en circuitería con microprocesadores. Tecnologías de implementación.</p>
+        <p class="parrafo">Periféricos. Tipos y aplicaciones de periféricos. Implementación de periféricos en placas integradas.</p>
+        <p class="parrafo">Esquemas de bloques de aplicaciones.</p>
+        <p class="parrafo">Organigramas de aplicaciones.</p>
+        <p class="parrafo">Carga de programas. Ejecución. Evaluación del funcionamiento. Programas de programación.</p>
+        <p class="centro_redonda">4. Módulo Profesional: Equipos microinformáticos</p>
+        <p class="centro_redonda">Código: 0360</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Montaje y configuración de equipos microinformáticos:</p>
+        <p class="parrafo">Bloques funcionales de un sistema microinformático.</p>
+        <p class="parrafo">La placa base y el microprocesador. Formatos de placa base.</p>
+        <p class="parrafo">Características de los microprocesadores.</p>
+        <p class="parrafo">Control de temperaturas en un sistema microinformático.</p>
+        <p class="parrafo">Zócalos de memoria.</p>
+        <p class="parrafo">Dispositivos integrados en placa. El programa de configuración de la placa base. Conectores E/S.</p>
+        <p class="parrafo">Componentes de equipos microinformáticos. El chasis. La fuente de alimentación. La memoria RAM. Discos fijos. Unidades ópticas de lectura/grabación. Soportes de memoria auxiliar. El adaptador gráfico y el monitor. Tarjetas de TV y capturadoras de video. Adaptadores de red.</p>
+        <p class="parrafo">Controladores de dispositivos.</p>
+        <p class="parrafo">Ensamblado de equipos microinformáticos. Secuencia de montaje de un ordenador. Herramientas y útiles. Precauciones y advertencias de seguridad.</p>
+        <p class="parrafo">Instalación de la fuente de alimentación.</p>
+        <p class="parrafo">Montaje del procesador. Refrigerado del procesador.</p>
+        <p class="parrafo">Fijación de los módulos de memoria RAM.</p>
+        <p class="parrafo">Fijación y conexión de las unidades de disco fijo y unidades de lectura/escritura.</p>
+        <p class="parrafo">Fijación y conexión de las unidades de lectura/grabación en soportes de memoria auxiliar.</p>
+        <p class="parrafo">Fijación y conexión del resto de adaptadores y componentes.</p>
+        <p class="parrafo">Utilidades de chequeo y diagnóstico. Medición de parámetros eléctricos.</p>
+        <p class="parrafo">Sistemas de alimentación ininterrumpida.</p>
+        <p class="parrafo_2">b) Instalación de sistemas operativos:</p>
+        <p class="parrafo_2">Concepto de sistema operativo.</p>
+        <p class="parrafo">Elementos y estructura del sistema operativo.</p>
+        <p class="parrafo">Funciones del sistema operativo. Recursos.</p>
+        <p class="parrafo">Utilización del sistema operativo: modo comando, modo gráfico.</p>
+        <p class="parrafo">Sistemas operativos actuales.</p>
+        <p class="parrafo">Instalación de sistemas operativos libres y propietarios.</p>
+        <p class="parrafo">Sistemas operativos libres. Elementos y estructura del sistema operativo.</p>
+        <p class="parrafo">Funciones del sistema operativo. Recursos.</p>
+        <p class="parrafo">Utilización del sistema operativo: modo orden, modo gráfico.</p>
+        <p class="parrafo">Sistemas operativos actuales.</p>
+        <p class="parrafo">Requisitos técnicos del sistema operativo.</p>
+        <p class="parrafo">Planificación de la instalación: particiones, sistema de archivos.</p>
+        <p class="parrafo">Selección de aplicaciones básicas a instalar.</p>
+        <p class="parrafo">Parámetros básicos de la instalación.</p>
+        <p class="parrafo">Realización de tareas básicas sobre sistemas operativos libres y propietarios.</p>
+        <p class="parrafo">Arranque y parada del sistema. Sesiones.</p>
+        <p class="parrafo">Interfaces de usuario: tipos, propiedades y usos.</p>
+        <p class="parrafo">Configuración de las preferencias de escritorio.</p>
+        <p class="parrafo">Estructura del árbol de directorios.</p>
+        <p class="parrafo">Compresión/descompresión.</p>
+        <p class="parrafo">Actualización del sistema operativo.</p>
+        <p class="parrafo">Agregar/eliminar/actualizar software del sistema operativo.</p>
+        <p class="parrafo">c) Configuración de los sistemas operativos.</p>
+        <p class="parrafo">Gestión de perfiles de usuarios y grupos locales. Contraseñas.</p>
+        <p class="parrafo">Gestión del sistema de archivos.</p>
+        <p class="parrafo">Gestión de los procesos del sistema y de usuario.</p>
+        <p class="parrafo">Rendimiento del sistema. Seguimiento de la actividad del sistema.</p>
+        <p class="parrafo">Activación y desactivación de servicios. Compartición de recursos.</p>
+        <p class="parrafo">Base de datos de configuración y comportamiento del sistema operativo, hardware instalado y aplicaciones.</p>
+        <p class="parrafo">Instalación de aplicaciones software (antivirus y herramientas de optimización, entre otras).</p>
+        <p class="parrafo">Utilidades para la creación de imágenes de partición/disco. Restauración de imágenes.</p>
+        <p class="parrafo">d) Instalación de periféricos.</p>
+        <p class="parrafo">Impresoras: tipos, especificaciones y funcionamiento.</p>
+        <p class="parrafo">Periféricos de captura y digitalización de imágenes.</p>
+        <p class="parrafo">Otros periféricos multimedia: sonido, imagen. etc.</p>
+        <p class="parrafo">Periféricos de entrada.</p>
+        <p class="parrafo">Periféricos de uso industrial.</p>
+        <p class="parrafo">Mantenimiento básico de los diferentes periféricos.</p>
+        <p class="parrafo_2">e) Manejo de herramientas informáticas:</p>
+        <p class="parrafo_2">Tratamiento y procesado de texto.</p>
+        <p class="parrafo">Creación de bases de datos.</p>
+        <p class="parrafo">Creación de presentaciones.</p>
+        <p class="parrafo">Gestores de correo electrónico y navegadores web.</p>
+        <p class="parrafo">Otras aplicaciones.</p>
+        <p class="parrafo">Manejo de las utilidades de Internet. Páginas Web. Correo electrónico.</p>
+        <p class="parrafo">Telefonía y videoconferencia. Otras aplicaciones.</p>
+        <p class="parrafo_2">f) Mantenimiento de equipos microinformáticos.</p>
+        <p class="parrafo_2">Técnicas de mantenimiento preventivo.</p>
+        <p class="parrafo">Detección de averías en un equipo microinformático.</p>
+        <p class="parrafo">Señales de aviso, luminosas y acústicas.</p>
+        <p class="parrafo">Fallos comunes.</p>
+        <p class="parrafo">Ampliaciones de hardware.</p>
+        <p class="parrafo">Incompatibilidades.</p>
+        <p class="parrafo_2">g) Cumplimiento de las normas de prevención de riesgos laborales y protección ambiental.</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de montaje y mantenimiento.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="centro_redonda">5. Módulo Profesional: Infraestructuras de redes de datos y sistemas de telefonía</p>
+        <p class="centro_redonda">Código: 0361</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Equipos y elementos componentes de las infraestructuras de redes de datos de área local:</p>
+        <p class="parrafo_2">Tipos de redes.</p>
+        <p class="parrafo">Topología física y lógica.</p>
+        <p class="parrafo">Configuraciones de redes de datos.</p>
+        <p class="parrafo">Técnicas de transmisión (Banda base. Banda ancha).</p>
+        <p class="parrafo">Tipos de Redes Locales («Ethernet» y »Fast Ethernet», entre otros).</p>
+        <p class="parrafo">Redes locales inalámbricas y VSAT. Características funcionales.</p>
+        <p class="parrafo">Cableado estructurado. Subsistemas de acceso, vertical y horizontal. Categorías y clases de un sistema de cableado estructurado.</p>
+        <p class="parrafo">Tipos de cables (par trenzado, fibra óptica, entre otros). Conectores.</p>
+        <p class="parrafo">Armarios. Tipos y especificaciones.</p>
+        <p class="parrafo">Equipos y elementos de distribución («switch» y router, entre otros).</p>
+        <p class="parrafo">Paneles de distribución.</p>
+        <p class="parrafo">Tomas de usuario.</p>
+        <p class="parrafo_2">b) Canalización y cableado de instalaciones telefónicas con centralitas y redes de datos:</p>
+        <p class="parrafo_2">Recomendaciones para la elaboración de croquis.</p>
+        <p class="parrafo">Conceptos básicos de vistas normalizadas.</p>
+        <p class="parrafo">Simbología normalizada del sector.</p>
+        <p class="parrafo">Interpretación de planos y esquemas.</p>
+        <p class="parrafo">Plano de situación y emplazamiento. Planta general de la instalación con ubicación de recintos, armarios y tomas. Planta general de canalizaciones. Planos de detalle.</p>
+        <p class="parrafo">Distribución de equipos en armarios y recintos.</p>
+        <p class="parrafo">Instalación de cableado vertical. Instalación de cableado horizontal.</p>
+        <p class="parrafo">Situación de tomas de usuario.</p>
+        <p class="parrafo">Cableado de campus.</p>
+        <p class="parrafo">Esquemas.</p>
+        <p class="parrafo">Mapa físico de la red local.</p>
+        <p class="parrafo">Esquemas de conexionado. Esquemas eléctricos.</p>
+        <p class="parrafo">Software para diseño de redes de datos.</p>
+        <p class="parrafo">Mediciones.</p>
+        <p class="parrafo">Cuadros de precios.</p>
+        <p class="parrafo">Software de cálculo de presupuestos.</p>
+        <p class="parrafo">Herramientas y útiles de montaje.</p>
+        <p class="parrafo">Conformado y montaje de canalizaciones, tubos y accesorios.</p>
+        <p class="parrafo">Tendido de cables de datos.</p>
+        <p class="parrafo">Protección del cable en el tendido.</p>
+        <p class="parrafo">Características. Radio de curvatura y esfuerzos.</p>
+        <p class="parrafo">Agrupaciones. Bridas de fijación.</p>
+        <p class="parrafo">Separación: distancia entre cables eléctricos y de datos.</p>
+        <p class="parrafo">Conexión a tierra de la pantalla.</p>
+        <p class="parrafo">Montaje y conexionado de tomas de usuario.</p>
+        <p class="parrafo">Etiquetado y marcado.</p>
+        <p class="parrafo">Elaboración de informes técnicos.</p>
+        <p class="parrafo_2">c) Instalación de infraestructuras de redes de datos cableadas.</p>
+        <p class="parrafo_2">Herramientas y útiles de montaje.</p>
+        <p class="parrafo">Configuración del armario. Criterios de distribución del espacio. Técnicas mecánicas de montaje del armario y equipos. Estructura del armario. Bandejas. Paneles de conexión.</p>
+        <p class="parrafo">Suministro eléctrico.</p>
+        <p class="parrafo">Conexión a la red eléctrica: protecciones. Conexión a tierra del armario.</p>
+        <p class="parrafo">Comprobaciones y ajustes.</p>
+        <p class="parrafo">Ventilación del armario: rejillas, ventilador.</p>
+        <p class="parrafo">Elaboración de informes técnicos.</p>
+        <p class="parrafo">Herramientas y útiles de montajes generales y específicos para par trenzado y fibra óptica.</p>
+        <p class="parrafo">Preparación del cable.</p>
+        <p class="parrafo">Código de colores.</p>
+        <p class="parrafo">Pelado.</p>
+        <p class="parrafo">Colocación en bandeja y sujeción con bridas.</p>
+        <p class="parrafo">Conexión de conectores según tipo de cable (par trenzado y fibra, entre otros). Elementos normalizados y utensilios. Por desplazamiento de aislante (IDC). Latiguillos.</p>
+        <p class="parrafo">Técnicas de conexionado. Paneles de conexión.</p>
+        <p class="parrafo">Panel de telefonía. Señalización y etiquetado.</p>
+        <p class="parrafo">Punto de transición.</p>
+        <p class="parrafo">Filtros de adaptación de impedancias. Comprobaciones y ajustes.</p>
+        <p class="parrafo">Certificación de una infraestructura de red local.</p>
+        <p class="parrafo">Elaboración de informes técnicos.</p>
+        <p class="parrafo_2">d) Instalación de redes inalámbricas y VSAT.</p>
+        <p class="parrafo_2">Técnicas de transmisión (Infrarrojos, VSAT, Microondas, Radio, Láser, entre otros).</p>
+        <p class="parrafo">Redes VSAT. Características. Equipos.</p>
+        <p class="parrafo">Redes locales inalámbricas (WLAN y «Bluetooth», entre otras). Características.</p>
+        <p class="parrafo">Puntos de acceso inalámbricos.</p>
+        <p class="parrafo">Técnicas de montaje e instalación de antenas y equipos inalámbricos.</p>
+        <p class="parrafo">Proceso de orientación de antenas.</p>
+        <p class="parrafo">Software de monitorización y análisis de redes inalámbricas.</p>
+        <p class="parrafo">Elaboración de informes técnicos.</p>
+        <p class="parrafo_2">e) Caracterización de centrales telefónicas PBX.</p>
+        <p class="parrafo_2">Telefonía. Estructura física de la red telefónica. Red telefónica básica (RTB), red digital de servicios integrados (RDSI), ADSL, telefonía sobre IP (VoIP), sistemas DECT y enlaces GSM.</p>
+        <p class="parrafo">Bloques funcionales: sistema de control, unidad de conmutación, sistema de conexión y puertos de enlace, entre otros.</p>
+        <p class="parrafo">Tipos y características de centralitas telefónicas.</p>
+        <p class="parrafo">Interfaces de conexión con redes públicas.</p>
+        <p class="parrafo">Esquemas y conexionado de centralitas.</p>
+        <p class="parrafo">Servicios integrados: distribución automática de llamadas, conexión con ordenadores, integración de voz y datos e interconexión de centrales por VoIP, entre otros.</p>
+        <p class="parrafo">Servicios asociados: mensajería, megafonía y grabación, entre otros.</p>
+        <p class="parrafo_2">f) Configuración de pequeños sistemas de telefonía.</p>
+        <p class="parrafo_2">Selección de centralitas.</p>
+        <p class="parrafo">Selección de elementos de la centralita. Tarjetas de línea externa: líneas analógicas y RDSI, entre otras.</p>
+        <p class="parrafo">Selección de terminales para extensiones analógicas y digitales, consolas, telefonía sobre PC y fax, entre otros.</p>
+        <p class="parrafo">Selección de elementos auxiliares.</p>
+        <p class="parrafo">Elaboración de esquemas.</p>
+        <p class="parrafo">Documentación de la instalación.</p>
+        <p class="parrafo">Elaboración de presupuestos.</p>
+        <p class="parrafo">Software de aplicación. Instalación y configuración.</p>
+        <p class="parrafo_2">g) Instalación de centralitas.</p>
+        <p class="parrafo_2">Interpretación de manuales técnicos de instalación y puesta en marcha.</p>
+        <p class="parrafo">Emplazamiento y montaje de centralitas telefónicas.</p>
+        <p class="parrafo">Alimentación eléctrica, puesta a tierra y sistemas de alimentación ininterrumpida.</p>
+        <p class="parrafo">Conexión a las líneas, extensiones y otros servicios.</p>
+        <p class="parrafo">Instalación de terminales.</p>
+        <p class="parrafo">Instalación del software de programación.</p>
+        <p class="parrafo">Carga y prueba de programaciones.</p>
+        <p class="parrafo">Configuración de servicios de voz y datos. Mensajería vocal.</p>
+        <p class="parrafo">Configuración de módulos de grabación.</p>
+        <p class="parrafo">Configuración de módulo de servicios: Música, buzón, listín.</p>
+        <p class="parrafo_2">h) Mantenimiento y reparación de sistemas de telefonía y redes de datos.</p>
+        <p class="parrafo_2">Verificación de servicios de los operadores.</p>
+        <p class="parrafo">Averías tipo en las instalaciones y centralitas telefónicas.</p>
+        <p class="parrafo">Averías tipo en redes de datos de área local.</p>
+        <p class="parrafo">Aparatos de medida utilizados en el mantenimiento y la localización de averías.</p>
+        <p class="parrafo">Mantenimiento y sustitución de elementos en centralitas y sistemas de telefonía.</p>
+        <p class="parrafo">Técnicas de diagnóstico y localización de averías en redes:</p>
+        <p class="parrafo">Sustitución y ajuste de módulos o equipos de la instalación.</p>
+        <p class="parrafo">Parámetros típicos de una red.</p>
+        <p class="parrafo">Ampliación de centralitas y redes.</p>
+        <p class="parrafo">Reparaciones en cableado y canalizaciones.</p>
+        <p class="parrafo">Mantenimiento preventivo de redes locales. Causas habituales de fallos en redes.</p>
+        <p class="parrafo">Técnicas de diagnóstico y localización de averías. Sustitución y ajuste de elementos de la instalación.</p>
+        <p class="parrafo">Parámetros típicos de una red (ACR, NEXT y FEXT, entre otros). Niveles de señal.</p>
+        <p class="parrafo">Instrumentos y procedimientos de medida. (certificador de redes, comprobador de cableado, reflectómetro óptico, analizador de espectro y medidor de campo, entre otros).</p>
+        <p class="parrafo">Software de diagnóstico.</p>
+        <p class="parrafo">Elaboración de informes técnicos.</p>
+        <p class="parrafo">Normas.</p>
+        <p class="parrafo">Seguridad personal y de los equipos.</p>
+        <p class="parrafo">ICT. EIA/TIA.</p>
+        <p class="parrafo_2">i) Cumplimiento de las normas de prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de montaje y mantenimiento.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="centro_redonda">6. Módulo Profesional: Instalaciones eléctricas básicas</p>
+        <p class="centro_redonda">Código: 0362</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Montaje de circuitos eléctricos básicos:</p>
+        <p class="parrafo">Elementos y mecanismos en las instalaciones de vivienda.</p>
+        <p class="parrafo">Tipos de receptores. Tipos de mecanismos.</p>
+        <p class="parrafo">Instalaciones comunes en viviendas y edificios.</p>
+        <p class="parrafo">Conductores eléctricos.</p>
+        <p class="parrafo">Medidas fundamentales en viviendas.</p>
+        <p class="parrafo">Reglamento electrotécnico de baja tensión aplicado a las instalaciones interiores.</p>
+        <p class="parrafo">Convencionalismos de representación. Simbología normalizada en las instalaciones eléctricas.</p>
+        <p class="parrafo">Interpretación de esquemas eléctricos de las instalaciones de vivienda, locales de pública concurrencia y locales industriales.</p>
+        <p class="parrafo_2">b) Montaje de cuadros de protección en viviendas:</p>
+        <p class="parrafo_2">Dispositivos generales e individuales de mando y protección en instalaciones eléctricas.</p>
+        <p class="parrafo">Composición y características de los cuadros.</p>
+        <p class="parrafo">Características generales de los dispositivos de protección.</p>
+        <p class="parrafo">La toma de tierra.</p>
+        <p class="parrafo">Técnicas de montaje.</p>
+        <p class="parrafo">Contactos directos e indirectos.</p>
+        <p class="parrafo">Dispositivos de corte y protección.</p>
+        <p class="parrafo">Protección contra sobretensiones y sobreintensidades</p>
+        <p class="parrafo_2">c) Montaje de instalaciones eléctricas en viviendas:</p>
+        <p class="parrafo_2">Planos y esquemas eléctricos normalizados. Tipología.</p>
+        <p class="parrafo">Herramienta eléctrica.</p>
+        <p class="parrafo">Canalizaciones eléctricas. Canalizaciones especificas de las viviendas.</p>
+        <p class="parrafo">Elementos de conexión de conductores.</p>
+        <p class="parrafo">Envolventes.</p>
+        <p class="parrafo">Técnicas de montaje.</p>
+        <p class="parrafo">Condiciones generales de las instalaciones interiores de viviendas y edificios.</p>
+        <p class="parrafo">Niveles de electrificación y número de circuitos.</p>
+        <p class="parrafo">Dispositivo de alumbrado de uso domestico.</p>
+        <p class="parrafo">Soportes y fijaciones de elementos de una instalación.</p>
+        <p class="parrafo">Toma de tierra en viviendas y edificios.</p>
+        <p class="parrafo">Locales que contienen bañera.</p>
+        <p class="parrafo">Grados de protección de las envolventes.</p>
+        <p class="parrafo_2">d) Montaje de instalaciones en locales:</p>
+        <p class="parrafo_2">Planos y esquemas eléctricos normalizados. Tipología.</p>
+        <p class="parrafo">Características específicas de los locales. Canalizaciones y protecciones, entre otros.</p>
+        <p class="parrafo">Previsión de potencias.</p>
+        <p class="parrafo">Cuadros de protección. Tipología.</p>
+        <p class="parrafo">Protección contra contactos directos e indirectos. Especificaciones.</p>
+        <p class="parrafo">Técnicas de montaje y mecanizado. Croquis.</p>
+        <p class="parrafo">Conductores. Tipos y secciones.</p>
+        <p class="parrafo">Dispositivos de alumbrado. Tipos de lámparas y luminarias.</p>
+        <p class="parrafo">Circuito e iluminación de emergencia.</p>
+        <p class="parrafo">Documentación de las instalaciones. Memoria técnica de diseño, certificado de la instalación, instrucciones generales de uso y mantenimiento, entre otros.</p>
+        <p class="parrafo">Normas asociadas a criterios de calidad estandarizados.</p>
+        <p class="parrafo">Elaboración de informes.</p>
+        <p class="parrafo">Proyectos eléctricos.</p>
+        <p class="parrafo_2">e) Instalaciones eléctricas de pequeñas máquinas:</p>
+        <p class="parrafo_2">Tipos de motores eléctricos. Constitución y conexionado.</p>
+        <p class="parrafo">Actuadores de máquinas eléctricas (pulsador, interruptor y sondas, entre otros).representación gráfica. Esquemas tipo.</p>
+        <p class="parrafo">Arranques de motores monofásicos. Características eléctricas y mecánicas</p>
+        <p class="parrafo">Arranques de motores trifásicos. Características y tipos.</p>
+        <p class="parrafo">Automatizaciones básicas para motores monofásicos. Esquemas de maniobra y potencia.</p>
+        <p class="parrafo">Automatizaciones básicas para motores trifásicos. Esquemas de maniobra y potencia.</p>
+        <p class="parrafo">Control electrónico de motores eléctricos. Arrancadores y Variadores de velocidad.</p>
+        <p class="parrafo">Protección de máquinas eléctricas. Protecciones térmicas y electrónicas</p>
+        <p class="parrafo">Medidas de instalaciones de máquinas (intensidad de arranque, potencia máxima, factor de potencia y desequilibrio de fases, entre otras).</p>
+        <p class="parrafo_2">f) Mantenimiento y detección de averías en las instalaciones eléctricas:</p>
+        <p class="parrafo_2">Normativa de seguridad eléctrica.</p>
+        <p class="parrafo">Averías tipo en las instalaciones de uso doméstico o industrial. Síntomas y efectos.</p>
+        <p class="parrafo">Diagnóstico de averías (pruebas, medidas, procedimientos y elementos de seguridad).</p>
+        <p class="parrafo">Reparación de averías.</p>
+        <p class="parrafo">Mantenimiento de instalaciones eléctricas de uso doméstico.</p>
+        <p class="parrafo">Criterios de seguridad en las instalaciones eléctricas.</p>
+        <p class="parrafo">Averías tipo en las instalaciones de viviendas. Síntomas y efectos.</p>
+        <p class="parrafo">Medidas de tensión, intensidad y continuidad.</p>
+        <p class="parrafo">Medidas de potencias eléctricas y factor de potencia.</p>
+        <p class="parrafo">Mantenimiento de instalaciones eléctricas.</p>
+        <p class="parrafo_2">g) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de montaje y mantenimiento.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="centro_redonda">7. Módulo Profesional: Instalaciones de megafonía y sonorización</p>
+        <p class="centro_redonda">Código: 0363</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de los elementos de megafonía y sonorización:</p>
+        <p class="parrafo_2">Acústica.</p>
+        <p class="parrafo">Instalaciones de megafonía. Descripción de componentes.</p>
+        <p class="parrafo">Fuentes de sonido. Tipos de reproductores.</p>
+        <p class="parrafo">Símbolos de componentes.</p>
+        <p class="parrafo">Sistemas de refuerzo sonoro y megafonía.</p>
+        <p class="parrafo">Parámetros y criterios para el diseño de sistemas de sonorización.</p>
+        <p class="parrafo">Realimentación acústica.</p>
+        <p class="parrafo">Sistemas estéreo. Sistemas de sonido envolvente. Sistemas de megafonía.</p>
+        <p class="parrafo">Sistemas de potencia.</p>
+        <p class="parrafo">Amplificadores.</p>
+        <p class="parrafo">Impedancia.</p>
+        <p class="parrafo">Distorsión.</p>
+        <p class="parrafo">Sistemas de Previo.</p>
+        <p class="parrafo">Ecualizadores. Filtros. Ecualización de salas.</p>
+        <p class="parrafo">Mesa de mezclas.</p>
+        <p class="parrafo">Microfonía. Elección de micrófonos. Microfonía inalámbrica.</p>
+        <p class="parrafo">Líneas balanceadas y alimentación phantom.</p>
+        <p class="parrafo">Conectores y códigos de conexión.</p>
+        <p class="parrafo">Acústica de recintos. Reverberación. Medida del tiempo de reverberación. Clasificación de los recintos según el tiempo de reverberación.</p>
+        <p class="parrafo">El campo sonoro en recintos abiertos y cerrados.</p>
+        <p class="parrafo">Materiales absorbentes, reflectantes y resonantes.</p>
+        <p class="parrafo">Métodos de predicción del comportamiento acústico de una sala.</p>
+        <p class="parrafo">Maquetas: cubeta de agua. Rayos láser.</p>
+        <p class="parrafo">Métodos de análisis por ordenador.</p>
+        <p class="parrafo">Métodos de refuerzo sonoro: centralizado y distribuido.</p>
+        <p class="parrafo">Megafonía industrial.</p>
+        <p class="parrafo">Instalaciones en edificios públicos.</p>
+        <p class="parrafo">Sistemas distribuidos de tensión constante. Líneas de 100V.</p>
+        <p class="parrafo">Sistemas de megafonía industrial.</p>
+        <p class="parrafo">Sistemas de megafonía por VoIP.</p>
+        <p class="parrafo">Megafonía de seguridad y emergencia. Normativa.</p>
+        <p class="parrafo">Sonido en espectáculos.</p>
+        <p class="parrafo">Montaje y desmontaje de equipos de sonido directo. Identificación de componentes. Conexiones y conectores.</p>
+        <p class="parrafo">Sonorización de actos públicos. Traducción simultánea.</p>
+        <p class="parrafo">Instalaciones de sonido en vehículos. De seguridad. Con fines comerciales. De uso lúdico. Sistemas multimedia.</p>
+        <p class="parrafo">Programas de edición y tratamiento de señal.</p>
+        <p class="parrafo_2">b) Configuración de pequeñas instalaciones de megafonía y sonorización:</p>
+        <p class="parrafo_2">Recepción de Instalaciones de megafonía y sonorización. Componentes y equipos.</p>
+        <p class="parrafo">Simbología en las instalaciones.</p>
+        <p class="parrafo">Configuración y montaje de instalaciones de megafonía y sonorización.</p>
+        <p class="parrafo">Normativa y reglamentación. Electrotécnica. De telecomunicaciones.</p>
+        <p class="parrafo_2">c) Montaje de instalaciones de megafonía, y sonorización:</p>
+        <p class="parrafo_2">Instalación de sistemas de megafonía. Procesos, equipos, material y medios.</p>
+        <p class="parrafo">Técnicas de montaje en instalaciones de megafonía.</p>
+        <p class="parrafo">Técnicas específicas de montaje en recintos exteriores y vehículos.</p>
+        <p class="parrafo">Herramientas y útiles para el montaje de megafonía y sonorización.</p>
+        <p class="parrafo">Medios e equipos de seguridad personal utilizados en el montaje de instalaciones de megafonía.</p>
+        <p class="parrafo_2">d) Verificación, ajuste y medida de los elementos y parámetros de las instalaciones megafonía y sonorización:</p>
+        <p class="parrafo_2">Unidades y parámetros característicos de la instalación de megafonía.</p>
+        <p class="parrafo">Instrumentos y procedimientos de medida en instalaciones de megafonía y sonorización. Polímetro. Sonómetro. Registradores gráficos y Osciloscopio.</p>
+        <p class="parrafo">Ajustes y puesta a punto en instalaciones de megafonía y sonorización.</p>
+        <p class="parrafo">Indicaciones generales de ajuste para distintos instrumentos.</p>
+        <p class="parrafo">Envío y retorno de la señal.</p>
+        <p class="parrafo">Relación señal ruido. Distorsión armónica.</p>
+        <p class="parrafo">Puesta en servicio de la instalación.</p>
+        <p class="parrafo_2">e) Reparación de averías y disfunciones en equipos e instalaciones de megafonía y sonorización:</p>
+        <p class="parrafo_2">Tipos de mantenimiento en instalaciones de megafonía y sonorización.</p>
+        <p class="parrafo">Manuales de mantenimiento y servicio.</p>
+        <p class="parrafo">Criterios y puntos de revisión.</p>
+        <p class="parrafo">Operaciones programadas.</p>
+        <p class="parrafo">Equipos y medios que se van a utilizar. Instrumentos de medida. Comprobaciones y pruebas.</p>
+        <p class="parrafo">Normativa de seguridad. Equipos y elementos. Medidas de protección, señalización y seguridad.</p>
+        <p class="parrafo">Tipo de averías en instalaciones de megafonía y sonorización. Diagnóstico y localización de averías. Pruebas y medidas. Equipos y medios que se van a utilizar. Reparación de averías.</p>
+        <p class="parrafo">Elaboración de documentación. Manual de mantenimiento. Histórico de averías.</p>
+        <p class="parrafo">Herramientas y útiles para reparación y mantenimiento de instalaciones de megafonía y sonorización.</p>
+        <p class="parrafo">Equipos de seguridad personal utilizados en el montaje y mantenimiento de instalaciones de megafonía y sonorización.</p>
+        <p class="parrafo">Libro de Mantenimiento e histórico de averías.</p>
+        <p class="parrafo">Planos definitivos del recorrido de las canalizaciones y registros principales.</p>
+        <p class="parrafo_2">f) Seguridad, prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Normas de seguridad personal y de los equipos en instalaciones de megafonía y sonorización.</p>
+        <p class="parrafo">Medios e equipos de seguridad personal utilizados en el montaje de instalaciones de megafonía y sonorización.</p>
+        <p class="parrafo">Normativa sobre instalaciones de megafonía y sonorización.</p>
+        <p class="centro_redonda">8. Módulo Profesional: Circuito cerrado de televisión y seguridad electrónica</p>
+        <p class="centro_redonda">Código: 0364</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Equipos y elementos:</p>
+        <p class="parrafo_2">Análisis de riesgo. Niveles de riesgo. Normativa de aplicación.</p>
+        <p class="parrafo">Protección de datos. Normativa.</p>
+        <p class="parrafo">Detección de intrusión. Detectores. Características y tipos. De interior. De exterior. Perimetrales.</p>
+        <p class="parrafo">Detección de incendio y gases. Detectores. Características y tipos. Ópticos. Termovelocimétricos.</p>
+        <p class="parrafo">Elementos de señalización acústicos y luminosos.</p>
+        <p class="parrafo">Medios de transmisión. Cable, fibra, inalámbricos. Características. Conectores.</p>
+        <p class="parrafo">Convertidores de medio.</p>
+        <p class="parrafo">Centrales de gestión de alarmas.</p>
+        <p class="parrafo">CCTV. Principios básicos de video. Aplicaciones.</p>
+        <p class="parrafo">Equipos: grabadores, cámaras y monitores.</p>
+        <p class="parrafo">b) Configuración de pequeñas instalaciones:</p>
+        <p class="parrafo">Interpretación de proyectos técnicos.</p>
+        <p class="parrafo">Interpretación de esquemas de las instalaciones de CCTV y seguridad.</p>
+        <p class="parrafo">Aplicación de programas informáticos de cálculo y configuración de las instalaciones.</p>
+        <p class="parrafo">Dibujo técnico aplicado. Escalas.</p>
+        <p class="parrafo">Simbología normalizada y convencionalismos de representación en las instalaciones de CCTV y seguridad.</p>
+        <p class="parrafo">Planos y esquemas normalizados. Tipología.</p>
+        <p class="parrafo">Aplicación de programas informáticos.</p>
+        <p class="parrafo">Elaboración de presupuestos.</p>
+        <p class="parrafo">Búsqueda y manejo de catálogos de material de CCTV y seguridad.</p>
+        <p class="parrafo">Secuencia de operaciones y control de tiempo.</p>
+        <p class="parrafo">Valoración de instalaciones.</p>
+        <p class="parrafo_2">c) Montaje de instalaciones de circuito cerrado de televisión:</p>
+        <p class="parrafo_2">Replanteo de la instalación.</p>
+        <p class="parrafo">Interpretación de planos y esquemas.</p>
+        <p class="parrafo">Cámaras. Características. Tipos: analógicas e IP.</p>
+        <p class="parrafo">Medios de transmisión: par trenzado, fibra óptica, Wifi y radiofrecuencia.</p>
+        <p class="parrafo">Técnicas específicas de montaje. Herramientas y útiles para el montaje.</p>
+        <p class="parrafo">Normas de seguridad personal y de los equipos.</p>
+        <p class="parrafo">Montaje de Ópticas. Tipos. Adaptadores. Accesorios. Carcasas, motores, focos IR y posicionadores.</p>
+        <p class="parrafo">Sistemas de telemetría. Concepto. Mandos y pupitres. Monitores. Distribuidores de video.</p>
+        <p class="parrafo">Generadores de cuadrantes. Multiplexores. Secuenciadores. Videosensores.</p>
+        <p class="parrafo_2">d) Instalación y configuración de software específico:</p>
+        <p class="parrafo_2">Software de integración en red.</p>
+        <p class="parrafo">Programación de sistemas de videograbación. Gestión de alarmas.</p>
+        <p class="parrafo">Carga de programas. Visualización local y remota. Configuración.</p>
+        <p class="parrafo">Extranet/intranet.</p>
+        <p class="parrafo">GSM/GPRS.</p>
+        <p class="parrafo">Grabación y transmisión de audio.</p>
+        <p class="parrafo">Ampliación de HW.</p>
+        <p class="parrafo">Software de edición. Tarjetas capturadoras.</p>
+        <p class="parrafo">Instalación y configuración de software. Video inteligente. Detección perimetral de intrusión. Reconocimiento de matrículas. Sistemas biométricos.</p>
+        <p class="parrafo_2">e) Montaje de centrales y elementos auxiliares:</p>
+        <p class="parrafo_2">Técnicas específicas de montaje. Herramientas y útiles para el montaje.</p>
+        <p class="parrafo">Normas de seguridad personal y de los equipos.</p>
+        <p class="parrafo">Montaje de Centrales de alarma. Cableadas e inalámbricas.</p>
+        <p class="parrafo">Accesorios. Repetidores, teclados, sirenas.</p>
+        <p class="parrafo">Sistemas de transmisión. Características de montaje. Transmisión vía satélite.</p>
+        <p class="parrafo">GSM.</p>
+        <p class="parrafo">Telefónicos.</p>
+        <p class="parrafo">TCP/IP.</p>
+        <p class="parrafo">Vía radio.</p>
+        <p class="parrafo">Verificación de recepción y visualización de señales. Contramedidas.</p>
+        <p class="parrafo">Centrales receptoras de alarmas (C.R.A).</p>
+        <p class="parrafo">Conexión remota.</p>
+        <p class="parrafo">Centrales de alarmas técnicas. Gestión remota.</p>
+        <p class="parrafo">Centrales y detectores de gas, humo y fuego.</p>
+        <p class="parrafo_2">f) Montaje de equipos de seguimiento y control:</p>
+        <p class="parrafo_2">Equipos de protección electrónica de artículos. Características. Accesorios.</p>
+        <p class="parrafo">Equipos de inspección de rayos X. Características. Tipos y aplicaciones.</p>
+        <p class="parrafo">Controles de acceso. Características. Aplicaciones. Accesorios. Sistemas biométricos. Configuración. Software de gestión.</p>
+        <p class="parrafo">Controles de presencia. Características. Aplicaciones. Accesorios. Configuración. Software de gestión.</p>
+        <p class="parrafo">Sistemas de seguimiento y control. Localización en interiores y exteriores. Características.</p>
+        <p class="parrafo">Medios de transmisión. Accesorios.</p>
+        <p class="parrafo">Gestión y control de rondas. Características. Accesorios. Software de gestión.</p>
+        <p class="parrafo">Conexión y configuración remota.</p>
+        <p class="parrafo_2">g) Mantenimiento de instalaciones de CCTV y seguridad:</p>
+        <p class="parrafo_2">Averías típicas en instalaciones de CCTV y seguridad.</p>
+        <p class="parrafo">Criterios y puntos de revisión.</p>
+        <p class="parrafo">Operaciones programadas.</p>
+        <p class="parrafo">Software de diagnóstico.</p>
+        <p class="parrafo">Equipos y medios. Instrumentos de medida.</p>
+        <p class="parrafo">Diagnóstico y localización de averías.</p>
+        <p class="parrafo">Operaciones de telemantenimiento.</p>
+        <p class="parrafo">Normativa de seguridad. Equipos y elementos.</p>
+        <p class="parrafo">Medidas de protección, señalización y seguridad.</p>
+        <p class="parrafo_2">h) Normas de prevención de riesgos laborales y de protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de montaje y mantenimiento.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="centro_cursiva">9. Módulo Profesional: Instalaciones de radiocomunicaciones</p>
+        <p class="centro_redonda">Código: 0365</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de equipos y elementos de sistemas de radiocomunicaciones:</p>
+        <p class="parrafo">Concepto de radiofrecuencia.</p>
+        <p class="parrafo">Propagación.</p>
+        <p class="parrafo">Modulación. Demodulación. Tipos.</p>
+        <p class="parrafo">Emisión-recepción. Conceptos. Bloques funcionales.</p>
+        <p class="parrafo">Sistemas de radiocomunicaciones. Características. Protocolos.</p>
+        <p class="parrafo">Redes móviles y fijas. Arquitectura. Funciones y funcionamiento básico.</p>
+        <p class="parrafo">Tecnologías y servicios. TETRA. PMR/PAMR. LMDS/WIMAX. TMA, GSM. TMA DCS 1800. IMT2000/UMTS. Otros.</p>
+        <p class="parrafo">Sistemas de radiodifusión. Sistemas de TV. Fijos. Unidades móviles.</p>
+        <p class="parrafo">Estaciones base transportables.</p>
+        <p class="parrafo">Radioenlaces analógicos y digitales de radio y TV.</p>
+        <p class="parrafo">Redes de acceso vía radio en servicios fijos terrestres. Clasificación. Tecnologías.</p>
+        <p class="parrafo">Medios de transmisión: guiados y no guiados.</p>
+        <p class="parrafo">Cable, fibra óptica, guías-ondas.</p>
+        <p class="parrafo">Elementos y modos de conexión. Tipos y características. Normas de instalación. Medidas</p>
+        <p class="parrafo">Antenas y sistemas radiantes. Tipos y características, orientación. Medidas. Elementos auxiliares.</p>
+        <p class="parrafo">Duplexores, conectores, distribuidores y mezcladores.</p>
+        <p class="parrafo">Simbología normalizada.</p>
+        <p class="parrafo_2">b) Instalación de equipos de radiocomunicaciones y elementos auxiliares:</p>
+        <p class="parrafo_2">Interpretación de planos y esquemas.</p>
+        <p class="parrafo">Plano de situación y emplazamiento.</p>
+        <p class="parrafo">Planta general de la instalación.</p>
+        <p class="parrafo">Planta general de canalizaciones.</p>
+        <p class="parrafo">Planos de detalle. Planos de distribución de equipos en armarios y recintos.</p>
+        <p class="parrafo">Esquemas. Esquemas de distribución y conexionado. Esquemas eléctricos.</p>
+        <p class="parrafo">Antenas y elementos auxiliares. Medios de transmisión.</p>
+        <p class="parrafo">Duplexores. Diplexores. Otros.</p>
+        <p class="parrafo">Armarios de comunicaciones.</p>
+        <p class="parrafo">Equipos de comunicaciones. Interfaces físicos.</p>
+        <p class="parrafo">Técnicas de conexión de cable coaxial y F.O. Verificaciones.</p>
+        <p class="parrafo">Equipos de alimentación. Fuentes de alimentación.</p>
+        <p class="parrafo">Sistemas de alimentación ininterrumpida. Grupos electrógenos y placas solares.</p>
+        <p class="parrafo">Convertidores.</p>
+        <p class="parrafo">Baterías. Métodos de carga.</p>
+        <p class="parrafo_2">c) Configuración de equipos de radiocomunicaciones:</p>
+        <p class="parrafo_2">Software de control.</p>
+        <p class="parrafo">Manuales de equipos de radiocomunicaciones.</p>
+        <p class="parrafo">Parámetros y herramientas de configuración en redes fijas y móviles. Características.</p>
+        <p class="parrafo">Métodos de verificación. Software y Hardware de comprobación.</p>
+        <p class="parrafo">Software de instalación y utilidades de equipos de radiocomunicación.</p>
+        <p class="parrafo">Software de gestión local de equipos de radiocomunicaciones.</p>
+        <p class="parrafo">Sistemas de acceso remoto.</p>
+        <p class="parrafo">Reglamentación y estándares. Cuadro Nacional de Atribución de Frecuencias.</p>
+        <p class="parrafo_2">d) Puesta en servicio de equipos de radiocomunicaciones:</p>
+        <p class="parrafo_2">Instrumentación: analizadores de espectro de radiofrecuencia. Generadores de prueba para vídeo y audio, monitor de forma de onda, monitor para señal digital, entre otros.</p>
+        <p class="parrafo">Características y aplicaciones de medidas.</p>
+        <p class="parrafo">Herramientas para la verificación del funcionamiento de los equipos.</p>
+        <p class="parrafo">Medidas de parámetros.</p>
+        <p class="parrafo">Medidas de R.O.E. Gráficas.</p>
+        <p class="parrafo">Intermodulación.</p>
+        <p class="parrafo">Potencia en bastidor. Potencia radiada.</p>
+        <p class="parrafo">Métodos y equipos de comprobación de exposición y cobertura. Reglamentación.</p>
+        <p class="parrafo">Procedimientos de puesta en marcha.</p>
+        <p class="parrafo">Protocolos de seguridad en redes fijas y móviles.</p>
+        <p class="parrafo">Elaboración de documentación: método y pruebas de aceptación.</p>
+        <p class="parrafo_2">e) Mantenimiento y ampliación de equipos de radiocomunicaciones:</p>
+        <p class="parrafo_2">Herramientas, instrumentos y procedimientos de medida. (comprobador de cableado, reflectómetro óptico y analizador de espectro, entre otros).</p>
+        <p class="parrafo">Planes de mantenimiento.</p>
+        <p class="parrafo">Operaciones periódicas. Manuales de fabricantes. Órdenes de trabajo.</p>
+        <p class="parrafo">Partes de descripción de averías.</p>
+        <p class="parrafo">Históricos de incidencias.</p>
+        <p class="parrafo">Métodos de ampliación de dispositivos y equipos.</p>
+        <p class="parrafo">Manuales técnicos de equipos.</p>
+        <p class="parrafo">Procedimientos de prueba. Comprobación y ajuste</p>
+        <p class="parrafo">Documentación de resultados de ampliación.</p>
+        <p class="parrafo_2">f) Restablecimiento de parámetros y funcionalidad:</p>
+        <p class="parrafo_2">Planes de mantenimiento correctivo de sistemas de radiocomunicaciones.</p>
+        <p class="parrafo">Técnicas de diagnóstico y localización de averías:</p>
+        <p class="parrafo">Sustitución y ajuste de elementos.</p>
+        <p class="parrafo">Instrumentos y procedimientos de medida (comprobador de cableado, reflectómetro óptico y analizador de espectro, entre otros).</p>
+        <p class="parrafo">Software de diagnóstico.</p>
+        <p class="parrafo">Métodos de restablecimiento de parámetros.</p>
+        <p class="parrafo">Mantenimiento remoto.</p>
+        <p class="parrafo">Módems GSM. Comandos AT básicos. Llamadas de datos.</p>
+        <p class="parrafo">Capa de control. Protocolos de acceso.</p>
+        <p class="parrafo">Software de carga y volcado.</p>
+        <p class="parrafo">Comprobaciones y ajustes.</p>
+        <p class="parrafo">Elaboración de informes técnicos.</p>
+        <p class="parrafo_2">g) Prevención de riesgos laborales y protección ambiental.</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de montaje y mantenimiento.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="centro_redonda">10. Módulo Profesional: Formación y orientación laboral</p>
+        <p class="centro_redonda">Código: 0366</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico en Instalaciones de Telecomunicaciones.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico en Instalaciones de Telecomunicaciones</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título Técnico en Instalaciones de Telecomunicaciones Planificación de la propia carrera:</p>
+        <p class="parrafo">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en la industria del mecanizado según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional Instalaciones de Telecomunicaciones Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales.</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.</p>
+        <p class="parrafo">Riesgos específicos en la industria del mecanizado.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="centro_redonda">11. Módulo Profesional: Empresa e Iniciativa Emprendedora</p>
+        <p class="centro_redonda">Código: 0367</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de telecomunicaciones (materiales, tecnología, organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa de telecomunicaciones</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios, de una pequeña empresa en el sector de las instalaciones de telecomunicaciones.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de las instalaciones de telecomunicaciones.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad instalaciones de telecomunicaciones y en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa de instalaciones de telecomunicaciones</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa de instalaciones de telecomunicaciones</p>
+        <p class="parrafo">Relaciones de una empresa de instalaciones de telecomunicaciones con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de instalaciones de telecomunicaciones con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social corporativa.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de las instalaciones de telecomunicaciones</p>
+        <p class="parrafo">Respeto por la igualdad de género.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa de instalaciones de telecomunicaciones.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa de instalaciones de telecomunicaciones.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las empresa de instalaciones de telecomunicaciones.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo">Respeto por el cumplimiento de los trámites administrativos y legales.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa de instalaciones de telecomunicaciones</p>
+        <p class="parrafo">Valoración de la organización y orden en relación con la documentación administrativa generada.</p>
+        <p class="centro_redonda">12. Módulo Profesional: Formación en Centros de Trabajo</p>
+        <p class="centro_redonda">Código: 0368</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de instalaciones de telecomunicaciones</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de instalaciones de telecomunicaciones</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">c) Organización del procedimiento de trabajo:</p>
+        <p class="parrafo_2">Documentación del proceso.</p>
+        <p class="parrafo">Equipamientos y materiales necesarios.</p>
+        <p class="parrafo">Fases del proceso.</p>
+        <p class="parrafo">Calculo de parámetros y selección de herramientas y utillajes.</p>
+        <p class="parrafo">Estimación de costes.</p>
+        <p class="parrafo">Normativa sobre prevención de riesgos.</p>
+        <p class="parrafo_2">d) Preparación de máquinas y equipos:</p>
+        <p class="parrafo_2">Preparación de herramientas y utillajes.</p>
+        <p class="parrafo">Instrucciones y procedimientos para realizar el mantenimiento de los equipos y servicios auxiliares.</p>
+        <p class="parrafo">Montaje de herramientas y útiles.</p>
+        <p class="parrafo">Montaje de piezas y calibrado.</p>
+        <p class="parrafo">Programación de equipos electrónicos</p>
+        <p class="parrafo">Calibración y ajuste de equipos de telecomunicaciones, sonido, telefonía, entre otros.</p>
+        <p class="parrafo">Prevención de riesgos y protección ambiental de las fases de preparación.</p>
+        <p class="parrafo_2">e) Realización de operaciones de montaje de equipos de telecomunicaciones:</p>
+        <p class="parrafo_2">Montaje de equipos</p>
+        <p class="parrafo">Acondicionamientos de señal y ajustes de parámetros.</p>
+        <p class="parrafo">Operaciones de verificación de señales</p>
+        <p class="parrafo">Optimización de instalaciones.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Medio: Instalaciones de Telecomunicaciones</p>
+        <table class="tabla_ancha">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0237 Infraestructuras comunes de telecomunicación en viviendas y edificios<sup>(2)</sup>.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0359 Electrónica aplicada<sup>(1)</sup><sup>.</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">195</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0360 Equipos microinformáticos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0361 Infraestructuras de redes de datos y sistemas de telefonía.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">210</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0362 Instalaciones eléctricas básicas</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">195</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0366 Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0238 Instalaciones domóticas<sup>(2).</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0363 Instalaciones de megafonía y sonorización.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0364 Circuito cerrado de televisión y seguridad electrónica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0365 Instalaciones de radiocomunicaciones.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0367 Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0368 Formación en Centros de Trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1) Módulos profesionales soporte.</p>
+        <p class="cita">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de infraestructuras.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de sistemas electrónicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>PC instalados en red. <br/>Cañón de proyección. <br/>Multímetros. <br/>Pinzas amperimétricas. <br/>Osciloscopios. <br/>Generadores de frecuencia. <br/>Fuentes de alimentación. <br/>Entrenadores electrotécnicos. <br/>Entrenador de transformadores. <br/>Entrenadores electrónica digital y analógica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula Técnica</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Analizadores de radiocomunicaciones. <br/>Medidores BER. <br/>Vectorscopios. <br/>Generadores de prueba para vídeo y audio. <br/>Equipos para medidas de parámetros radioeléctricos. <br/>Software de visualización y análisis de señal. <br/>Equipos de radiocomunicaciones de redes fijas y móviles. <br/>Equipos emisores-receptores de radiodifusión y televisión. <br/>Radioenlaces y repetidores. <br/>Estaciones base de radiocomunicaciones. <br/>Equipos de almacenamiento digital y de reproducción de audio. <br/>Amplificadores de baja impedancia. <br/>Etapas de potencia. <br/>Cajas acústicas y auto amplificadas. <br/>Software de edición y tratamiento de señal. <br/>Tarjetas de sonido. <br/>Controladores MIDI. <br/>Software de control y mezclas. <br/>Estaciones de mezclas digitales.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de infraestructuras</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de sonido, amplificación, multimedia y accesorios para vehículos. <br/>Equipos para sonorización centralizada y distribuida. <br/>Equipos de intercomunicación por BUS de dispersión. <br/>Equipos de megafonía de seguridad y emergencia. <br/>Módulos para megafonía industrial y VoIP. Sistemas microprocesados de control. <br/>Amplificadores de línea de 100 V. <br/>Proyectores y bocinas exponenciales. <br/>Analizadores de espectro de audio. <br/>Medidores de campo magnético. <br/>Equipos de medida de parámetros acústicos y su software. <br/>Material domótico (Sistemas de bus de campo. Sistemas por corrientes portadoras. Sistemas inalámbricos).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de sistemas electrónicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipo de cámaras analógicas, microcámaras y transmisores Web server WiFi. <br/>Matrices de video y telemetría, telemandos y posicionadores motorizados. <br/>Equipos y distribuidores de video para transmisión por cable UTP de video y telemetría. <br/>Videograbadores digitales de audio y video. <br/>Software especifico de equipos de CCT y seguridad. <br/>Scanner detector y encriptador de video y audio. <br/>Equipo de detectores. <br/>Centrales de gestión de alarmas. <br/>Transmisores de alarma vía satélite. <br/>Equipos de control remoto GSM/GPRS y TCP/IP. <br/>Antenas de radiofrecuencia de 8,2 Mhz. <br/>Equipos. <br/>Módems GSM/GPRS. <br/>Equipos de acceso remoto.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Instalaciones comunes de telecomunicaciones</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>PC instalados en red. <br/>Cañón de proyección. <br/>PC instalados en red. <br/>PLC y Software asociado. <br/>Entrenador de instalaciones de telecomunicaciones. <br/>Aparatos de medida específicos a las ICT. <br/>Aparatos de medida específicos para equipos fotovoltaicos. <br/>Células y paneles solares. <br/>Baterías. <br/>Reguladores de instalación aislada y a la red. <br/>Programas informáticos.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 20/01/2010</li>
+  <li>Fecha de publicación: 25/02/2010</li>
+  <li>Fecha de entrada en vigor: 26/02/2010</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1632/2009, de 30 de octubre (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-18404">BOE-A-2009-18404</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Electricidad</li>
+  <li>Electrónica</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Telecomunicaciones</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

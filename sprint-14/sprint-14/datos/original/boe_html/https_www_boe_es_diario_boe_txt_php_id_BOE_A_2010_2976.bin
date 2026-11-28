@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2010-2976 Orden EDU/378/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos." />
+    <title>BOE-A-2010-2976 Orden EDU/378/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-2976"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-2976" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#date_document" content="2010-01-20" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#number" content="edu378" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/814"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4146"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-2976" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2010-01-20" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#number" content="edu378" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/814"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4146"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/378/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2010-02-24" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/01/20/edu378/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2010-2976" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2010-2976" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2010-2976" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2010-2976" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2010-2976" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2010-2976" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2010-2976" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2010-2976</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-2975"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-2977"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2010-2976</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/378/2010, de 20 de enero, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 48, de 24 de febrero de 2010, páginas 17830 a 17868 (39 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2010-2976</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2010/01/20/edu378" title="Permalink ELI">https://www.boe.es/eli/es/o/2010/01/20/edu378</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2010/02/24/pdfs/BOE-A-2010-2976.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2010-2976" href="/diario_boe/epub.php?id=BOE-A-2010-2976">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2010-2976">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1797/2008, de 3 de noviembre, establece el título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional del sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 1797/2008, de 3 de noviembre, en su Disposición derogatoria única, deroga el Real Decreto 448/1996, de 8 de marzo, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1797/2008, de 3 de noviembre, ha fijado el perfil profesional del título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos establecido en el Real Decreto 1797/2008, de 3 de noviembre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos establecido en el Real Decreto 1797/2008, de 3 de noviembre, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el Anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el Anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte, incluidos en el mismo, señalados como tales en el Anexo II. Se garantizará el derecho de matriculación de aquellos alumnos que hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de alumnos a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el tutor de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de formación en centros de trabajo. El profesor responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.</p>
+        <p class="parrafo">4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutoría individual y colectiva. En cualquier caso, al menos el 50% de la duración total se llevará a cabo de forma presencial, completándose con la tutoría a distancia empleando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada en al menos dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el Anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas en su horario individual, al menos tres horas semanales, para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales compartirá, un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso, con un profesor de la especialidad de inglés. En este supuesto, la programación de dicho módulo incluirá unidades de trabajo o didácticas que se desarrollen exclusivamente en lengua inglesa, y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el Anexo IV de esta Orden.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 1797/2008, de 3 de noviembre, por el que se establece el título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.3 del Real Decreto 1797/2008, de 3 de noviembre, por el que se establece el título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el Anexo III C del Real Decreto 1797/2008, de 3 de noviembre citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por el interesado, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por el interesado. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de trabajadores por cuenta propia, declaración del interesado de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2009-2010 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <p class="parrafo">2. En el curso 2010-2011 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos de formación intensiva de lengua inglesa destinados a todos los profesores de formación profesional que vayan a impartir docencia en dicha lengua, quienes tendrán la obligación de asistir a los mismos. La formación que se oferte a estas especialidades de profesorado será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el período de realización del módulo profesional de Formación en Centros de Trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, visitas culturales y a instituciones y asistencia a conferencias, que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumno que, al finalizar el curso escolar 2008-2009, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2011-2012, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1797/2008, de 3 de noviembre, por el que se establece el Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumno que, al finalizar el curso escolar 2008-2009, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 1797/2008, de 3 de noviembre, por el que se establece el Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumno que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para obtener el Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumno que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1797/2008, de 3 de noviembre, por el que se establece el Título de Técnico Superior en Desarrollo y Fabricación de Productos Cerámicos, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 20 de enero de 2010.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo">1. Módulo Profesional: Desarrollo de pastas cerámicas.</p>
+        <p class="parrafo">Código: 0303.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Materias primas para la fabricación de pastas cerámicas:</p>
+        <p class="parrafo_2">Materias primas utilizadas en la fabricación de pastas cerámicas.</p>
+        <p class="parrafo">Materias primas arcillosas: caolines, arcillas de cocción blanca y arcillas de cocción roja. Especies químicas arcillosas. Origen y formación de yacimientos.</p>
+        <p class="parrafo">Materias primas desgrasantes: sílices, feldespatos, carbonatos, talco y chamotas, entre otras.</p>
+        <p class="parrafo">Mercado y proveedores de materias primas para pastas para la industria cerámica del entorno. Origen de los suministros y sus características técnicas y comerciales.</p>
+        <p class="parrafo">Criterios de selección:</p>
+        <p class="parrafo">Contenido en hierro.</p>
+        <p class="parrafo">Contenido en carbonatos.</p>
+        <p class="parrafo">Contenido en materia orgánica.</p>
+        <p class="parrafo">Contenido en sulfatos.</p>
+        <p class="parrafo">Demanda en desfloculante y contenido en sólidos.</p>
+        <p class="parrafo">Plasticidad.</p>
+        <p class="parrafo">Compacidad.</p>
+        <p class="parrafo">Agua de amasado.</p>
+        <p class="parrafo">Contracción de secado.</p>
+        <p class="parrafo">Resistencia mecánica en seco.</p>
+        <p class="parrafo">Temperatura de gresificación.</p>
+        <p class="parrafo">Contenido en flúor.</p>
+        <p class="parrafo_2">b) Determinación de las propiedades de las materias primas para la fabricación de pastas cerámicas:</p>
+        <p class="parrafo_2">Ensayos de determinación de:</p>
+        <p class="parrafo">Humedad.</p>
+        <p class="parrafo">Carbonatos.</p>
+        <p class="parrafo">Distribución granulométrica.</p>
+        <p class="parrafo">Desfloculación y comportamiento reológico: tiempo de caída en copa Ford, viscosímetro de hilo de torsión y reometro.</p>
+        <p class="parrafo">Plasticidad.</p>
+        <p class="parrafo">Compactación.</p>
+        <p class="parrafo">Velocidad de formación de pared.</p>
+        <p class="parrafo">Resistencia mecánica en verde y en seco.</p>
+        <p class="parrafo">Pérdidas por calcinación.</p>
+        <p class="parrafo">Diagrama de gresificación.</p>
+        <p class="parrafo">Color de cocción.</p>
+        <p class="parrafo">Dilatometría.</p>
+        <p class="parrafo">Fusibilidad de feldespatos.</p>
+        <p class="parrafo">Valoración de los resultados de los ensayos de caracterización.</p>
+        <p class="parrafo">Seguridad en la aplicación de técnicas de laboratorio.</p>
+        <p class="parrafo_2">c) Formulación de composiciones de pastas cerámicas:</p>
+        <p class="parrafo_2">Criterios de clasificación de pastas: según los requerimientos del proceso de fabricación, según la temperatura de fabricación y según las propiedades del producto cocido.</p>
+        <p class="parrafo">Influencia de las materias primas en la distribución granulométrica, la superficie específica y la capacidad de intercambio iónico de la pasta. Contribución de los minerales arcillosos caolinita, illita y montmorillonita.</p>
+        <p class="parrafo">Influencia de la composición de la pasta en su comportamiento en el proceso: en las operaciones de preparación de la pasta, en la conformación, en el secado y en la cocción.</p>
+        <p class="parrafo">Influencia de la composición de la pasta en las propiedades del producto cerámico: color, porosidad, comportamiento mecánico, expansión por humedad, dilatación.</p>
+        <p class="parrafo">Influencia de las condiciones de preparación de la pasta en su comportamiento en el proceso: en la conformación, en el secado y en la cocción.</p>
+        <p class="parrafo">Influencia de las condiciones de preparación de la pasta en las propiedades del producto cerámico: en el color, en la porosidad, en la textura superficial.</p>
+        <p class="parrafo">Criterios generales de formulación: función de los componentes en la composición.</p>
+        <p class="parrafo">Composiciones tipo:</p>
+        <p class="parrafo_2">Productos de tierra cocida.</p>
+        <p class="parrafo">Mayólica.</p>
+        <p class="parrafo">Loza.</p>
+        <p class="parrafo">Gres.</p>
+        <p class="parrafo">Porcelana.</p>
+        <p class="parrafo_2">Requisitos de la pasta derivados de las características del producto:</p>
+        <p class="parrafo_2">Contenido en hierro.</p>
+        <p class="parrafo">Contenido en carbonatos.</p>
+        <p class="parrafo">Granulometría.</p>
+        <p class="parrafo">Contracción de cocción.</p>
+        <p class="parrafo">Porosidad del producto cocido.</p>
+        <p class="parrafo">Expansión por humedad.</p>
+        <p class="parrafo">Resistencia mecánica en cocido.</p>
+        <p class="parrafo">Coeficiente de dilatación.</p>
+        <p class="parrafo">Dureza.</p>
+        <p class="parrafo">Aspecto superficial.</p>
+        <p class="parrafo_2">Requisitos de la pasta derivados de las técnicas y procedimientos empleados en el proceso:</p>
+        <p class="parrafo_2">Desfloculabilidad.</p>
+        <p class="parrafo">Contenido en sulfatos y otras sales solubles.</p>
+        <p class="parrafo">Velocidad de formación de pared.</p>
+        <p class="parrafo">Compacidad.</p>
+        <p class="parrafo">Expansión post-prensado.</p>
+        <p class="parrafo">Resistencia mecánica en verde y en seco.</p>
+        <p class="parrafo">Agua de amasado.</p>
+        <p class="parrafo">Contracción de secado.</p>
+        <p class="parrafo">Rango de cocción.</p>
+        <p class="parrafo">Índice de piroplasticidad.</p>
+        <p class="parrafo">Contenido en materia orgánica.</p>
+        <p class="parrafo_2">Defectos de los productos cerámicos atribuibles a las pastas cerámicas. Identificación, evaluación y propuesta de soluciones.</p>
+        <p class="parrafo_2">d) Comprobación de las propiedades de composiciones de pastas cerámicas:</p>
+        <p class="parrafo_2">Realización de ensayos para la determinación del comportamiento en molienda: residuo sobre tamiz y granulometría.</p>
+        <p class="parrafo">Realización de ensayos para la determinación del comportamiento en colado: tiempo de desmoldeo, espesor de pared formada y resistencia mecánica.</p>
+        <p class="parrafo">Realización de ensayos para la determinación del comportamiento en prensado: densidad aparente, resistencia mecánica y expansión post-prensado.</p>
+        <p class="parrafo">Realización de ensayos para la determinación del comportamiento en extrusión: agua de amasado, densidad aparente y resistencia mecánica.</p>
+        <p class="parrafo">Realización de ensayos para la determinación del comportamiento en el secado: contracción de secado, integridad y deformación.</p>
+        <p class="parrafo">Realización de ensayos para la determinación del comportamiento mecánico en seco: resistencia mecánica a la flexión.</p>
+        <p class="parrafo">Realización de ensayos para la determinación del comportamiento en la cocción: contracción lineal, absorción de agua, deformación piroplástica, resistencia mecánica, expansión por humedad, color, corazón negro y dilatometría.</p>
+        <p class="parrafo">Planificación y realización de ensayos:</p>
+        <p class="parrafo">Flujo de operaciones.</p>
+        <p class="parrafo">Cálculo de lotes y previsión de materiales.</p>
+        <p class="parrafo">Previsión de tiempos.</p>
+        <p class="parrafo">Precauciones que se deben adoptar para la manipulación y almacenamiento de reactivos y materiales.</p>
+        <p class="parrafo_2">e) Realización de pruebas de desarrollo de pastas:</p>
+        <p class="parrafo_2">Ajuste y puesta a punto de equipos e instalaciones para la realización de pruebas a escala de laboratorio o planta piloto.</p>
+        <p class="parrafo">Operaciones para la preparación de la pasta:</p>
+        <p class="parrafo_2">Dosificación de componentes.</p>
+        <p class="parrafo">Molienda vía seca y molienda vía húmeda.</p>
+        <p class="parrafo">Desleído.</p>
+        <p class="parrafo_2">Operaciones de acondicionamiento de la pasta:</p>
+        <p class="parrafo_2">Humectación.</p>
+        <p class="parrafo">Almacenamiento y estabilidad de barbotinas industriales.</p>
+        <p class="parrafo">Amasado.</p>
+        <p class="parrafo">Filtroprensado.</p>
+        <p class="parrafo">Atomizado.</p>
+        <p class="parrafo">Coloreado.</p>
+        <p class="parrafo">Operaciones de conformado:</p>
+        <p class="parrafo">Prensado.</p>
+        <p class="parrafo">Extrudido.</p>
+        <p class="parrafo">Colado.</p>
+        <p class="parrafo">Moldeado.</p>
+        <p class="parrafo">Calibrado.</p>
+        <p class="parrafo_2">Secado.</p>
+        <p class="parrafo">Cocción rápida y cocción en ciclos largos.</p>
+        <p class="parrafo">Riesgos derivados de las operaciones de desarrollo de pastas cerámicas.</p>
+        <p class="parrafo_2">f) Evaluación de resultados de ensayos de desarrollo de pastas cerámicas:</p>
+        <p class="parrafo_2">Obtención e interpretación de distribuciones de tamaño de partícula. Modelos de distribución.</p>
+        <p class="parrafo">Diagramas de desfloculación.</p>
+        <p class="parrafo">Análisis de reogramas. Modelos matemáticos.</p>
+        <p class="parrafo">Cálculo de la velocidad de formación de pared.</p>
+        <p class="parrafo">Obtención de curvas de secado. Humedad crítica.</p>
+        <p class="parrafo">Medidas de plasticidad.</p>
+        <p class="parrafo">Obtención y análisis de diagramas de compactación. Diagramas de isocompactación.</p>
+        <p class="parrafo">Cálculo de la resistencia a la flexión. Análisis de Weibull.</p>
+        <p class="parrafo">Análisis de dilatometrías en crudo y en cocido.</p>
+        <p class="parrafo">Elaboración y análisis de diagramas de cocción.</p>
+        <p class="parrafo">Obtención del índice de piroplasticidad.</p>
+        <p class="parrafo">Medida del color. Colorimetrías.</p>
+        <p class="parrafo_2">2. Módulo Profesional: Desarrollo de fritas, pigmentos y esmaltes cerámicos.</p>
+        <p class="parrafo">Código: 0304.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Propiedades de materias primas y aditivos para la fabricación de fritas esmaltes y pigmentos cerámicos:</p>
+        <p class="parrafo">Materias primas y aditivos empleados en la fabricación de fritas, esmaltes y pigmentos cerámicos.</p>
+        <p class="parrafo">Impurezas y propiedades relevantes para la calidad del material.</p>
+        <p class="parrafo">Mercado y proveedores para la industria cerámica del entorno.</p>
+        <p class="parrafo">Ensayos para la determinación de: la humedad, la solubilidad en agua, la distribución granulométrica.</p>
+        <p class="parrafo">Ensayos para la determinación de: la superficie específica, las pérdidas por calcinación, el hierro metálico, la densidad, comparación con muestra de referencia y ensayos específicos.</p>
+        <p class="parrafo">Seguridad en la aplicación de técnicas de laboratorio.</p>
+        <p class="parrafo_2">b) Formulación de composiciones de esmaltes y engobes cerámicos:</p>
+        <p class="parrafo_2">Influencia de la composición y su análisis químico en las propiedades del producto cerámico.</p>
+        <p class="parrafo">Cálculo teórico de propiedades.</p>
+        <p class="parrafo">Influencia de las condiciones de preparación de esmaltes y engobes en las propiedades del producto cerámico.</p>
+        <p class="parrafo">Criterios generales de formulación de esmaltes y engobes.</p>
+        <p class="parrafo">Criterios de clasificación de esmaltes y engobes: composiciones tipo.</p>
+        <p class="parrafo">Materias primas fundentes y refractarias.</p>
+        <p class="parrafo">Materias primas matificantes.</p>
+        <p class="parrafo">Suspensionantes.</p>
+        <p class="parrafo">Aglomerantes.</p>
+        <p class="parrafo">Desfloculantes.</p>
+        <p class="parrafo">Expresión de composiciones de esmaltes: fórmula de carga, análisis químico y fórmula Seger.</p>
+        <p class="parrafo">Requisitos de uso de los esmaltes y engobes: comportamiento en el proceso de fabricación del producto cerámico y propiedades aportadas al vidriado. Estabilidad de la suspensión. Comportamiento reológico. Porosidad, permeabilidad, tiempo de secado adherencia y cohesión de la capa aplicada. Acoplamiento dilatométrico. Color, brillo, opacidad/transparencia. Dureza. Porosidad y resistencia a las manchas. Resistencia química. Antideslizamiento.</p>
+        <p class="parrafo">Criterios de selección de las materias primas.</p>
+        <p class="parrafo">Riesgos para la salud y medioambientales derivados del empleo de las materias primas.</p>
+        <p class="parrafo_2">c) Formulación de composiciones de fritas cerámicas:</p>
+        <p class="parrafo_2">Influencia de la composición y su análisis químico en las propiedades del producto cerámico.</p>
+        <p class="parrafo">Cálculo teórico de propiedades.</p>
+        <p class="parrafo">Influencia de las condiciones de preparación de la frita en las propiedades del producto cerámico.</p>
+        <p class="parrafo">Criterios generales de formulación.</p>
+        <p class="parrafo">Composiciones tipo: función de los distintos óxidos en la composición.</p>
+        <p class="parrafo">Materias primas que introducen formadores de red.</p>
+        <p class="parrafo">Materias primas que introducen estabilizadores de red.</p>
+        <p class="parrafo">Materias primas que introducen modificadores de red.</p>
+        <p class="parrafo">Materias primas que introducen opacificantes.</p>
+        <p class="parrafo">Materias primas que introducen colorantes.</p>
+        <p class="parrafo">Expresión de composiciones de fritas: fórmula de carga, análisis químico y fórmula Seger.</p>
+        <p class="parrafo">Requisitos de uso de las fritas: comportamiento en el proceso de fabricación del producto cerámico y propiedades aportadas al vidriado.</p>
+        <p class="parrafo">Comportamiento de las materias primas en el proceso de preparación de las fritas. Criterios de selección.</p>
+        <p class="parrafo">Riesgos para la salud y medioambientales derivados del empleo de las materias primas.</p>
+        <p class="parrafo_2">d) Formulación de composiciones de pigmentos cerámicos:</p>
+        <p class="parrafo_2">Influencia de la composición y su análisis químico en las propiedades del producto cerámico.</p>
+        <p class="parrafo">Cálculo teórico de propiedades.</p>
+        <p class="parrafo">Influencia de las condiciones de preparación de pigmentos en las propiedades del producto cerámico.</p>
+        <p class="parrafo">Criterios generales de formulación.</p>
+        <p class="parrafo">Materias primas que introducen cromóforos.</p>
+        <p class="parrafo">Materias primas que introducen formadores de red huésped.</p>
+        <p class="parrafo">Materias primas que introducen modificadores de la red huésped.</p>
+        <p class="parrafo">Materias primas promotores de las reacciones de síntesis.</p>
+        <p class="parrafo">Criterios de clasificación de pigmentos y composiciones tipo.</p>
+        <p class="parrafo">Fórmula de carga, análisis químico y fórmula estructural.</p>
+        <p class="parrafo">Requisitos de uso de los pigmentos: comportamiento en proceso y propiedades aportadas al vidriado: resistencia a la descomposición térmica, resistencia química a elevada temperatura, propiedades ópticas.</p>
+        <p class="parrafo">Comportamiento de las materias primas en el proceso de preparación. Criterios de selección.</p>
+        <p class="parrafo">Riesgos para la salud y medioambientales derivados del empleo de las materias primas.</p>
+        <p class="parrafo_2">e) Comprobación de las propiedades de composiciones de fritas, esmaltes y pigmentos cerámicos:</p>
+        <p class="parrafo_2">Ensayos para la determinación del comportamiento de la mezcla en las operaciones de mezcla y fusión de fritas.</p>
+        <p class="parrafo">Ensayos para la determinación del comportamiento de la mezcla en las operaciones de mezcla y calcinación de pigmentos.</p>
+        <p class="parrafo">Ensayos para determinar el comportamiento en barbotina.</p>
+        <p class="parrafo">Ensayos para la determinación de las propiedades de la capa aplicada.</p>
+        <p class="parrafo">Ensayos para la determinación del comportamiento durante la cocción.</p>
+        <p class="parrafo">Ensayos para determinar las propiedades del vidriado obtenido.</p>
+        <p class="parrafo">Planificación y realización de ensayos.</p>
+        <p class="parrafo">Defectos en los productos cerámicos atribuibles a la composición de los esmaltes.</p>
+        <p class="parrafo">Defectos en los productos cerámicos atribuibles a la composición de las fritas.</p>
+        <p class="parrafo">Defectos en los productos cerámicos atribuibles a la composición de los pigmentos.</p>
+        <p class="parrafo">Precauciones que se deben adoptar para la manipulación y almacenamiento de reactivos y materiales.</p>
+        <p class="parrafo_2">f) Realización de pruebas de desarrollo de fritas, esmaltes y pigmentos a escala de planta piloto:</p>
+        <p class="parrafo_2">Ajuste y puesta a punto de equipos e instalaciones para la realización de pruebas de fritas, esmaltes y pigmentos.</p>
+        <p class="parrafo">Realización de pruebas y evaluación de resultados.</p>
+        <p class="parrafo">Molienda, desleído y acondicionamiento de esmaltes.</p>
+        <p class="parrafo">Almacenamiento y estabilidad de barbotinas industriales de esmaltes.</p>
+        <p class="parrafo">Preparación y acondicionamiento de tintas cerámicas.</p>
+        <p class="parrafo">Esmaltado y decoración.</p>
+        <p class="parrafo">Cocción.</p>
+        <p class="parrafo">Riesgos derivados de las operaciones de desarrollo de fritas, esmaltes y pigmentos cerámicos.</p>
+        <p class="parrafo_2">g) Evaluación de resultados de ensayos de desarrollo de fritas, esmaltes y pigmentos cerámicos:</p>
+        <p class="parrafo_2">Obtención e interpretación de distribuciones de tamaño de partícula.</p>
+        <p class="parrafo">Diagramas de desfloculación y reogramas.</p>
+        <p class="parrafo">Cálculo de coeficientes de dilatación.</p>
+        <p class="parrafo">Diagramas de sinterización-vitrificación.</p>
+        <p class="parrafo">Cálculo de puntos fijos de viscosidad y otras temperaturas características.</p>
+        <p class="parrafo">Análisis espectral de pigmentos cerámicos.</p>
+        <p class="parrafo_2">3. Módulo Profesional: Desarrollo de productos cerámicos.</p>
+        <p class="parrafo">Código: 0305.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Definición de soluciones técnicas para la fabricación:</p>
+        <p class="parrafo_2">Clasificación de productos cerámicos.</p>
+        <p class="parrafo">Materiales para la construcción de barro cocido, refractarios, baldosas, vajillas, sanitarios, artículos para el hogar y adorno y cerámicas de uso técnico.</p>
+        <p class="parrafo">Características técnicas, estéticas y funcionales de los productos cerámicos:</p>
+        <p class="parrafo_2">Utilización del producto.</p>
+        <p class="parrafo">Requisitos exigibles según su uso.</p>
+        <p class="parrafo">Normativa de producto.</p>
+        <p class="parrafo">Codificación.</p>
+        <p class="parrafo">Puntos fuertes de los productos cerámicos frente a otros materiales.</p>
+        <p class="parrafo_2">Evolución histórica y tecnológica de la industria y los productos cerámicos. Producción española. Producción de la industria cerámica del entorno:</p>
+        <p class="parrafo_2">Orígenes de la actividad industrial.</p>
+        <p class="parrafo">Innovaciones tecnológicas.</p>
+        <p class="parrafo_2">Expectativas del consumidor y líneas de producto.</p>
+        <p class="parrafo">Mercados de los productos cerámicos:</p>
+        <p class="parrafo_2">Expectativas del consumidor y líneas de producto.</p>
+        <p class="parrafo">Tipología de producto en España.</p>
+        <p class="parrafo">Ferias y certámenes del sector.</p>
+        <p class="parrafo_2">Estructura de producto.</p>
+        <p class="parrafo">Tendencias actuales en productos cerámicos:</p>
+        <p class="parrafo_2">Observatorio de tendencias.</p>
+        <p class="parrafo">Innovaciones técnicas y nuevas aplicaciones.</p>
+        <p class="parrafo">Arquitectura bioclimática.</p>
+        <p class="parrafo">Domótica.</p>
+        <p class="parrafo">Materiales autolimpiables y bactericidas.</p>
+        <p class="parrafo">Materiales fotovoltaicos.</p>
+        <p class="parrafo">Materiales luminiscentes.</p>
+        <p class="parrafo_2">Técnicas de fabricación. Fabricación artesanal y fabricación en línea.</p>
+        <p class="parrafo">Características de los materiales empleados.</p>
+        <p class="parrafo">Decoración por coloración en masa.</p>
+        <p class="parrafo">Decoración en la operación de prensado.</p>
+        <p class="parrafo">Decoración en la línea de esmaltado.</p>
+        <p class="parrafo">Serigrafía. Tintas de impresión.</p>
+        <p class="parrafo">Huecograbado. Características del rodillo de silicona.</p>
+        <p class="parrafo">Flexografía. Fotopolímeros.</p>
+        <p class="parrafo">Impresión por inyección de tinta. Tintas para inyección.</p>
+        <p class="parrafo_2">b) Determinación de la viabilidad técnica de la fabricación:</p>
+        <p class="parrafo_2">Procesos de fabricación por tipo de producto:</p>
+        <p class="parrafo">Etapas y operaciones de fabricación.</p>
+        <p class="parrafo">Estructura de producto.</p>
+        <p class="parrafo">Adecuación entre producto y proceso.</p>
+        <p class="parrafo">Puntos fuertes y puntos débiles de las diferentes técnicas de conformado, decoración y cocción.</p>
+        <p class="parrafo">Requisitos tecnológicos de los medios necesarios para la fabricación.</p>
+        <p class="parrafo">Limitaciones tecnológicas de los medios y los materiales empleados.</p>
+        <p class="parrafo">Organización de los medios de fabricación:</p>
+        <p class="parrafo_2">Dimensionado de instalaciones.</p>
+        <p class="parrafo">Disposición en planta.</p>
+        <p class="parrafo_2">Análisis de viabilidad de fabricación.</p>
+        <p class="parrafo_2">c) Desarrollo del diseño del nuevo producto:</p>
+        <p class="parrafo_2">Captura de imágenes. Determinación de punto blanco, punto negro, gamma y balance de blancos.</p>
+        <p class="parrafo">Dispositivos de captura de imágenes.</p>
+        <p class="parrafo">Ajustes del programa: resolución de entrada, profundidad de color, modelo de color y gestión del color.</p>
+        <p class="parrafo">Análisis de la imagen. Contraste en luces, sombras y tonos medios. Equilibrio de grises. Equilibrio de color.</p>
+        <p class="parrafo">Ajuste de las imágenes: herramientas de edición. Digitalización con nuevos ajustes.</p>
+        <p class="parrafo">Aplicaciones específicas para el diseño cerámico: separación de tintas, generación de ficheros para fresado, para grabado láser y para técnicas de inyección.</p>
+        <p class="parrafo_2">d) Elaboración de documentación de proceso de fabricación:</p>
+        <p class="parrafo_2">Documentos relativos al diseño establecido.</p>
+        <p class="parrafo">Documentos relativos a las especificaciones de uso.</p>
+        <p class="parrafo">Documentos relativos a la estructura del producto y materiales empleados:</p>
+        <p class="parrafo_2">Ficha técnica.</p>
+        <p class="parrafo">Estructura en árbol.</p>
+        <p class="parrafo_2">Información relativa a la tecnología y medios de fabricación.</p>
+        <p class="parrafo">Información relativa a la reproducción del diseño.</p>
+        <p class="parrafo">Información relativa a las técnicas y procedimientos de operación.</p>
+        <p class="parrafo_2">4. Módulo Profesional: Fabricación de pastas cerámicas y de productos cerámicos conformados.</p>
+        <p class="parrafo">Código: 0306.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Procesos de fabricación de productos cerámicos conformados:</p>
+        <p class="parrafo_2">El sector cerámico español: características y principales índices socioeconómicos:</p>
+        <p class="parrafo_2">Subsectores.</p>
+        <p class="parrafo">Estructura funcional y organizativa de las empresas del sector</p>
+        <p class="parrafo">Índices de empleo: estado actual y evolución</p>
+        <p class="parrafo">Participación en el PIB nacional: estado actual y evolución</p>
+        <p class="parrafo_2">Productos cerámicos conformados: Características y propiedades:</p>
+        <p class="parrafo_2">Características técnicas, estéticas y funcionales.</p>
+        <p class="parrafo">Propiedades de uso.</p>
+        <p class="parrafo">Criterios de clasificación.</p>
+        <p class="parrafo">Propiedades físicas del soporte: Porosidad: absorción de agua, densidad aparente. Porosidad abierta y cerrada. Comportamiento mecánico: Resistencia a la flexión. Módulo de elasticidad. Expansión térmica: Coeficiente de dilatación. Resistencia al choque térmico. Resistencia a la helada. Relación con la porosidad abierta. Expansión por humedad.</p>
+        <p class="parrafo">Propiedades de la superficie: Resistencia química: resistencia a los ácidos, álcalis y agua. Resistencia a las manchas. Resistencia a la abrasión. Color y brillo. Resistencia al impacto. Rugosidad.</p>
+        <p class="parrafo_2">Procesos cerámicos.</p>
+        <p class="parrafo">Operaciones básicas.</p>
+        <p class="parrafo">Relación entre procesos y productos.</p>
+        <p class="parrafo">Disposición en planta de áreas y equipos de producción.</p>
+        <p class="parrafo">Flujo de materiales y productos.</p>
+        <p class="parrafo_2">b) Organización de los trabajos de fabricación de pastas cerámicas:</p>
+        <p class="parrafo_2">Pastas cerámicas: Características y propiedades de uso.</p>
+        <p class="parrafo">Criterios de clasificación.</p>
+        <p class="parrafo">Propiedades de las pastas cerámicas y su influencia en el desarrollo del proceso de fabricación y en las propiedades del producto acabado:</p>
+        <p class="parrafo_2">Composición química y mineralógica</p>
+        <p class="parrafo">Distribución granulométrica.</p>
+        <p class="parrafo">Plasticidad</p>
+        <p class="parrafo">Comportamiento reológico: desfloculabilidad.</p>
+        <p class="parrafo">Comportamiento durante el proceso de fabricación: Compacidad. Comportamiento mecánico del soporte crudo. Comportamiento en el secado: higroscopicidad, contracción en secado, límite de retracción. Comportamiento en la cocción: Evolución de la porosidad y de la contracción lineal con la temperatura de cocción, piroplasticidad.</p>
+        <p class="parrafo_2">Procesos de fabricación de pastas cerámicas:</p>
+        <p class="parrafo_2">Fabricación de pastas cerámicas por vía seca.</p>
+        <p class="parrafo">Fabricación de pastas cerámicas por vía húmeda.</p>
+        <p class="parrafo">Acondicionamiento de pastas para su conformado: Atomizado. Granulado. Filtro-prensado</p>
+        <p class="parrafo_2">Procedimientos de apilamiento de arcillas.</p>
+        <p class="parrafo">Almacenamiento y conservación de materias primas y aditivos:</p>
+        <p class="parrafo_2">Almacenamiento en graneros.</p>
+        <p class="parrafo">Almacenamiento y dosificación en silos.</p>
+        <p class="parrafo">Problemas en la descarga de silos.</p>
+        <p class="parrafo">Condiciones de seguridad.</p>
+        <p class="parrafo_2">Operaciones de proceso:</p>
+        <p class="parrafo_2">Recepción y tratamiento de arcillas y materias primas.</p>
+        <p class="parrafo">Dosificación.</p>
+        <p class="parrafo">Molienda: Primera ruptura o pre-quebrantación. Procesos de molienda en régimen continuo. Procesos de molienda en régimen discontinuo.</p>
+        <p class="parrafo">Variables de proceso de la molienda: Variables de los productos de entrada: Distribución granulométrica, humedad, dureza, estado de agregación. Variables de la máquina y tiempo de molienda. Variables de los productos de salida: Distribución granulométrica, contenido en agua, humedad o contenido en sólidos, características reológicas de barbotinas obtenidas mediante procesos en vía húmeda.</p>
+        <p class="parrafo_2">Desleído:</p>
+        <p class="parrafo_2">Criterios para establecer el orden de adición de componentes.</p>
+        <p class="parrafo">Variables de proceso del desleído: Variables de los productos de entrada: Distribución granulométrica, humedad y estado de agregación. Velocidad de agitación, contenido en sólidos y tiempo de desleído. Características reológicas de barbotinas obtenidas.</p>
+        <p class="parrafo_2">Máquinas, equipos e instalaciones de fabricación de pastas cerámicas.</p>
+        <p class="parrafo_2">Equipos de molienda: Rompedores, molinos de martillos, molinos de mandíbulas, laminadores, molinos pendulares, molinos Alsing y molinos continuos.</p>
+        <p class="parrafo">Equipos de desleído: desleidores y turbodesleidores.</p>
+        <p class="parrafo">Equipos de acondicionamiento de pastas: atomizadores, granuladoras, amasadoras, filtro-prensas y humectadoras.</p>
+        <p class="parrafo">Instalaciones de almacenamiento de materias primas, productos semielaborados y pastas cerámicas: graneros, tolvas, silos, balsas de almacenamiento,</p>
+        <p class="parrafo">Instalaciones de transporte de materias primas, productos semielaborados y pastas cerámicas: Transporte neumático de sólidos pulverulentos. Transporte mediante cintas y bandas. Elevadores.</p>
+        <p class="parrafo_2">Puesta en marcha de la producción. Secuencia de operaciones.</p>
+        <p class="parrafo">Identificación de riesgos y condiciones de seguridad de las operaciones de fabricación de pastas cerámicas</p>
+        <p class="parrafo">Estructura documental y flujos de información.</p>
+        <p class="parrafo">Sistemas de tratamiento y archivo de la información generada en el proceso de fabricación.</p>
+        <p class="parrafo">Procesado y archivo informático de documentación e información.</p>
+        <p class="parrafo_2">c) Organización de los trabajos de fabricación de productos cerámicos conformados:</p>
+        <p class="parrafo_2">Operaciones de proceso:</p>
+        <p class="parrafo_2">Conformado: Conformado mediante prensado en semi-seco. Conformado en estado plástico: extrusión, calibrado, prensado en húmedo, moldeado. Conformado mediante colado</p>
+        <p class="parrafo">Secado. Mecanismo y etapas del proceso de secado. Técnicas de secado.</p>
+        <p class="parrafo">Esmaltado y decoración: Técnicas de esmaltado: inmersión, cortina, pulverización, aplicaciones en seco. Técnicas de decoración: pincelado, pulverización, serigrafía, flexografía, huecograbado, calcas, trepas, estarcido, inyección de tinta.</p>
+        <p class="parrafo">Cocción: Acción del calor en los productos cerámicos. Ciclos de cocción</p>
+        <p class="parrafo">Tratamientos mecánicos: Pulido, corte, biselado.</p>
+        <p class="parrafo_2">Procedimientos y equipos de almacenamiento, transporte y dosificación de materias primas y aditivos.</p>
+        <p class="parrafo">Variables de proceso.</p>
+        <p class="parrafo_2">Variables de proceso de la operación de conformado: Variables de las pastas para conformado: humedad, distribución granulométrica, características reológicas de barbotinas. Variables de proceso de las máquinas: presión de prensado, presión de extrusión, porosidad del molde. Variables de proceso de los productos conformados: características dimensionales, compacidad, resistencia mecánica.</p>
+        <p class="parrafo">Variables de proceso de la operación de secado: Variables de proceso de las máquinas: temperatura y tiempo de secado, humedad del aire de secado, temperatura del aire de secado. Variables de proceso de los productos secos: características dimensionales, resistencia mecánica, humedad residual, temperatura.</p>
+        <p class="parrafo">Variables de proceso de las operaciones de esmaltado y decoración.</p>
+        <p class="parrafo">Variables de proceso de la operación de cocción: Variables de proceso de las máquinas: temperatura y tiempo de cocción, atmósfera del horno. Variables de proceso de los productos cocidos: características dimensionales, porosidad abierta y cerrada, resistencia mecánica.</p>
+        <p class="parrafo_2">Acción del calor en las materias primas y pastas cerámicas.</p>
+        <p class="parrafo">Máquinas, equipos e instalaciones de fabricación de productos cerámicos conformados: Instalaciones de prensado: prensas. Instalaciones de extrusión: amasadoras y extrusoras. Instalaciones de calibrado: rollers. Instalaciones de colado automático.</p>
+        <p class="parrafo">Puesta en marcha de la producción: secuencia de operaciones.</p>
+        <p class="parrafo">Identificación de riesgos y condiciones de seguridad de las operaciones de fabricación de productos cerámicos.</p>
+        <p class="parrafo">Estructura documental y flujos de información.</p>
+        <p class="parrafo">Sistemas de tratamiento y archivo de la información generada en el proceso de fabricación.</p>
+        <p class="parrafo">Procesado y archivo informático de documentación e información.</p>
+        <p class="parrafo_2">d) Balances másicos y energéticos de los procesos de producción de pastas y de productos cerámicos conformados:</p>
+        <p class="parrafo_2">Conceptos generales sobre los balances de masa y de energía.</p>
+        <p class="parrafo">Balances másicos en los procesos de preparación de pastas: previsión de necesidades y consumos. Ajustes de composiciones para su producción.</p>
+        <p class="parrafo">Balances de masa en las etapas del proceso de fabricación de productos cerámicos conformados: previsión de necesidades y consumos.</p>
+        <p class="parrafo">Balances de energía en los procesos de fabricación de pastas y de productos cerámicos conformados. Cálculo del consumo energético. Actuaciones de ahorro energético basadas en los balances.</p>
+        <p class="parrafo">Actividades de optimización de procesos de fabricación de pastas y de productos cerámicos conformados.</p>
+        <p class="parrafo_2">e) Soluciones a la aparición defectos y no conformidades de fabricación de productos cerámicos:</p>
+        <p class="parrafo_2">Criterios de clasificación y de evaluación de defectos.</p>
+        <p class="parrafo">Variabilidad de procesos y no conformidad.</p>
+        <p class="parrafo">Defectos atribuibles a las materias primas y composiciones empleadas.</p>
+        <p class="parrafo">Defectos atribuibles al proceso de fabricación.</p>
+        <p class="parrafo">Identificación y evaluación de defectos.</p>
+        <p class="parrafo">Propuesta de acciones correctivas y/o paliativas.</p>
+        <p class="parrafo_2">f) Procedimientos de tratamiento y gestión de emisiones, efluentes y residuos:</p>
+        <p class="parrafo_2">Normativa y legislación medioambiental aplicables.</p>
+        <p class="parrafo">Caracterización de los residuos, efluentes y emisiones en industrias de fabricación de pastas y de productos cerámicos conformados.</p>
+        <p class="parrafo">Equipos e instalaciones para el tratamiento de residuos, efluentes, humos y otras emisiones en las instalaciones de fabricación de productos cerámicos. Sistemas de regulación y control.</p>
+        <p class="parrafo">Control de emisiones, efluentes y residuos.</p>
+        <p class="parrafo_2">g) Normas de prevención de riesgos laborales:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de mecanizado corte, conformado y montaje.</p>
+        <p class="parrafo">Factores físicos del entorno de trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno de trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental: recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <p class="parrafo_2">5. Módulo Profesional: Fabricación de fritas, pigmentos y esmaltes cerámicos.</p>
+        <p class="parrafo">Código: 0307.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Procesos de fabricación de fritas y pigmentos:</p>
+        <p class="parrafo_2">El sector cerámico español: Características y principales índices socioeconómicos:</p>
+        <p class="parrafo">Distribución geográfica.</p>
+        <p class="parrafo">Principales mercados.</p>
+        <p class="parrafo">Proveedores de materiales y de servicios.</p>
+        <p class="parrafo_2">Productos cerámicos esmaltados:</p>
+        <p class="parrafo_2">Características y propiedades de uso. Características técnicas y estéticas.</p>
+        <p class="parrafo">Procesos de fabricación. Técnicas de aplicación y de cocción de esmaltes.</p>
+        <p class="parrafo">Criterios de clasificación: Técnica de aplicación, temperatura de cocción, composición químico-mineralógica, aspecto superficial y color entre otros.</p>
+        <p class="parrafo_2">El subsector de fritas, pigmentos y esmaltes cerámicos: Estructura organizativa, productiva, funcional y comercial. Principales empresas del sector.</p>
+        <p class="parrafo_2">b) Identificación de las propiedades de los esmaltes cerámicos:</p>
+        <p class="parrafo_2">Propiedades estéticas y funcionales de los esmaltes.</p>
+        <p class="parrafo">Criterios de clasificación de esmaltes.</p>
+        <p class="parrafo">El estado vítreo.</p>
+        <p class="parrafo">Propiedades reológicas de los esmaltes en suspensión:</p>
+        <p class="parrafo_2">Estabilidad.</p>
+        <p class="parrafo">Viscosidad.</p>
+        <p class="parrafo">Tixotropía.</p>
+        <p class="parrafo">Aditivos.</p>
+        <p class="parrafo_2">Propiedades de los esmaltes en fusión:</p>
+        <p class="parrafo_2">Viscosidad.</p>
+        <p class="parrafo">Tensión superficial.</p>
+        <p class="parrafo_2">Propiedades ópticas:</p>
+        <p class="parrafo_2">Índice de refracción.</p>
+        <p class="parrafo">Transparencia–opacidad.</p>
+        <p class="parrafo">Brillo.</p>
+        <p class="parrafo">Color.</p>
+        <p class="parrafo">Mecanismos de coloración de esmaltes.</p>
+        <p class="parrafo">Colorantes y pigmentos cerámicos.</p>
+        <p class="parrafo">Medida del color.</p>
+        <p class="parrafo_2">Propiedades mecánicas.</p>
+        <p class="parrafo_2">Módulo de elasticidad.</p>
+        <p class="parrafo">Resistencia a la compresión y a la tracción</p>
+        <p class="parrafo">Dureza.</p>
+        <p class="parrafo">Técnicas de medida.</p>
+        <p class="parrafo_2">Expansión térmica y adaptación entre esmalte y soporte:</p>
+        <p class="parrafo_2">Temperatura de acoplamiento dilatométrico.</p>
+        <p class="parrafo">Técnicas de medida.</p>
+        <p class="parrafo_2">Resistencia al ataque químico:</p>
+        <p class="parrafo_2">Mecanismos de ataque químico a los esmaltes.</p>
+        <p class="parrafo">Influencia de la temperatura.</p>
+        <p class="parrafo_2">Opacificación de esmaltes:</p>
+        <p class="parrafo_2">Mecanismos de opacificación.</p>
+        <p class="parrafo">Opacificantes.</p>
+        <p class="parrafo_2">c) Organización del desarrollo de los trabajos de fabricación de fritas y pigmentos cerámicos:</p>
+        <p class="parrafo_2">Clasificación de fritas y de pigmentos cerámicos:</p>
+        <p class="parrafo_2">Fritas en grano, fritas micronizadas y fritas en granillas.</p>
+        <p class="parrafo">Pigmentos calcinados, pigmentos naturales, sales solubles y preparaciones coloidales de metales.</p>
+        <p class="parrafo_2">Materias primas empleadas. Requisitos de utilización y normas de seguridad para su manipulación y transporte.</p>
+        <p class="parrafo">Instalaciones de recepción de materiales.</p>
+        <p class="parrafo">Procedimientos y equipos de almacenamiento, transporte y dosificación de materias primas y aditivos:</p>
+        <p class="parrafo_2">Silos.</p>
+        <p class="parrafo">Dosificación en peso y en volumen.</p>
+        <p class="parrafo">Sistemas mecánicos de dosificación.</p>
+        <p class="parrafo">Sistemas de dosificación fluidificados.</p>
+        <p class="parrafo_2">Condiciones de seguridad y conservación de materias primas y aditivos:</p>
+        <p class="parrafo_2">Materias primas higroscópicas.</p>
+        <p class="parrafo">Materias primas peligrosas.</p>
+        <p class="parrafo_2">Maquinas, equipos e instalaciones de fabricación de fritas cerámicas.</p>
+        <p class="parrafo_2">Sistemas de dosificación y mezcla.</p>
+        <p class="parrafo">Sistemas de transporte de la mezcla.</p>
+        <p class="parrafo">Hornos e instalaciones de fusión.</p>
+        <p class="parrafo">Sistemas de refrigeración.</p>
+        <p class="parrafo">Sistemas de recuperación.</p>
+        <p class="parrafo">Instalaciones de almacenamiento y de embalaje.</p>
+        <p class="parrafo">Maquinas, equipos e instalaciones de fabricación de pigmentos cerámicos.</p>
+        <p class="parrafo">Sistemas de dosificación y mezcla.</p>
+        <p class="parrafo">Sistemas de transporte de la mezcla.</p>
+        <p class="parrafo">Hornos e instalaciones de calcinación.</p>
+        <p class="parrafo">Instalaciones de molienda y lavado.</p>
+        <p class="parrafo">Instalaciones de secado y micronización.</p>
+        <p class="parrafo">Instalaciones de almacenamiento y de embalaje.</p>
+        <p class="parrafo_2">Puesta en marcha de la producción. Secuencia de operaciones.</p>
+        <p class="parrafo">Estructura documental y flujos de información.</p>
+        <p class="parrafo">Sistemas de tratamiento y archivo de la información generada en el proceso de fabricación.</p>
+        <p class="parrafo">Procesado y archivo informático de documentación e información.</p>
+        <p class="parrafo_2">d) Organización del desarrollo de los trabajos de preparación de engobes y esmaltes cerámicos:</p>
+        <p class="parrafo_2">Tipos de esmaltes cerámicos:</p>
+        <p class="parrafo">Esmaltes en suspensión acuosa.</p>
+        <p class="parrafo">Esmaltes micronizados.</p>
+        <p class="parrafo">Esmaltes paletizados.</p>
+        <p class="parrafo">Esmaltes en pasta para decoración.</p>
+        <p class="parrafo_2">Materias primas, semielaborados y aditivos empleados. Requisitos de utilización y normas de seguridad para su manipulación y transporte.</p>
+        <p class="parrafo">Maquinas, equipos e instalaciones de elaboración de esmaltes cerámicos:</p>
+        <p class="parrafo_2">Sistemas de dosificación y molienda.</p>
+        <p class="parrafo">Equipos de tamizado, transvase y acondicionamiento de barbotinas.</p>
+        <p class="parrafo">Sistemas de micronización.</p>
+        <p class="parrafo">Sistemas de peletización.</p>
+        <p class="parrafo">Sistemas de selección granulométrica.</p>
+        <p class="parrafo">Sistemas de mezcla de polvos y pelets.</p>
+        <p class="parrafo">Sistemas de dosificación de esmaltes compuestos.</p>
+        <p class="parrafo">Instalaciones de almacenamiento.</p>
+        <p class="parrafo_2">Acondicionamiento de esmaltes a las condiciones requeridas en la producción.</p>
+        <p class="parrafo_2">Modificación de la densidad.</p>
+        <p class="parrafo">Modificación de la viscosidad y de la tixotropía.</p>
+        <p class="parrafo_2">Identificación de riesgos y condiciones de seguridad de las operaciones de fabricación de esmaltes cerámicos.</p>
+        <p class="parrafo">Estructura documental y flujos de información.</p>
+        <p class="parrafo">Sistemas de tratamiento y archivo de la información generada en el proceso de fabricación.</p>
+        <p class="parrafo">Procesado y archivo informático de documentación e información.</p>
+        <p class="parrafo_2">e) Balances másicos y energéticos de los procesos de producción:</p>
+        <p class="parrafo_2">Conceptos generales sobre los balances de masa y de energía.</p>
+        <p class="parrafo">Balances másicos en los procesos de preparación de esmaltes: previsión de necesidades y consumos. Ajustes de composiciones para su producción.</p>
+        <p class="parrafo">Balances de masa en los procesos de preparación de fritas y de pigmentos cerámicos: previsión de necesidades y consumos. Ajustes de composiciones para su producción.</p>
+        <p class="parrafo">Balances de energía en los procesos de fabricación de fritas y pigmentos cerámicos. Cálculo del consumo energético. Actuaciones de ahorro energético basadas en los balances.</p>
+        <p class="parrafo">Actividades de optimización de procesos de fabricación de fritas y pigmentos cerámicos.</p>
+        <p class="parrafo_2">f) Soluciones a la aparición de no conformidades en los procesos de preparación de esmaltes y de fabricación de fritas y pigmentos cerámicos:</p>
+        <p class="parrafo_2">Criterios de clasificación y de evaluación de defectos en materiales cerámicos.</p>
+        <p class="parrafo">Variabilidad de procesos y no conformidad.</p>
+        <p class="parrafo">Defectos atribuibles a las materias primas y composiciones empleadas. Infundidos.</p>
+        <p class="parrafo">Defectos atribuibles al proceso de fabricación:</p>
+        <p class="parrafo_2">Exceso o defecto de molienda.</p>
+        <p class="parrafo">Defectos relacionados con el comportamiento reológico.</p>
+        <p class="parrafo">Desgasificaciones por fritado defectuoso.</p>
+        <p class="parrafo_2">Identificación y evaluación de defectos. Propuesta de acciones correctivas y/o paliativas.</p>
+        <p class="parrafo_2">g) Aplicación de procedimientos de tratamiento y/o gestión de emisiones, efluentes y residuos:</p>
+        <p class="parrafo_2">Normativa y legislación medioambiental aplicables.</p>
+        <p class="parrafo">Caracterización de los residuos, efluentes y emisiones en industrias de fabricación de fritas, pigmentos y esmaltes cerámicos:</p>
+        <p class="parrafo_2">Principales contaminantes.</p>
+        <p class="parrafo">Concentraciones y flujos másicos por unidad e tiempo y unidad de producción.</p>
+        <p class="parrafo_2">Técnicas primarias para la reducción de contaminantes y la eficiencia medioambiental.</p>
+        <p class="parrafo">Equipos e instalaciones para el tratamiento de residuos, efluentes, humos y otras emisiones en las instalaciones de fabricación de fritas, pigmentos y esmaltes cerámicos.</p>
+        <p class="parrafo">Sistemas de regulación y control:</p>
+        <p class="parrafo_2">Instalaciones de depuración y reciclado de aguas de fabricación.</p>
+        <p class="parrafo">Equipos de aspiración de gases.</p>
+        <p class="parrafo">Filtros de mangas.</p>
+        <p class="parrafo">Filtros húmedos.</p>
+        <p class="parrafo">Filtros electrostáticos.</p>
+        <p class="parrafo">Ciclones.</p>
+        <p class="parrafo">Mejores Técnicas Disponibles.</p>
+        <p class="parrafo_2">Control de emisiones, efluentes y residuos:</p>
+        <p class="parrafo_2">Equipos y procedimientos de toma de muestras.</p>
+        <p class="parrafo">Equipos y procedimientos de medida.</p>
+        <p class="parrafo_2">h) Normas de prevención de riesgos laborales:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de mecanizado corte, conformado y montaje.</p>
+        <p class="parrafo">Factores físicos del entorno de trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno de trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las máquinas.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos / normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental: recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <p class="parrafo_2">6. Módulo Profesional: Control de procesos de fabricación de productos cerámicos.</p>
+        <p class="parrafo">Código: 0308.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Controles de fabricación de pastas, fritas, pigmentos y productos cerámicos conformados:</p>
+        <p class="parrafo_2">Parámetros de control en los procesos de fabricación de pastas, fritas, pigmentos, esmaltes y productos cerámicos conformados.</p>
+        <p class="parrafo">Establecimiento de puntos de control: controles en línea.</p>
+        <p class="parrafo">Establecimiento de protocolos de control y ensayos.</p>
+        <p class="parrafo">Procedimientos de codificación y archivo de documentación técnica. Trazabilidad.</p>
+        <p class="parrafo_2">b) Realización de controles de fabricación:</p>
+        <p class="parrafo_2">Controles en la operación de molienda.</p>
+        <p class="parrafo_2">Control de densidad y de contenido en sólidos en barbotinas molturadas.</p>
+        <p class="parrafo">Medida de parámetros reológicos en barbotinas molturadas: viscosidad a una agitación determinada, grado de tixotropía – reopexia.</p>
+        <p class="parrafo">Distribución granulométrica y control de residuo a una luz de malla determinada.</p>
+        <p class="parrafo_2">Controles en la operación de acondicionamiento de las pastas: atomizado, granulado, humectado, amasado, desleído y filtroprensado.</p>
+        <p class="parrafo_2">Medida de la humedad.</p>
+        <p class="parrafo">Medida del índice de plasticidad por indentación.</p>
+        <p class="parrafo">Medida del índice de plasticidad por los métodos de Pfefferkorn y Casagrande.</p>
+        <p class="parrafo">Distribución granulométrica de granulados mediante tamizado.</p>
+        <p class="parrafo">Medida de la fluidez de polvos: Indice de Hausner y velocidad de flujo.</p>
+        <p class="parrafo_2">Controles en productos semielaborados.</p>
+        <p class="parrafo_2">Medida de la distribución granulométrica de atomizados, granillas, granulados y pellets.</p>
+        <p class="parrafo">Controles de fusibilidad de fritas.</p>
+        <p class="parrafo">Controles de desarrollo de color.</p>
+        <p class="parrafo">Controles de comparación con estándar.</p>
+        <p class="parrafo_2">Controles en las operaciones de conformado y secado.</p>
+        <p class="parrafo_2">Compacidad, porosidad y densidad aparente. Procedimientos de medida.</p>
+        <p class="parrafo">Medida de la densidad aparente por procedimientos de inmersión.</p>
+        <p class="parrafo">Comportamiento mecánico de productos cerámicos conformados y secados: resistencia a la flexión, tracción y torsión. Módulo de elasticidad.</p>
+        <p class="parrafo">Medidas dimensionales en productos conformados y en productos secados.</p>
+        <p class="parrafo">Medida de la humedad residual tras el proceso de secado.</p>
+        <p class="parrafo">Control de la temperatura superficial de los productos a la salida del secadero.</p>
+        <p class="parrafo_2">Controles en las operaciones de esmaltado y decoración.</p>
+        <p class="parrafo_2">Medida de la densidad de suspensiones de esmaltes, engobes y tintas.</p>
+        <p class="parrafo">Medida de la viscosidad a una determinada agitación y del grado de tixotropía – reopexia.</p>
+        <p class="parrafo">Medida del peso de esmalte aplicado.</p>
+        <p class="parrafo">Control del aspecto superficial del esmalte aplicado. Identificación de defectos puntuales y de defectos de aplicación. Propuesta de acciones correctoras.</p>
+        <p class="parrafo">Control de parámetros de proceso: velocidad de línea, caudales, presiones de aire y de esmalte, velocidad de discos.</p>
+        <p class="parrafo_2">Controles en las operaciones de cocción.</p>
+        <p class="parrafo_2">Medida de parámetros de cocción: ciclo de temperaturas y de presiones en el horno, velocidad de avance.</p>
+        <p class="parrafo">Medida de las características dimensionales de los productos cocidos.</p>
+        <p class="parrafo">Contracción lineal y porosidad de productos cocidos.</p>
+        <p class="parrafo">Resistencia mecánica: resistencia a la flexión, torsión y compresión.</p>
+        <p class="parrafo">Control visual de defectos de fabricación a la salida del horno.</p>
+        <p class="parrafo_2">Controles en las operaciones de tratamientos mecánicos en productos cerámicos conformados.</p>
+        <p class="parrafo_2">Control de parámetros de fabricación. Presiones y velocidades. Desgaste de elementos abrasivos y de corte.</p>
+        <p class="parrafo">Medida de las características dimensionales de los productos tras el tratamiento mecánico.</p>
+        <p class="parrafo_2">Controles en las operaciones de selección y embalaje.</p>
+        <p class="parrafo_2">Medida de las características dimensionales de los productos</p>
+        <p class="parrafo">Control visual de defectos puntuales.</p>
+        <p class="parrafo">Medida de color y comparación con estándar.</p>
+        <p class="parrafo">Control visual de grietas, rebabas y rozaduras.</p>
+        <p class="parrafo_2">Controles en las operaciones de dosificación, homogeneización, fusión, enfriamiento y ensacado de fritas.</p>
+        <p class="parrafo_2">Control de parámetros de fabricación: caudales de sólidos, temperaturas, presiones.</p>
+        <p class="parrafo">Control de peso de unidades de ensacado.</p>
+        <p class="parrafo">Control de etiquetado e identificación de productos.</p>
+        <p class="parrafo_2">Controles en las operaciones de dosificación, mezclado, homogeneización, calcinación, lavado, secado, ensacado y embalado de pigmentos cerámicos.</p>
+        <p class="parrafo_2">Control de parámetros de fabricación: caudales de sólidos, temperaturas, presiones.</p>
+        <p class="parrafo">Desarrollo de color y comparación con estándar.</p>
+        <p class="parrafo_2">Controles en las operaciones de mezclado, molienda, micronizado, pelletizado, ensacado y embalado de esmaltes cerámicos.</p>
+        <p class="parrafo_2">Medida de la distribución granulométrica de micronizados.</p>
+        <p class="parrafo">Control de peso de unidades de ensacado.</p>
+        <p class="parrafo">Control de etiquetado e identificación de productos.</p>
+        <p class="parrafo_2">Conservación e identificación de muestras.</p>
+        <p class="parrafo">Elaboración de los registros de control de los ensayos.</p>
+        <p class="parrafo">Conservación y actualización de los registros de control.</p>
+        <p class="parrafo">Reactivos materiales utilizados en el control de procesos: toxicidad y peligrosidad.</p>
+        <p class="parrafo">Precauciones que se deben adoptar para la manipulación y almacenamiento de reactivos y materiales.</p>
+        <p class="parrafo">Identificación y prevención de los riesgos derivados de las operaciones de control de materiales y productos cerámicos.</p>
+        <p class="parrafo">Protocolos de tratamiento de los residuos generados en el control de procesos.</p>
+        <p class="parrafo_2">c) Aplicación de técnicas de control estadístico de procesos:</p>
+        <p class="parrafo_2">Distribuciones de probabilidad.</p>
+        <p class="parrafo_2">Probabilidad, función de densidad y función de distribución de la probabilidad.</p>
+        <p class="parrafo">Distribuciones normal, normal reducida, binomial y de Poisson.</p>
+        <p class="parrafo_2">Planes de muestreo.</p>
+        <p class="parrafo_2">Lote y muestra: aleatoriedad y homogeneidad.</p>
+        <p class="parrafo">Fundamentos estadísticos de las tablas de muestreo: curvas de muestreo. Análisis de curvas características.</p>
+        <p class="parrafo">Planes de muestreo de recepción de materiales: Plan de muestreo simple. Plan de muestreo doble. Plan de muestreo múltiple. Plan de muestreo secuencial.</p>
+        <p class="parrafo">Tablas de muestreo: tablas MIL –ST– 105 D.</p>
+        <p class="parrafo">Criterios de aceptación y rechazo.</p>
+        <p class="parrafo_2">Capacidad de máquinas y procesos:</p>
+        <p class="parrafo_2">El concepto de capacidad: capacidad de procesos y de máquinas</p>
+        <p class="parrafo">Índices de capacidad.</p>
+        <p class="parrafo">Recta de capacidad.</p>
+        <p class="parrafo">Análisis de capacidad. Interpretación y acciones de mejora de la capacidad.</p>
+        <p class="parrafo_2">Gráficos de control.</p>
+        <p class="parrafo_2">Construcción de gráficos de control: Tipos de gráficos de control. Requisitos previos al control. Esquema general de actuación.</p>
+        <p class="parrafo">Gráficos de control por variables: El gráfico medias – recorridos. El gráfico medias – desviaciones estándar.</p>
+        <p class="parrafo">Gráficos de control por atributos: El gráfico np. El gráfico p. El gráfico c. El gráfico u.</p>
+        <p class="parrafo">Criterios de interpretación de gráficos de control y propuesta de actuaciones.</p>
+        <p class="parrafo_2">d) Organización y realización de los ensayos de fiabilidad:</p>
+        <p class="parrafo_2">Normativa de calidad de productos cerámicos conformados.</p>
+        <p class="parrafo_2">Normas generales: Definiciones. Clasificación de productos cerámicos según normas internacionales. Características. Marcado y especificación de productos. Pedido, muestreo y condiciones de aceptación.</p>
+        <p class="parrafo">Normativa de producto: Características de los productos según normativa internacional. Requisitos de empleo.</p>
+        <p class="parrafo">Normativa de ensayo: Realización de normas de ensayo de baldosas cerámicas y de materiales cerámicos para la construcción. Realización de normas de ensayo de materiales refractarios. Realización de normas de ensayo de materiales cerámicos de uso técnico: aisladores eléctricos, material para laboratorio e ingeniería.</p>
+        <p class="parrafo_2">Medida y pruebas de fiabilidad.</p>
+        <p class="parrafo">Reactivos materiales utilizados en el control de productos: toxicidad y peligrosidad.</p>
+        <p class="parrafo">Precauciones que se deben adoptar para la manipulación y almacenamiento de reactivos y materiales.</p>
+        <p class="parrafo">Identificación y prevención de los riesgos derivados de las operaciones de control de materiales y productos cerámicos.</p>
+        <p class="parrafo">Protocolos de tratamiento de residuos de un laboratorio de ensayos de producto.</p>
+        <p class="parrafo_2">7. Módulo Profesional: Programación de la producción.</p>
+        <p class="parrafo">Código: 0163.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Programación de la producción:</p>
+        <p class="parrafo_2">Productividad.</p>
+        <p class="parrafo">Políticas de producción.</p>
+        <p class="parrafo">Planificación de la producción.</p>
+        <p class="parrafo">Técnicas de programación de la producción: MRP. OPT, JIT.</p>
+        <p class="parrafo">Capacidad de máquina.</p>
+        <p class="parrafo">Carga de trabajo.</p>
+        <p class="parrafo">Rutas de producción.</p>
+        <p class="parrafo">Lotes de producción.</p>
+        <p class="parrafo">Camino crítico.</p>
+        <p class="parrafo">Elaboración de planes de producción: estimación de tiempos, determinación de recursos, cálculo de cargas de trabajo y determinación de rutas de fabricación.</p>
+        <p class="parrafo">Ingeniería concurrente.</p>
+        <p class="parrafo">Software de gestión de la producción GPAO.</p>
+        <p class="parrafo">Iniciativa y autonomía en la ejecución del trabajo.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">b) Mantenimiento:</p>
+        <p class="parrafo_2">Tipos de mantenimiento: correctivo, preventivo, predictivo y proactivo.</p>
+        <p class="parrafo">Mantenimiento eléctrico.</p>
+        <p class="parrafo">Mantenimiento mecánico.</p>
+        <p class="parrafo">Planes de mantenimiento.</p>
+        <p class="parrafo">Software de gestión de mantenimiento.</p>
+        <p class="parrafo">Identificación de necesidades de mantenimiento.</p>
+        <p class="parrafo">Elaboración de planes de mantenimiento: definición de procedimientos de actuación, determinación de recursos, distribución de actividades o tareas.</p>
+        <p class="parrafo">Definición de necesidades de mantenimiento, elaboración de lista de repuestos y stock necesario o conveniente.</p>
+        <p class="parrafo">Iniciativa y autonomía en la ejecución del trabajo.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">c) Documentación:</p>
+        <p class="parrafo_2">Documentos para la programación de la producción: hojas de ruta, lista de materiales, fichas de trabajo, hojas de instrucciones, planos de fabricación, Control estadístico del proceso, etc.</p>
+        <p class="parrafo">Técnicas de codificación y archivo de documentación.</p>
+        <p class="parrafo">Software de gestión documental de la planificación y control de la producción.</p>
+        <p class="parrafo">Elaboración de documentos de programación y control.</p>
+        <p class="parrafo">Aplicación de métodos y tiempos de trabajo.</p>
+        <p class="parrafo">Orden y método en el desempeño de las actividades.</p>
+        <p class="parrafo_2">d) Control de la producción:</p>
+        <p class="parrafo_2">Técnicas de control de la producción.</p>
+        <p class="parrafo">Estadística.</p>
+        <p class="parrafo">Supervisión de procesos.</p>
+        <p class="parrafo">Reprogramación.</p>
+        <p class="parrafo">Métodos de seguimiento de la producción: PERT, GANTT, ROY, coste mínimo.</p>
+        <p class="parrafo">Identificación de causas que provocan desviaciones.</p>
+        <p class="parrafo">Interpretación de los informes de seguimiento y control.</p>
+        <p class="parrafo">Cálculo de indicadores del proceso.</p>
+        <p class="parrafo">Propuesta de soluciones en situaciones de incidencias.</p>
+        <p class="parrafo">Orden y método en el desempeño de las actividades.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">e) Aprovisionamiento:</p>
+        <p class="parrafo_2">Planificación y control del aprovisionamiento.</p>
+        <p class="parrafo">Logística de aprovisionamiento según planes de producción: fases del proceso, especificaciones necesarias del proceso.</p>
+        <p class="parrafo">Plan de aprovisionamiento.</p>
+        <p class="parrafo">Transporte y flujo de materiales.</p>
+        <p class="parrafo">Rutas de aprovisionamiento y logística.</p>
+        <p class="parrafo">Gestión de stocks, punto de pedido.</p>
+        <p class="parrafo">Utilización de aplicaciones informáticas.</p>
+        <p class="parrafo">Relación con proveedores.</p>
+        <p class="parrafo">Necesidades de transporte.</p>
+        <p class="parrafo">Orden y método en el desempeño de las actividades.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">f) Almacenaje y distribución:</p>
+        <p class="parrafo_2">Logística. Recepción de pedidos.</p>
+        <p class="parrafo">Sistemas de almacenaje: selección de métodos de almacenaje, determinación de equipos y medios.</p>
+        <p class="parrafo">Manipulación de mercancías.</p>
+        <p class="parrafo">Gestión de almacén.</p>
+        <p class="parrafo">Embalaje y etiquetado.</p>
+        <p class="parrafo">Control de inventarios: métodos de control, frecuencia del control de inventarios.</p>
+        <p class="parrafo">Métodos de valoración de inventarios.</p>
+        <p class="parrafo">Sistemas informáticos de gestión de logística y almacenamiento.</p>
+        <p class="parrafo">Medidas de seguridad y de protección ambiental que hay que observar.</p>
+        <p class="parrafo">Disposición para la toma de decisiones.</p>
+        <p class="parrafo_2">8. Módulo Profesional: Gestión de la calidad, prevención de riesgos laborales y protección ambiental.</p>
+        <p class="parrafo">Código: 0165.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Aseguramiento de la calidad:</p>
+        <p class="parrafo_2">Normas de aseguramiento de la calidad. ISO9001:2000.</p>
+        <p class="parrafo">Manual de calidad.</p>
+        <p class="parrafo">Manual de procesos.</p>
+        <p class="parrafo">Calidad en el diseño y en el producto.</p>
+        <p class="parrafo">Calidad en las compras.</p>
+        <p class="parrafo">Calidad en la producción.</p>
+        <p class="parrafo">Descripción de procesos (procedimientos). Indicadores. Objetivos.</p>
+        <p class="parrafo">Sistema documental.</p>
+        <p class="parrafo">Auditorías: tipos y objetivos.</p>
+        <p class="parrafo">Gestión de la documentación.</p>
+        <p class="parrafo_2">b) Gestión de la calidad:</p>
+        <p class="parrafo_2">Diferencias entre los modelos de excelencia empresarial.</p>
+        <p class="parrafo">El modelo europeo EFQM.</p>
+        <p class="parrafo">Los criterios del modelo EFQM.</p>
+        <p class="parrafo">Evaluación de la empresa al modelo EFQM.</p>
+        <p class="parrafo">Implantación de modelos de excelencia empresarial.</p>
+        <p class="parrafo">Problemas de la implantación de un modelo de excelencia: ventajas e inconvenientes.</p>
+        <p class="parrafo">Sistemas de autoevaluación: ventajas e inconvenientes.</p>
+        <p class="parrafo">Proceso de autoevaluación.</p>
+        <p class="parrafo">Plan de mejora.</p>
+        <p class="parrafo">Costes de calidad: estructura de costes, valoración y obtención de datos de coste.</p>
+        <p class="parrafo">Metodología para la elaboración de manuales de calidad; planes de mejora, indicadores de calidad.</p>
+        <p class="parrafo">Reconocimiento a la empresa.</p>
+        <p class="parrafo">Herramientas de la Calidad Total. (5s, gestión de competencias, gestión de procesos, entre otros).</p>
+        <p class="parrafo">Áreas de mejora.</p>
+        <p class="parrafo_2">c) Prevención de riesgos laborales:</p>
+        <p class="parrafo_2">Disposiciones de ámbito estatal, autonómico o local.</p>
+        <p class="parrafo">Clasificación de normas por sector de actividad y tipo de riesgo.</p>
+        <p class="parrafo">La prevención de riesgos en las normas internas de las empresas.</p>
+        <p class="parrafo">Áreas funcionales de la empresa relacionadas con la prevención. Organigramas.</p>
+        <p class="parrafo">La organización de la prevención dentro de la empresa.</p>
+        <p class="parrafo">Equipos de protección individual con relación a los peligros de los que protegen.</p>
+        <p class="parrafo">Normas de conservación y mantenimiento.</p>
+        <p class="parrafo">Planes de emergencia.</p>
+        <p class="parrafo">Sistema documental de planes de emergencia.</p>
+        <p class="parrafo">Normas de certificación y uso.</p>
+        <p class="parrafo">Promoción de la cultura de la prevención de riesgos como modelo de política empresarial.</p>
+        <p class="parrafo_2">d) Protección del medio ambiente:</p>
+        <p class="parrafo_2">Identificación de las normas de protección ambiental que afectan al sector. ISO 14000.</p>
+        <p class="parrafo">Disposiciones de ámbito estatal, autonómico.</p>
+        <p class="parrafo">Planificación y control de la gestión ambiental.</p>
+        <p class="parrafo">Áreas funcionales de la empresa relacionadas con la protección del medio ambiente.</p>
+        <p class="parrafo">Organigramas.</p>
+        <p class="parrafo">La organización de la protección del medio ambiente dentro de la empresa.</p>
+        <p class="parrafo">Implantación de un sistema de gestión ambiental; auditorías.</p>
+        <p class="parrafo">Seguimiento, medición y acciones correctoras.</p>
+        <p class="parrafo">Medios y equipos necesarios para la protección ambiental.</p>
+        <p class="parrafo">Promoción de la cultura de la protección ambiental como modelo de política empresarial.</p>
+        <p class="parrafo_2">e) Gestión de residuos industriales:</p>
+        <p class="parrafo_2">Procedimientos de gestión de residuos.</p>
+        <p class="parrafo">Normativas relacionadas.</p>
+        <p class="parrafo">Residuos industriales.</p>
+        <p class="parrafo">Gestión de los residuos industriales.</p>
+        <p class="parrafo">Documentación necesaria para formalizar la gestión de los residuos industriales. Recogida y transporte de residuos industriales.</p>
+        <p class="parrafo">Centros de almacenamiento de residuos industriales.</p>
+        <p class="parrafo">Minimización de los residuos industriales: modificación del producto, optimización del proceso, buenas prácticas y utilización de tecnologías limpias. Reciclaje en origen.</p>
+        <p class="parrafo">Técnicas estadísticas de evaluación medio ambiental.</p>
+        <p class="parrafo">Técnicas de muestreo.</p>
+        <p class="parrafo">Planes de emergencia.</p>
+        <p class="parrafo">Actitud ordenada y metódica en el desempeño de la actividad.</p>
+        <p class="parrafo_2">9. Módulo Profesional: Cerámicas avanzadas.</p>
+        <p class="parrafo">Código: 0311.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Aplicación industrial de los materiales cerámicos:</p>
+        <p class="parrafo">Conductores cerámicos. Aplicaciones.</p>
+        <p class="parrafo">Aplicaciones de alta resistencia química a elevada temperatura.</p>
+        <p class="parrafo">Mecanismos de conducción eléctrica de alto voltaje en materiales cerámicos.</p>
+        <p class="parrafo_2">Semiconductores. Aplicaciones en electrónica.</p>
+        <p class="parrafo_2">Mecanismo de conducción eléctrica de bajo voltaje en materiales cerámicos con aplicaciones electrónicas. Modelo de bandas de energía.</p>
+        <p class="parrafo">Propiedades de los semiconductores cerámicos intrínsecos y extrínsecos, según el modelo de bandas de energía.</p>
+        <p class="parrafo">Aplicaciones en detectores de gases, detectores de llama, detectores de presión, actuadores piezoeléctricos, transformadores.</p>
+        <p class="parrafo_2">Aislantes cerámicos. Aplicaciones a alto y bajo voltaje.</p>
+        <p class="parrafo_2">Descripción de las propiedades aislantes de los materiales cerámicos.</p>
+        <p class="parrafo">Comportamiento ferroeléctrico de materiales cerámicos. Características de materiales cerámicos para condensadores de baja y alta frecuencia.</p>
+        <p class="parrafo_2">Mecánica de fractura de materiales cerámicos. Fractura reversible e irreversible.</p>
+        <p class="parrafo_2">Estudio de los tipos de ensayo mas aceptados en ingeniería y los problemas de los materiales cerámicos.</p>
+        <p class="parrafo">Dureza de materiales cerámicos y tipos de dureza.</p>
+        <p class="parrafo">Características de fractura de materiales cerámicos. Fatiga cíclica.</p>
+        <p class="parrafo_2">Cerámicas tenaces de circonio. Análisis de tenacidad y ensayos de impacto en materiales metálicos y cerámicos. Aplicaciones.</p>
+        <p class="parrafo_2">Materiales plásticos reforzados con fibras cerámicas.</p>
+        <p class="parrafo">Hormigones reforzados con fibra de vidrio y fibras cerámicas.</p>
+        <p class="parrafo">Materiales de matriz metálica reforzados con fibras cerámicas. Aplicaciones.</p>
+        <p class="parrafo_2">Materiales cerámicos con función gradiente. Aplicaciones.</p>
+        <p class="parrafo_2">Factores principales que afectan a la resistencia mecánica de materiales compuestos.</p>
+        <p class="parrafo">Procesos de obtención.</p>
+        <p class="parrafo_2">b) Características de productos cerámicos industriales especiales:</p>
+        <p class="parrafo_2">Clasificación de los productos cerámicos de aplicación en ingeniería según su composición.</p>
+        <p class="parrafo">Clasificación según el tipo de aplicación.</p>
+        <p class="parrafo">Relación de las propiedades del material con su composición:</p>
+        <p class="parrafo_2">Estructura electrónica y teoría de enlace.</p>
+        <p class="parrafo">Estudio de los parámetros de los principales sistemas de cristalización de materiales cerámicos.</p>
+        <p class="parrafo">Relación de las propiedades del material cerámico con el comportamiento a alta temperatura.</p>
+        <p class="parrafo">Características generales de colorantes cerámicos y materiales sinterizados.</p>
+        <p class="parrafo_2">Relación de las propiedades del material con las técnicas de procesado:</p>
+        <p class="parrafo_2">Factores principales que afectan a la resistencia mecánica de materiales compuestos.</p>
+        <p class="parrafo">Comparación entre fibras de refuerzo continuas, fibras largas y fibras cortas, como refuerzos de matriz cerámica, metálica y polimérica.</p>
+        <p class="parrafo_2">c) Procesos de preparación de materias primas para productos cerámicos no tradicionales:</p>
+        <p class="parrafo_2">Métodos por vía sólida. Molienda. Reacciones de fusión-lixiviación. Reciclado de reactivos.</p>
+        <p class="parrafo">Métodos por vía química. Variables de control en procesos de precipitación. Características del polvo obtenido.</p>
+        <p class="parrafo">Secado en frío.</p>
+        <p class="parrafo_2">Atomizado de disoluciones de sales. Variables de proceso. Ventajas e Inconvenientes.</p>
+        <p class="parrafo">Calcinación de sales.</p>
+        <p class="parrafo">Secado y descomposición simultáneas.</p>
+        <p class="parrafo_2">Métodos Sol-Gel.</p>
+        <p class="parrafo_2">Variables de control en procesos de precipitación.</p>
+        <p class="parrafo">Proceso en solución liquido-liquido.</p>
+        <p class="parrafo">Características del polvo obtenido.</p>
+        <p class="parrafo_2">Métodos a partir de fase vapor.</p>
+        <p class="parrafo_2">Descripción y variables de proceso.</p>
+        <p class="parrafo">Reacciones homogéneas y heterogéneas.</p>
+        <p class="parrafo">Pureza y granulometría del polvo obtenido.</p>
+        <p class="parrafo_2">Fibras cerámicas.</p>
+        <p class="parrafo_2">Métodos de obtención de fibras de vidrio y fibras cerámicas.</p>
+        <p class="parrafo">Fibras cerámicas huecas y whiskers.</p>
+        <p class="parrafo">Fibras largas y fibras cortas. Fibra continua.</p>
+        <p class="parrafo_2">d) Procesos de fabricación de productos cerámicos no tradicionales de elevadas prestaciones:</p>
+        <p class="parrafo_2">Prensado uniaxial.</p>
+        <p class="parrafo_2">Distribución de compacidad en tres dimensiones.</p>
+        <p class="parrafo">Prensado isostático.</p>
+        <p class="parrafo">Prensado en caliente. Prensado y sinterización simultáneos.</p>
+        <p class="parrafo_2">Procesado coloidal.</p>
+        <p class="parrafo_2">Colado de suspensiones cerámicas. Propiedades de la suspensión. Diagramas de pseudofases. Características de moldes poliméricos.</p>
+        <p class="parrafo">Conformado por electroforesis. Descripción del proceso y aplicaciones de materiales cerámicos. Variables de proceso. Problemas de la evolución del depósito durante el la deposición de materiales cerámicos. Ventajas e inconvenientes del proceso en disolvente acuoso.</p>
+        <p class="parrafo_2">Conformado Sol-Gel.</p>
+        <p class="parrafo_2">Descripción del proceso.</p>
+        <p class="parrafo">Variables de secado. Secado hidrotérmico en autoclave.</p>
+        <p class="parrafo">Obtención de vidrios conformados por Sol-Gel. Variables de proceso.</p>
+        <p class="parrafo_2">Moldeo por inyección.</p>
+        <p class="parrafo_2">Conformado de plásticos reforzados con fibra cerámica. Tipos de proceso.</p>
+        <p class="parrafo">Conformado de piezas cerámicas a partir de mezclas de polvo cerámico con polímeros orgánicos. Tipos de conformado. Características del polímero. Comportamiento en conformado y combustión del polímero.</p>
+        <p class="parrafo_2">Procesos de sinterización.</p>
+        <p class="parrafo_2">Fuerza impulsora de la sinterización y flujo de material.</p>
+        <p class="parrafo">Mecanismos de sinterización con formación de fase líquida. Variables de proceso.</p>
+        <p class="parrafo">Mecanismos de sinterización sin fase líquida. Variables de proceso.</p>
+        <p class="parrafo_2">Deposición química en fase vapor. Morfología de capa. Aplicaciones y materiales cerámicos susceptibles de aplicación.</p>
+        <p class="parrafo">Esmerilado o pulido superficial.</p>
+        <p class="parrafo">Pulverización para recubrimiento. Recubrimiento por plasma.</p>
+        <p class="parrafo">Implantación Iónica.</p>
+        <p class="parrafo_2">10. Módulo Profesional: Proyecto de fabricación de productos cerámicos.</p>
+        <p class="parrafo">Código: 0312.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guión de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad de proyectos.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="parrafo_2">11. Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo">Código: 0313.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de las expectativas previstas.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del técnico superior en Desarrollo y Fabricación de Productos Cerámicos.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo">Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la fabricación de productos cerámicos según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en desarrollo y fabricación de productos cerámicos.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, Empleo y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social, afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primero. auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">12. Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo">Código: 0314.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de la fabricación de productos cerámicos (materiales, tecnología, organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la fabricación de productos cerámicos.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la fabricación de productos cerámicos.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de la fabricación de productos cerámicos y en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la fabricación de productos cerámicos.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con el sector de la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Relaciones de una empresa de fabricación de productos cerámicos con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de fabricación de productos cerámicos con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la fabricación de productos cerámicos.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Ayudas subvenciones e incentivos fiscales para las Pymes relacionada con la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la fabricación de productos cerámicos.</p>
+        <p class="parrafo_2">13. Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo">Código: 0315.</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la fabricación de productos cerámicos.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">c) Realización de pruebas de desarrollo de pastas, fritas, esmaltes y pigmentos:</p>
+        <p class="parrafo_2">Definición de la secuencia de operaciones de preparación de materiales y equipos.</p>
+        <p class="parrafo">Identificación de parámetros de operación y control así como criterios de supervisión de las pruebas.</p>
+        <p class="parrafo">Realización de ajustes y puesta a punto de equipos según procedimiento de trabajo.</p>
+        <p class="parrafo">Realización de pruebas para la obtención de prototipos.</p>
+        <p class="parrafo">Observación de las normativas.</p>
+        <p class="parrafo">Registro de parámetros y posibles contingencias.</p>
+        <p class="parrafo">Asistencia técnica a clientes.</p>
+        <p class="parrafo_2">d) Supervisión de líneas de fabricación de pastas y productos cerámicos:</p>
+        <p class="parrafo_2">Identificación de los mecanismos de regulación y control de los equipos, relacionando las variables de proceso con las características del producto obtenido.</p>
+        <p class="parrafo">Elaboración de instrucciones para la preparación y ajuste de máquinas e instalaciones.</p>
+        <p class="parrafo">Elaboración de instrucciones para la gestión de gestión de productos obtenidos.</p>
+        <p class="parrafo">Cálculo de las cantidades de materiales que intervienen en la fabricación.</p>
+        <p class="parrafo">Determinación de los parámetros del proceso de fabricación.</p>
+        <p class="parrafo">Participación en la puesta en marcha y gestión de las instalaciones de fabricación.</p>
+        <p class="parrafo">Gestión de la documentación utilizada y generada.</p>
+        <p class="parrafo_2">e) Realización de controles de la fabricación:</p>
+        <p class="parrafo_2">Realización de operaciones y ensayos de control de suministros.</p>
+        <p class="parrafo">Reconocimiento del plan de control de fabricación y realización de ensayos.</p>
+        <p class="parrafo">Identificación de las principales no conformidades y sus posibles causas y propuesta de acciones correctoras.</p>
+        <p class="parrafo">Cumplimentación de documentos de los registros de control realizados.</p>
+        <p class="parrafo">Descripción de los criterios de identificación y conservación de las muestras empleadas en los controles.</p>
+        <p class="parrafo">Observación de las normativas.</p>
+        <p class="parrafo_2">f) Aplicación de técnicas de control estadístico de los procesos de producción:</p>
+        <p class="parrafo_2">Identificación de criterios de aceptación o rechazo mediante tablas y gráficos de muestreo.</p>
+        <p class="parrafo">Determinación de la capacidad de las máquinas y de los procesos a partir de datos de variabilidad y tolerancia.</p>
+        <p class="parrafo">Propuestas de procedimientos de mejora de la capacidad de las máquinas y de los procesos así cómo su grado de viabilidad.</p>
+        <p class="parrafo">Elaboración de gráficos de control por variables y por atributos.</p>
+        <p class="parrafo">Identificación de procedimientos de actuación para puntos fuera de control, rachas y tendencias.</p>
+        <p class="parrafo">Selección de gráficos de control en función de la etapa del proceso.</p>
+        <p class="parrafo_2">g) Realización de actividades de organización y programación de la producción:</p>
+        <p class="parrafo_2">Relación entre las técnicas de programación de la producción utilizadas y el modo de producción de la empresa.</p>
+        <p class="parrafo">Previsión del consumo de materiales según programa de fabricación.</p>
+        <p class="parrafo">Cálculo de tiempos de operación de las actividades más significativas.</p>
+        <p class="parrafo">Realización de calendarios de preparación de máquinas y materiales y de operaciones de mantenimiento preventivo.</p>
+        <p class="parrafo">Cálculo en casos supuestos de los distintos parámetros y actividades relacionadas con la producción.</p>
+        <p class="parrafo">Identificación de los protocolos a seguir en los casos más probables de no conformidades.</p>
+        <p class="parrafo_2">h) Realización del tratamiento y gestión de emisiones, efluentes y residuos:</p>
+        <p class="parrafo_2">Identificación de los criterios de clasificación en industrias de fabricación.</p>
+        <p class="parrafo">Identificación de los aspectos esenciales de la normativa de protección ambiental.</p>
+        <p class="parrafo">Identificación de los equipos y tecnologías de tratamientos de emisiones, efluentes y residuos.</p>
+        <p class="parrafo">Participación en la puesta en marcha y gestión de las instalaciones de tratamiento de emisiones, efluentes y residuos.</p>
+        <p class="parrafo">Realización de medidas de la concentración de elementos contaminantes en emisiones gaseosas.</p>
+        <p class="parrafo">Realización de medidas de la concentración de elementos contaminantes en efluentes y residuos sólidos.</p>
+        <p class="parrafo">Ajuste de parámetros para optimizar las condiciones de trabajo.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo formativo de Grado Superior: Desarrollo y fabricación de productos cerámicos</p>
+        <table class="tabla_ancha">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">MÓDULO PROFESIONAL</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0306. Fabricación de pastas cerámicas y productos cerámicos conformados.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">300</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0307. Fabricación de fritas, pigmentos y esmaltes cerámicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0165. Gestión de la calidad, prevención de riesgos laborales y protección ambiental (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0163. Programación de la producción (2).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">80</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0308. Control de procesos de fabricación de productos cerámicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0313. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés en el primer curso.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0303. Desarrollo de pastas cerámicas (1).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0304. Desarrollo de fritas, pigmentos y esmaltes cerámicos (1).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0305. Desarrollo de productos cerámicos (1).</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0311. Cerámicas avanzadas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0314. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés en el segundo curso.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0315. Formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0312. Proyecto de fabricación de productos cerámicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">2000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">(1) Módulos profesionales soporte.</p>
+        <p class="parrafo">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <p class="parrafo">Módulos susceptibles de ser impartidos en lengua inglesa.</p>
+        <p class="parrafo">0165. Gestión de la calidad, prevención de riesgos laborales y protección ambiental</p>
+        <p class="parrafo">0303. Desarrollo de pastas cerámicas.</p>
+        <p class="parrafo">0304. Desarrollo de fritas, pigmentos y esmaltes cerámicos.</p>
+        <p class="parrafo">0305. Desarrollo de productos cerámicos.</p>
+        <p class="parrafo">0306. Fabricación de pastas cerámicas y productos cerámicos conformados.</p>
+        <p class="parrafo">0307. Fabricación de fritas, pigmentos y esmaltes cerámicos.</p>
+        <p class="parrafo">0311. Cerámicas avanzadas.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y Equipamientos mínimos</h5>
+        <p class="parrafo">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de ensayos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de fabricación cerámica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">300</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">260</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>PCs instalados en red. <br/>Cañón de proyección. <br/>Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores personales. <br/>Escáner de sobremesa A3. <br/>Impresora color láser A3. <br/>Programas de análisis y edición de imágenes. <br/>Programas de simulación de equipos de proceso y de laboratorio. <br/>Programas de programación y control de la producción. <br/>Programas de ofimática. <br/>Acceso a Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de ensayos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Viscosímetro Gallenkamp. <br/>Copas Ford. <br/>Picnómetros para líquidos. <br/>Agitadores de palas de laboratorio. <br/>Agitadores magnéticos de laboratorio. <br/>Balanzas electrónicas digitales (1.500 g/0,01g). <br/>Balanzas electrónicas digitales (8.000 g/0,1g). <br/>Vibrobastidor dotado de 2 Series de tamices de 200 cm de diámetro de 500 a 45 micras. <br/>Calcímetros de Bernard. <br/>Plasticímetro. <br/>Molinos rápidos planetarios dobles (2 motores). <br/>Jarras de 500 cc de capacidad para molino planetario. <br/>Bastidor horizontal gira-jarras de molino. <br/>Jarras de 5 litros para molino horizontal. <br/>Cabina de infrarrojos de 8 lámparas de 250 W. <br/>Prensa de laboratorio (20 Tm). <br/>Equipo de medida de densidad aparente por inmersión en mercurio. <br/>Pies de rey de 0,01 mm y 15 cm de longitud. <br/>Extrusora de laboratorio + amasadora. <br/>Cortadoras por rayado de superficie. <br/>Tamices acero inox. 10 cm de diámetro 45 micras. <br/>Tamices acero inox. 10 cm de diámetro 63 micras. <br/>Hornos eléctricos monocapa (1.300 ºC). <br/>Morteros Albich (Pastillero). <br/>Patines para aplicación manual de esmaltes. <br/>Cabina para aplicación manual de esmaltes. <br/>Equipo de resistencia mecánica. <br/>Dilatómetro. <br/>Equipo para determinación. granulométrica mediante difracción láser. <br/>Baños de agua termostáticos de 5 litros. <br/>Baño de agua termostático de 50 litros. <br/>Abrasímetro. <br/>Cabina de visión. <br/>Plucómetro. <br/>Autoclave. <br/>Estufa de secado de 800 litros de capacidad. <br/>Picnómetros de sólidos. <br/>Baño de ultrasonidos. <br/>Brillómetro</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Espectrofotómetro (Colorímetro). <br/>Cortadora de disco. <br/>Lupa esteroscópica con ordenador y monitor de TV. <br/>Reómetro. <br/>Pipetas de Andreasen. <br/>Molino triturador de mandíbulas de 3 CV. <br/>Molino de martillos. <br/>Material de vidrio para laboratorio</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de fabricación cerámica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Instalación de aire comprimido. <br/>Sistema de aspiración y filtración de polvos. <br/>Báscula 1.000 kg. <br/>Molino de bolas de 3 m<sup>3</sup><br/>Tamices vibratorios. <br/>Agitadores. <br/>Bombas de membrana. <br/>Atomizador de pruebas. <br/>Prensa industrial 600 a 700 Tm. <br/>Moldes con control hidráulico (30 x 40 cm - 25 x 25 cm). <br/>Carros de carga. <br/>Máquina recogedora de azulejos. <br/>Máquina formadora de pilas. <br/>Secadero estático de cámara. <br/>Carro auxiliar. <br/>Molino de bolas (Volumen útil de 600 litros). <br/>Molino de bolas (100 kg de carga útil). <br/>Báscula para 50 kg. <br/>Tamiz de control. <br/>Depósitos de material plástico de 700 litros con tapa. <br/>Depósitos de material plástico de 250 litros con tapa. <br/>Depósitos para esmalte con bombas verticales de 1 CV. <br/>Línea de esmaltado automático. Dotada de: Alimentador, compenser, cabina para aerógrafo, cabina de doble disco, campanas de esmaltado, filera para esmaltado bajo presión, cabezal serigráfico, cabezal de aplicación rotativo, cabezal de aplicación de granillas, cabinas de aplicación de fijador, bomba de doble membrana, embudos de aluminio con desferrizadores, agitador mezclador, bombas neumáticas, juego de imanes, máquina cargadora de azulejos esmaltados. <br/>Horno eléctrico tipo mufla de 500 litros para 1.300 ºC. <br/>Horno eléctrico tipo mufla de 10 litros para 1.300 ºC. <br/>Horno de pruebas de fritar para 1600 ºC. <br/>Horno intermitente de rodillos para 1.300 ºC. <br/>Equipo portátil de medida de temperaturas. <br/>Equipo de análisis de gases. <br/>Muestreador isocinético. <br/>Micromanómetro digital. <br/>Tubo de Pitot. <br/>Tester de comprobación eléctrica <br/>Ph-metro. <br/>Turbidímetro. <br/>Termopar K de 100 cm. <br/>Floculador. <br/>Estanterías para almacen de materiales con 100 depósitos de plástico apilables de 50 litros y 50 de 5. <br/>Carretilla elevadora. <br/>Tanspallet manual.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 20/01/2010</li>
+  <li>Fecha de publicación: 24/02/2010</li>
+  <li>Fecha de entrada en vigor: 25/02/2010</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1797/2008, de 3 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2008-18992">BOE-A-2008-18992</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Cerámica</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Industria de la cerámica</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

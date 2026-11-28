@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2010-11888 Orden EDU/2000/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma." />
+    <title>BOE-A-2010-11888 Orden EDU/2000/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-11888"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-11888" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#date_document" content="2010-07-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#number" content="edu2000" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4170"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-11888" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2010-07-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#number" content="edu2000" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4170"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/2000/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2010-07-26" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu2000/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2010-11888" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2010-11888" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2010-11888" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2010-11888" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2010-11888" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2010-11888" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2010-11888" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2010-11888</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-11887"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-11889"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2010-11888</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/2000/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 180, de 26 de julio de 2010, páginas 65128 a 65159 (32 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2010-11888</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2010/07/13/edu2000" title="Permalink ELI">https://www.boe.es/eli/es/o/2010/07/13/edu2000</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2010/07/26/pdfs/BOE-A-2010-11888.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2010-11888" href="/diario_boe/epub.php?id=BOE-A-2010-11888">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2010-11888">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 450/2010, de 16 de abril, establece el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 450/2010, de 16 de abril, en su Disposición derogatoria única, deroga Real Decreto 1676/1994, de 22 de julio, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Desarrollo de Aplicaciones Informáticas, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 450/2010, de 16 de abril, ha fijado el perfil profesional del título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma establecido en el Real Decreto 450/2010, de 16 de abril.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma establecido en el Real Decreto 450/2010, de 16 de abril, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluido en el mismo señalados como tales en el anexo II. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el profesorado que ejerce la tutoría de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de formación en centros de trabajo. El profesorado responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.</p>
+        <p class="parrafo">4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutoría individual y colectiva. En cualquier caso, al menos el 50 % de la duración total se llevará a cabo de forma presencial, completándose con la tutoría a distancia empleando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada en al menos dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas en su horario individual, al menos tres horas semanales, para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales, compartirá un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso con un profesor o profesora de la especialidad de inglés. En este supuesto, la programación de dicho módulo incluirá unidades de trabajo o didácticas que se desarrollen exclusivamente en lengua inglesa, y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartida exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos o alumnas con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…), se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo IV de esta Orden.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 450/2010, de 16 de abril, por el que se establece el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 3 del Real Decreto 450/2010, de 16 de abril, por el que se establece el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 450/2010, de 16 de abril, citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en los apartados b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia universidad o centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socioproductivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación, desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación, podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2010-2011 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Desarrollo de Aplicaciones Informáticas.</p>
+        <p class="parrafo">2. En el curso 2011-2012 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico Superior en Desarrollo de Aplicaciones Informáticas.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación, llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">1. Las Direcciones Provinciales y las Consejerías de Educación programarán cursos de formación intensiva de lengua inglesa destinados a todo el profesorado de formación profesional que vaya a impartir docencia en dicha lengua, quienes tendrán la obligación de asistir a los mismos. La formación que se oferte a estas especialidades de profesorado será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el período de realización del módulo profesional de Formación en Centros de Trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, visitas culturales y a instituciones y asistencia a conferencias, que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2009-2010, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Desarrollo de Aplicaciones Informáticas amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2012-2013, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 450/2010, de 16 de abril, por el que se establece el Título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico Superior en Desarrollo de Aplicaciones Informáticas amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 450/2010, de 16 de abril, por el que se establece el Título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2010-2011, no cumpla las condiciones requeridas para obtener el Título de Técnico Superior en Desarrollo de Aplicaciones Informáticas amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centros de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 450/2010, de 16 de abril, por el que se establece el Título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 13 de julio de 2010.—El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="centro_cursiva">1. Módulo Profesional: Sistemas Informáticos</p>
+        <p class="centro_redonda">Código: 0483</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Explotación de Sistemas microinformáticos:</p>
+        <p class="parrafo_2">Arquitectura de ordenadores.</p>
+        <p class="parrafo">Componentes de un sistema informático.</p>
+        <p class="parrafo">Periféricos. Adaptadores para la conexión de dispositivos.</p>
+        <p class="parrafo">Chequeo y diagnóstico.</p>
+        <p class="parrafo">Herramientas de monitorización.</p>
+        <p class="parrafo">Normas de seguridad y prevención de riesgos laborales.</p>
+        <p class="parrafo">Sistemas de comunicación.</p>
+        <p class="parrafo">Características de las redes. Ventajas e inconvenientes.</p>
+        <p class="parrafo">Tipos de redes.</p>
+        <p class="parrafo">Componentes de una red informática.</p>
+        <p class="parrafo">Topologías de red.</p>
+        <p class="parrafo">Medios de transmisión.</p>
+        <p class="parrafo">Tipos de cableado. Conectores.</p>
+        <p class="parrafo">Mapa físico y lógico de una red local.</p>
+        <p class="parrafo_2">b) Instalación de Sistemas Operativos:</p>
+        <p class="parrafo_2">Estructura de un sistema informático.</p>
+        <p class="parrafo">Arquitectura de un sistema operativo.</p>
+        <p class="parrafo">Funciones de un sistema operativo.</p>
+        <p class="parrafo">Tipos de sistemas operativos.</p>
+        <p class="parrafo">Tipos de aplicaciones.</p>
+        <p class="parrafo">Licencias y tipos de licencias.</p>
+        <p class="parrafo">Gestores de arranque.</p>
+        <p class="parrafo">Máquinas virtuales.</p>
+        <p class="parrafo">Consideraciones previas a la instalación de sistemas operativos libres y propietarios.</p>
+        <p class="parrafo">Instalación de sistemas operativos. Requisitos, versiones y licencias.</p>
+        <p class="parrafo">Instalación/desinstalación de aplicaciones. Requisitos, versiones y licencias.</p>
+        <p class="parrafo">Uso de instalaciones desatendidas.</p>
+        <p class="parrafo">Actualización de sistemas operativos y aplicaciones.</p>
+        <p class="parrafo">Ficheros de inicio de sistemas operativos.</p>
+        <p class="parrafo">Controladores de dispositivos.</p>
+        <p class="parrafo_2">c) Gestión de la información:</p>
+        <p class="parrafo_2">Sistemas de archivos.</p>
+        <p class="parrafo">Gestión de sistemas de archivos mediante comandos y entornos gráficos.</p>
+        <p class="parrafo">Estructura de directorios de sistemas operativos libres y propietarios.</p>
+        <p class="parrafo">Búsqueda de información del sistema mediante comandos y herramientas gráficas.</p>
+        <p class="parrafo">Identificación del software instalado mediante comandos y herramientas gráficas.</p>
+        <p class="parrafo">Gestión de la información del sistema. Rendimiento. Estadísticas. Montaje y desmontaje de dispositivos en sistemas operativos.</p>
+        <p class="parrafo">Herramientas de administración de discos. Particiones y volúmenes. Desfragmentación y chequeo. RAIDs.</p>
+        <p class="parrafo">Montar volúmenes en carpetas.</p>
+        <p class="parrafo">Tolerancia a fallos.</p>
+        <p class="parrafo">Tareas automáticas.</p>
+        <p class="parrafo_2">d) Configuración de sistemas operativos:</p>
+        <p class="parrafo_2">Configuración de usuarios y grupos locales.</p>
+        <p class="parrafo">Usuarios y grupos predeterminados.</p>
+        <p class="parrafo">Seguridad de cuentas de usuario.</p>
+        <p class="parrafo">Seguridad de contraseñas.</p>
+        <p class="parrafo">Configuración de perfiles locales de usuario.</p>
+        <p class="parrafo">Acceso a recursos. Permisos locales.</p>
+        <p class="parrafo">Directivas locales.</p>
+        <p class="parrafo">Servicios y procesos.</p>
+        <p class="parrafo">Comandos de sistemas libres y propietarios.</p>
+        <p class="parrafo">Herramientas de monitorización del sistema.</p>
+        <p class="parrafo_2">e) Conexión de sistemas en red:</p>
+        <p class="parrafo_2">Configuración del protocolo TCP/IP en un cliente de red. Direcciones IP. Máscaras de subred. IPv4. IPv6. Configuración estática. Configuración dinámica automática.</p>
+        <p class="parrafo">Configuración de la resolución de nombres.</p>
+        <p class="parrafo">Ficheros de configuración de red.</p>
+        <p class="parrafo">Tablas de enrutamientos.</p>
+        <p class="parrafo">Gestión de puertos.</p>
+        <p class="parrafo">Verificación del funcionamiento de una red mediante el uso de comandos.</p>
+        <p class="parrafo">Resolución de problemas de conectividad en sistemas operativos en red.</p>
+        <p class="parrafo">Comandos utilizados en sistemas operativos libres y propietarios.</p>
+        <p class="parrafo">Monitorización de redes.</p>
+        <p class="parrafo">Protocolos TCP/IP.</p>
+        <p class="parrafo">Configuración de los adaptadores de red en sistemas operativos libres y propietarios.</p>
+        <p class="parrafo">Software de configuración de los dispositivos de red.</p>
+        <p class="parrafo">Interconexión de redes: adaptadores de red y dispositivos de interconexión.</p>
+        <p class="parrafo">Redes cableadas. Tipos y características. Adaptadores de red. Conmutadores, enrutadores, entre otros.</p>
+        <p class="parrafo">Redes inalámbricas. Tipos y características. Adaptadores. Dispositivos de interconexión.</p>
+        <p class="parrafo">Seguridad básica en redes cableadas e inalámbricas.</p>
+        <p class="parrafo">Seguridad en la comunicación de redes inalámbricas, WEP, WPA, WPA2-PSK WPA-PSK, entre otros.</p>
+        <p class="parrafo">Acceso a redes WAN. Tecnologías.</p>
+        <p class="parrafo">Seguridad de comunicaciones.</p>
+        <p class="parrafo_2">f) Gestión de recursos en una red:</p>
+        <p class="parrafo_2">Diferencias entre permisos y derechos. Permisos de red. Permisos locales. Herencia. Permisos efectivos. Delegación de permisos. Listas de control de acceso.</p>
+        <p class="parrafo">Derechos de usuarios. Directivas de seguridad. Objetos de directiva. Ámbito de las directivas. Plantillas.</p>
+        <p class="parrafo">Requisitos de seguridad del sistema y de los datos.</p>
+        <p class="parrafo">Seguridad a nivel de usuarios y seguridad a nivel de equipos.</p>
+        <p class="parrafo">Servidores de ficheros.</p>
+        <p class="parrafo">Servidores de impresión.</p>
+        <p class="parrafo">Servidores de aplicaciones.</p>
+        <p class="parrafo">Técnicas de conexión remota.</p>
+        <p class="parrafo">Herramientas de cifrado.</p>
+        <p class="parrafo">Herramientas de análisis y administración.</p>
+        <p class="parrafo">Cortafuegos.</p>
+        <p class="parrafo">Sistemas de detección de intrusión.</p>
+        <p class="parrafo_2">g) Explotación de aplicaciones informáticas de propósito general:</p>
+        <p class="parrafo_2">Tipos de software.</p>
+        <p class="parrafo">Requisitos del software.</p>
+        <p class="parrafo">Herramientas ofimáticas.</p>
+        <p class="parrafo">Herramientas de Internet.</p>
+        <p class="parrafo">Utilidades de propósito general: antivirus, recuperación de datos, mantenimiento del sistema, entre otros.</p>
+        <p class="centro_cursiva">2. Módulo Profesional: Bases de datos</p>
+        <p class="centro_redonda">Código: 0484</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Almacenamiento de la información:</p>
+        <p class="parrafo_2">Ficheros (planos, indexados, acceso directo, entre otros).</p>
+        <p class="parrafo">Bases de datos. Conceptos, usos y tipos según el modelo de datos, la ubicación de la información.</p>
+        <p class="parrafo">Sistemas gestores de base de datos: Funciones, componentes y tipos.</p>
+        <p class="parrafo">Sistemas gestores de bases de datos comerciales y libres.</p>
+        <p class="parrafo">Bases de datos centralizadas y bases de datos distribuidas. Fragmentación.</p>
+        <p class="parrafo_2">b) Bases de datos relacionales:</p>
+        <p class="parrafo_2">Modelo de datos.</p>
+        <p class="parrafo">Terminología del modelo relacional. Relaciones, atributos, tuplas.</p>
+        <p class="parrafo">Características de una relación.</p>
+        <p class="parrafo">Tipos de datos.</p>
+        <p class="parrafo">Juegos de caracteres. Criterios de comparación y ordenación.</p>
+        <p class="parrafo">Claves primarias. Claves primarias simples y compuestas.</p>
+        <p class="parrafo">Índices. Características. Valores no duplicados.</p>
+        <p class="parrafo">El valor NULL. Operar con el valor NULL.</p>
+        <p class="parrafo">Claves ajenas.</p>
+        <p class="parrafo">Vistas.</p>
+        <p class="parrafo">Usuarios. Roles. Privilegios. Objetos.</p>
+        <p class="parrafo">Lenguaje de descripción de datos (DDL). Sentencias. Cláusulas.</p>
+        <p class="parrafo">Lenguaje de control de datos (DCL). Sentencias. Cláusulas.</p>
+        <p class="parrafo_2">c) Realización de consultas:</p>
+        <p class="parrafo_2">Herramientas gráficas proporcionadas por el sistema gestor para la realización de consultas.</p>
+        <p class="parrafo">La sentencia SELECT.</p>
+        <p class="parrafo">Consultas calculadas. Sinónimos.</p>
+        <p class="parrafo">Selección y ordenación de registros.</p>
+        <p class="parrafo">Operadores. Operadores de comparación. Operadores lógicos. Precedencia.</p>
+        <p class="parrafo">Tratamiento de valores nulos.</p>
+        <p class="parrafo">Consultas de resumen. Funciones de agregado.</p>
+        <p class="parrafo">Agrupamiento de registros. Selección de agrupamientos.</p>
+        <p class="parrafo">Unión de consultas.</p>
+        <p class="parrafo">Composiciones internas. Nombres cualificados.</p>
+        <p class="parrafo">Composiciones externas.</p>
+        <p class="parrafo">Subconsultas. Ubicación de subconsultas. Subconsultas anidadas.</p>
+        <p class="parrafo_2">d) Tratamiento de datos:</p>
+        <p class="parrafo_2">Herramientas gráficas proporcionadas por el sistema gestor para la edición de la información.</p>
+        <p class="parrafo">Inserción de registros. Inserciones a partir de una consulta.</p>
+        <p class="parrafo">Borrado de registros. Modificación de registros.</p>
+        <p class="parrafo">Borrados y modificaciones e integridad referencial. Cambios en cascada.</p>
+        <p class="parrafo">Subconsultas y composiciones en órdenes de edición.</p>
+        <p class="parrafo">Transacciones. Sentencias de procesamiento de transacciones.</p>
+        <p class="parrafo">Problemas asociados al acceso simultáneo a los datos.</p>
+        <p class="parrafo">Bloqueos compartidos y exclusivos. Políticas de bloqueo.</p>
+        <p class="parrafo_2">e) Programación de bases de datos:</p>
+        <p class="parrafo_2">Introducción. Lenguaje de programación.</p>
+        <p class="parrafo">Palabras reservadas.</p>
+        <p class="parrafo">Variables del sistema y variables de usuario.</p>
+        <p class="parrafo">Comentarios.</p>
+        <p class="parrafo">Funciones.</p>
+        <p class="parrafo">Estructuras de control de flujo. Alternativas. Bucles.</p>
+        <p class="parrafo">Herramientas para creación de guiones; procedimientos de ejecución.</p>
+        <p class="parrafo">Procedimientos almacenados. Funciones de usuario.</p>
+        <p class="parrafo">Subrutinas. Variables locales y globales.</p>
+        <p class="parrafo">Eventos y disparadores.</p>
+        <p class="parrafo">Excepciones. Tratamiento de excepciones.</p>
+        <p class="parrafo">Cursores. Funciones de tratamiento de cursores.</p>
+        <p class="parrafo">APIS para lenguajes externos.</p>
+        <p class="parrafo_2">f) Interpretación de Diagramas Entidad / Relación:</p>
+        <p class="parrafo_2">Entidades y relaciones. Cardinalidad.</p>
+        <p class="parrafo">Simbología de los diagramas E/R.</p>
+        <p class="parrafo">Debilidad.</p>
+        <p class="parrafo">El modelo E/R ampliado. Reflexión. Jerarquía.</p>
+        <p class="parrafo">Paso del diagrama E/R al modelo relacional.</p>
+        <p class="parrafo">Formas normales.</p>
+        <p class="parrafo">Normalización de modelos relacionales.</p>
+        <p class="parrafo_2">g) Uso de bases de datos objeto-relacionales:</p>
+        <p class="parrafo_2">Características de las bases de datos objeto-relacionales.</p>
+        <p class="parrafo">Tipos de datos objeto; atributos, métodos, sobrecarga, constructores.</p>
+        <p class="parrafo">Definición de tipos de objeto. Definición de métodos.</p>
+        <p class="parrafo">Herencia.</p>
+        <p class="parrafo">Identificadores; referencias.</p>
+        <p class="parrafo">Tablas de objetos y tablas con columnas tipo objeto.</p>
+        <p class="parrafo">Tipos de datos colección.</p>
+        <p class="parrafo">Declaración e inicialización de objetos.</p>
+        <p class="parrafo">Uso de la sentencia Select.</p>
+        <p class="parrafo">Navegación a través de referencias.</p>
+        <p class="parrafo">Llamadas a métodos.</p>
+        <p class="parrafo">Inserción de objetos.</p>
+        <p class="parrafo">Modificación y borrado de objetos.</p>
+        <p class="parrafo">Borrado de tablas y tipos.</p>
+        <p class="centro_cursiva">3. Módulo Profesional: Programación</p>
+        <p class="centro_redonda">Código: 0485</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de los elementos de un programa informático:</p>
+        <p class="parrafo_2">Estructura y bloques fundamentales.</p>
+        <p class="parrafo">Soluciones y proyectos.</p>
+        <p class="parrafo">Utilización de los entornos integrados de desarrollo.</p>
+        <p class="parrafo">Variables.</p>
+        <p class="parrafo">Tipos de datos.</p>
+        <p class="parrafo">Literales.</p>
+        <p class="parrafo">Constantes.</p>
+        <p class="parrafo">Operadores y expresiones.</p>
+        <p class="parrafo">Conversiones de tipo.</p>
+        <p class="parrafo">Comentarios.</p>
+        <p class="parrafo_2">b) Utilización de objetos:</p>
+        <p class="parrafo_2">Características de los objetos.</p>
+        <p class="parrafo">Instanciación de objetos.</p>
+        <p class="parrafo">Utilización de métodos.</p>
+        <p class="parrafo">Utilización de propiedades.</p>
+        <p class="parrafo">Programación de la consola: entrada y salida de información.</p>
+        <p class="parrafo">Utilización de métodos estáticos.</p>
+        <p class="parrafo">Parámetros y valores devueltos.</p>
+        <p class="parrafo">Librerías de objetos.</p>
+        <p class="parrafo">Constructores.</p>
+        <p class="parrafo">Destrucción de objetos y liberación de memoria.</p>
+        <p class="parrafo_2">c) Uso de estructuras de control:</p>
+        <p class="parrafo_2">Estructuras de selección.</p>
+        <p class="parrafo">Estructuras de repetición.</p>
+        <p class="parrafo">Estructuras de salto.</p>
+        <p class="parrafo">Control de excepciones.</p>
+        <p class="parrafo">Prueba y depuración.</p>
+        <p class="parrafo">Documentación.</p>
+        <p class="parrafo_2">d) Desarrollo de clases:</p>
+        <p class="parrafo_2">Concepto de clase.</p>
+        <p class="parrafo">Estructura y miembros de una clase.</p>
+        <p class="parrafo">Creación de atributos.</p>
+        <p class="parrafo">Creación de métodos.</p>
+        <p class="parrafo">Creación de constructores.</p>
+        <p class="parrafo">Encapsulación y visibilidad.</p>
+        <p class="parrafo">Utilización de clases y objetos.</p>
+        <p class="parrafo">Utilización de clases heredadas.</p>
+        <p class="parrafo">Empaquetados de clases.</p>
+        <p class="parrafo_2">e) Lectura y escritura de información:</p>
+        <p class="parrafo_2">Concepto de flujo.</p>
+        <p class="parrafo">Tipos de flujos. Flujos de bytes y de caracteres.</p>
+        <p class="parrafo">Flujos predefinidos.</p>
+        <p class="parrafo">Clases relativas a flujos.</p>
+        <p class="parrafo">Utilización de flujos.</p>
+        <p class="parrafo">Entrada desde teclado.</p>
+        <p class="parrafo">Salida a pantalla.</p>
+        <p class="parrafo">Aplicaciones del almacenamiento de información en ficheros.</p>
+        <p class="parrafo">Ficheros de datos. Registros.</p>
+        <p class="parrafo">Apertura y cierre de ficheros. Modos de acceso.</p>
+        <p class="parrafo">Escritura y lectura de información en ficheros.</p>
+        <p class="parrafo">Almacenamiento de objetos en ficheros. Persistencia. Serialización.</p>
+        <p class="parrafo">Utilización de los sistemas de ficheros.</p>
+        <p class="parrafo">Creación y eliminación de ficheros y directorios.</p>
+        <p class="parrafo">Creación de interfaces gráficos de usuario utilizando asistentes y herramientas del entorno integrado.</p>
+        <p class="parrafo">Interfaces.</p>
+        <p class="parrafo">Concepto de evento.</p>
+        <p class="parrafo">Creación de controladores de eventos.</p>
+        <p class="parrafo">Generación de programas en entorno gráfico.</p>
+        <p class="parrafo_2">f) Aplicación de las estructuras de almacenamiento:</p>
+        <p class="parrafo_2">Estructuras.</p>
+        <p class="parrafo">Creación de arrays.</p>
+        <p class="parrafo">Inicialización.</p>
+        <p class="parrafo">Arrays multidimensionales.</p>
+        <p class="parrafo">Cadenas de caracteres.</p>
+        <p class="parrafo">Listas.</p>
+        <p class="parrafo">Colecciones.</p>
+        <p class="parrafo_2">g) Utilización avanzada de clases:</p>
+        <p class="parrafo_2">Composición de clases.</p>
+        <p class="parrafo">Herencia.</p>
+        <p class="parrafo">Superclases y subclases.</p>
+        <p class="parrafo">Clases y métodos abstractos y finales.</p>
+        <p class="parrafo">Sobreescritura de métodos.</p>
+        <p class="parrafo">Constructores y herencia.</p>
+        <p class="parrafo">Acceso a métodos de la superclase.</p>
+        <p class="parrafo">Polimorfismo.</p>
+        <p class="parrafo_2">h) Mantenimiento de la persistencia de los objetos:</p>
+        <p class="parrafo_2">Bases de datos orientadas a objetos.</p>
+        <p class="parrafo">Características de las bases de datos orientadas a objetos.</p>
+        <p class="parrafo">Instalación del gestor de bases de datos.</p>
+        <p class="parrafo">Creación de bases de datos.</p>
+        <p class="parrafo">Tipos de datos básicos y estructurados.</p>
+        <p class="parrafo">El lenguaje de definición de objetos.</p>
+        <p class="parrafo">Mecanismos de consulta.</p>
+        <p class="parrafo">El lenguaje de consultas: sintaxis, expresiones, operadores.</p>
+        <p class="parrafo">Recuperación, modificación y borrado de información.</p>
+        <p class="parrafo">Tipos de datos objeto; atributos y métodos.</p>
+        <p class="parrafo">Herencia.</p>
+        <p class="parrafo">Constructores.</p>
+        <p class="parrafo">Tipos de datos colección.</p>
+        <p class="parrafo_2">i) Gestión de bases de datos relacionales:</p>
+        <p class="parrafo_2">Establecimiento de conexiones.</p>
+        <p class="parrafo">Recuperación de información.</p>
+        <p class="parrafo">Utilización de asistentes.</p>
+        <p class="parrafo">Manipulación de la información.</p>
+        <p class="parrafo">Mecanismos de actualización de la base de datos.</p>
+        <p class="parrafo">Ejecución de consultas sobre la base de datos.</p>
+        <p class="centro_cursiva">4. Módulo Profesional: Lenguajes de marcas y sistemas de gestión de información</p>
+        <p class="centro_redonda">Código: 0373</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Reconocimiento de las características de los lenguajes de marcas:</p>
+        <p class="parrafo_2">Características comunes.</p>
+        <p class="parrafo">Identificación de ámbitos de aplicación.</p>
+        <p class="parrafo">Clasificación.</p>
+        <p class="parrafo">XML: estructura y sintaxis.</p>
+        <p class="parrafo">Etiquetas.</p>
+        <p class="parrafo">Herramientas de edición.</p>
+        <p class="parrafo">Elaboración de documentos XML bien formados.</p>
+        <p class="parrafo">Utilización de espacios de nombres en XML.</p>
+        <p class="parrafo_2">b) Utilización de lenguajes de marcas en entornos web:</p>
+        <p class="parrafo_2">HTML: estructura de una página web.</p>
+        <p class="parrafo">Identificación de etiquetas y atributos de HTML.</p>
+        <p class="parrafo">XHTM: diferencias sintácticas y estructurales con HTML.</p>
+        <p class="parrafo">Ventajas de XHTML sobre HTML.</p>
+        <p class="parrafo">Versiones de HTML y de XHTML.</p>
+        <p class="parrafo">Herramientas de diseño web.</p>
+        <p class="parrafo">Transmisión de información mediante lenguajes de marcas.</p>
+        <p class="parrafo">Hojas de estilo.</p>
+        <p class="parrafo_2">c) Aplicación de los lenguajes de marcas a la sindicación de contenidos:</p>
+        <p class="parrafo_2">Ventajas.</p>
+        <p class="parrafo">Ámbitos de aplicación.</p>
+        <p class="parrafo">Estructura de los canales de contenidos.</p>
+        <p class="parrafo">Tecnologías de creación de canales de contenidos.</p>
+        <p class="parrafo">Validación.</p>
+        <p class="parrafo">Utilización de herramientas.</p>
+        <p class="parrafo">Directorios de canales de contenidos.</p>
+        <p class="parrafo">Agregación.</p>
+        <p class="parrafo_2">d) Definición de esquemas y vocabularios en XML:</p>
+        <p class="parrafo_2">Definición de la estructura y sintaxis de documentos XML.</p>
+        <p class="parrafo">Utilización de métodos de definición de documentos XML.</p>
+        <p class="parrafo">Creación de descripciones.</p>
+        <p class="parrafo">Asociación con documentos XML.</p>
+        <p class="parrafo">Validación.</p>
+        <p class="parrafo">Herramientas de creación y validación.</p>
+        <p class="parrafo">Documentación de especificaciones.</p>
+        <p class="parrafo_2">e) Conversión y adaptación de documentos XML:</p>
+        <p class="parrafo_2">Técnicas de transformación de documentos XML.</p>
+        <p class="parrafo">Formatos de salida.</p>
+        <p class="parrafo">Ámbitos de aplicación.</p>
+        <p class="parrafo">Descripción de la estructura y de la sintaxis.</p>
+        <p class="parrafo">Utilización de plantillas.</p>
+        <p class="parrafo">Utilización de herramientas de procesamiento.</p>
+        <p class="parrafo">Verificación del resultado.</p>
+        <p class="parrafo">Depuración.</p>
+        <p class="parrafo">Elaboración de documentación.</p>
+        <p class="parrafo_2">f) Almacenamiento de información:</p>
+        <p class="parrafo_2">Sistemas de almacenamiento de información.</p>
+        <p class="parrafo">Inserción y extracción de información en XML.</p>
+        <p class="parrafo">Técnicas de búsqueda de información en documentos XML.</p>
+        <p class="parrafo">Lenguajes de consulta y manipulación.</p>
+        <p class="parrafo">Almacenamiento XML nativo.</p>
+        <p class="parrafo">Herramientas de tratamiento y almacenamiento de información en formato XML.</p>
+        <p class="parrafo_2">g) Sistemas de gestión empresarial:</p>
+        <p class="parrafo_2">Instalación.</p>
+        <p class="parrafo">Identificación de flujos de información.</p>
+        <p class="parrafo">Adaptación y configuración.</p>
+        <p class="parrafo">Integración de módulos.</p>
+        <p class="parrafo">Elaboración de informes.</p>
+        <p class="parrafo">Planificación, implantación y verificación de la seguridad.</p>
+        <p class="parrafo">Integración con aplicaciones ofimáticas.</p>
+        <p class="parrafo">Exportación de información.</p>
+        <p class="centro_cursiva">5. Módulo Profesional: Entornos de Desarrollo</p>
+        <p class="centro_redonda">Código: 0487</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Desarrollo de software:</p>
+        <p class="parrafo_2">Concepto de programa informático.</p>
+        <p class="parrafo">Código fuente, código objeto y código ejecutable; máquinas virtuales.</p>
+        <p class="parrafo">Tipos de lenguajes de programación.</p>
+        <p class="parrafo">Características de los lenguajes más difundidos.</p>
+        <p class="parrafo">Fases del desarrollo de una aplicación: análisis, diseño, codificación, pruebas, documentación, explotación y mantenimiento, entre otras.</p>
+        <p class="parrafo">Proceso de obtención de código ejecutable a partir del código fuente; herramientas implicadas.</p>
+        <p class="parrafo_2">b) Instalación y uso de entornos de desarrollo:</p>
+        <p class="parrafo_2">Funciones de un entorno de desarrollo.</p>
+        <p class="parrafo">Herramientas y asistentes.</p>
+        <p class="parrafo">Instalación de un entorno de desarrollo.</p>
+        <p class="parrafo">Instalación y desinstalación de módulos adicionales.</p>
+        <p class="parrafo">Mecanismos de actualización.</p>
+        <p class="parrafo">Entornos de desarrollo libres y comerciales más usuales.</p>
+        <p class="parrafo">Uso básico de un entorno de desarrollo:</p>
+        <p class="parrafo">Edición de programas.</p>
+        <p class="parrafo">Generación de ejecutables.</p>
+        <p class="parrafo_2">c) Diseño y realización de pruebas:</p>
+        <p class="parrafo_2">Planificación de Pruebas.</p>
+        <p class="parrafo">Tipos de pruebas: funcionales, estructurales, regresión.</p>
+        <p class="parrafo">Procedimientos y casos de prueba.</p>
+        <p class="parrafo">Herramientas de depuración (puntos de ruptura, tipos de ejecución, examinadores de variables, entre otras).</p>
+        <p class="parrafo">Validaciones.</p>
+        <p class="parrafo">Pruebas de código: cubrimiento, valores límite, clases de equivalencia, entre otras.</p>
+        <p class="parrafo">Normas de calidad.</p>
+        <p class="parrafo">Pruebas unitarias; herramientas.</p>
+        <p class="parrafo">Automatización de pruebas</p>
+        <p class="parrafo">Documentación de pruebas.</p>
+        <p class="parrafo_2">d) Optimización y documentación:</p>
+        <p class="parrafo_2">Refactorización. Concepto. Limitaciones. Patrones de refactorización más usuales. Analizadores de código; uso; configuración. Refactorización y pruebas. Herramientas de ayuda a la refactorización.</p>
+        <p class="parrafo">Control de versiones. Estructura de las herramientas de control de versiones. Repositorio. Herramientas de control de versiones. Clientes de control de versiones integrados en el entorno de desarrollo.</p>
+        <p class="parrafo">Documentación. Uso de comentarios. Alternativas. Documentación de clases. Herramientas.</p>
+        <p class="parrafo_2">e) Elaboración de diagramas de clases:</p>
+        <p class="parrafo_2">Clases. Atributos, métodos y visibilidad.</p>
+        <p class="parrafo">Objetos. Instanciación.</p>
+        <p class="parrafo">Relaciones. Herencia, composición, agregación.</p>
+        <p class="parrafo">Diagramas UML. Diagramas estructurales.</p>
+        <p class="parrafo">Notación de los diagramas de clases.</p>
+        <p class="parrafo">Herramientas de diseño de diagramas.</p>
+        <p class="parrafo">Generación de código a partir de diagramas de clases.</p>
+        <p class="parrafo">Generación de diagramas de clases a partir de código.</p>
+        <p class="parrafo_2">f) Elaboración de diagramas de comportamiento:</p>
+        <p class="parrafo_2">Tipos. Campo de aplicación.</p>
+        <p class="parrafo">Diagramas de casos de uso. Actores, escenario, relación de comunicación.</p>
+        <p class="parrafo">Diagramas de secuencia. Línea de vida de un objeto, activación, envío de mensajes</p>
+        <p class="parrafo">Diagramas de colaboración. Objetos, mensajes.</p>
+        <p class="parrafo">Diagramas de actividades. Actividades, transiciones, decisiones y combinaciones.</p>
+        <p class="parrafo">Diagramas de estado. Estados, eventos, señales, transiciones.</p>
+        <p class="centro_cursiva">6. Módulo Profesional: Acceso a datos</p>
+        <p class="centro_redonda">Código: 0486</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Manejo de ficheros:</p>
+        <p class="parrafo_2">Clases asociadas a las operaciones de gestión de ficheros y directorios: creación, borrado, copia, movimiento, entre otras.</p>
+        <p class="parrafo">Flujos. Flujos basados en bytes y flujos basados en caracteres.</p>
+        <p class="parrafo">Formas de acceso a un fichero.</p>
+        <p class="parrafo">Clases para gestión de flujos de datos desde/hacia ficheros.</p>
+        <p class="parrafo">Operaciones básicas sobre ficheros de acceso secuencial.</p>
+        <p class="parrafo">Operaciones básicas sobre ficheros de acceso aleatorio.</p>
+        <p class="parrafo">Trabajo con ficheros XML: analizadores sintácticos (parser) y vinculación (binding).</p>
+        <p class="parrafo">Librerías para conversión de documentos XML a otros formatos.</p>
+        <p class="parrafo">Excepciones: detección y tratamiento.</p>
+        <p class="parrafo_2">b) Manejo de conectores:</p>
+        <p class="parrafo_2">El desfase objeto-relacional.</p>
+        <p class="parrafo">Protocolos de acceso a bases de datos. Conectores.</p>
+        <p class="parrafo">Establecimiento de conexiones.</p>
+        <p class="parrafo">Ejecución de sentencias de descripción de datos.</p>
+        <p class="parrafo">Ejecución de sentencias de modificación de datos.</p>
+        <p class="parrafo">Ejecución de consultas.</p>
+        <p class="parrafo">Utilización del resultado de una consulta.</p>
+        <p class="parrafo">Ejecución de procedimientos almacenados en la base de datos.</p>
+        <p class="parrafo">Gestión de transacciones.</p>
+        <p class="parrafo_2">c) Herramientas de mapeo objeto relacional (ORM):</p>
+        <p class="parrafo_2">Concepto de mapeo objeto relacional.</p>
+        <p class="parrafo">Características de las herramientas ORM. Herramientas ORM más utilizadas.</p>
+        <p class="parrafo">Instalación de una herramienta ORM.</p>
+        <p class="parrafo">Configuración de la herramienta.</p>
+        <p class="parrafo">Ficheros de configuración, propiedades configurables.</p>
+        <p class="parrafo">Estructura de un fichero de mapeo. Elementos, propiedades.</p>
+        <p class="parrafo">Mapeo de colecciones, relaciones y herencia.</p>
+        <p class="parrafo">Clases persistentes.</p>
+        <p class="parrafo">Sesiones; estados de un objeto.</p>
+        <p class="parrafo">Carga, almacenamiento y modificación de objetos.</p>
+        <p class="parrafo">Consultas SQL.</p>
+        <p class="parrafo">Lenguajes propios de la herramienta ORM.</p>
+        <p class="parrafo">Gestión de transacciones.</p>
+        <p class="parrafo_2">d) Bases de datos objeto relacionales y orientadas a objetos:</p>
+        <p class="parrafo_2">Características de las bases de datos objeto-relacionales.</p>
+        <p class="parrafo">Gestión de objetos con SQL; ANSI SQL 1999.</p>
+        <p class="parrafo">Gestores de bases de datos objeto relacionales; conectores.</p>
+        <p class="parrafo">Acceso a las funciones del gestor desde el lenguaje de programación.</p>
+        <p class="parrafo">Características de las bases de datos orientadas a objetos.</p>
+        <p class="parrafo">Gestores de bases de datos orientadas a objetos.</p>
+        <p class="parrafo">Tipos de datos: tipos básicos y tipos estructurados.</p>
+        <p class="parrafo">El interfaz de programación de aplicaciones de la base de datos.</p>
+        <p class="parrafo">El lenguaje de consultas OQL: sintaxis, expresiones, operadores.</p>
+        <p class="parrafo">Gestión de transacciones.</p>
+        <p class="parrafo_2">e) Bases de datos XML:</p>
+        <p class="parrafo_2">Bases de datos nativas XML.</p>
+        <p class="parrafo">Gestores comerciales y libres.</p>
+        <p class="parrafo">Estrategias de almacenamiento.</p>
+        <p class="parrafo">Instalación y configuración del gestor de bases de datos.</p>
+        <p class="parrafo">Establecimiento y cierre de conexiones.</p>
+        <p class="parrafo">Colecciones y documentos.</p>
+        <p class="parrafo">Creación y borrado de colecciones; clases y métodos.</p>
+        <p class="parrafo">Añadir, modificar y eliminar documentos; clases y métodos.</p>
+        <p class="parrafo">Indexación.</p>
+        <p class="parrafo">Identificadores únicos.</p>
+        <p class="parrafo">Realización de consultas; clases y métodos.</p>
+        <p class="parrafo">Lenguajes de consulta suministrados por el gestor de bases de datos. XQuery.</p>
+        <p class="parrafo">Gestión de transacciones.</p>
+        <p class="parrafo">Tratamiento de excepciones.</p>
+        <p class="parrafo_2">f) Programación de componentes de acceso a datos:</p>
+        <p class="parrafo_2">Concepto de componente; características.</p>
+        <p class="parrafo">Propiedades y atributos.</p>
+        <p class="parrafo">Editores de propiedades.</p>
+        <p class="parrafo">Eventos; asociación de acciones a eventos.</p>
+        <p class="parrafo">Introspección; reflexión.</p>
+        <p class="parrafo">Persistencia del componente.</p>
+        <p class="parrafo">Propiedades simples e indexadas.</p>
+        <p class="parrafo">Propiedades compartidas y restringidas.</p>
+        <p class="parrafo">Herramientas para desarrollo de componentes no visuales.</p>
+        <p class="parrafo">Empaquetado de componentes.</p>
+        <p class="centro_cursiva">7. Módulo Profesional: Desarrollo de interfaces</p>
+        <p class="centro_redonda">Código: 0488</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Confección de interfaces de usuario:</p>
+        <p class="parrafo_2">Librerías de componentes disponibles para diferentes sistemas operativos y lenguajes de programación; características.</p>
+        <p class="parrafo">Herramientas propietarias y libres de edición de interfaces.</p>
+        <p class="parrafo">Área de diseño, paleta de componentes, editor de propiedades, entre otros.</p>
+        <p class="parrafo">Contenedores.</p>
+        <p class="parrafo">Componentes: características y campo de aplicación.</p>
+        <p class="parrafo">Añadir y eliminar componentes al interfaz.</p>
+        <p class="parrafo">Ubicación y alineamiento de componentes.</p>
+        <p class="parrafo">Modificación de propiedades.</p>
+        <p class="parrafo">Enlace de componentes a orígenes de datos.</p>
+        <p class="parrafo">Asociación de acciones a eventos.</p>
+        <p class="parrafo">Diálogos modales y no modales.</p>
+        <p class="parrafo">Edición del código generado por la herramienta de diseño.</p>
+        <p class="parrafo">Clases, propiedades, métodos.</p>
+        <p class="parrafo">Eventos; escuchadores.</p>
+        <p class="parrafo_2">b) Generación de interfaces a partir de documentos XML:</p>
+        <p class="parrafo_2">Lenguajes de descripción de interfaces basados en XML. Ámbito de aplicación.</p>
+        <p class="parrafo">Elementos, etiquetas, atributos y valores.</p>
+        <p class="parrafo">Herramientas libres y propietarias para la creación de interfaces de usuario multiplataforma.</p>
+        <p class="parrafo">Paletas y vistas.</p>
+        <p class="parrafo">Controles, propiedades.</p>
+        <p class="parrafo">Ubicación y alineamiento.</p>
+        <p class="parrafo">Contenedores.</p>
+        <p class="parrafo">Eventos, controladores.</p>
+        <p class="parrafo">Edición del documento XML.</p>
+        <p class="parrafo">Depuración del documento XML.</p>
+        <p class="parrafo">Generación de código para diferentes plataformas.</p>
+        <p class="parrafo_2">c) Creación de componentes visuales:</p>
+        <p class="parrafo_2">Concepto de componente; características.</p>
+        <p class="parrafo">Propiedades y atributos.</p>
+        <p class="parrafo">Editores de propiedades.</p>
+        <p class="parrafo">Eventos; asociación de acciones a eventos.</p>
+        <p class="parrafo">Introspección; reflexión.</p>
+        <p class="parrafo">Persistencia del componente.</p>
+        <p class="parrafo">Propiedades simples e indexadas.</p>
+        <p class="parrafo">Propiedades compartidas y restringidas.</p>
+        <p class="parrafo">Herramientas para desarrollo de componentes visuales.</p>
+        <p class="parrafo">Empaquetado de componentes.</p>
+        <p class="parrafo_2">d) Usabilidad:</p>
+        <p class="parrafo_2">Concepto de usabilidad. Características, atributos.</p>
+        <p class="parrafo">Normas relacionadas con la usabilidad (ISO 9126, ISO 9241 e ISO 14915, entre otras).</p>
+        <p class="parrafo">Medida de usabilidad de aplicaciones; tipos de métricas.</p>
+        <p class="parrafo">Pruebas de expertos; formularios tipo.</p>
+        <p class="parrafo">Pruebas con usuarios; cuestionarios.</p>
+        <p class="parrafo">Pautas de diseño de la estructura del interface de usuario; menús, ventanas, cuadros de diálogo, atajos de teclado, entre otros.</p>
+        <p class="parrafo">Pautas de diseño del aspecto del interface de usuario: colores, fuentes, iconos, distribución de los elementos.</p>
+        <p class="parrafo">Pautas de diseño de los elementos interactivos del interface de usuario: botones de comando, listas desplegables, entre otros.</p>
+        <p class="parrafo">Pautas de diseño de la presentación de datos.</p>
+        <p class="parrafo">Pautas de diseño de la secuencia de control de la aplicación.</p>
+        <p class="parrafo">Pautas de diseño para el aseguramiento de la información.</p>
+        <p class="parrafo">Pautas de diseño específicas para aplicaciones multimedia.</p>
+        <p class="parrafo_2">e) Confección de informes:</p>
+        <p class="parrafo_2">Informes incrustados y no incrustados en la aplicación.</p>
+        <p class="parrafo">Herramientas gráficas integradas en el IDE y externas al mismo.</p>
+        <p class="parrafo">Estructura general. Secciones.</p>
+        <p class="parrafo">Encabezados y pies.</p>
+        <p class="parrafo">Formatos de salida.</p>
+        <p class="parrafo">Filtrado de datos.</p>
+        <p class="parrafo">Valores calculados.</p>
+        <p class="parrafo">Numeración de líneas, recuentos y totales.</p>
+        <p class="parrafo">Informes con agrupamiento, recuentos parciales y subtotales.</p>
+        <p class="parrafo">Subinformes.</p>
+        <p class="parrafo">Imágenes. Gráficos.</p>
+        <p class="parrafo">Librerías para generación de informes. Clases, métodos y atributos.</p>
+        <p class="parrafo">Parámetros.</p>
+        <p class="parrafo">Conexión con las fuentes de datos. Ejecución de consultas.</p>
+        <p class="parrafo_2">f) Documentación de aplicaciones:</p>
+        <p class="parrafo_2">Ficheros de ayuda. Formatos.</p>
+        <p class="parrafo">Herramientas de generación de ayudas.</p>
+        <p class="parrafo">Ayuda genérica y sensible al contexto.</p>
+        <p class="parrafo">Tablas de contenidos, índices, sistemas de búsqueda, entre otros.</p>
+        <p class="parrafo">Incorporación de la ayuda a la aplicación.</p>
+        <p class="parrafo">Tipos de manuales: manual de usuario, guía de referencia, guías rápidas, manuales de instalación, configuración y administración. Destinatarios y estructura.</p>
+        <p class="parrafo">Confección de tutoriales multimedia. Herramientas de captura de pantallas y secuencias de acciones.</p>
+        <p class="parrafo">Herramientas para la confección de tutoriales interactivos; simulación.</p>
+        <p class="parrafo_2">g) Distribución de aplicaciones:</p>
+        <p class="parrafo_2">Componentes de una aplicación. Empaquetado.</p>
+        <p class="parrafo">Instaladores.</p>
+        <p class="parrafo">Paquetes autoinstalables.</p>
+        <p class="parrafo">Herramientas para crear paquetes de instalación.</p>
+        <p class="parrafo">Parámetros de la instalación.</p>
+        <p class="parrafo">Personalización de la instalación: logotipos, fondos, diálogos, botones, idioma, entre otros.</p>
+        <p class="parrafo">Asistentes de instalación y desinstalación.</p>
+        <p class="parrafo">Interacción con el usuario.</p>
+        <p class="parrafo">Ficheros firmados digitalmente.</p>
+        <p class="parrafo">Instalación de aplicaciones desde un servidor web.</p>
+        <p class="parrafo">Descarga y ejecución de aplicaciones ubicadas en servidores web.</p>
+        <p class="parrafo_2">h) Realización de pruebas:</p>
+        <p class="parrafo_2">Objetivo, importancia y limitaciones del proceso de prueba. Estrategias.</p>
+        <p class="parrafo">Pruebas de integración: ascendentes y descendentes.</p>
+        <p class="parrafo">Pruebas de sistema: configuración, recuperación, entre otras.</p>
+        <p class="parrafo">Pruebas de regresión.</p>
+        <p class="parrafo">Pruebas funcionales.</p>
+        <p class="parrafo">Pruebas de capacidad y rendimiento.</p>
+        <p class="parrafo">Pruebas de uso de recursos.</p>
+        <p class="parrafo">Pruebas de seguridad.</p>
+        <p class="parrafo">Pruebas manuales y automáticas. Herramientas software para la realización de pruebas.</p>
+        <p class="parrafo">Pruebas de usuario.</p>
+        <p class="parrafo">Pruebas de aceptación.</p>
+        <p class="parrafo">Versiones alfa y beta.</p>
+        <p class="centro_cursiva">8. Módulo Profesional: Programación multimedia y dispositivos móviles</p>
+        <p class="centro_redonda">Código: 0489</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Análisis de tecnologías para aplicaciones en dispositivos móviles:</p>
+        <p class="parrafo_2">Limitaciones que plantea la ejecución de aplicaciones en los dispositivos móviles: desconexión, seguridad, memoria, consumo batería, almacenamiento.</p>
+        <p class="parrafo">Tecnologías disponibles.</p>
+        <p class="parrafo">Entornos integrados de trabajo.</p>
+        <p class="parrafo">Módulos para el desarrollo de aplicaciones móviles.</p>
+        <p class="parrafo">Emuladores.</p>
+        <p class="parrafo">Integración en el entorno de desarrollo.</p>
+        <p class="parrafo">Configuraciones. Tipos y características. Dispositivos soportados.</p>
+        <p class="parrafo">Perfiles. Características. Arquitectura y requerimientos. Dispositivos soportados.</p>
+        <p class="parrafo">Jerarquía de clases del perfil.</p>
+        <p class="parrafo">Modelo de estados de una aplicación para dispositivos móviles. Activo, pausa y destruido.</p>
+        <p class="parrafo">Ciclo de vida de una aplicación: descubrimiento, instalación, ejecución, actualización y borrado.</p>
+        <p class="parrafo">Modificación de aplicaciones existentes.</p>
+        <p class="parrafo">Compilación.</p>
+        <p class="parrafo">Utilización del entorno de ejecución del administrador de aplicaciones.</p>
+        <p class="parrafo_2">b) Programación de aplicaciones para dispositivos móviles:</p>
+        <p class="parrafo_2">Herramientas y fases de construcción.</p>
+        <p class="parrafo">Desarrollo del código.</p>
+        <p class="parrafo">Compilación, preverificación, empaquetado y ejecución.</p>
+        <p class="parrafo">Depuración.</p>
+        <p class="parrafo">Interfaces de usuario. Clases asociadas.</p>
+        <p class="parrafo">Contexto gráfico. Imágenes.</p>
+        <p class="parrafo">Eventos del teclado.</p>
+        <p class="parrafo">Técnicas de animación y sonido.</p>
+        <p class="parrafo">Descubrimiento de servicios.</p>
+        <p class="parrafo">Bases de datos y almacenamiento.</p>
+        <p class="parrafo">Persistencia.</p>
+        <p class="parrafo">Modelo de hilos.</p>
+        <p class="parrafo">Comunicaciones: clases asociadas. Tipos de conexiones.</p>
+        <p class="parrafo">Gestión de la comunicación inalámbrica.</p>
+        <p class="parrafo">Búsqueda de dispositivos.</p>
+        <p class="parrafo">Búsqueda de servicios.</p>
+        <p class="parrafo">Establecimiento de la conexión. Cliente y servidor.</p>
+        <p class="parrafo">Envío y recepción de mensajes texto. Seguridad y permisos.</p>
+        <p class="parrafo">Envío y recepción de mensajería multimedia. Sincronización de contenido. Seguridad y permisos.</p>
+        <p class="parrafo">Manejo de conexiones HTTP y HTTPS.</p>
+        <p class="parrafo">Complementos de los navegadores para visualizar el aspecto de un sitio web en un dispositivo móvil.</p>
+        <p class="parrafo">Pruebas y documentación.</p>
+        <p class="parrafo_2">c) Utilización de librerías multimedia integradas:</p>
+        <p class="parrafo_2">Conceptos sobre aplicaciones multimedia.</p>
+        <p class="parrafo">Arquitectura del API utilizado.</p>
+        <p class="parrafo">Descripción e instalación de las librerías multimedia.</p>
+        <p class="parrafo">Fuentes de datos multimedia. Clases.</p>
+        <p class="parrafo">Datos basados en el tiempo.</p>
+        <p class="parrafo">Clips de audio, secuencias MIDI, clips de vídeo, entre otros.</p>
+        <p class="parrafo">Procesamiento de objetos multimedia. Clases. Estados, métodos y eventos.</p>
+        <p class="parrafo">Reproducción de objetos multimedia. Clases. Estados, métodos y eventos.</p>
+        <p class="parrafo">Protocolo de transmisión en tiempo real RTP.</p>
+        <p class="parrafo">Control y monitorización de la transmisión.</p>
+        <p class="parrafo">Pruebas y documentación.</p>
+        <p class="parrafo_2">d) Análisis de motores de juegos:</p>
+        <p class="parrafo_2">Conceptos de animación.</p>
+        <p class="parrafo">Arquitectura del juego. Componentes.</p>
+        <p class="parrafo">Motores de juegos: tipos y utilización.</p>
+        <p class="parrafo">Áreas de especialización, librerías utilizadas y lenguajes de programación.</p>
+        <p class="parrafo">Componentes de un motor de juegos.</p>
+        <p class="parrafo">Motor gráfico o de renderizado (2D/3D).</p>
+        <p class="parrafo">Grafo de escena.</p>
+        <p class="parrafo">Detector de colisiones.</p>
+        <p class="parrafo">Motor de físicas.</p>
+        <p class="parrafo">Motor de Inteligencia Artificial.</p>
+        <p class="parrafo">Motor de Sonidos.</p>
+        <p class="parrafo">Gestión de Redes.</p>
+        <p class="parrafo">Librerías que proporcionan las funciones básicas de un Motor 2D/3D.</p>
+        <p class="parrafo">APIs gráficos 3D.</p>
+        <p class="parrafo">Ventajas de la utilización de un motor de juegos.</p>
+        <p class="parrafo">Estudio de juegos existentes.</p>
+        <p class="parrafo">Aplicación de modificaciones sobre juegos existentes.</p>
+        <p class="parrafo_2">e) Desarrollo de juegos 2D y 3D:</p>
+        <p class="parrafo_2">Entornos de desarrollo para juegos.</p>
+        <p class="parrafo">Motores comerciales y Open Source.</p>
+        <p class="parrafo">Integración del motor de juegos en entornos de desarrollo.</p>
+        <p class="parrafo">Conceptos avanzados de programación 3D.</p>
+        <p class="parrafo">Sistemas de coordenadas.</p>
+        <p class="parrafo">Modelos 3D.</p>
+        <p class="parrafo">Formas 3D.</p>
+        <p class="parrafo">Transformaciones. Renderización.</p>
+        <p class="parrafo">Fases de desarrollo:</p>
+        <p class="parrafo">Diseño: modelos, escenarios, efectos visuales, edición de sonidos, creación de la historia, animación, texturización.</p>
+        <p class="parrafo">Producción con motores de juegos.</p>
+        <p class="parrafo">Post-producción: optimización y pruebas.</p>
+        <p class="parrafo">Propiedades de los objetos: luz, texturas, reflejos, sombras.</p>
+        <p class="parrafo">Utilización de shaders. Tipos y funciones.</p>
+        <p class="parrafo">Aplicación de las funciones del motor gráfico. Renderización.</p>
+        <p class="parrafo">Aplicación de las funciones del grafo de escena. Tipos de nodos y su utilización.</p>
+        <p class="parrafo">Análisis de ejecución. Optimización del código.</p>
+        <p class="centro_cursiva">9. Módulo Profesional: Programación de Servicios y Procesos</p>
+        <p class="centro_redonda">Código: 0490</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Programación multiproceso:</p>
+        <p class="parrafo_2">Ejecutables. Procesos. Servicios.</p>
+        <p class="parrafo">Estados de un proceso.</p>
+        <p class="parrafo">Planificación de procesos por el sistema operativo.</p>
+        <p class="parrafo">Hilos.</p>
+        <p class="parrafo">Programación concurrente.</p>
+        <p class="parrafo">Programación paralela y distribuida.</p>
+        <p class="parrafo">Creación de procesos.</p>
+        <p class="parrafo">Comunicación entre procesos.</p>
+        <p class="parrafo">Gestión de procesos.</p>
+        <p class="parrafo">Comandos para la gestión de procesos en sistemas libres y propietarios.</p>
+        <p class="parrafo">Herramientas gráficas para la gestión de procesos en sistemas libres y propietarios.</p>
+        <p class="parrafo">Sincronización entre procesos.</p>
+        <p class="parrafo">Programación de aplicaciones multiproceso.</p>
+        <p class="parrafo">Documentación.</p>
+        <p class="parrafo">Depuración.</p>
+        <p class="parrafo_2">b) Programación multihilo:</p>
+        <p class="parrafo_2">Recursos compartidos por los hilos.</p>
+        <p class="parrafo">Estados de un hilo. Cambios de estado.</p>
+        <p class="parrafo">Elementos relacionados con la programación de hilos. Librerías y clases.</p>
+        <p class="parrafo">Gestión de hilos.</p>
+        <p class="parrafo">Creación, inicio y finalización.</p>
+        <p class="parrafo">Sincronización de hilos.</p>
+        <p class="parrafo">Información entre hilos. Intercambio.</p>
+        <p class="parrafo">Prioridades de los hilos.</p>
+        <p class="parrafo">Gestión de prioridades.</p>
+        <p class="parrafo">Programación de aplicaciones multihilo.</p>
+        <p class="parrafo">Documentación.</p>
+        <p class="parrafo">Depuración.</p>
+        <p class="parrafo_2">c) Programación de comunicaciones en red:</p>
+        <p class="parrafo_2">Protocolos de comunicaciones.</p>
+        <p class="parrafo">Comunicación entre aplicaciones.</p>
+        <p class="parrafo">Roles cliente y servidor.</p>
+        <p class="parrafo">Elementos de programación de aplicaciones en red. Librerías.</p>
+        <p class="parrafo">Funciones y objetos de las librerías.</p>
+        <p class="parrafo">Sockets.</p>
+        <p class="parrafo">Tipos de sockets. Características.</p>
+        <p class="parrafo">Puertos de comunicaciones.</p>
+        <p class="parrafo">Creación de sockets.</p>
+        <p class="parrafo">Enlazado y establecimiento de conexiones.</p>
+        <p class="parrafo">Utilización de sockets para la transmisión y recepción de información.</p>
+        <p class="parrafo">Programación de aplicaciones cliente y servidor.</p>
+        <p class="parrafo">Optimización de sockets.</p>
+        <p class="parrafo">Utilización de hilos en la programación de aplicaciones en red.</p>
+        <p class="parrafo">Depuración.</p>
+        <p class="parrafo">Monitorización de tiempos de respuesta.</p>
+        <p class="parrafo_2">d) Generación de servicios en red:</p>
+        <p class="parrafo_2">Protocolos estándar de comunicación en red a nivel de aplicación (telnet, ftp, http, pop3, smtp, entre otros).</p>
+        <p class="parrafo">Librerías de clases y componentes.</p>
+        <p class="parrafo">Funciones y objetos de las librerías.</p>
+        <p class="parrafo">Utilización de objetos predefinidos.</p>
+        <p class="parrafo">Propiedades de los objetos predefinidos.</p>
+        <p class="parrafo">Métodos y eventos de los objetos predefinidos.</p>
+        <p class="parrafo">Establecimiento y finalización de conexiones.</p>
+        <p class="parrafo">Transmisión de información.</p>
+        <p class="parrafo">Programación de aplicaciones cliente.</p>
+        <p class="parrafo">Programación de servidores.</p>
+        <p class="parrafo">Implementación de comunicaciones simultáneas.</p>
+        <p class="parrafo">Documentación.</p>
+        <p class="parrafo">Depuración.</p>
+        <p class="parrafo">Monitorización de tiempos de respuesta.</p>
+        <p class="parrafo_2">e) Utilización de técnicas de programación segura:</p>
+        <p class="parrafo_2">Prácticas de programación segura.</p>
+        <p class="parrafo">Control de accesos.</p>
+        <p class="parrafo">Limitación de privilegios.</p>
+        <p class="parrafo">Validación de entradas.</p>
+        <p class="parrafo">Criptografía de clave pública y clave privada.</p>
+        <p class="parrafo">Principios criptográficos.</p>
+        <p class="parrafo">Principales aplicaciones de la criptografía.</p>
+        <p class="parrafo">Protocolos criptográficos.</p>
+        <p class="parrafo">Política de seguridad.</p>
+        <p class="parrafo">Usuarios.</p>
+        <p class="parrafo">Roles.</p>
+        <p class="parrafo">Programación de mecanismos de control de acceso.</p>
+        <p class="parrafo">Encriptación de información.</p>
+        <p class="parrafo">Protocolos seguros de comunicaciones.</p>
+        <p class="parrafo">Sockets seguros.</p>
+        <p class="parrafo">Programación de aplicaciones con comunicaciones seguras.</p>
+        <p class="parrafo">Prueba y depuración.</p>
+        <p class="centro_cursiva">10. Módulo Profesional: Sistemas de Gestión Empresarial</p>
+        <p class="centro_redonda">Código: 0491</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de sistemas ERP-CRM:</p>
+        <p class="parrafo_2">Introducción a la gestión empresarial.</p>
+        <p class="parrafo">Evolución de la informática de gestión empresarial.</p>
+        <p class="parrafo">Concepto de ERP (Sistemas de planificación de recursos empresariales).</p>
+        <p class="parrafo">Revisión de ERPs actuales.</p>
+        <p class="parrafo">Características. Requisitos. Ventajas e inconvenientes.</p>
+        <p class="parrafo">Concepto de CRM (Sistemas de gestión de relaciones con clientes). Revisión de CRMs actuales.</p>
+        <p class="parrafo">Características. Requisitos. Ventajas e inconvenientes.</p>
+        <p class="parrafo">Arquitectura de un sistema ERP-CRM.</p>
+        <p class="parrafo">Organización de una empresa y de sus relaciones externas.</p>
+        <p class="parrafo">Sistemas operativos libres o propietarios compatibles con el software.</p>
+        <p class="parrafo">Sistemas gestores de bases de datos compatibles con el software.</p>
+        <p class="parrafo">Configuración de la plataforma.</p>
+        <p class="parrafo">Verificación de la instalación y configuración de los sistemas operativos y de gestión de datos.</p>
+        <p class="parrafo_2">b) Instalación y configuración de sistemas ERP-CRM:</p>
+        <p class="parrafo_2">Tipos de licencia.</p>
+        <p class="parrafo">Tipos de instalación. Monopuesto. Cliente/servidor.</p>
+        <p class="parrafo">Características de los módulos funcionales.</p>
+        <p class="parrafo">Módulo básico. Funcionalidades operacionales.</p>
+        <p class="parrafo">Módulos de un sistema ERP-CRM: descripción, tipología e interconexión entre módulos.</p>
+        <p class="parrafo">Módulos de contabilidad, nóminas, facturación, gestión comercial, marketing y producción, entre otros.</p>
+        <p class="parrafo">Procesos de instalación del sistema ERP-CRM.</p>
+        <p class="parrafo">Parámetros de configuración del sistema ERP-CRM: descripción, tipología y uso.</p>
+        <p class="parrafo">Actualización del sistema ERP-CRM y aplicación de actualizaciones.</p>
+        <p class="parrafo">Servicios de acceso al sistema ERP-CRM: características y parámetros de configuración, instalación.</p>
+        <p class="parrafo">Entornos de desarrollo, pruebas y explotación.</p>
+        <p class="parrafo">Asistencia técnica remota en el sistema ERP-CRM: instalación y configuración.</p>
+        <p class="parrafo_2">c) Organización y consulta de la información:</p>
+        <p class="parrafo_2">Definición de campos.</p>
+        <p class="parrafo">Tablas y vistas de la base de datos.</p>
+        <p class="parrafo">Consultas de acceso a datos.</p>
+        <p class="parrafo">Interfaces de entrada de datos y de procesos. Formularios.</p>
+        <p class="parrafo">Informes y listados de la aplicación.</p>
+        <p class="parrafo">Cálculos de pedidos, albaranes, facturas, asientos predefinidos, trazabilidad, producción, entre otros.</p>
+        <p class="parrafo">Procedimientos almacenados de servidor.</p>
+        <p class="parrafo">Utilización de asistentes.</p>
+        <p class="parrafo">Búsqueda de información.</p>
+        <p class="parrafo">Gráficos.</p>
+        <p class="parrafo">Herramientas de monitorización y de evaluación del rendimiento.</p>
+        <p class="parrafo">Auditorías de control de acceso a los datos. Trazas del sistema (logs).</p>
+        <p class="parrafo">Incidencias: identificación y resolución.</p>
+        <p class="parrafo">Procesos de extracción de datos en sistemas de ERP-CRM y almacenes de datos.</p>
+        <p class="parrafo">Exportación de datos.</p>
+        <p class="parrafo_2">d) Implantación de sistemas ERP-CRM en una empresa:</p>
+        <p class="parrafo_2">Tipos de empresa. Necesidades de la empresa.</p>
+        <p class="parrafo">Selección de los módulos del sistema ERP-CRM.</p>
+        <p class="parrafo">Tablas y vistas que es preciso adaptar.</p>
+        <p class="parrafo">Consultas necesarias para obtener información.</p>
+        <p class="parrafo">Creación de formularios personalizados.</p>
+        <p class="parrafo">Creación de informes personalizados.</p>
+        <p class="parrafo">Creación de gráficos personalizados.</p>
+        <p class="parrafo">Exportación de datos.</p>
+        <p class="parrafo_2">e) Desarrollo de componentes:</p>
+        <p class="parrafo_2">Técnicas y estándares.</p>
+        <p class="parrafo">Especificaciones funcionales para el desarrollo de componentes.</p>
+        <p class="parrafo">Técnicas de optimización de consultas y acceso a grandes volúmenes de información.</p>
+        <p class="parrafo">Lenguaje proporcionado por los sistemas ERP-CRM. Características y sintaxis del lenguaje. Declaración de datos. Estructuras de programación. Sentencias del lenguaje.</p>
+        <p class="parrafo">Entornos de desarrollo y herramientas de desarrollo en sistemas ERP y CRM.</p>
+        <p class="parrafo">Inserción, modificación y eliminación de datos en los objetos.</p>
+        <p class="parrafo">Operaciones de consulta. Herramientas.</p>
+        <p class="parrafo">Formularios e informes en sistemas ERP-CRM.</p>
+        <p class="parrafo">Arquitecturas de informes. Elementos.</p>
+        <p class="parrafo">Herramientas para la creación de formularios e informes.</p>
+        <p class="parrafo">Generación de programas de extracción de datos entre sistemas (batch inputs).</p>
+        <p class="parrafo">Extracciones de informaciones contenidas en sistemas ERP-CRM, procesamiento de datos.</p>
+        <p class="parrafo">Llamadas a funciones, librerías de funciones (APIs).</p>
+        <p class="parrafo">Depuración de un programa.</p>
+        <p class="parrafo">Manejo de errores.</p>
+        <p class="centro_cursiva">11. Módulo Profesional: Proyecto de desarrollo de Aplicaciones multiplataforma</p>
+        <p class="centro_redonda">Código: 0491</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guión de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, secuenciación y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad de proyectos.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="centro_cursiva">12. Módulo Profesional: Formación y orientación laboral</p>
+        <p class="centro_redonda">Código: 0493</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo.</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de las expectativas previstas.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo">Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo.</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector del desarrollo de proyectos informáticos según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo.</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del Técnico Superior en Desarrollo de Aplicaciones Multiplataforma.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social y Desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social, afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector informático.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa.</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="centro_cursiva">13. Módulo Profesional: Empresa e Iniciativa Emprendedora</p>
+        <p class="centro_redonda">Código: 0494</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de desarrollo de proyectos (materiales, tecnología, organización de la producción, etc.).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con el desarrollo de proyectos informáticos.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector informático.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la informática.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de desarrollo de proyectos informáticos y en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con el desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con el desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo">Relaciones de una empresa de desarrollo de aplicaciones informáticas con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de desarrollo de aplicaciones informáticas con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector del desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con el desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con el desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo">Ayudas subvenciones e incentivos fiscales para las pymes relacionada con el desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con el desarrollo de aplicaciones informáticas.</p>
+        <p class="centro_cursiva">14. Módulo Profesional: Formación en Centros de Trabajo</p>
+        <p class="centro_redonda">Código: 0495</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector del desarrollo de aplicaciones informáticas.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">c) Organización de trabajos:</p>
+        <p class="parrafo_2">Fases del proyecto.</p>
+        <p class="parrafo">Planificación de trabajos.</p>
+        <p class="parrafo">Equipos y servicios auxiliares.</p>
+        <p class="parrafo">Acopio de medios.</p>
+        <p class="parrafo_2">d) Gestión de equipos y sistemas:</p>
+        <p class="parrafo_2">Evalúa equipos y sistemas.</p>
+        <p class="parrafo">Instala o colabora en la instalación de sistemas operativos.</p>
+        <p class="parrafo">Configura o participa en la configuración de equipos.</p>
+        <p class="parrafo">Opera entornos de desarrollo.</p>
+        <p class="parrafo_2">e) Diseño y manejo de bases de datos:</p>
+        <p class="parrafo_2">Diseño lógico de bases de datos.</p>
+        <p class="parrafo">Técnicas de persistencia de la información.</p>
+        <p class="parrafo">Configuración de bases de datos.</p>
+        <p class="parrafo">Gestión de servidores para publicación web.</p>
+        <p class="parrafo_2">f) Desarrollo y despliegue de juegos:</p>
+        <p class="parrafo_2">Material multimedia. Integración.</p>
+        <p class="parrafo">Desarrollo de aplicaciones interactivas para dispositivos móviles.</p>
+        <p class="parrafo">Desarrollo de juegos y aplicaciones de entretenimiento.</p>
+        <p class="parrafo_2">g) Desarrollo y pruebas de interfaz de aplicaciones multiplatafoma:</p>
+        <p class="parrafo_2">Interfaz de aplicaciones multiplataforma. Desarrollo.</p>
+        <p class="parrafo">Creación de ayudas.</p>
+        <p class="parrafo">Empaquetado de aplicaciones.</p>
+        <p class="parrafo">Aplicaciones en red.</p>
+        <p class="parrafo_2">h) Implantación de sistemas de gestión de recursos empresariales:</p>
+        <p class="parrafo_2">Instalación y configuración de sistemas ERP-CRM.</p>
+        <p class="parrafo">Gestión de la información.</p>
+        <p class="parrafo">Desarrollo de componentes personalizados.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Superior: Desarrollo de Aplicaciones Multiplataforma</p>
+        <table class="tabla_ancha">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0483. Sistemas informáticos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0484. Bases de Datos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0485. Programación.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0373. Lenguajes de marcas y sistemas de gestión de información. (1) (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0487. Entornos de desarrollo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0493. Formación y Orientación Laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0486. Acceso a datos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">125</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0488. Desarrollo de interfaces.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">125</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0489. Programación multimedia y dispositivos móviles.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">85</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0490. Programación de servicios y procesos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">70</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0491. Sistemas de gestión empresarial.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">95</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0492. Proyecto de desarrollo de aplicaciones multiplataforma.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0494. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0495. Formación en Centros de Trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1) Módulos profesionales soporte.</p>
+        <p class="cita">(2) Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa</h5>
+        <p class="parrafo">0483 Sistemas informáticos.</p>
+        <p class="parrafo">0484 Bases de Datos.</p>
+        <p class="parrafo">0485 Programación.</p>
+        <p class="parrafo">0486 Acceso a datos.</p>
+        <p class="parrafo">0488 Desarrollo de interfaces.</p>
+        <p class="parrafo">0491 Sistemas de gestión empresarial.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales. <br/>Ordenadores instalados en red y con acceso a internet. <br/>Cañón de proyección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores instalados en red y con acceso a internet. <br/>Medios de proyección. <br/>Impresora láser. <br/>Servidores de Ficheros, Web, Bases de datos y Aplicaciones. <br/>Software de control remoto. <br/>Software de creación y edición de máquinas virtuales. <br/>Herramientas de clonación de equipos. <br/>Cortafuegos, detectores de intrusos, aplicaciones de Internet, entre otras. <br/>Sistemas Gestores de Bases de Datos. Servidores y clientes. <br/>Entornos de desarrollo, compiladores e intérpretes, analizadores de código fuente, empaquetadores, generadores de ayudas, entre otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenadores instalados en red y con acceso a internet. <br/>Medios audiovisuales: cañón, pantalla de proyección y altavoces. <br/>Impresora láser y escáner. <br/>Sistema de alimentación ininterrumpida (SAI). <br/>Servidores de Ficheros, Web, Bases de datos y Aplicaciones. <br/>Dispositivos móviles y PDAs. <br/>Cámara web. <br/>Equipo digital de grabación de audio. <br/>Software de control remoto. <br/>Sistemas Gestores de Bases de Datos. Servidores y clientes. <br/>Entornos de desarrollo, compiladores e intérpretes, analizadores de código fuente, control de versiones, empaquetadores, generadores de ayudas, entre otros. <br/>Sistemas de control de versiones. <br/>Aplicaciones multimedia (tratamiento de imágenes, audio y vídeo). <br/>Simuladores de móviles y PDAs. <br/>Software especifico para desarrollo de interfaces. <br/>Software específico de programación multimedia y dispositivos móviles. <br/>Software para desarrollo de sistemas de gestión empresarial. <br/>Software específico para desarrollo de juegos 2D y 3D.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 13/07/2010</li>
+  <li>Fecha de publicación: 26/07/2010</li>
+  <li>Fecha de entrada en vigor: 27/07/2010</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 450/2010, de 16 de abril (Ref. <a href="/buscar/doc.php?id=BOE-A-2010-8067">BOE-A-2010-8067</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Informática</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

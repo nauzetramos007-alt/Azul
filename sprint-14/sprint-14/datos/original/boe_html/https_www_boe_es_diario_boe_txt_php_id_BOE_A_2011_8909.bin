@@ -1,0 +1,2250 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2011-8909 Orden EDU/1296/2011, de 13 de mayo, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Electromecánica de Maquinaria." />
+    <title>BOE-A-2011-8909 Orden EDU/1296/2011, de 13 de mayo, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Electromecánica de Maquinaria.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-8909"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-8909" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#date_document" content="2011-05-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#number" content="edu1296" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4863"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/7116"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-8909" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2011-05-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#number" content="edu1296" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4863"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/7116"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/1296/2011, de 13 de mayo, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Electromecánica de Maquinaria." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2011-05-23" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/05/13/edu1296/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2011-8909" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2011-8909" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2011-8909" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2011-8909" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2011-8909" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2011-8909" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2011-8909" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2011-8909</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-8908"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-8910"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2011-8909</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/1296/2011, de 13 de mayo, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Electromecánica de Maquinaria.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 122, de 23 de mayo de 2011, páginas 51056 a 51097 (42 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2011-8909</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2011/05/13/edu1296" title="Permalink ELI">https://www.boe.es/eli/es/o/2011/05/13/edu1296</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2011/05/23/pdfs/BOE-A-2011-8909.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2011-8909" href="/diario_boe/epub.php?id=BOE-A-2011-8909">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2011-8909">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 255/2011, de 28 de febrero, establece el título de Técnico en Electromecánica de Maquinaria y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 255/2011, de 28 de febrero, ha fijado el perfil profesional del título de Técnico en Electromecánica de Maquinaria, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Electromecánica de Maquinaria, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico en Electromecánica de Maquinaria.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Electromecánica de Maquinaria establecido en el Real Decreto 255/2011, de 28 de febrero.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Electromecánica de Maquinaria establecido en el Real Decreto 255/2011, de 28 de febrero, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico en Electromecánica de Maquinaria referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico en Electromecánica de Maquinaria referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el Anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el Anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, señalados como tales en el Anexo II.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza, cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el Anexo III de esta Orden.</p>
+        <h5 class="articulo">Artículo 6. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los Anexos III A y III B del Real Decreto 255/2011, de 28 de febrero, por el que se establece el título de Técnico en Electromecánica de Maquinaria.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 3 del Real Decreto 255/2011, de 28 de febrero, por el que se establece el título de Técnico en Electromecánica de Maquinaria, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el Anexo III C del Real Decreto 255/2011, de 28 de febrero citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral de que, al menos tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 7. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 8. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2012-2013 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <p class="parrafo">2. En el curso 2013-2014 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 13 de mayo de 2011.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="centro_cursiva">1. Módulo Profesional: Motores</p>
+        <p class="centro_redonda">Código: 0452</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de motores de dos y cuatro tiempos:</p>
+        <p class="parrafo_2">Componentes de los motores térmicos:</p>
+        <p class="parrafo_2">Culata y elementos asociados: características, función y procesos de fabricación.</p>
+        <p class="parrafo">Distribución: tipos, elementos y función.</p>
+        <p class="parrafo">Tren alternativo: cigüeñal, biela, pistón y elementos asociados. Función, características y procesos de fabricación.</p>
+        <p class="parrafo">Bloque del motor, camisas y bancada: función, características y procesos de fabricación.</p>
+        <p class="parrafo">Elementos asociados al motor: volante, poleas, tapas y cárter entre otros. Características, función y procesos de fabricación.</p>
+        <p class="parrafo_2">Ciclos termodinámicos de los motores:</p>
+        <p class="parrafo_2">Representación de los ciclos termodinámicos de los motores.</p>
+        <p class="parrafo_2">Diagramas teóricos y prácticos de los motores:</p>
+        <p class="parrafo_2">Diagrama teórico de distribución.</p>
+        <p class="parrafo">Diagrama del ciclo practico de distribución.</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los motores:</p>
+        <p class="parrafo_2">Tipos de motores en cuanto a su agrupación de cilindros.</p>
+        <p class="parrafo">Funcionamiento de los motores de dos y cuatro tiempos.</p>
+        <p class="parrafo">Funcionamiento de los motores de gasolina y diésel.</p>
+        <p class="parrafo_2">Parámetros estáticos y dinámicos de funcionamiento:</p>
+        <p class="parrafo_2">Calibre, carrera, cilindrada y relación de compresión.</p>
+        <p class="parrafo">Potencia y par motor.</p>
+        <p class="parrafo">Orden de explosión.</p>
+        <p class="parrafo_2">b) Caracterización de sistemas de refrigeración y lubricación:</p>
+        <p class="parrafo_2">Características y propiedades de los lubricantes y refrigerantes utilizados en el motor:</p>
+        <p class="parrafo_2">Tipos de lubricantes utilizados en los motores.</p>
+        <p class="parrafo">Normativas de clasificación y utilización.</p>
+        <p class="parrafo">Composición de los refrigerantes de motor.</p>
+        <p class="parrafo">Consideraciones de utilización.</p>
+        <p class="parrafo_2">Componentes del sistema de lubricación y función que realiza cada uno de ellos:</p>
+        <p class="parrafo_2">Cárter de aceite.</p>
+        <p class="parrafo">Bomba de engrase.</p>
+        <p class="parrafo">Filtros.</p>
+        <p class="parrafo">Refrigeradores de aceite.</p>
+        <p class="parrafo">Elementos de regulación e información.</p>
+        <p class="parrafo_2">Componentes del sistema de refrigeración y función que realiza cada uno de ellos:</p>
+        <p class="parrafo_2">Radiador.</p>
+        <p class="parrafo">Bomba de agua.</p>
+        <p class="parrafo">Termostatos.</p>
+        <p class="parrafo">Vaso de expansión.</p>
+        <p class="parrafo">Ventiladores y sistemas de accionamiento.</p>
+        <p class="parrafo">Circuitos asociados, calefacción y caldeo de colectores, entre otros.</p>
+        <p class="parrafo_2">Juntas y selladores utilizados en los motores:</p>
+        <p class="parrafo_2">Elementos de sellado.</p>
+        <p class="parrafo">Cuidados de aplicación.</p>
+        <p class="parrafo_2">Normas de seguridad en la utilización de fluidos de los circuitos de refrigeración. Y lubricación.</p>
+        <p class="parrafo_2">c) Localización de averías de los motores térmicos y de sus sistemas de refrigeración y lubricación:</p>
+        <p class="parrafo_2">Interpretación de la documentación técnica y de los equipos de medida:</p>
+        <p class="parrafo_2">Manejo de manuales y programas específicos de los motores.</p>
+        <p class="parrafo">Interpretación de datos.</p>
+        <p class="parrafo">Manejo de elementos de metrología, micrómetros, alexómetros, manómetros y termómetros, entre otros.</p>
+        <p class="parrafo_2">Disfunciones típicas de los motores térmicos y causas a las que obedecen:</p>
+        <p class="parrafo_2">Averías por desajustes y desgastes.</p>
+        <p class="parrafo">Averías por montajes defectuosos.</p>
+        <p class="parrafo">Averías por mal funcionamiento de los componentes.</p>
+        <p class="parrafo_2">Disfunciones de los sistemas de refrigeración y lubricación, y causas a las que obedecen:</p>
+        <p class="parrafo_2">Averías por falta de fluidos.</p>
+        <p class="parrafo">Averías por mal reglaje de sus parámetros.</p>
+        <p class="parrafo">Averías por mal funcionamiento de sus componentes.</p>
+        <p class="parrafo">Averías por fugas y pérdidas.</p>
+        <p class="parrafo_2">Métodos de diagnóstico en casos de procesos guiados:</p>
+        <p class="parrafo_2">Observación y recogida de informaciones.</p>
+        <p class="parrafo">Sintomatología y relación con otros sistemas.</p>
+        <p class="parrafo">Procesos de diagnóstico guiado.</p>
+        <p class="parrafo">Tomas de medición de parámetros.</p>
+        <p class="parrafo_2">d) Mantenimiento de los motores térmicos:</p>
+        <p class="parrafo_2">Interpretación de la documentación técnica correspondiente:</p>
+        <p class="parrafo_2">Interpretación de manuales de reparación.</p>
+        <p class="parrafo">Tolerancias de montaje de los elementos.</p>
+        <p class="parrafo_2">Útiles y herramientas necesarios en los procesos:</p>
+        <p class="parrafo_2">Herramientas para el desmontaje y montaje de motores.</p>
+        <p class="parrafo">Herramientas de verificación y diagnosis.</p>
+        <p class="parrafo">Equipos específicos de ajuste y puesta a punto.</p>
+        <p class="parrafo_2">Técnicas y métodos de desmontaje y montaje:</p>
+        <p class="parrafo_2">Procesos de desmontaje y montaje.</p>
+        <p class="parrafo">Consideraciones en el desmontaje y montaje de motores.</p>
+        <p class="parrafo_2">Verificación de las operaciones realizadas.</p>
+        <p class="parrafo_2">e) Mantenimiento de los sistemas de lubricación y refrigeración:</p>
+        <p class="parrafo_2">Interpretación de la documentación técnica correspondiente:</p>
+        <p class="parrafo_2">Interpretación de manuales de mantenimiento de los sistemas.</p>
+        <p class="parrafo">Tolerancias de montaje y parámetros de funcionamiento.</p>
+        <p class="parrafo_2">Útiles y herramientas necesarios en los procesos:</p>
+        <p class="parrafo_2">Manejo de equipos para el mantenimiento de los sistemas.</p>
+        <p class="parrafo_2">Técnicas y métodos de desmontaje y montaje:</p>
+        <p class="parrafo_2">Procesos de desmontaje y montaje de los elementos de estos sistemas.</p>
+        <p class="parrafo">Ajuste de parámetros.</p>
+        <p class="parrafo_2">Verificación de las operaciones realizadas.</p>
+        <p class="parrafo_2">f) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Riesgos inherentes a los procesos y manejo de equipos y máquinas.</p>
+        <p class="parrafo">Factores físicos del entorno de trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno de trabajo.</p>
+        <p class="parrafo">Prevención y protección colectiva.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Señalización de seguridad en el taller.</p>
+        <p class="parrafo">Fichas de seguridad.</p>
+        <p class="parrafo">Gestión y protección medioambiental.</p>
+        <p class="parrafo">Recogida, selección, almacenamiento y retirada de residuos.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los procesos de desmontaje y montaje de motores y sistemas de refrigeración y lubricación.</p>
+        <p class="parrafo">Métodos y normas de orden y limpieza.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <p class="centro_cursiva">2. Módulo Profesional: Sistemas auxiliares del motor diésel</p>
+        <p class="centro_redonda">Código: 0742</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de sistemas auxiliares de los motores diésel:</p>
+        <p class="parrafo_2">Combustibles utilizados en los motores diésel:</p>
+        <p class="parrafo_2">Tipos, características y comportamiento.</p>
+        <p class="parrafo">Proceso de combustión de los motores diésel.</p>
+        <p class="parrafo">Sistemas de inyección directa e indirecta.</p>
+        <p class="parrafo_2">Tipos y características de los sistemas de alimentación diésel:</p>
+        <p class="parrafo_2">Sistemas de inyección con bomba mecánica.</p>
+        <p class="parrafo">Sistemas de inyección con bomba electrónica.</p>
+        <p class="parrafo">Sistemas de inyección electrónicos de alta presión.</p>
+        <p class="parrafo_2">Constitución y funcionamiento de los sistemas de alimentación diésel:</p>
+        <p class="parrafo_2">Bombas de inyección mecánicas.</p>
+        <p class="parrafo">Bombas de inyección electrónicas.</p>
+        <p class="parrafo">Inyectores mecánicos.</p>
+        <p class="parrafo">Inyectores electrónicos.</p>
+        <p class="parrafo_2">Parámetros de funcionamiento: estáticos y dinámicos:</p>
+        <p class="parrafo_2">Caudales, presiones y temperaturas.</p>
+        <p class="parrafo">Régimen y avances.</p>
+        <p class="parrafo_2">Sensores, actuadores y unidades de gestión:</p>
+        <p class="parrafo_2">Misión, funcionamiento y señales de los diferentes sensores de información del sistema de inyección.</p>
+        <p class="parrafo">Misión, funcionamiento y señales de mando de los diferentes actuadores del sistema de inyección.</p>
+        <p class="parrafo">Unidades de gestión, configuración de sus vías, procesamiento de señales, codificación y borrado.</p>
+        <p class="parrafo_2">Sistemas de arranque en frío de los motores diésel:</p>
+        <p class="parrafo_2">Misión, componentes y funcionamiento.</p>
+        <p class="parrafo_2">b) Diagnosis de los sistemas auxiliares de los motores:</p>
+        <p class="parrafo_2">Identificación de síntomas y disfunciones:</p>
+        <p class="parrafo_2">Observación y recogida de informaciones.</p>
+        <p class="parrafo">Sintomatología y relación con otros sistemas.</p>
+        <p class="parrafo_2">Diagramas guiados de diagnosis.</p>
+        <p class="parrafo">Interpretación y manejo de documentación técnica:</p>
+        <p class="parrafo_2">Manejo de manuales y programas específicos.</p>
+        <p class="parrafo">Interpretación de datos.</p>
+        <p class="parrafo_2">Manejo de equipos de diagnosis:</p>
+        <p class="parrafo_2">Tipos de conexión de los equipos.</p>
+        <p class="parrafo">Informaciones suministradas.</p>
+        <p class="parrafo_2">Toma de parámetros e interpretación de los mismos:</p>
+        <p class="parrafo_2">Selección de parámetros en función de los síntomas.</p>
+        <p class="parrafo">Análisis de los resultados.</p>
+        <p class="parrafo">Identificación de las disfunciones y toma de decisiones.</p>
+        <p class="parrafo_2">Sistemas de autodiagnosis:</p>
+        <p class="parrafo_2">Procedimiento para la autodiagnosis.</p>
+        <p class="parrafo">Interpretación de las informaciones.</p>
+        <p class="parrafo_2">c) Mantenimiento de los sistemas auxiliares del motor diésel:</p>
+        <p class="parrafo_2">Procesos de desmontaje y montaje de las bombas de inyección.</p>
+        <p class="parrafo">Puesta a punto de las bombas de inyección sobre el motor:</p>
+        <p class="parrafo_2">Reglaje de distribución y calado de bombas mecánicas.</p>
+        <p class="parrafo">Reglaje de distribución y calado de bombas electrónicas.</p>
+        <p class="parrafo_2">Ajuste de parámetros en los sistemas de alimentación de los motores diésel:</p>
+        <p class="parrafo_2">Ajuste del punto de inyección.</p>
+        <p class="parrafo">Ajuste de los regímenes de motor.</p>
+        <p class="parrafo_2">Mantenimiento del sistema de arranque en frío:</p>
+        <p class="parrafo_2">Reparación del sistema de calentadores.</p>
+        <p class="parrafo">Sustitución de calentadores y otros elementos del sistema.</p>
+        <p class="parrafo_2">Sustitución y ajuste de inyectores:</p>
+        <p class="parrafo_2">Consideraciones en el desmontaje y montaje de inyectores.</p>
+        <p class="parrafo">Ajuste de parámetros.</p>
+        <p class="parrafo_2">Ajustes y reparación de los diferentes sensores y actuadores del sistema de inyección diésel:</p>
+        <p class="parrafo_2">Consideraciones en el desmontaje y montaje de los sensores del sistema.</p>
+        <p class="parrafo">Consideraciones en el desmontaje y montaje de los actuadores del sistema.</p>
+        <p class="parrafo_2">Procesos de desmontaje, montaje y reparación.</p>
+        <p class="parrafo">Procesos de programación de los componentes electrónicos.</p>
+        <p class="parrafo">Precauciones en el manejo de los sistemas de alimentación y combustibles.</p>
+        <p class="parrafo_2">d) Mantenimiento de los sistemas de sobrealimentación y anticontaminación de los motores diésel:</p>
+        <p class="parrafo_2">Turbocompresores y compresores: constitución y funcionamiento:</p>
+        <p class="parrafo_2">Tipos de compresores y turbocompresores.</p>
+        <p class="parrafo">Influencia en el rendimiento del motor. Presión de soplado.</p>
+        <p class="parrafo">Regulación de la presión de sobrealimentación. Diferentes sistemas.</p>
+        <p class="parrafo_2">Diagnosis y reparación:</p>
+        <p class="parrafo_2">Sintomatología presentada.</p>
+        <p class="parrafo">Toma de parámetros.</p>
+        <p class="parrafo">Ajuste o sustitución de componentes.</p>
+        <p class="parrafo">Tipos de mezclas y su influencia sobre las prestaciones.</p>
+        <p class="parrafo_2">Constitución y funcionamiento de los sistemas anticontaminación:</p>
+        <p class="parrafo_2">Sistemas anticontaminación utilizados en los motores diésel.</p>
+        <p class="parrafo">Influencia en el funcionamiento del motor.</p>
+        <p class="parrafo_2">Residuos de la combustión:</p>
+        <p class="parrafo_2">Diferentes tipos de residuos.</p>
+        <p class="parrafo">Proceso de tratamiento de estos residuos en los motores.</p>
+        <p class="parrafo">Normativas aplicables.</p>
+        <p class="parrafo_2">Sistemas de depuración de gases.</p>
+        <p class="parrafo">Métodos y técnicas de mantenimiento.</p>
+        <p class="parrafo">Procesos de desmontaje y montaje.</p>
+        <p class="centro_cursiva">3. Módulo Profesional: Sistemas de suspensión y guiado</p>
+        <p class="centro_redonda">Código: 0714</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Circuitos de fluidos:</p>
+        <p class="parrafo_2">Fluidos: propiedades, características y clasificación.</p>
+        <p class="parrafo">Magnitudes y unidades:</p>
+        <p class="parrafo_2">Presión y volumen.</p>
+        <p class="parrafo">Fuerza, trabajo y potencia.</p>
+        <p class="parrafo">Densidad.</p>
+        <p class="parrafo">Viscosidad.</p>
+        <p class="parrafo_2">Principios y leyes fundamentales que rigen los circuitos de fluidos:</p>
+        <p class="parrafo_2">Ley de Avogadro.</p>
+        <p class="parrafo">Ley de Boyle-Mariotte.</p>
+        <p class="parrafo">Ley de Gay-Lussac.</p>
+        <p class="parrafo_2">Transmisión de fuerza mediante fluidos:</p>
+        <p class="parrafo_2">Circuitos neumáticos: compresor, tuberías, filtro, válvulas y cilindros.</p>
+        <p class="parrafo">Circuitos hidráulicos: bomba y depósito.</p>
+        <p class="parrafo_2">Componentes: características, función y aplicación:</p>
+        <p class="parrafo_2">Cilindros.</p>
+        <p class="parrafo">Válvulas distribuidoras.</p>
+        <p class="parrafo">Conductos.</p>
+        <p class="parrafo">Conexiones.</p>
+        <p class="parrafo">Unidades de mantenimiento.</p>
+        <p class="parrafo">Filtros.</p>
+        <p class="parrafo">Lubricadores.</p>
+        <p class="parrafo">Manómetros.</p>
+        <p class="parrafo">Otros.</p>
+        <p class="parrafo_2">Simbología de representación:</p>
+        <p class="parrafo_2">Aplicación de símbolos.</p>
+        <p class="parrafo">Normas para representar símbolos.</p>
+        <p class="parrafo">Utilización de símbolos.</p>
+        <p class="parrafo_2">Interpretación de documentación técnica.</p>
+        <p class="parrafo_2">b) Montaje de circuitos de fluidos:</p>
+        <p class="parrafo_2">Clasificación de los circuitos (abierto, cerrado).</p>
+        <p class="parrafo">Interpretación y obtención de esquemas: esquemas lógicos:</p>
+        <p class="parrafo_2">Simbología del elemento.</p>
+        <p class="parrafo">Normalización del esquema.</p>
+        <p class="parrafo">Identificación de los elementos del circuito.</p>
+        <p class="parrafo">Esquemas lógicos, funcionales, del circuito y equivalentes.</p>
+        <p class="parrafo_2">Identificación e interpretación de simbología asociada a los elementos de circuitos hidráulicos y neumáticos.</p>
+        <p class="parrafo">Normas de representación:</p>
+        <p class="parrafo_2">Hoja de normas.</p>
+        <p class="parrafo">Aplicación de normas.</p>
+        <p class="parrafo_2">Aparatos de medida y control:</p>
+        <p class="parrafo_2">Manómetros.</p>
+        <p class="parrafo">Relojes de presión.</p>
+        <p class="parrafo">Válvulas reguladoras de presión.</p>
+        <p class="parrafo">Válvulas distribuidoras.</p>
+        <p class="parrafo">Otras.</p>
+        <p class="parrafo_2">Diseño de circuitos hidráulicos y neumáticos:</p>
+        <p class="parrafo_2">Simples.</p>
+        <p class="parrafo">Secuenciales.</p>
+        <p class="parrafo_2">Elementos hidráulicos y neumáticos:</p>
+        <p class="parrafo_2">Depósitos, filtros, tuberías y accesorios.</p>
+        <p class="parrafo">Elementos de distribución y conexión.</p>
+        <p class="parrafo">Actuadores hidráulicos y neumáticos: cilindros simples, de acción doble, de engranaje, rotativo, excéntrico, de fuelle y de diafragma, entre otros.</p>
+        <p class="parrafo_2">c) Montaje de circuitos hidráulicos y neumáticos proporcionales:</p>
+        <p class="parrafo_2">Características y funcionamiento de los elementos eléctricos o con control electrónico del circuito:</p>
+        <p class="parrafo_2">Componentes y dispositivos eléctrico-electrónicos y neumáticos: de accionamiento neumáticos, de accionamiento eléctrico y de accionamiento combinado.</p>
+        <p class="parrafo_2">Interpretación de esquemas de circuitos eléctricos y/o electrónicos:</p>
+        <p class="parrafo_2">Vistas de elementos, perspectivas y secciones, entre otros.</p>
+        <p class="parrafo">Representación de elementos eléctricos y/o electrónicos.</p>
+        <p class="parrafo">Esquemas de circuitos eléctricos y/o electrónicos.</p>
+        <p class="parrafo_2">Parámetros de los circuitos:</p>
+        <p class="parrafo_2">Caudal, presiones y datos eléctricos/electrónicos, entre otros.</p>
+        <p class="parrafo_2">Funciones de las cartas electrónicas.</p>
+        <p class="parrafo">Funciones electrónicas de gestión de circuitos.</p>
+        <p class="parrafo">Carga de datos en la gestión electrónica:</p>
+        <p class="parrafo_2">Localización de la unidad electrónica.</p>
+        <p class="parrafo">Lectura de datos.</p>
+        <p class="parrafo">Codificación.</p>
+        <p class="parrafo">Carga los datos al componente electrónico.</p>
+        <p class="parrafo_2">Documentación técnica.</p>
+        <p class="parrafo">Comprobaciones que se deben realizar en los circuitos hidráulicos y neumáticos proporcionales.</p>
+        <p class="parrafo">Diagnóstico y mantenimiento de los circuitos hidráulicos y neumáticos proporcionales:</p>
+        <p class="parrafo_2">Identificación de síntomas y disfunciones.</p>
+        <p class="parrafo">Diagramas guiados de diagnosis y mantenimiento.</p>
+        <p class="parrafo">Manejo de equipos.</p>
+        <p class="parrafo_2">Proceso de actuación para resolución de averías:</p>
+        <p class="parrafo_2">Análisis de la avería.</p>
+        <p class="parrafo">Parámetros que hay que tener en cuenta.</p>
+        <p class="parrafo">Proceso secuencial de localización de la avería.</p>
+        <p class="parrafo_2">d) Sistemas de suspensión y guiado:</p>
+        <p class="parrafo_2">Principios físicos.</p>
+        <p class="parrafo">Características, constitución y funcionamiento de los sistemas de suspensión y guiado.</p>
+        <p class="parrafo">Tipos de suspensión y guiado en maquinaria:</p>
+        <p class="parrafo_2">Suspensión neumática.</p>
+        <p class="parrafo">Suspensión de ballesta de amortiguación.</p>
+        <p class="parrafo">Suspensión basculante en un eje.</p>
+        <p class="parrafo">Otras.</p>
+        <p class="parrafo">Guiado de tornillo sin fin.</p>
+        <p class="parrafo">Guiado asistido.</p>
+        <p class="parrafo">Guiado direccional.</p>
+        <p class="parrafo">Otros.</p>
+        <p class="parrafo_2">Elementos que constituyen los sistemas: mecánicos, hidráulicos, neumáticos y electrónicos:</p>
+        <p class="parrafo_2">Volante.</p>
+        <p class="parrafo">Columna de dirección.</p>
+        <p class="parrafo">Caja o mecanismos de dirección.</p>
+        <p class="parrafo">Elementos neumáticos.</p>
+        <p class="parrafo">Componentes eléctricos/electrónicos.</p>
+        <p class="parrafo">Timonería de mando.</p>
+        <p class="parrafo">Ruedas.</p>
+        <p class="parrafo_2">Geometría de la dirección:</p>
+        <p class="parrafo_2">Geometría de giro.</p>
+        <p class="parrafo">Geometría de ruedas.</p>
+        <p class="parrafo_2">Control de los parámetros que intervienen:</p>
+        <p class="parrafo_2">De lectura directa.</p>
+        <p class="parrafo">Los suministrados por el fabricante.</p>
+        <p class="parrafo_2">Esquemas de funcionamiento:</p>
+        <p class="parrafo_2">Interpretación de esquemas.</p>
+        <p class="parrafo">Recopilación de datos.</p>
+        <p class="parrafo">Análisis de funcionamiento del esquema.</p>
+        <p class="parrafo">Simbología de esquemas.</p>
+        <p class="parrafo">Identificación de los componentes.</p>
+        <p class="parrafo">Interrelación con los dos sistemas.</p>
+        <p class="parrafo_2">Ruedas y neumáticos. Características, identificación, comprobaciones y legislación aplicada:</p>
+        <p class="parrafo_2">Parámetros de funcionamiento de los neumáticos: dimensiones, presiones y grado de desgaste.</p>
+        <p class="parrafo_2">e) Diagnosis en los sistemas de suspensión y dirección:</p>
+        <p class="parrafo_2">Documentación técnica.</p>
+        <p class="parrafo">Diagramas de diagnóstico de averías:</p>
+        <p class="parrafo_2">Conexión de los equipos.</p>
+        <p class="parrafo">Medición de los parámetros.</p>
+        <p class="parrafo">Recogida de datos.</p>
+        <p class="parrafo">Diagrama secuencial de la avería.</p>
+        <p class="parrafo">Resolución de la avería.</p>
+        <p class="parrafo_2">Métodos de identificación de averías:</p>
+        <p class="parrafo_2">Análisis de la avería.</p>
+        <p class="parrafo">Conexión del equipo.</p>
+        <p class="parrafo">Interpretación de los parámetros.</p>
+        <p class="parrafo">Localización e identificación de la avería.</p>
+        <p class="parrafo_2">Interpretación y control de parámetros:</p>
+        <p class="parrafo_2">Puntos de verificación y medida.</p>
+        <p class="parrafo">Interpretación de datos.</p>
+        <p class="parrafo_2">Herramientas, medios y equipos de diagnosis.</p>
+        <p class="parrafo">Interacción entre sistemas.</p>
+        <p class="parrafo_2">f) Mantenimiento de los sistemas de guiado:</p>
+        <p class="parrafo_2">Interpretación de documentación técnica.</p>
+        <p class="parrafo">Procesos y técnicas de desmontaje y montaje:</p>
+        <p class="parrafo_2">Sistemas de guiado mecánicos.</p>
+        <p class="parrafo">Sistemas de guiado hidráulicos y asistidos.</p>
+        <p class="parrafo">Sistemas direccionales.</p>
+        <p class="parrafo_2">Procesos de mantenimiento:</p>
+        <p class="parrafo_2">Identificación del componente del sistema.</p>
+        <p class="parrafo">Comprobación de la avería.</p>
+        <p class="parrafo">Sustitución de elementos de guiado.</p>
+        <p class="parrafo">Verificación del correcto funcionamiento del sistema de guiado.</p>
+        <p class="parrafo_2">Ajuste de parámetros de montaje:</p>
+        <p class="parrafo_2">Holguras.</p>
+        <p class="parrafo">Ajustes.</p>
+        <p class="parrafo">Reglajes.</p>
+        <p class="parrafo">Tolerancias de montaje.</p>
+        <p class="parrafo_2">Ajuste de parámetros de funcionamiento:</p>
+        <p class="parrafo_2">Relación de desmultiplicación.</p>
+        <p class="parrafo">Relación de transmisión.</p>
+        <p class="parrafo_2">Verificación de las intervenciones:</p>
+        <p class="parrafo_2">Centrado de la dirección.</p>
+        <p class="parrafo">Ángulos en ruedas y ejes.</p>
+        <p class="parrafo">Convergencia de las ruedas.</p>
+        <p class="parrafo_2">Extracción, recarga de datos y borrado de históricos de las centrales electrónicas:</p>
+        <p class="parrafo_2">Conexión del equipo de diagnosis.</p>
+        <p class="parrafo">Lectura de datos.</p>
+        <p class="parrafo">Codificación de la nueva central electrónica.</p>
+        <p class="parrafo_2">Estanqueidad y recarga de fluidos.</p>
+        <p class="parrafo_2">g) Mantenimiento de los sistemas de suspensión:</p>
+        <p class="parrafo_2">Interpretación de documentación técnica.</p>
+        <p class="parrafo">Procesos y técnicas de desmontaje y montaje de suspensiones:</p>
+        <p class="parrafo_2">Mecánicas.</p>
+        <p class="parrafo">Neumáticas.</p>
+        <p class="parrafo">Hidráulicas.</p>
+        <p class="parrafo">Oleo-neumáticas.</p>
+        <p class="parrafo">Con gestión electrónica.</p>
+        <p class="parrafo_2">Procesos de mantenimiento:</p>
+        <p class="parrafo_2">Identificación del componente de suspensión.</p>
+        <p class="parrafo">Comprobación de la avería.</p>
+        <p class="parrafo">Sustitución de elementos.</p>
+        <p class="parrafo">Verificación del correcto funcionamiento del sistema.</p>
+        <p class="parrafo_2">Ajuste de parámetros de montaje:</p>
+        <p class="parrafo_2">Holguras.</p>
+        <p class="parrafo">Control de alturas.</p>
+        <p class="parrafo">Reglajes.</p>
+        <p class="parrafo">Tolerancias de montaje.</p>
+        <p class="parrafo_2">Ajuste de parámetros de funcionamiento:</p>
+        <p class="parrafo_2">Oscilaciones de la suspensión.</p>
+        <p class="parrafo">Fuerzas y presiones de los fluidos.</p>
+        <p class="parrafo">Señales electrónicas de los elementos del circuito.</p>
+        <p class="parrafo_2">Verificación de las intervenciones:</p>
+        <p class="parrafo_2">Estado del vehículo: presión, estado de los neumáticos y carga, entre otros.</p>
+        <p class="parrafo">Holguras de funcionamiento.</p>
+        <p class="parrafo">Altura de casco del vehículo.</p>
+        <p class="parrafo">Reglaje de la suspensión.</p>
+        <p class="parrafo_2">Extracción, recarga de datos y borrado de históricos de las centrales electrónicas:</p>
+        <p class="parrafo_2">Conectar el equipo de diagnosis.</p>
+        <p class="parrafo">Lectura de datos.</p>
+        <p class="parrafo">Codificar la nueva central electrónica.</p>
+        <p class="parrafo_2">Estanqueidad y recarga de fluidos.</p>
+        <p class="parrafo_2">h) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Riesgos inherentes al taller: medios y medidas de prevención.</p>
+        <p class="parrafo">Prevención y protección colectiva.</p>
+        <p class="parrafo">Equipos de protección individual o EPI.</p>
+        <p class="parrafo">Señalización en el taller.</p>
+        <p class="parrafo">Seguridad en el taller.</p>
+        <p class="parrafo">Fichas de seguridad.</p>
+        <p class="parrafo">Gestión medioambiental.</p>
+        <p class="parrafo">Almacenamiento y retirada de residuos.</p>
+        <p class="centro_cursiva">4. Módulo Profesional: Sistemas de fuerza y detención</p>
+        <p class="centro_redonda">Código: 0715</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Sistemas de transmisión:</p>
+        <p class="parrafo_2">Física de la transmisión del movimiento.</p>
+        <p class="parrafo">Elementos de guiado:</p>
+        <p class="parrafo_2">Juntas de transmisión.</p>
+        <p class="parrafo">Ejes y palieres.</p>
+        <p class="parrafo">Casquillos y rodamientos.</p>
+        <p class="parrafo_2">Mecanismos de transmisión de movimiento: tipos, características, constitución y funcionamiento.</p>
+        <p class="parrafo">Parámetros de funcionamiento de los elementos de transmisión:</p>
+        <p class="parrafo_2">Relaciones de desmultiplicación.</p>
+        <p class="parrafo">Par de transmisión.</p>
+        <p class="parrafo">Tolerancias de montaje.</p>
+        <p class="parrafo_2">Embragues y convertidores de par. Tipos, características, constitución y funcionamiento:</p>
+        <p class="parrafo_2">Monodisco en seco.</p>
+        <p class="parrafo">Multidisco en seco.</p>
+        <p class="parrafo">Sumergidos en aceite.</p>
+        <p class="parrafo">Embragues hidráulicos.</p>
+        <p class="parrafo">Convertidores de par.</p>
+        <p class="parrafo">Sistemas de mando.</p>
+        <p class="parrafo_2">Cambios de velocidades de transmisión mecánica. Tipos, características, constitución y funcionamiento:</p>
+        <p class="parrafo_2">De trenes de engranajes radiales.</p>
+        <p class="parrafo">De trenes de engranajes epicicloidales.</p>
+        <p class="parrafo_2">Transmisiones hidráulicas y variadores de velocidad continua. Tipos, características, constitución y funcionamiento:</p>
+        <p class="parrafo_2">Grupos de presión.</p>
+        <p class="parrafo">Motores hidráulicos.</p>
+        <p class="parrafo">Electroválvulas.</p>
+        <p class="parrafo">Sistemas de mando.</p>
+        <p class="parrafo_2">Diferenciales y grupos reductores. Tipos, características, constitución y funcionamiento:</p>
+        <p class="parrafo_2">Diferenciales.</p>
+        <p class="parrafo">Sistemas de bloque del diferencial.</p>
+        <p class="parrafo">Doble tracción y tracción total.</p>
+        <p class="parrafo_2">Fluidos y lubricantes:</p>
+        <p class="parrafo_2">Aceites: tipos, características y utilización.</p>
+        <p class="parrafo">Grasas: tipos, características y utilización.</p>
+        <p class="parrafo_2">Gestión electrónica de los sistemas de transmisión del movimiento.</p>
+        <p class="parrafo_2">b) Sistemas de detención:</p>
+        <p class="parrafo_2">Física del frenado.</p>
+        <p class="parrafo">Sistemas de detención de las máquinas. Tipos, características, constitución y funcionamiento:</p>
+        <p class="parrafo_2">Frenos neumáticos.</p>
+        <p class="parrafo">Frenos hidráulicos.</p>
+        <p class="parrafo">Frenos eléctricos.</p>
+        <p class="parrafo_2">Sistemas de mando o accionamiento de los frenos:</p>
+        <p class="parrafo_2">Mando mecánico.</p>
+        <p class="parrafo">Mando neumático.</p>
+        <p class="parrafo">Mando hidráulico.</p>
+        <p class="parrafo">Mando por control electro-hidráulico o electro-neumático.</p>
+        <p class="parrafo_2">Sistemas de frenos de estacionamiento.</p>
+        <p class="parrafo">Fluidos utilizados.</p>
+        <p class="parrafo">Sistemas de detención en máquinas de cadenas.</p>
+        <p class="parrafo_2">c) Diagnosis de los sistemas de transmisión y detención:</p>
+        <p class="parrafo_2">Interpretación de la documentación técnica, parámetros de funcionamiento:</p>
+        <p class="parrafo_2">Unidades de medición.</p>
+        <p class="parrafo">Interpretación de parámetros.</p>
+        <p class="parrafo_2">Técnicas de diagnóstico guiadas.</p>
+        <p class="parrafo">Equipos de medición y control, manejo y puesta en servicio:</p>
+        <p class="parrafo_2">Tipos de equipos de verificación.</p>
+        <p class="parrafo">Conexión y manejo.</p>
+        <p class="parrafo">Interpretación y diagnosis.</p>
+        <p class="parrafo_2">Procesos de diagnóstico.</p>
+        <p class="parrafo">Medición de parámetros.</p>
+        <p class="parrafo">Normas de seguridad y de uso que hay que tener en cuenta en los procesos.</p>
+        <p class="parrafo_2">d) Mantenimiento del sistema de transmisión de fuerza:</p>
+        <p class="parrafo_2">Equipos y útiles de reparación.</p>
+        <p class="parrafo">Técnicas de desmontaje y montaje de los sistemas:</p>
+        <p class="parrafo_2">Embragues de diferentes tipos.</p>
+        <p class="parrafo">Convertidores de par.</p>
+        <p class="parrafo">Caja de cambios con trenes de engranajes radiales y epicicloidales.</p>
+        <p class="parrafo">Transmisiones mecánicas e hidráulicas.</p>
+        <p class="parrafo">Grupos diferenciales y sus sistemas de accionamiento y bloqueo.</p>
+        <p class="parrafo_2">Procesos de reparación:</p>
+        <p class="parrafo_2">Identificación y sustitución de elementos rotos o gastados.</p>
+        <p class="parrafo">Ajustes y tolerancias en los montajes.</p>
+        <p class="parrafo">Especificaciones técnicas.</p>
+        <p class="parrafo_2">Verificación y ajuste de los sistemas:</p>
+        <p class="parrafo_2">Control de funcionamiento.</p>
+        <p class="parrafo">Verificación de la reparación.</p>
+        <p class="parrafo_2">Procesos de actualización de datos en las unidades electrónicas:</p>
+        <p class="parrafo_2">Identificación electrónica de las unidades de control.</p>
+        <p class="parrafo">Lectura de referencias y codificaciones.</p>
+        <p class="parrafo">Actualización y codificación de unidades y componentes electrónicos.</p>
+        <p class="parrafo_2">e) Mantenimiento del sistema de detención:</p>
+        <p class="parrafo_2">Equipos y útiles de reparación.</p>
+        <p class="parrafo">Técnicas de desmontaje y montaje del los sistemas y elementos de accionamiento.</p>
+        <p class="parrafo">Sistemas de frenos neumáticos:</p>
+        <p class="parrafo_2">Elementos de mando.</p>
+        <p class="parrafo">Compresor.</p>
+        <p class="parrafo">Válvulas de mando.</p>
+        <p class="parrafo">Cilindros de accionamientos.</p>
+        <p class="parrafo">Elementos de frenado.</p>
+        <p class="parrafo_2">Sistemas de frenos hidráulicos:</p>
+        <p class="parrafo_2">Elementos de mando.</p>
+        <p class="parrafo">Bomba hidráulica y grupo de presión.</p>
+        <p class="parrafo">Cilindro de mando.</p>
+        <p class="parrafo">Reguladores de presión.</p>
+        <p class="parrafo">Componentes de sistema de frenado.</p>
+        <p class="parrafo">Válvulas de mando.</p>
+        <p class="parrafo_2">Frenos de estacionamiento.</p>
+        <p class="parrafo">Sistemas de detención en máquinas de cadenas.</p>
+        <p class="parrafo">Procesos de reparación:</p>
+        <p class="parrafo_2">Identificación y sustitución de elementos rotos o gastados.</p>
+        <p class="parrafo">Ajustes y tolerancias en los montajes.</p>
+        <p class="parrafo">Especificaciones técnicas.</p>
+        <p class="parrafo_2">Ajuste y control de parámetros.</p>
+        <p class="parrafo">Verificación y ajuste de los sistemas:</p>
+        <p class="parrafo_2">Control de funcionamiento.</p>
+        <p class="parrafo">Verificación de la reparación.</p>
+        <p class="parrafo_2">Procesos de actualización de datos en las unidades electrónicas:</p>
+        <p class="parrafo_2">Identificación de las unidades de control electrónica.</p>
+        <p class="parrafo">Lectura referencias y codificaciones.</p>
+        <p class="parrafo">Actualización y codificación de unidades y componentes electrónicos.</p>
+        <p class="centro_cursiva">5. Módulo Profesional: Sistemas de accionamiento de equipos y aperos</p>
+        <p class="centro_redonda">Código: 0716</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Sistemas de mando y gobierno de equipos y aperos:</p>
+        <p class="parrafo_2">Documentación técnica y simbología.</p>
+        <p class="parrafo">Características, constitución y funcionamiento de los sistemas de mando mecánicos:</p>
+        <p class="parrafo_2">Trasmisión de movimiento.</p>
+        <p class="parrafo">Movimiento por cable, por varilla y por cadena.</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los sistemas de mando neumáticos:</p>
+        <p class="parrafo_2">Filtro, compresor, acumulador, conductos, sistemas anticongelación, sistemas antihumedad, válvulas y mandos.</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los sistemas de mando hidráulicos:</p>
+        <p class="parrafo_2">Bombas, depósitos, tuberías, filtros, acumuladores y válvulas (anticavitación, antihumedad, seguridad, antiariete, de presión y de mando).</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los sistemas de mando electro-electrónicos:</p>
+        <p class="parrafo_2">Instalación eléctrica, sensores, potenciómetros, finales de carrera y válvulas (electromagnéticas, electro-neumáticas y otras).</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los sistemas de mando automáticos gobernados por sistemas láser o satélite:</p>
+        <p class="parrafo_2">Sistemas láser.</p>
+        <p class="parrafo">Sistemas gobernados por satélite.</p>
+        <p class="parrafo_2">Sistemas de mando de frenos de aperos:</p>
+        <p class="parrafo_2">Mecánicos.</p>
+        <p class="parrafo">Neumáticos.</p>
+        <p class="parrafo">Hidráulicos.</p>
+        <p class="parrafo">Eléctricos.</p>
+        <p class="parrafo_2">b) Sistemas de accionamiento de equipos y aperos:</p>
+        <p class="parrafo_2">Documentación técnica:</p>
+        <p class="parrafo_2">Croquis y simbología.</p>
+        <p class="parrafo">Timonería.</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los sistemas de accionamiento mecánicos.</p>
+        <p class="parrafo">Características, constitución y funcionamiento de los sistemas de accionamiento neumáticos:</p>
+        <p class="parrafo_2">Pulmones.</p>
+        <p class="parrafo">Cilindros.</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los sistemas de accionamiento hidráulicos:</p>
+        <p class="parrafo_2">Cilindros.</p>
+        <p class="parrafo">Bombas.</p>
+        <p class="parrafo">Bombines.</p>
+        <p class="parrafo">Embragues.</p>
+        <p class="parrafo">Motores hidráulicos.</p>
+        <p class="parrafo">Válvulas.</p>
+        <p class="parrafo_2">c) Identificación de averías de los sistemas:</p>
+        <p class="parrafo_2">Documentación técnica:</p>
+        <p class="parrafo_2">Simbología asociada a los sistemas.</p>
+        <p class="parrafo_2">Diagramas de diagnóstico de averías.</p>
+        <p class="parrafo">Métodos de identificación de averías:</p>
+        <p class="parrafo_2">Síntomas, desgastes y disfunciones.</p>
+        <p class="parrafo">Estanqueidad de los circuitos.</p>
+        <p class="parrafo_2">Equipos de medida, control y diagnosis:</p>
+        <p class="parrafo_2">Unidades de medidas.</p>
+        <p class="parrafo">Tipos de equipos.</p>
+        <p class="parrafo">Identificación de códigos de error con fallos reales.</p>
+        <p class="parrafo_2">Interpretación y control de parámetros:</p>
+        <p class="parrafo_2">Puntos de verificación y medida.</p>
+        <p class="parrafo">Interpretación de datos.</p>
+        <p class="parrafo_2">d) Mantenimiento de los sistemas de mando y gobierno de equipos y aperos:</p>
+        <p class="parrafo_2">Manuales, útiles y herramientas de reparación.</p>
+        <p class="parrafo">Técnicas de desmontaje y montaje.</p>
+        <p class="parrafo">Procesos de reparación:</p>
+        <p class="parrafo_2">Mecánicos: palancas, varillas, horquillas, bulones, cables y cadenas, entre otros.</p>
+        <p class="parrafo">Neumáticos: filtro, compresor, acumulador, conductos, sistemas anticongelación, sistemas antihumedad y válvulas.</p>
+        <p class="parrafo">Hidráulicos: grupos de presión, bombas, depósitos, tuberías, filtros y válvulas.</p>
+        <p class="parrafo">Electro-electrónicos: instalación eléctrica, sensores, potenciómetros, finales de carrera y válvulas (electromagnéticas, electro neumáticas), entre otros.</p>
+        <p class="parrafo">Reglaje de los sistemas de mando y gobierno.</p>
+        <p class="parrafo_2">Ajustes de parámetros.</p>
+        <p class="parrafo">Mantenimiento de elementos de mando realizados mediante sistemas láser o vía satélite (GPS):</p>
+        <p class="parrafo_2">Sistemas láser.</p>
+        <p class="parrafo">Torretas exteriores.</p>
+        <p class="parrafo">Dispositivos electrónicos gobernados por satélite.</p>
+        <p class="parrafo_2">Mantenimiento de dispositivos electrónicos de visión:</p>
+        <p class="parrafo_2">Cámaras.</p>
+        <p class="parrafo">Monitores.</p>
+        <p class="parrafo_2">Recarga de datos de las unidades electrónicas.</p>
+        <p class="parrafo">Verificación de las intervenciones efectuadas.</p>
+        <p class="parrafo">Verificación de la funcionalidad del sistema.</p>
+        <p class="parrafo">Sistemas de mando de frenos.</p>
+        <p class="parrafo_2">e) Mantenimiento de los sistemas de accionamiento de equipos y aperos:</p>
+        <p class="parrafo_2">Técnicas de desmontaje y montaje.</p>
+        <p class="parrafo">Procesos de reparación:</p>
+        <p class="parrafo_2">Mecánicos: horquillas, casquillos, rodamientos, cables, cadenas, tensores y timonería en general.</p>
+        <p class="parrafo">Neumáticos: pulmones, cilindros, motores y actuadores.</p>
+        <p class="parrafo">Hidráulicos: bombas hidráulicas y embragues de seguridad.</p>
+        <p class="parrafo">Cilindros: actuadores, motores y motores oscilantes, entre otros.</p>
+        <p class="parrafo_2">Técnicas de mantenimiento de los sistemas anticongelación y antihumedad de los circuitos neumáticos:</p>
+        <p class="parrafo_2">Fluidos empleados.</p>
+        <p class="parrafo_2">Ajuste de parámetros de los elementos de accionamiento.</p>
+        <p class="parrafo">Verificación de las intervenciones efectuadas.</p>
+        <p class="parrafo">Verificación de la funcionalidad del sistema.</p>
+        <p class="parrafo_2">f) Mantenimiento de sistemas opcionales de mando y control de aperos y equipos:</p>
+        <p class="parrafo_2">Estudio de documentación técnica y normativa.</p>
+        <p class="parrafo">Comprobaciones que hay que realizar para determinar si el nuevo sistema es asumible por la máquina.</p>
+        <p class="parrafo">Verificación de la ausencia de interferencia de las nuevas instalaciones con la funcionalidad del conjunto.</p>
+        <p class="parrafo">Selección de materiales y herramientas necesarias para realizar el nuevo montaje.</p>
+        <p class="parrafo">Localización de la ubicación de los nuevos componentes.</p>
+        <p class="parrafo">Montaje de nuevos sistemas de mando.</p>
+        <p class="parrafo">Verificación de la funcionalidad del nuevo sistema.</p>
+        <p class="centro_cursiva">6. Módulo Profesional: Equipos y aperos</p>
+        <p class="centro_redonda">Código: 0717</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Soldadura por arco con electrodo revestido y de hilo continuo bajo gas protector:</p>
+        <p class="parrafo_2">Fundamento y características de la soldadura eléctrica por arco con electrodo revestido:</p>
+        <p class="parrafo_2">Estudio del arco eléctrico.</p>
+        <p class="parrafo">Arcos de corriente continua.</p>
+        <p class="parrafo">Arcos de corriente alterna.</p>
+        <p class="parrafo_2">Simbología de la soldadura eléctrica por arco.</p>
+        <p class="parrafo">Fundamento y características de las soldaduras por electrodo y de hilo continuo bajo gas protector: MIG-MAG y TIG.</p>
+        <p class="parrafo">Función y uso de los equipos de soldeo:</p>
+        <p class="parrafo_2">Convertidores.</p>
+        <p class="parrafo">Rectificadores.</p>
+        <p class="parrafo_2">Gases utilizados en las soldaduras.</p>
+        <p class="parrafo">Materiales de aportación:</p>
+        <p class="parrafo_2">Clasificación.</p>
+        <p class="parrafo">Recubrimientos.</p>
+        <p class="parrafo">Hilos y varillas.</p>
+        <p class="parrafo">Normas.</p>
+        <p class="parrafo_2">Características y tipos de electrodos. Uso en función del proceso de soldeo.</p>
+        <p class="parrafo">Tipos de uniones:</p>
+        <p class="parrafo_2">A tope.</p>
+        <p class="parrafo">En «X».</p>
+        <p class="parrafo">En «V».</p>
+        <p class="parrafo_2">Parámetros que hay que tener en cuenta en los procesos.</p>
+        <p class="parrafo">Procesos de soldeo:</p>
+        <p class="parrafo_2">Control de simetría.</p>
+        <p class="parrafo">Soldadura de puntos calados.</p>
+        <p class="parrafo">Soldadura de puntos de tapón.</p>
+        <p class="parrafo">Soldadura de cordón continuo.</p>
+        <p class="parrafo_2">Defectología de la soldadura.</p>
+        <p class="parrafo">Características que definen la soldadura:</p>
+        <p class="parrafo_2">Penetración.</p>
+        <p class="parrafo">Fusión de bordes.</p>
+        <p class="parrafo">Porosidad.</p>
+        <p class="parrafo">Homogeneidad.</p>
+        <p class="parrafo">Color.</p>
+        <p class="parrafo_2">Interés por la tecnología del sector.</p>
+        <p class="parrafo_2">b) Soldadura oxiacetilénica, oxicorte y corte por plasma.</p>
+        <p class="parrafo_2">Fundamento y características de la soldadura oxiacetilénica.</p>
+        <p class="parrafo">Simbología de la soldadura oxiacetilénica.</p>
+        <p class="parrafo">Corte por plasma:</p>
+        <p class="parrafo_2">Fundamento del corte.</p>
+        <p class="parrafo">Máquinas.</p>
+        <p class="parrafo">Electrodo.</p>
+        <p class="parrafo_2">Función y uso de los equipos de soldeo y de corte.</p>
+        <p class="parrafo">Gases utilizados en la soldadura: acetileno, oxígeno y aire.</p>
+        <p class="parrafo">Características de la llama:</p>
+        <p class="parrafo_2">Exceso de oxígeno.</p>
+        <p class="parrafo">Exceso de acetileno.</p>
+        <p class="parrafo">Longitud del dardo.</p>
+        <p class="parrafo">Coloración del dardo.</p>
+        <p class="parrafo_2">Características de los sopletes.</p>
+        <p class="parrafo">Elementos de medida y seguridad utilizados en los equipos de la soldadura oxiacetilénica:</p>
+        <p class="parrafo_2">Manómetros de alta y baja.</p>
+        <p class="parrafo">Llaves de apertura y cierre.</p>
+        <p class="parrafo">Válvulas antirretorno.</p>
+        <p class="parrafo">Gomas de conducción de gases.</p>
+        <p class="parrafo">Reductores.</p>
+        <p class="parrafo_2">Encendido y apagado del soplete.</p>
+        <p class="parrafo">Parámetros que hay que tener en cuenta en los procesos:</p>
+        <p class="parrafo_2">Presión de salida de los gases.</p>
+        <p class="parrafo">Diámetro de boquillas.</p>
+        <p class="parrafo">Color de la llama.</p>
+        <p class="parrafo">Longitud del dardo.</p>
+        <p class="parrafo">Distancia de la boquilla al elemento que se va a soldar.</p>
+        <p class="parrafo">Ángulo de incidencia de la llama.</p>
+        <p class="parrafo_2">Procesos de corte.</p>
+        <p class="parrafo">La colaboración en el trabajo.</p>
+        <p class="parrafo_2">c) Equipos y aperos de maquinaria:</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los elementos y conjuntos que constituyen los equipos y aperos:</p>
+        <p class="parrafo_2">Cazos y palas.</p>
+        <p class="parrafo">Elementos de nivelación del terreno.</p>
+        <p class="parrafo">Equipos de arrastre de tierras.</p>
+        <p class="parrafo">Martillos rompedores.</p>
+        <p class="parrafo">Bivalvas.</p>
+        <p class="parrafo">Quitanieves.</p>
+        <p class="parrafo">Repartidores de sal.</p>
+        <p class="parrafo">Otros.</p>
+        <p class="parrafo_2">Características, constitución y funcionamiento de los elementos y conjuntos que constituyen los equipos y aperos agrícolas: rejas, discos, segadoras, sulfatadoras y maquinaria de recogida de cosecha, entre otros.</p>
+        <p class="parrafo">Características, constitución y funcionamiento de los principales equipos y aperos de industrias extractivas:</p>
+        <p class="parrafo_2">Martillos perforadores y rompedores.</p>
+        <p class="parrafo">Cintas transportadoras.</p>
+        <p class="parrafo">Otros.</p>
+        <p class="parrafo_2">Parámetros de ajuste y control de los equipos y aperos.</p>
+        <p class="parrafo">Parámetros de funcionamiento de los equipos y aperos.</p>
+        <p class="parrafo">Planos de conjunto y de despiece de los principales aperos.</p>
+        <p class="parrafo_2">d) Identificación de averías en los equipos y aperos de maquinaria:</p>
+        <p class="parrafo_2">Desgastes de los equipos y aperos, teniendo en cuenta el trabajo que desarrollan:</p>
+        <p class="parrafo_2">Históricos de desgastes por efecto del trabajo.</p>
+        <p class="parrafo">Comprobación de holguras.</p>
+        <p class="parrafo">Ruidos y trepidaciones característicos por efecto del desgaste.</p>
+        <p class="parrafo">Defectos característicos en el trabajo.</p>
+        <p class="parrafo_2">Identificación de síntomas y disfunciones.</p>
+        <p class="parrafo">Diagramas guiados de diagnosis.</p>
+        <p class="parrafo">Puntos de verificación y medida.</p>
+        <p class="parrafo">Interpretación de parámetros</p>
+        <p class="parrafo">Interpretación y manejo de documentación técnica.</p>
+        <p class="parrafo">Simbología asociada a los circuitos.</p>
+        <p class="parrafo">Técnicas de diagnóstico visual y al tacto.</p>
+        <p class="parrafo">Manejo de equipos de diagnosis.</p>
+        <p class="parrafo">Toma de parámetros e interpretación de los mismos.</p>
+        <p class="parrafo">La responsabilidad en el trabajo.</p>
+        <p class="parrafo_2">e) Mantenimiento de los equipos y aperos de maquinaria agrícola, de industrias extractivas y de edificación y obra civil:</p>
+        <p class="parrafo_2">Interpretación de documentación técnica.</p>
+        <p class="parrafo">Uso y puesta a punto de equipos y medios.</p>
+        <p class="parrafo">Procesos de trabajo de los equipos y su relación con el sistema de la máquina a la que pertenecen.</p>
+        <p class="parrafo">Procesos de desmontaje, montaje y reparación.</p>
+        <p class="parrafo">Parámetros de funcionamiento para ajustar los equipos y aperos.</p>
+        <p class="parrafo">Métodos y técnicas de comprobación de los componentes que constituyen los equipos y aperos.</p>
+        <p class="parrafo">Regulación y ajuste de los elementos que constituyen los equipos y aperos en los procesos de montaje.</p>
+        <p class="parrafo">Comprobación de la hermeticidad y estanquidad en los circuitos.</p>
+        <p class="parrafo">Orden y limpieza en el puesto de trabajo y en las operaciones que se deben realizar.</p>
+        <p class="parrafo_2">f) Modificaciones o nuevas instalaciones de equipos y aperos:</p>
+        <p class="parrafo_2">Interpretación de documentación técnica y normativa:</p>
+        <p class="parrafo_2">De la maquinaria.</p>
+        <p class="parrafo">Del equipo que se va a montar: croquis, planos y legislación.</p>
+        <p class="parrafo_2">Parámetros que hay que comprobar para determinar si el montaje es asumible por la máquina:</p>
+        <p class="parrafo_2">Consumo energético del nuevo equipo.</p>
+        <p class="parrafo">Presiones.</p>
+        <p class="parrafo">Tomas de fuerza.</p>
+        <p class="parrafo">Modificaciones de la máquina.</p>
+        <p class="parrafo">Otros.</p>
+        <p class="parrafo_2">Medición de parámetros.</p>
+        <p class="parrafo">Tipos de conexionado de latiguillos y tomas de presión.</p>
+        <p class="parrafo">Métodos y técnicas para realizar el montaje de los nuevos equipos.</p>
+        <p class="parrafo">Procesos de montaje:</p>
+        <p class="parrafo_2">Ensamblado de los elementos.</p>
+        <p class="parrafo">Tomas de fluidos.</p>
+        <p class="parrafo">Reglajes y ajustes.</p>
+        <p class="parrafo">Puesta en servicio y pruebas.</p>
+        <p class="parrafo_2">g) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Riesgos inherentes al taller de mantenimiento de maquinaria agrícola, de industrias extractivas y de edificación y obra civil.</p>
+        <p class="parrafo">Medios de prevención.</p>
+        <p class="parrafo">Prevención y protección colectiva.</p>
+        <p class="parrafo">Equipos de protección individual o EPI.</p>
+        <p class="parrafo">Señalización en el taller.</p>
+        <p class="parrafo">Seguridad en el taller.</p>
+        <p class="parrafo">Fichas de seguridad.</p>
+        <p class="parrafo">Gestión medioambiental.</p>
+        <p class="parrafo">Almacenamiento y retirada de residuos.</p>
+        <p class="parrafo">Riesgos inherentes a los procesos de soldeo:</p>
+        <p class="parrafo_2">Almacenamiento de botellas.</p>
+        <p class="parrafo">Causas que producen accidentes.</p>
+        <p class="centro_cursiva">7. Módulo Profesional: Sistemas de carga y arranque</p>
+        <p class="centro_redonda">Código: 0456</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de componentes eléctricos y electrónicos:</p>
+        <p class="parrafo_2">Leyes y reglas de la electricidad. Magnitudes y unidades:</p>
+        <p class="parrafo_2">Carga eléctrica y estructura atómica.</p>
+        <p class="parrafo">Ley de Coulomb.</p>
+        <p class="parrafo">Potencial eléctrico.</p>
+        <p class="parrafo">Diferencia de potencial.</p>
+        <p class="parrafo">Intensidad de corriente.</p>
+        <p class="parrafo">Resistencia eléctrica.</p>
+        <p class="parrafo">Magnitudes y unidades de medida eléctrica.</p>
+        <p class="parrafo">Ley de Ohm.</p>
+        <p class="parrafo_2">Generación de corriente y efectos electromagnéticos:</p>
+        <p class="parrafo_2">Leyes de Ampere y Faraday.</p>
+        <p class="parrafo">Campo magnético.</p>
+        <p class="parrafo">Concepto electromagnético y generación de corriente.</p>
+        <p class="parrafo_2">Generación electroquímica:</p>
+        <p class="parrafo_2">Concepto de electrólisis y electrolitos.</p>
+        <p class="parrafo">Reacciones de carga/descarga en una solución determinada.</p>
+        <p class="parrafo">Características y constitución de una batería.</p>
+        <p class="parrafo_2">Rectificación de corriente:</p>
+        <p class="parrafo_2">Principio de la rectificación.</p>
+        <p class="parrafo">Mecanismos y elementos de rectificación de la corriente.</p>
+        <p class="parrafo_2">Características y constitución de los elementos y conjuntos eléctricos y electrónicos básicos:</p>
+        <p class="parrafo_2">Resistencias.</p>
+        <p class="parrafo">Bobinas.</p>
+        <p class="parrafo">Relés.</p>
+        <p class="parrafo">Diodos (tipos).</p>
+        <p class="parrafo">Transistores (tipos).</p>
+        <p class="parrafo_2">Función de los componentes eléctricos y electrónicos. Semiconductores, y acumuladores, entre otros:</p>
+        <p class="parrafo_2">Efectos en los circuitos de los componentes: caída de tensión, divisor de tensión y efectos inductivos.</p>
+        <p class="parrafo">Resistencias.</p>
+        <p class="parrafo">Bobinas.</p>
+        <p class="parrafo">Relés.</p>
+        <p class="parrafo">Diodos de montaje.</p>
+        <p class="parrafo">Montaje de transistores (tipos). Montaje de transistores para amplificación (Darlinton).</p>
+        <p class="parrafo">El tiristor. Función y uso del tiristor.</p>
+        <p class="parrafo_2">Identificación de las funciones lógicas básicas digitales.</p>
+        <p class="parrafo">Diferencias entre sistemas digitales programados y cableados. Introducción al microprocesador.</p>
+        <p class="parrafo">Conectores, tipos, herramientas y útiles de unión.</p>
+        <p class="parrafo">Tipos de terminales.</p>
+        <p class="parrafo">Montaje de terminales y herramientas utilizadas.</p>
+        <p class="parrafo">Uso de los terminales y conectores.</p>
+        <p class="parrafo">Uniones de conductores y tipos de uniones.</p>
+        <p class="parrafo">Asociación de componentes: montajes en serie y paralelo, entre otros.</p>
+        <p class="parrafo_2">b) Montaje de circuitos eléctricos y electrónicos:</p>
+        <p class="parrafo_2">Interpretación y representación de esquemas:</p>
+        <p class="parrafo_2">Simbología normalizada de elementos eléctricos y electrónicos.</p>
+        <p class="parrafo">Representación de circuitos y esquemas normalizados.</p>
+        <p class="parrafo_2">Resolución de circuitos en corriente continua:</p>
+        <p class="parrafo_2">Leyes y reglas que se utilizan para la resolución de circuitos (leyes de Kirchhoff).</p>
+        <p class="parrafo">Fenómenos transitorios importantes que ocurren en algunos elementos eléctricos al ser sometidos a los efectos de la corriente continua.</p>
+        <p class="parrafo_2">Características de los aparatos de medida más usuales:</p>
+        <p class="parrafo_2">Óhmetro.</p>
+        <p class="parrafo">Voltímetro.</p>
+        <p class="parrafo">Amperímetro.</p>
+        <p class="parrafo">Polímetros.</p>
+        <p class="parrafo">Osciloscopios.</p>
+        <p class="parrafo">Pinza amperimétrica.</p>
+        <p class="parrafo">Sonda lógica.</p>
+        <p class="parrafo">Otros.</p>
+        <p class="parrafo_2">Conexionado de los aparatos de medida a los circuitos:</p>
+        <p class="parrafo_2">Precauciones en el conexionado.</p>
+        <p class="parrafo">Punto de medida ideal.</p>
+        <p class="parrafo">Selección de escala.</p>
+        <p class="parrafo">Cálculo de parámetros mediante las medidas obtenidas.</p>
+        <p class="parrafo_2">Magnitudes y conceptos típicos de los aparatos de medida:</p>
+        <p class="parrafo_2">Alcance.</p>
+        <p class="parrafo">Sensibilidad.</p>
+        <p class="parrafo">Fiabilidad.</p>
+        <p class="parrafo">Tolerancia.</p>
+        <p class="parrafo">Puesta en servicio.</p>
+        <p class="parrafo_2">Características de los circuitos:</p>
+        <p class="parrafo_2">Elementos que lo constituyen.</p>
+        <p class="parrafo">Fundamentos y leyes aplicables al circuito.</p>
+        <p class="parrafo">Cálculos necesarios.</p>
+        <p class="parrafo">Interpretación de documentación técnica.</p>
+        <p class="parrafo_2">Asociación de acumuladores eléctricos:</p>
+        <p class="parrafo_2">Conexionado de baterías en serie, paralelo y mixto.</p>
+        <p class="parrafo">Obtención y cálculo de magnitudes y medidas.</p>
+        <p class="parrafo_2">Normas de seguridad y de uso que hay que tener en cuenta en el manejo de aparatos de medida y en el montaje de circuitos.</p>
+        <p class="parrafo_2">c) Caracterización de los sistemas de carga y arranque:</p>
+        <p class="parrafo_2">Baterías:</p>
+        <p class="parrafo_2">Tipos.</p>
+        <p class="parrafo">Conexionado: serie, paralelo y mixto.</p>
+        <p class="parrafo">Comprobación de baterías.</p>
+        <p class="parrafo">Equipos de carga de baterías.</p>
+        <p class="parrafo">Puesta en carga.</p>
+        <p class="parrafo_2">Circuito de carga:</p>
+        <p class="parrafo_2">Componentes, constitución, características y parámetros de funcionamiento de los conjuntos y elementos que constituyen los generadores.</p>
+        <p class="parrafo">Reguladores: tipos. Características, constitución y funcionamiento.</p>
+        <p class="parrafo">Instalación: cableado, conexiones y testigo de carga, entre otros.</p>
+        <p class="parrafo_2">Circuito de arranque.</p>
+        <p class="parrafo">Tipos de motores de arranque: convencional, desmultiplicación central e inducido deslizante, entre otros:</p>
+        <p class="parrafo_2">Componentes.</p>
+        <p class="parrafo">Constitución y características.</p>
+        <p class="parrafo">Funcionamiento.</p>
+        <p class="parrafo">Parámetros de funcionamiento.</p>
+        <p class="parrafo">Instalación: cableado y conexiones, entre otros.</p>
+        <p class="parrafo_2">d) Localización de averías de los sistemas de carga y arranque:</p>
+        <p class="parrafo_2">Técnicas de diagnosis.</p>
+        <p class="parrafo">Conexionado de los equipos a los elementos que hay que comprobar.</p>
+        <p class="parrafo">Parámetros o variables que se deben tener en cuenta en un procedimiento de diagnóstico.</p>
+        <p class="parrafo">Técnicas de recogida de datos e información.</p>
+        <p class="parrafo">Interpretación de parámetros.</p>
+        <p class="parrafo">Esquemas de secuenciación lógica.</p>
+        <p class="parrafo">Localización de averías a partir de la toma de parámetros.</p>
+        <p class="parrafo">Interpretación de la documentación técnica del vehículo y de los equipos de medida:</p>
+        <p class="parrafo_2">Documentación de los procedimientos de desmontaje, montaje, ajustes y reglaje.</p>
+        <p class="parrafo">Diagramas eléctricos.</p>
+        <p class="parrafo">Simbología eléctrica y electrónica.</p>
+        <p class="parrafo">Especificaciones técnicas.</p>
+        <p class="parrafo">Esquemas.</p>
+        <p class="parrafo">Conexionado de los equipos y calibración.</p>
+        <p class="parrafo_2">Parámetros de funcionamiento correcto de los conjuntos, componentes y elementos de cada uno de los sistemas.</p>
+        <p class="parrafo">Disfunciones típicas de los sistemas y las causas a las que obedecen.</p>
+        <p class="parrafo">Métodos de diagnóstico en casos de procesos guiados.</p>
+        <p class="parrafo">Interacciones presentadas entre distintos sistemas.</p>
+        <p class="parrafo">Normas de seguridad y de uso que hay que tener en cuenta en los procesos.</p>
+        <p class="parrafo_2">e) Mantenimiento de los sistemas de carga:</p>
+        <p class="parrafo_2">Procesos de desmontaje y montaje de los sistemas.</p>
+        <p class="parrafo">Comprobación de sus elementos.</p>
+        <p class="parrafo">Pruebas de banco de los equipos.</p>
+        <p class="parrafo">Obtención de sus curvas características.</p>
+        <p class="parrafo">Ajuste de parámetros en los sistemas.</p>
+        <p class="parrafo">Procesos de mantenimiento de los componentes electrónicos.</p>
+        <p class="parrafo">Precauciones en el mantenimiento de los sistemas de carga.</p>
+        <p class="parrafo">Normas de seguridad laboral y protección ambiental.</p>
+        <p class="parrafo_2">f) Mantenimiento de los sistemas de arranque:</p>
+        <p class="parrafo_2">Procesos de desmontaje y montaje de los sistemas.</p>
+        <p class="parrafo">Comprobación de sus elementos: inducido, relés e inductoras, entre otros.</p>
+        <p class="parrafo">Ajuste de parámetros en los sistemas.</p>
+        <p class="parrafo">Pruebas de banco: consumo al freno y cálculo de la potencia, entre otros.</p>
+        <p class="parrafo">Obtención de sus curvas características.</p>
+        <p class="parrafo">Procesos de mantenimiento y programación de los componentes electrónicos del sistema.</p>
+        <p class="parrafo">Precauciones en el mantenimiento de los sistemas de arranque.</p>
+        <p class="parrafo">Interacciones de funcionamiento entre distintos sistemas: carga, arranque y seguridad, entre otros.</p>
+        <p class="parrafo">Normas de seguridad laboral y protección ambiental.</p>
+        <p class="centro_cursiva">8. Módulo Profesional: Circuitos eléctricos, electrónicos y de confortabilidad</p>
+        <p class="centro_redonda">Código: 0718</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Circuitos eléctricos de alumbrado, maniobra, auxiliares y de señalización:</p>
+        <p class="parrafo_2">Circuitos de alumbrado, señalización y acústicos. Componentes, constitución y funcionamiento:</p>
+        <p class="parrafo_2">Posición, luces cortas, largas, intermitencias, emergencias, pare, marcha atrás, antinieblas y largo alcance, entre otros.</p>
+        <p class="parrafo">Lámparas utilizadas.</p>
+        <p class="parrafo">Grupos ópticos, faros y pilotos.</p>
+        <p class="parrafo">Elementos de señalización de las máquinas.</p>
+        <p class="parrafo">Claxon y bocinas.</p>
+        <p class="parrafo_2">Esquemas eléctricos:</p>
+        <p class="parrafo_2">Simbología de componentes.</p>
+        <p class="parrafo">Normalización de esquemas.</p>
+        <p class="parrafo">Identificación de componentes en las máquinas.</p>
+        <p class="parrafo_2">Normas y reglas de electricidad y alumbrado.</p>
+        <p class="parrafo">Parámetros de funcionamiento:</p>
+        <p class="parrafo_2">Unidades eléctricas.</p>
+        <p class="parrafo">Unidades luminosas.</p>
+        <p class="parrafo_2">Sistemas de regulación:</p>
+        <p class="parrafo_2">Regulación manual.</p>
+        <p class="parrafo">Regulación automática.</p>
+        <p class="parrafo_2">Circuitos eléctricos de ayuda a la conducción: limpiaparabrisas y lunas térmicas, entre otros:</p>
+        <p class="parrafo_2">Componentes, características y funcionamiento.</p>
+        <p class="parrafo">Motores eléctricos utilizados.</p>
+        <p class="parrafo">Sistemas de parada automática y finales de carrera.</p>
+        <p class="parrafo">Sistemas de funcionamiento intermitentes.</p>
+        <p class="parrafo">Sistemas con gestión electrónica.</p>
+        <p class="parrafo_2">Cálculo de secciones de conductores y protección de circuitos:</p>
+        <p class="parrafo_2">Conductores.</p>
+        <p class="parrafo">Conexiones, terminales y conectores.</p>
+        <p class="parrafo">Cajas de servicio y fusibles.</p>
+        <p class="parrafo_2">Legislación vigente:</p>
+        <p class="parrafo_2">Normativa de alumbrado.</p>
+        <p class="parrafo">Normativa de homologación de componentes.</p>
+        <p class="parrafo_2">b) Sistemas de confortabilidad y control de la temperatura del habitáculo:</p>
+        <p class="parrafo_2">Sistemas de confortabilidad, asiento con regulación electrónica, espejos eléctricos y techos eléctricos, entre otros:</p>
+        <p class="parrafo_2">Componentes.</p>
+        <p class="parrafo">Características.</p>
+        <p class="parrafo">Funcionamiento.</p>
+        <p class="parrafo">Regulación.</p>
+        <p class="parrafo_2">Sistemas de calefacción de las máquinas:</p>
+        <p class="parrafo_2">Tipos de calefacción utilizadas en las máquinas.</p>
+        <p class="parrafo">Elementos que componen los sistemas.</p>
+        <p class="parrafo">Regulación de la temperatura.</p>
+        <p class="parrafo">Moto-ventilador.</p>
+        <p class="parrafo">Reguladores de velocidad del moto-ventilador.</p>
+        <p class="parrafo_2">Sistema de aire acondicionado de las máquinas:</p>
+        <p class="parrafo_2">Componentes.</p>
+        <p class="parrafo">Circuito refrigerante. Funcionamiento.</p>
+        <p class="parrafo">Elementos de regulación.</p>
+        <p class="parrafo">Fluidos utilizados.</p>
+        <p class="parrafo">Características.</p>
+        <p class="parrafo">Normativa de utilización.</p>
+        <p class="parrafo">Principios físicos del circuito de aire acondicionado.</p>
+        <p class="parrafo_2">Parámetros de funcionamiento.</p>
+        <p class="parrafo">Componente de regulación de la temperatura:</p>
+        <p class="parrafo_2">Grupo climatizador.</p>
+        <p class="parrafo">Compuertas de reparto y regulación.</p>
+        <p class="parrafo">Sensores de información.</p>
+        <p class="parrafo">Unidades de control.</p>
+        <p class="parrafo_2">Interpretación de los esquemas eléctricos:</p>
+        <p class="parrafo_2">Simbología de componentes.</p>
+        <p class="parrafo">Normalización de esquemas.</p>
+        <p class="parrafo">Identificación de componentes en las máquinas.</p>
+        <p class="parrafo_2">c) Circuitos eléctricos de sonido, comunicación e información:</p>
+        <p class="parrafo_2">Equipos de sonido, comunicación, vídeo-visión de trabajo:</p>
+        <p class="parrafo_2">Componentes.</p>
+        <p class="parrafo">Características.</p>
+        <p class="parrafo">Funcionamiento.</p>
+        <p class="parrafo_2">Cuadros y elementos de información, ordenador de a bordo, cuadro de instrumentos, displays de información: indicadores del aceite, indicador del combustible, cuenta-vueltas, cuenta-kilómetros y temperatura, entre otros:</p>
+        <p class="parrafo_2">Tipos.</p>
+        <p class="parrafo">Características.</p>
+        <p class="parrafo">Funcionamiento.</p>
+        <p class="parrafo_2">Señales eléctricas utilizadas en información:</p>
+        <p class="parrafo_2">Sensores de información de los cuadros y displays.</p>
+        <p class="parrafo">Señales eléctricas utilizadas.</p>
+        <p class="parrafo_2">Parámetros de funcionamiento:</p>
+        <p class="parrafo_2">Unidades eléctricas.</p>
+        <p class="parrafo_2">Interpretación de esquemas eléctricos:</p>
+        <p class="parrafo_2">Simbología de componentes.</p>
+        <p class="parrafo">Normalización de esquemas.</p>
+        <p class="parrafo">Identificación de componentes en las máquinas.</p>
+        <p class="parrafo_2">d) Diagnóstico de averías:</p>
+        <p class="parrafo_2">Interpretación de documentación técnica.</p>
+        <p class="parrafo">Manejo y calibración de equipos.</p>
+        <p class="parrafo">Puntos de conexión y medida en las máquinas.</p>
+        <p class="parrafo">Técnicas de diagnosis:</p>
+        <p class="parrafo_2">Técnicas de recogida de datos e información.</p>
+        <p class="parrafo">Interpretación de parámetros.</p>
+        <p class="parrafo">Esquemas de secuenciación lógica.</p>
+        <p class="parrafo">Localización de averías a partir de la toma de parámetros.</p>
+        <p class="parrafo_2">Control de parámetros.</p>
+        <p class="parrafo">Identificación de averías.</p>
+        <p class="parrafo_2">e) Mantenimiento de los sistemas eléctricos auxiliares:</p>
+        <p class="parrafo_2">Circuitos de alumbrado, señalización y acústicos:</p>
+        <p class="parrafo_2">Alumbrado obligatorio ordinario de posición, cruce y carretera.</p>
+        <p class="parrafo">Alumbrado de luces de señalización, galibo, rotativas.</p>
+        <p class="parrafo">Alumbrado antiniebla.</p>
+        <p class="parrafo">Faros de alumbrado auxiliares.</p>
+        <p class="parrafo_2">Circuitos eléctricos de ayuda a la conducción: limpiaparabrisas, limpia lavafaros y lunas térmicas, entre otros.</p>
+        <p class="parrafo">Mantenimiento:</p>
+        <p class="parrafo_2">Procesos de desmontaje y montaje.</p>
+        <p class="parrafo">Procesos de mantenimiento.</p>
+        <p class="parrafo">Ajuste de parámetros y reparación.</p>
+        <p class="parrafo">Reprogramación de las unidades de control y elementos electrónicos.</p>
+        <p class="parrafo_2">f) Mantenimiento de los sistemas de confortabilidad y control de la temperatura del habitáculo:</p>
+        <p class="parrafo_2">Interpretación de la documentación técnica y parámetros.</p>
+        <p class="parrafo">Equipos, herramientas y útiles.</p>
+        <p class="parrafo">Procesos de desmontaje, montaje y mantenimiento de los sistemas de confortabilidad:</p>
+        <p class="parrafo_2">Asientos con control electrónico.</p>
+        <p class="parrafo">Espejos eléctricos.</p>
+        <p class="parrafo">Techos eléctricos.</p>
+        <p class="parrafo_2">Procesos de desmontaje, montaje y mantenimiento de componentes de los sistemas de calefacción, aire acondicionado y climatización:</p>
+        <p class="parrafo_2">Radiador de calefacción.</p>
+        <p class="parrafo">Compresor.</p>
+        <p class="parrafo">Evaporador y condensador.</p>
+        <p class="parrafo">Grupo climatizador, compuertas y motores.</p>
+        <p class="parrafo">Mandos y regulación.</p>
+        <p class="parrafo">Elementos electrónicos de información y gestión.</p>
+        <p class="parrafo_2">Verificación de parámetros.</p>
+        <p class="parrafo">Procesos de carga y recuperación del fluido refrigerante:</p>
+        <p class="parrafo_2">Estación de carga y recuperación del fluido refrigerante.</p>
+        <p class="parrafo">Vaciado y recuperación del refrigerante.</p>
+        <p class="parrafo">Proceso de carga del circuito.</p>
+        <p class="parrafo_2">Normas de uso en equipos.</p>
+        <p class="parrafo_2">g) Mantenimiento y montaje de las instalaciones de los sistemas de sonido, comunicación e información:</p>
+        <p class="parrafo_2">Sistemas eléctricos de sonido y comunicación:</p>
+        <p class="parrafo_2">Equipos de sonido.</p>
+        <p class="parrafo">Telefonía.</p>
+        <p class="parrafo">Vídeo-visión.</p>
+        <p class="parrafo">Comunicación por satélite: GPS.</p>
+        <p class="parrafo_2">Circuitos de información y control: ordenador de a bordo y cuadro de instrumentos, entre otros:</p>
+        <p class="parrafo_2">Procesos de desmontaje y montaje.</p>
+        <p class="parrafo">Procesos de mantenimiento.</p>
+        <p class="parrafo">Sensores y señales de información.</p>
+        <p class="parrafo">Borrado y actualización de mantenimientos.</p>
+        <p class="parrafo_2">Localización y reparación de averías en redes multiplexadas.</p>
+        <p class="parrafo">Instalación de nuevos equipos:</p>
+        <p class="parrafo_2">Interpretación de documentación técnica.</p>
+        <p class="parrafo">Cálculo de la sección de conductores.</p>
+        <p class="parrafo">Conexionado de conductores y cableados.</p>
+        <p class="parrafo">Determinación de consumos.</p>
+        <p class="parrafo">Procesos de montaje.</p>
+        <p class="parrafo_2">Normativa aplicable a las nuevas instalaciones.</p>
+        <p class="centro_cursiva">9. Módulo Profesional: Mecanizado básico</p>
+        <p class="centro_redonda">Código: 0260</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Elaboración de croquis de piezas:</p>
+        <p class="parrafo_2">Dibujo técnico básico.</p>
+        <p class="parrafo">Normalización de planos.</p>
+        <p class="parrafo">Simbología y normalización.</p>
+        <p class="parrafo">Planta, alzado, vistas y secciones.</p>
+        <p class="parrafo">Acotación.</p>
+        <p class="parrafo">Elementos para el croquizado.</p>
+        <p class="parrafo">Rotulación.</p>
+        <p class="parrafo">Trazados preparatorios.</p>
+        <p class="parrafo">Técnicas de croquización: representación del objeto, toma de medidas y acotación, entre otros.</p>
+        <p class="parrafo">Valoración del orden y limpieza en la realización de croquis.</p>
+        <p class="parrafo_2">b) Trazado de piezas:</p>
+        <p class="parrafo_2">Fundamentos de metrología.</p>
+        <p class="parrafo">Sistemas de medidas: métrico e inglés.</p>
+        <p class="parrafo">Magnitudes y unidades.</p>
+        <p class="parrafo">Instrumentos de medida directa de magnitudes lineales: metros, reglas, pie de rey y tornillos micrométricos.</p>
+        <p class="parrafo">Instrumentos de medida directa de magnitudes angulares: escuadras y goniómetros.</p>
+        <p class="parrafo">Aparatos de medida por comparación.</p>
+        <p class="parrafo">Apreciación de los aparatos de medida.</p>
+        <p class="parrafo">Teoría del nonius.</p>
+        <p class="parrafo">Tipos de medida.</p>
+        <p class="parrafo">El trazado en la elaboración de piezas.</p>
+        <p class="parrafo">Objeto del trazado, fases y procesos.</p>
+        <p class="parrafo">Productos utilizados en el trazado.</p>
+        <p class="parrafo">Útiles utilizados en el trazado.</p>
+        <p class="parrafo">Operaciones de trazado.</p>
+        <p class="parrafo">Valoración del orden y limpieza en la realización de croquis.</p>
+        <p class="parrafo_2">c) Mecanizado manual:</p>
+        <p class="parrafo_2">Características de los materiales metálicos más usados en el automóvil: fundición, aceros y aleaciones de aluminio.</p>
+        <p class="parrafo">Propiedades que confieren los tratamientos térmicos y termoquímicos.</p>
+        <p class="parrafo">Elementos básicos del puesto de trabajo y su utilización.</p>
+        <p class="parrafo">Objeto del limado.</p>
+        <p class="parrafo">Uso y tipos de limas atendiendo a su forma y a su picado.</p>
+        <p class="parrafo">Técnicas de limado.</p>
+        <p class="parrafo">Corte de materiales con sierra de mano.</p>
+        <p class="parrafo">Hojas de sierra: características, tipos. Elección en función del trabajo que se va a realizar.</p>
+        <p class="parrafo">Operaciones de aserrado.</p>
+        <p class="parrafo">El corte con tijera de chapa: tipos de tijeras.</p>
+        <p class="parrafo">Procesos de corte con tijeras de chapa.</p>
+        <p class="parrafo">Características y funcionamiento de máquinas de serrar.</p>
+        <p class="parrafo">Procesos de corte con máquinas de serrar.</p>
+        <p class="parrafo">Normas de prevención que hay que observar.</p>
+        <p class="parrafo">Actitud metódica en la realización de actividades.</p>
+        <p class="parrafo_2">d) Técnicas de roscado:</p>
+        <p class="parrafo_2">Objeto del taladrado.</p>
+        <p class="parrafo">Máquinas de taladrar.</p>
+        <p class="parrafo">Parámetros que es preciso tener en cuenta en función del material que se pretende taladrar.</p>
+        <p class="parrafo">Brocas, tipos y partes que las constituyen.</p>
+        <p class="parrafo">Materiales utilizados en la fabricación de brocas.</p>
+        <p class="parrafo">Proceso de taladrado.</p>
+        <p class="parrafo">Parámetros que hay que tener en cuenta en los procesos de taladrado.</p>
+        <p class="parrafo">Selección de brocas según el tipo y material que se va a taladrar.</p>
+        <p class="parrafo">El avellanado.</p>
+        <p class="parrafo">Clases de tornillos.</p>
+        <p class="parrafo">Partes que constituyen las roscas. Tipos de roscas y su utilización.</p>
+        <p class="parrafo">Sistemas de roscas.</p>
+        <p class="parrafo">Normalización y representación de roscas.</p>
+        <p class="parrafo">Cálculos para la ejecución de roscas interiores y exteriores.</p>
+        <p class="parrafo">Medición de roscas.</p>
+        <p class="parrafo">Procesos de ejecución de roscas.</p>
+        <p class="parrafo">Técnicas de roscado manual.</p>
+        <p class="parrafo">Influencia de las características de materiales en las operaciones de roscado.</p>
+        <p class="parrafo">Normas de prevención que hay que observar.</p>
+        <p class="parrafo">Actitud metódica en la realización de actividades.</p>
+        <p class="parrafo_2">e) Uniones por soldadura blanda:</p>
+        <p class="parrafo_2">Técnicas de soldadura blanda.</p>
+        <p class="parrafo">Equipos de soldar: soldadores y lamparillas.</p>
+        <p class="parrafo">Materiales de aportación: en barra y en varilla.</p>
+        <p class="parrafo">Desoxidantes más utilizados.</p>
+        <p class="parrafo">Preparación del metal base.</p>
+        <p class="parrafo">El estañado.</p>
+        <p class="parrafo">Procesos de ejecución de soldaduras.</p>
+        <p class="parrafo">Modos operativos en la preparación y ejecución de la soldadura.</p>
+        <p class="parrafo">Uniones susceptibles de realizarse por soldadura blanda.</p>
+        <p class="parrafo">Medidas de prevención de riesgos y de protección ambiental que hay que observar.</p>
+        <p class="centro_cursiva">10. Módulo Profesional: Formación y orientación laboral</p>
+        <p class="centro_redonda">Código: 0719</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico en Electromecánica de Maquinaria.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico en Electromecánica de Maquinaria</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico en Electromecánica de Maquinaria</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector del mantenimiento de maquinaria según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico en Electromecánica de Maquinaria.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector del mantenimiento de maquinaria.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primero. auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="centro_cursiva">11. Módulo Profesional: Empresa e iniciativa emprendedora</p>
+        <p class="centro_redonda">Código: 0720</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de mantenimiento de maquinaria (materiales, tecnología y organización de la producción, entre otras).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con el sector de mantenimiento de maquinaria.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de mantenimiento de maquinaria.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito del mantenimiento de maquinaria.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de mantenimiento de maquinaria en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con el mantenimiento de maquinaria.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con el mantenimiento de maquinaria.</p>
+        <p class="parrafo">Relaciones de una empresa de mantenimiento de maquinaria con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de mantenimiento de maquinaria con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de mantenimiento de maquinaria.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con el sector de mantenimiento de maquinaria.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con el mantenimiento de maquinaria</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con el sector de mantenimiento de maquinaria.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con el mantenimiento de maquinaria.</p>
+        <p class="centro_cursiva">12. Módulo Profesional: Formación en centros de trabajo</p>
+        <p class="centro_redonda">Código: 0721</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector del mantenimiento de maquinaria.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector del mantenimiento de maquinaria.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Mantenimiento de motores y de sus sistemas auxiliares:</p>
+        <p class="parrafo_2">Selección de la documentación técnica, equipos, herramientas y medios auxiliares necesarios.</p>
+        <p class="parrafo">Interpretación de la documentación técnica.</p>
+        <p class="parrafo">Conexionado de los aparatos de comprobación, eligiendo el punto de medida.</p>
+        <p class="parrafo">Interpretación de la información suministrada por las unidades de autodiagnóstico del motor y sus sistemas.</p>
+        <p class="parrafo">Diagnóstico de averías, estableciendo sus causas.</p>
+        <p class="parrafo">Desmontaje y montaje del motor del vehículo así como de sus elementos, según procedimientos de trabajo.</p>
+        <p class="parrafo">Realización de operaciones de mantenimiento en los sistemas auxiliares del motor.</p>
+        <p class="parrafo">Ajuste de parámetros del motor y de sus sistemas auxiliares para lograr su correcto funcionamiento.</p>
+        <p class="parrafo">Verificación del estado del motor y de sus sistemas auxiliares.</p>
+        <p class="parrafo_2">d) Mantenimiento de sistemas eléctricos, electrónicos y de confortabilidad:</p>
+        <p class="parrafo_2">Selección e interpretación de la documentación técnica y la normativa legal aplicable.</p>
+        <p class="parrafo">Selección de equipos, herramientas y medios auxiliares necesarios para efectuar el mantenimiento.</p>
+        <p class="parrafo">Conexionado de los aparatos de comprobación, eligiendo el punto de medida adecuado.</p>
+        <p class="parrafo">Diagnóstico de la avería, extrayendo los datos de las centrales electrónicas y estableciendo sus causas.</p>
+        <p class="parrafo">Desmontaje y montaje de los elementos afectados para realizar las sustituciones o reparaciones necesarias según procedimientos de trabajo.</p>
+        <p class="parrafo">Ajustes de los parámetros de los sistemas.</p>
+        <p class="parrafo">Verificación de las operaciones de mantenimiento realizadas, tanto en la funcionalidad del sistema como en la observación de la normativa de prevención y protección ambiental.</p>
+        <p class="parrafo_2">e) Mantenimiento de los sistemas de fuerza y detención de la maquinaria:</p>
+        <p class="parrafo_2">Selección de la documentación técnica, equipos, herramientas y medios auxiliares necesarios.</p>
+        <p class="parrafo">Interpretación de la documentación técnica.</p>
+        <p class="parrafo">Conexionado de los aparatos de comprobación, eligiendo el punto de medida.</p>
+        <p class="parrafo">Interpretación de la información suministrada por las unidades de autodiagnóstico.</p>
+        <p class="parrafo">Comprobación de ausencia de vibraciones, ruidos, rozamientos y pérdidas de fluidos.</p>
+        <p class="parrafo">Diagnóstico de averías, estableciendo sus causas.</p>
+        <p class="parrafo">Desmontaje y montaje de los elementos afectados para realizar las sustituciones o reparaciones necesarias, según procedimientos de trabajo.</p>
+        <p class="parrafo">Recarga de los fluidos y verificación de que no existen fugas o pérdidas.</p>
+        <p class="parrafo">Ajustes de los parámetros de los sistemas.</p>
+        <p class="parrafo">Verificación de que el diagnóstico y la reparación no han provocado otras averías o daños.</p>
+        <p class="parrafo">Respeto a las especificaciones de seguridad y de protección ambiental.</p>
+        <p class="parrafo_2">f) Mantenimiento de los sistemas de guiado y suspensión de la maquinaria:</p>
+        <p class="parrafo_2">Selección de la documentación técnica, equipos, herramientas y medios auxiliares necesarios.</p>
+        <p class="parrafo">Interpretación de la documentación técnica.</p>
+        <p class="parrafo">Conexionado de los aparatos de comprobación, eligiendo el punto de medida.</p>
+        <p class="parrafo">Interpretación de la información suministrada por las centrales electrónicas y borrado de memorias de las mismas.</p>
+        <p class="parrafo">Comprobación de ausencia de vibraciones, ruidos, rozamientos y pérdidas de fluidos.</p>
+        <p class="parrafo">Diagnóstico de averías estableciendo sus causas.</p>
+        <p class="parrafo">Desmontaje y montaje de los elementos afectados para realizar las sustituciones o reparaciones necesarias según procedimientos de trabajo.</p>
+        <p class="parrafo">Ajustes de los parámetros de los sistemas.</p>
+        <p class="parrafo">Recarga de los fluidos y verificación de que no existen fugas o pérdidas.</p>
+        <p class="parrafo">Verificación de que el diagnóstico y la reparación no han provocado otras averías o daños.</p>
+        <p class="parrafo">Respeto a las especificaciones de seguridad y de protección ambiental.</p>
+        <p class="parrafo_2">g) Mantenimiento de los sistemas de accionamiento y de los equipos y aperos:</p>
+        <p class="parrafo_2">Selección de la documentación técnica, equipos, herramientas y medios auxiliares necesarios.</p>
+        <p class="parrafo">Interpretación de la documentación técnica.</p>
+        <p class="parrafo">Conexionado de los aparatos de comprobación, eligiendo el punto de medida.</p>
+        <p class="parrafo">Interpretación de la información suministrada por las centrales electrónicas y borrado de memorias de las mismas.</p>
+        <p class="parrafo">Comprobación de ausencia de vibraciones, ruidos, rozamientos y pérdidas de fluidos.</p>
+        <p class="parrafo">Diagnóstico de averías estableciendo sus causas.</p>
+        <p class="parrafo">Desmontaje y montaje de los elementos afectados para realizar las sustituciones o reparaciones necesarias según procedimientos de trabajo.</p>
+        <p class="parrafo">Recarga de los fluidos y verificación de que no existen fugas o pérdidas.</p>
+        <p class="parrafo">Ajustes de los parámetros de los sistemas.</p>
+        <p class="parrafo">Verificación de que el diagnóstico y la reparación no han provocado otras averías o daños.</p>
+        <p class="parrafo">Respeto a las especificaciones de seguridad y de protección ambiental.</p>
+        <p class="parrafo_2">h) Montaje de equipos y aperos y realización de modificaciones en la maquinaria:</p>
+        <p class="parrafo_2">Selección de la documentación técnica y de la normativa legal exigible.</p>
+        <p class="parrafo">Selección de los equipos, herramientas y medios auxiliares necesarios.</p>
+        <p class="parrafo">Interpretación de croquis y planos de montaje.</p>
+        <p class="parrafo">Desmontaje de los elementos necesarios.</p>
+        <p class="parrafo">Montaje e instalación de nuevos equipos o aperos.</p>
+        <p class="parrafo">Fijación necesaria para conseguir ausencia de vibraciones, ruidos, y rozamientos.</p>
+        <p class="parrafo">Recarga de los fluidos y verificación de que no existen fugas o pérdidas.</p>
+        <p class="parrafo">Ajustes de los parámetros de los sistemas.</p>
+        <p class="parrafo">Verificación del funcionamiento de la modificación o nuevo montaje y de que no se han provocado otras averías o daños.</p>
+        <p class="parrafo">Respeto a las especificaciones de seguridad y de protección ambiental.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales.</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Medio: Electromecánica de Maquinaria</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso</p>
+          <p class="cabeza_tabla">(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0452. Motores.<sup>(2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">200</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0742. Sistemas auxiliares del motor diésel.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0717. Equipos y aperos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0456. Sistemas de carga y arranque.<sup>(2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">200</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0718. Circuitos eléctricos, electrónicos y de confortabilidad.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0260. Mecanizado básico. <sup>(1)</sup><sup>(2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0719. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0714. Sistemas de suspensión y guiado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">225</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">10</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0715. Sistemas de fuerza y detención.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">165</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0716. Sistemas de accionamiento de equipos y aperos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0720. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0721. Formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1): Módulos profesionales soporte.</p>
+        <p class="cita">(2): Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de fuerza, detención, suspensión y guiado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">200</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de equipos y aperos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de motores con laboratorio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">210</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de electricidad y neumohidráulica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de mecanizado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Ordenador con DVD e Internet.</p>
+          <p class="cuerpo_tabla_izq">Cañón de proyección.</p>
+          <p class="cuerpo_tabla_izq">Retroproyector con mesa.</p>
+          <p class="cuerpo_tabla_izq">Vídeo.</p>
+          <p class="cuerpo_tabla_izq">Reproductor grabador DVD.</p>
+          <p class="cuerpo_tabla_izq">Pantalla.</p>
+          <p class="cuerpo_tabla_izq">Biblioteca técnica e informática de Maquinaria Agrícola, de Industrias Extractivas y de Edificación y Obra Civil.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de fuerza, detención, suspensión y guiado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Compresor e instalación neumática.</p>
+          <p class="cuerpo_tabla_izq">Máquina de lavado a presión.</p>
+          <p class="cuerpo_tabla_izq">Máquina de engrase neumática.</p>
+          <p class="cuerpo_tabla_izq">Equipo de herramientas específicas.</p>
+          <p class="cuerpo_tabla_izq">Llaves específicas de hidráulica.</p>
+          <p class="cuerpo_tabla_izq">Bancos de trabajo con tornillos para banco.</p>
+          <p class="cuerpo_tabla_izq">Equipo de extractores universales y específicos.</p>
+          <p class="cuerpo_tabla_izq">Electro-esmeriladora.</p>
+          <p class="cuerpo_tabla_izq">Grúa taller para 2500 Kg.</p>
+          <p class="cuerpo_tabla_izq">Mesa hidráulica para 2500Kg.</p>
+          <p class="cuerpo_tabla_izq">Puente grúa.</p>
+          <p class="cuerpo_tabla_izq">Equipo de purga con sistema de frenos hidráulicos.</p>
+          <p class="cuerpo_tabla_izq">Gatos hidráulicos de carretilla para 5000 Kg.</p>
+          <p class="cuerpo_tabla_izq">Pantógrafo de direcciones.</p>
+          <p class="cuerpo_tabla_izq">Prensa hidráulica.</p>
+          <p class="cuerpo_tabla_izq">Gato de foso.</p>
+          <p class="cuerpo_tabla_izq">Lavadora de piezas por inmersión.</p>
+          <p class="cuerpo_tabla_izq">Traviesa sujeta-motores.</p>
+          <p class="cuerpo_tabla_izq">Panel simulador de control de tracción de maquinaria.</p>
+          <p class="cuerpo_tabla_izq">Panel simulador de frenos ABS en maquinaria.</p>
+          <p class="cuerpo_tabla_izq">Panel simulador de transmisiones automáticas.</p>
+          <p class="cuerpo_tabla_izq">Comprobador de presiones hidráulicas.</p>
+          <p class="cuerpo_tabla_izq">Soporte hidráulico para ruedas.</p>
+          <p class="cuerpo_tabla_izq">Equipo de desmontaje de neumáticos.</p>
+          <p class="cuerpo_tabla_izq">Desmontador de neumáticos.</p>
+          <p class="cuerpo_tabla_izq">Llave dinamométrica hasta 35 Kgf.</p>
+          <p class="cuerpo_tabla_izq">Pistolas neumáticas ½”, “¾”.</p>
+          <p class="cuerpo_tabla_izq">Juego de llaves de impacto ½ ”, ¾ ”.</p>
+          <p class="cuerpo_tabla_izq">Equipo de diagnosis.</p>
+          <p class="cuerpo_tabla_izq">Maqueta de frenos neumáticos.</p>
+          <p class="cuerpo_tabla_izq">Maqueta de suspensiones neumáticas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de equipos y aperos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Tester de hidráulicos.</p>
+          <p class="cuerpo_tabla_izq">Equipo de soldadura eléctrica (inverter) con accesorio TIG.</p>
+          <p class="cuerpo_tabla_izq">Equipo de soldadura MIG/MAG.</p>
+          <p class="cuerpo_tabla_izq">Máquina de corte por plasma.</p>
+          <p class="cuerpo_tabla_izq">Soldadura oxiacetilénica.</p>
+          <p class="cuerpo_tabla_izq">Maletín de oxicorte y sopletes.</p>
+          <p class="cuerpo_tabla_izq">Pantallas y material de seguridad para soldadura.</p>
+          <p class="cuerpo_tabla_izq">Equipo de extracción de humos.</p>
+          <p class="cuerpo_tabla_izq">Amoladoras eléctricas.</p>
+          <p class="cuerpo_tabla_izq">Lijadoras.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio de electricidad y neumohidráulica.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Bancos de trabajo y tornillos para bancos.</p>
+          <p class="cuerpo_tabla_izq">Prensa de sobremesa.</p>
+          <p class="cuerpo_tabla_izq">Equipo de extractores específico para electricidad.</p>
+          <p class="cuerpo_tabla_izq">Banco de prueba eléctrico.</p>
+          <p class="cuerpo_tabla_izq">Osciloscopio digital.</p>
+          <p class="cuerpo_tabla_izq">Generador de funciones.</p>
+          <p class="cuerpo_tabla_izq">Fuentes de alimentación variable.</p>
+          <p class="cuerpo_tabla_izq">Entrenador de videocámara.</p>
+          <p class="cuerpo_tabla_izq">Equipos didácticos de electricidad y electrónica.</p>
+          <p class="cuerpo_tabla_izq">Voltímetro-amperímetro con reóstato.</p>
+          <p class="cuerpo_tabla_izq">Pinza inductiva para intensidad en corriente continua.</p>
+          <p class="cuerpo_tabla_izq">Comprobador-alineador de faros.</p>
+          <p class="cuerpo_tabla_izq">Cargador-arrancador de baterías.</p>
+          <p class="cuerpo_tabla_izq">Comprobador de baterías.</p>
+          <p class="cuerpo_tabla_izq">Maquetas de neumática básica y proporcional.</p>
+          <p class="cuerpo_tabla_izq">Maquetas de hidráulica básica y proporcional.</p>
+          <p class="cuerpo_tabla_izq">Maqueta de instalación eléctrica del vehículo.</p>
+          <p class="cuerpo_tabla_izq">Panel simulador de luces y circuitos eléctricos auxiliares.</p>
+          <p class="cuerpo_tabla_izq">Maqueta de faros de xenón.</p>
+          <p class="cuerpo_tabla_izq">Panel simulador del sistema de cierre centralizado con alarma.</p>
+          <p class="cuerpo_tabla_izq">Maqueta de simulador de circuitos de multiplexado (CAN, VAN y otros).</p>
+          <p class="cuerpo_tabla_izq">Estación de carga y reciclado de A.A.</p>
+          <p class="cuerpo_tabla_izq">Equipo de verificación de fugas A.A.</p>
+          <p class="cuerpo_tabla_izq">Maqueta de climatización regulada.</p>
+          <p class="cuerpo_tabla_izq">Panel simulador de sonido, telefonía, navegador y GPS.</p>
+          <p class="cuerpo_tabla_izq">Entrenadores de neumática/hidráulica con componentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de motores con laboratorio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Caballetes de sujeción de motores.</p>
+          <p class="cuerpo_tabla_izq">Bancos de trabajo.</p>
+          <p class="cuerpo_tabla_izq">Mármol de trazar.</p>
+          <p class="cuerpo_tabla_izq">Carro de herramientas electromecánico.</p>
+          <p class="cuerpo_tabla_izq">Equipo de herramientas de petrología.</p>
+          <p class="cuerpo_tabla_izq">Equipo de maquetas de motor explosión.</p>
+          <p class="cuerpo_tabla_izq">Equipo de maquetas de motor diésel.</p>
+          <p class="cuerpo_tabla_izq">Paneles simuladores de distintos sistemas y circuitos.</p>
+          <p class="cuerpo_tabla_izq">Comprobador de inyectores de motor diésel.</p>
+          <p class="cuerpo_tabla_izq">Equipo de verificación y limpieza de inyectores de gasolina.</p>
+          <p class="cuerpo_tabla_izq">Analizador de motores de gasolina y diésel.</p>
+          <p class="cuerpo_tabla_izq">Analizador de 4 gases y opacimetro.</p>
+          <p class="cuerpo_tabla_izq">Osciloscopio digital específico de automoción.</p>
+          <p class="cuerpo_tabla_izq">Polímetros digitales de automoción.</p>
+          <p class="cuerpo_tabla_izq">Bomba manual de presión-depresión (mitivac).</p>
+          <p class="cuerpo_tabla_izq">Equipo de diagnosis del sistema de alimentación de gasolina (manómetro).</p>
+          <p class="cuerpo_tabla_izq">Aspirador-recogedor de aceite.</p>
+          <p class="cuerpo_tabla_izq">Endoscopio.</p>
+          <p class="cuerpo_tabla_izq">Arrancadores electrónicos.</p>
+          <p class="cuerpo_tabla_izq">Estación de diagnosis del sistema de refrigeración.</p>
+          <p class="cuerpo_tabla_izq">Equipo de extracción de gases.</p>
+          <p class="cuerpo_tabla_izq">Instalación neumática.</p>
+          <p class="cuerpo_tabla_izq">Juego de llaves dinamométricas.</p>
+          <p class="cuerpo_tabla_izq">Equipo y útiles de metrología.</p>
+          <p class="cuerpo_tabla_izq">Extractores de camisas.</p>
+          <p class="cuerpo_tabla_izq">Juego de manómetros de presiones hidráulicas.</p>
+          <p class="cuerpo_tabla_izq">Comprobador de compresión.</p>
+          <p class="cuerpo_tabla_izq">Panel simulador de sistemas electrónicos de inyección diésel.</p>
+          <p class="cuerpo_tabla_izq">Cajas de bornes con las diferentes cablerías.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de mecanizado.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Electro-esmeriladora doble.</p>
+          <p class="cuerpo_tabla_izq">Taladro de columna.</p>
+          <p class="cuerpo_tabla_izq">Juego de machos y terrajas para automoción.</p>
+          <p class="cuerpo_tabla_izq">Bancos de trabajo.</p>
+          <p class="cuerpo_tabla_izq">Tornillo para banco.</p>
+          <p class="cuerpo_tabla_izq">Juegos de herramientas para mecanizado.</p>
+          <p class="cuerpo_tabla_izq">Taladro manual.</p>
+          <p class="cuerpo_tabla_izq">Cizalla eléctrica.</p>
+          <p class="cuerpo_tabla_izq">Equipo de herramientas de metrología para mecanizado.</p>
+          <p class="cuerpo_tabla_izq">Mármol de trazar.</p>
+          <p class="cuerpo_tabla_izq">Goniómetros.</p>
+          <p class="cuerpo_tabla_izq">Sierra eléctrica de cinta.</p>
+          <p class="cuerpo_tabla_izq">Juego de extractor de espárragos.</p>
+          <p class="cuerpo_tabla_izq">Juego de reparación de roscas.</p>
+          <p class="cuerpo_tabla_izq">Soldadores para soldadura blanda.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 13/05/2011</li>
+  <li>Fecha de publicación: 23/05/2011</li>
+  <li>Fecha de entrada en vigor: 24/05/2011</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 255/2011, de 28 de febrero (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-6231">BOE-A-2011-6231</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Maquinaria</li>
+  <li>Títulos académicos y profesionales</li>
+  <li>Vehículos de motor</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

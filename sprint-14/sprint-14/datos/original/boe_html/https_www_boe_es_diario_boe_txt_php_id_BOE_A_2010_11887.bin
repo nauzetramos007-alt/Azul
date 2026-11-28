@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2010-11887 Orden EDU/1999/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Gestión Administrativa." />
+    <title>BOE-A-2010-11887 Orden EDU/1999/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Gestión Administrativa.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-11887"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-11887" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#date_document" content="2010-07-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#number" content="edu1999" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1627"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3166"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2010-11887" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2010-07-13" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#number" content="edu1999" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/1627"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3166"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6893"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#corrected_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/corrigendum/20211127/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/1999/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Gestión Administrativa." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2010-07-26" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2010/07/13/edu1999/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2010-11887" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2010-11887" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2010-11887" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2010-11887" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2010-11887" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2010-11887" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2010-11887" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2010-11887</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-11886"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2010-11888"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2010-11887</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/1999/2010, de 13 de julio, por la que se establece el currículo del ciclo formativo de Grado Medio correspondiente al título de Técnico en Gestión Administrativa.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 180, de 26 de julio de 2010, páginas 65099 a 65127 (29 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2010-11887</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2010/07/13/edu1999" title="Permalink ELI">https://www.boe.es/eli/es/o/2010/07/13/edu1999</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2010/07/26/pdfs/BOE-A-2010-11887.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2010-11887" href="/diario_boe/epub.php?id=BOE-A-2010-11887">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2010-11887">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1631/2009, de 30 de octubre, establece el título de Técnico en Gestión Administrativa y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 1631/2009, de 30 de octubre, en su Disposición Derogatoria única, deroga el Real Decreto 1677/1994, de 22 de julio, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Gestión Administrativa, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1631/2009, de 30 de octubre, ha fijado el perfil profesional del título de Técnico en Gestión Administrativa, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Gestión Administrativa, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando éstos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del Técnico en Gestión Administrativa.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Gestión Administrativa establecido en el Real Decreto 1631/2009, de 30 de octubre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación de conformidad con lo establecido en el artículo 149.3 de la Constitución.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Gestión Administrativa establecido en el Real Decreto 1631/2009, de 30 de octubre, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico en Gestión Administrativa referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico en Gestión Administrativa referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, y señalados como tales en el anexo II. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">4. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de formación en centros de trabajo.</p>
+        <p class="parrafo">5. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">6. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de formación en centros de trabajo pueda ajustarse a los supuestos anteriores, éste se podrá organizar en otros períodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">7. En cualquier caso, la evaluación del módulo profesional de formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo III de esta Orden.</p>
+        <h5 class="articulo">Artículo 6. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efecto de docencia, son las recogidas respectivamente, en los anexos III A y III B del Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 3 del Real Decreto 1631/2009, de 30 de octubre, por el que se establece el título de Técnico en Gestión Administrativa, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 1631/2009, de 30 de octubre citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 7. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 8. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptadas a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2010-2011 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico en Gestión Administrativa.</p>
+        <p class="parrafo">2.. En el curso 2011-2012 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al Título de Técnico en Gestión Administrativa.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2009-2010, cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico en Gestión Administrativa, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho período, en el curso escolar 2012-2013, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 14 del Real Decreto 1631/2009, de 30 de octubre, por el que se establece el Título de Gestión Administrativa, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2009-2010, no cumpla las condiciones requeridas para cursar el segundo curso del Título de Técnico en Gestión Administrativa, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 14 del Real Decreto 1631/2009, de 30 de octubre, por el que se establece el Título de Técnico en Gestión Administrativa, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2010-2011, no cumpla las condiciones requeridas para obtener el título de Técnico en Gestión Administrativa amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 14 del Real Decreto 1631/2009, de 30 de octubre, por el que se establece el Título de Técnico en Gestión Administrativa, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 13 de julio de 2010.—El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="centro_cursiva">1. Módulo Profesional: Comunicación empresarial y atención al cliente</p>
+        <p class="centro_redonda">Código: 0437</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Selección de técnicas de comunicación de comunicación empresarial:</p>
+        <p class="parrafo_2">Elementos y barreras de la comunicación.</p>
+        <p class="parrafo">Comunicación e información y comportamiento.</p>
+        <p class="parrafo">Aplicación de la escucha activa en los procesos de comunicación.</p>
+        <p class="parrafo">Criterios de empatía y principios básicos de la asertividad.</p>
+        <p class="parrafo">Las relaciones humanas y laborales en la empresa.</p>
+        <p class="parrafo">La organización empresarial. Organigramas.</p>
+        <p class="parrafo">Principios de organización.</p>
+        <p class="parrafo">Tipos de organización empresarial.</p>
+        <p class="parrafo">Departamentos y áreas funcionales tipo.</p>
+        <p class="parrafo">Funciones del personal en la organización.</p>
+        <p class="parrafo">Relación interdepartamental.</p>
+        <p class="parrafo">Descripción de los flujos de comunicación.</p>
+        <p class="parrafo">La comunicación interna en la empresa: comunicación formal e informal.</p>
+        <p class="parrafo">La comunicación externa en la empresa. La publicidad y las relaciones públicas.</p>
+        <p class="parrafo_2">b) Transmisión de comunicación oral en la empresa:</p>
+        <p class="parrafo_2">Principios básicos en las comunicaciones orales.</p>
+        <p class="parrafo">Normas de información y atención oral.</p>
+        <p class="parrafo">Técnicas de comunicación oral, habilidades sociales y protocolo.</p>
+        <p class="parrafo">Clases de comunicación oral: Diálogo. Discurso. Debate. Entrevista.</p>
+        <p class="parrafo">La comunicación no verbal. Elementos del lenguaje no verbal.</p>
+        <p class="parrafo">La imagen personal.</p>
+        <p class="parrafo">La comunicación verbal dentro del ámbito de la empresa.</p>
+        <p class="parrafo">La comunicación telefónica: barreras y dificultades en la transmisión de la información.</p>
+        <p class="parrafo">La expresión verbal y no verbal en la comunicación telefónica.</p>
+        <p class="parrafo">El teléfono y su uso. La centralita. Uso del listín telefónico. Normas para hablar correctamente por teléfono.</p>
+        <p class="parrafo">La informática en las comunicaciones verbales: videoconferencia, chat y otros.</p>
+        <p class="parrafo">Comunicaciones en la recepción de visitas: acogida, identificación, gestión, despedida.</p>
+        <p class="parrafo_2">c) Transmisión de comunicación escrita en la empresa:</p>
+        <p class="parrafo_2">La comunicación escrita en la empresa.</p>
+        <p class="parrafo">Normas de comunicación y expresión escrita.</p>
+        <p class="parrafo">Normas ortográficas, sintácticas y de léxico en las comunicaciones escritas socioprofesionales.</p>
+        <p class="parrafo">Abreviaturas comerciales y oficiales.</p>
+        <p class="parrafo">Características principales de la correspondencia comercial.</p>
+        <p class="parrafo">Medios utilizados en la correspondencia comercial: El sobre. El papel. La carta.</p>
+        <p class="parrafo">La carta comercial. Estructura.</p>
+        <p class="parrafo">Estilos de las cartas comerciales.</p>
+        <p class="parrafo">Clasificación de las cartas comerciales.</p>
+        <p class="parrafo">Formatos tipo de documentos de uso en la empresa y en las Administraciones Públicas: memorándum, nota interior, informe, solicitud, oficio, certificado, declaración, recurso y otros.</p>
+        <p class="parrafo">Medios y equipos ofimáticos y telemáticos.</p>
+        <p class="parrafo">El correo electrónico. Uso, estructura y redacción de los e-mails.</p>
+        <p class="parrafo">La recepción de la correspondencia.</p>
+        <p class="parrafo">Servicios de correos, circulación interna de correspondencia y paquetería.</p>
+        <p class="parrafo">La salida de la correspondencia de la empresa.</p>
+        <p class="parrafo">Procedimientos de registro de entrada y salida de correspondencia y paquetería.</p>
+        <p class="parrafo">Aplicación de procedimientos de seguridad y confidencialidad de la información.</p>
+        <p class="parrafo_2">d) Archivo de la información en soporte papel e informático:</p>
+        <p class="parrafo_2">Archivo de la información en soporte papel:</p>
+        <p class="parrafo_2">Clasificación y ordenación de documentos.</p>
+        <p class="parrafo">Normas de clasificación: alfabética, geográfica, por materias, cronológica, decimal. Ventajas e inconvenientes.</p>
+        <p class="parrafo">Necesidades de conservación de la documentación.</p>
+        <p class="parrafo">Técnicas de archivo: Naturaleza. Finalidad del archivo.</p>
+        <p class="parrafo">Archivo de documentos. Captación, elaboración de datos y su custodia.</p>
+        <p class="parrafo">Sistemas de archivo. Convencionales. Por microfilme. Informáticos.</p>
+        <p class="parrafo">Clasificación de la información.</p>
+        <p class="parrafo">Utilización de índices.</p>
+        <p class="parrafo">Centralización o descentralización del archivo.</p>
+        <p class="parrafo">El proceso de archivo: Normas a tener en cuenta en el archivo de documentos.</p>
+        <p class="parrafo">Confección y presentación de informes procedentes del archivo.</p>
+        <p class="parrafo">La purga o destrucción de la documentación.</p>
+        <p class="parrafo">Confidencialidad de la información y documentación.</p>
+        <p class="parrafo_2">Archivo de la información en soporte informático:</p>
+        <p class="parrafo_2">Las bases de datos para el tratamiento de la información.</p>
+        <p class="parrafo">Estructura y funciones de una base de datos.</p>
+        <p class="parrafo">Procedimientos de protección de datos.</p>
+        <p class="parrafo">Archivos y carpetas: identificación, organización, creación de accesos directos.</p>
+        <p class="parrafo">Organización en carpetas del correo electrónico y otros sistemas de comunicación telemática.</p>
+        <p class="parrafo_2">e) Reconocimiento de necesidades de clientes:</p>
+        <p class="parrafo_2">Concepto e identificación del cliente: el cliente interno; el cliente externo.</p>
+        <p class="parrafo">El conocimiento del cliente y sus motivaciones.</p>
+        <p class="parrafo">Elementos de la atención al cliente: entorno, organización y empleados.</p>
+        <p class="parrafo">Fases de la atención al cliente: la acogida, el seguimiento, la gestión y la despedida.</p>
+        <p class="parrafo">La percepción del cliente respecto a la atención recibida.</p>
+        <p class="parrafo">La satisfacción del cliente.</p>
+        <p class="parrafo">Los procesos en contacto con el cliente externo.</p>
+        <p class="parrafo_2">f) Atención de consultas, quejas y reclamaciones:</p>
+        <p class="parrafo_2">El departamento de atención al cliente. Funciones.</p>
+        <p class="parrafo">Valoración del cliente de la atención recibida: reclamación, queja, sugerencias y felicitación.</p>
+        <p class="parrafo">Elementos de una queja o reclamación.</p>
+        <p class="parrafo">Las fases de la resolución de quejas/reclamaciones.</p>
+        <p class="parrafo">El circuito de las reclamaciones.</p>
+        <p class="parrafo">Gestión reactiva de las reclamaciones.</p>
+        <p class="parrafo">Gestión proactiva de las reclamaciones:</p>
+        <p class="parrafo_2">La anticipación a los errores.</p>
+        <p class="parrafo">El seguimiento de los clientes perdidos.</p>
+        <p class="parrafo_2">El consumidor.</p>
+        <p class="parrafo">Instituciones de consumo:</p>
+        <p class="parrafo_2">Entes públicos.</p>
+        <p class="parrafo">Entes privados.</p>
+        <p class="parrafo_2">Normativa en materia de consumo:</p>
+        <p class="parrafo_2">Marco legal estatal, autonómico y local.</p>
+        <p class="parrafo_2">Procedimiento de recogida de las reclamaciones y denuncias:</p>
+        <p class="parrafo_2">Recepción.</p>
+        <p class="parrafo">Registro.</p>
+        <p class="parrafo">Acuse de recibo.</p>
+        <p class="parrafo_2">Tramitación y gestión:</p>
+        <p class="parrafo_2">Tipología de las demandas de consumo.</p>
+        <p class="parrafo">Hojas de reclamaciones.</p>
+        <p class="parrafo_2">g) Potenciación de la imagen de la empresa:</p>
+        <p class="parrafo_2">El marketing en la actividad económica: su influencia en la imagen de la empresa.</p>
+        <p class="parrafo">Naturaleza y alcance del marketing:</p>
+        <p class="parrafo_2">La imagen corporativa.</p>
+        <p class="parrafo">La oferta y la demanda.</p>
+        <p class="parrafo">Definición de marketing.</p>
+        <p class="parrafo">La función del marketing en la empresa.</p>
+        <p class="parrafo">El departamento de marketing.</p>
+        <p class="parrafo">Los elementos del marketing: Producto. Precio. Distribución. Promoción. Logística. Relación con los clientes.</p>
+        <p class="parrafo_2">Políticas de comunicación:</p>
+        <p class="parrafo_2">La publicidad: Concepto, principios y objetivos. La publicidad ilícita, los medios, soportes y formas publicitarias.</p>
+        <p class="parrafo">Las relaciones públicas.</p>
+        <p class="parrafo">La Responsabilidad Social Corporativa</p>
+        <p class="parrafo_2">h) Aplicación de procedimientos de calidad en la atención al cliente:</p>
+        <p class="parrafo_2">La calidad de servicio como elemento de la competitividad de la empresa:</p>
+        <p class="parrafo_2">Definición de calidad de servicio: factores que influyen.</p>
+        <p class="parrafo">Actuación eficaz en el trato con el cliente.</p>
+        <p class="parrafo">Servicio postventa.</p>
+        <p class="parrafo_2">Tratamiento de anomalías producidas en la prestación del servicio.</p>
+        <p class="parrafo">Procedimientos de control del servicio:</p>
+        <p class="parrafo_2">La calidad de los servicios.</p>
+        <p class="parrafo">Los estándares de calidad del servicio.</p>
+        <p class="parrafo">La anticipación a los problemas.</p>
+        <p class="parrafo_2">Evaluación y control del servicio:</p>
+        <p class="parrafo_2">La medición de la satisfacción del consumidor.</p>
+        <p class="parrafo">Solución a los problemas de calidad.</p>
+        <p class="parrafo_2">Control del servicio postventa:</p>
+        <p class="parrafo_2">Procedimientos utilizados en la post-venta.</p>
+        <p class="parrafo">Post-venta: análisis de la información.</p>
+        <p class="parrafo">Servicios de asistencia post-venta.</p>
+        <p class="parrafo">Utilización de las herramientas de gestión de gestión de relación con clientes (CRM) en la postventa.</p>
+        <p class="parrafo_2">Fidelización de clientes:</p>
+        <p class="parrafo_2">Elementos de fidelización como estrategia de empresa.</p>
+        <p class="parrafo">Fidelización efectiva.</p>
+        <p class="centro_cursiva">2. Módulo Profesional: Operaciones administrativas de compra-venta</p>
+        <p class="centro_redonda">Código: 0438</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Cálculo de precios de venta, compra y descuentos:</p>
+        <p class="parrafo_2">Organización y estructura comercial en la empresa:</p>
+        <p class="parrafo_2">Concepto y objetivos de la empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">Formas de organización comercial de la empresa.</p>
+        <p class="parrafo">Sistema de comercialización: canales de venta, funciones de aprovisionamiento.</p>
+        <p class="parrafo_2">Conceptos básicos de la actividad de compraventa y cálculos comerciales:</p>
+        <p class="parrafo_2">Conceptos básicos: precio de compra, precio de venta, margen comercial, beneficio, gastos de compra y gastos de venta.</p>
+        <p class="parrafo">Descuentos. Intereses y recargos. Comisiones y corretajes.</p>
+        <p class="parrafo">Cálculos comerciales básicos en la facturación y de precios unitarios.</p>
+        <p class="parrafo">Cálculos de pago-cobro aplazado o avanzado.</p>
+        <p class="parrafo">Gestión de documentos cobro: negociación, tramitación</p>
+        <p class="parrafo_2">b) Confección de documentos administrativos de las operaciones de compraventa:</p>
+        <p class="parrafo_2">Contrato mercantil de compraventa.</p>
+        <p class="parrafo">Proceso de compras.</p>
+        <p class="parrafo">Proceso de ventas.</p>
+        <p class="parrafo">Canales de venta y/o distribución. Expedición y entrega de mercancías.</p>
+        <p class="parrafo">Elaboración de documentos de compraventa.</p>
+        <p class="parrafo">Devoluciones.</p>
+        <p class="parrafo">Bases de datos de proveedores y clientes.</p>
+        <p class="parrafo">Aplicaciones informáticas de gestión de clientes y facturación.</p>
+        <p class="parrafo_2">c) Liquidación de obligaciones fiscales derivadas de la compraventa:</p>
+        <p class="parrafo_2">Impuesto del Valor Añadido.</p>
+        <p class="parrafo">Modelos y plazos de presentación de la declaración-liquidación del IVA.</p>
+        <p class="parrafo">Soporte documental y soporte informático de las operaciones de compraventa.</p>
+        <p class="parrafo">Libros de registro obligatorios y voluntarios.</p>
+        <p class="parrafo">Declaraciones censales y declaración de operaciones con terceras personas.</p>
+        <p class="parrafo_2">d) Control de existencias de almacén:</p>
+        <p class="parrafo_2">Tipo de existencias.</p>
+        <p class="parrafo">Envases y embalajes.</p>
+        <p class="parrafo">Inventarios y verificaciones.</p>
+        <p class="parrafo">Control y gestión de existencias. Procesos administrativos.</p>
+        <p class="parrafo">Stock mínimo y stock óptimo.</p>
+        <p class="parrafo">Métodos de valoración de existencias.</p>
+        <p class="parrafo_2">e) Tramitación de cobros y pagos:</p>
+        <p class="parrafo_2">Medios de cobro y pago usuales. Documentos de cobro y pago.</p>
+        <p class="parrafo">Procesos administrativos de cobro y pago. Autorizaciones.</p>
+        <p class="parrafo">Financiación de documentos de cobro a plazo.</p>
+        <p class="centro_cursiva">3. Módulo Profesional: Empresa y Administración</p>
+        <p class="centro_redonda">Código: 0439</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Características de la innovación empresarial:</p>
+        <p class="parrafo_2">El proceso innovador en la actividad empresarial:</p>
+        <p class="parrafo_2">Concepto de innovación y relacionados.</p>
+        <p class="parrafo">Perspectiva de desarrollo de la empresa.</p>
+        <p class="parrafo">La competitividad empresarial.</p>
+        <p class="parrafo_2">Perfil de la iniciativa emprendedora y la innovación:</p>
+        <p class="parrafo_2">Diagnóstico de actitudes emprendedoras.</p>
+        <p class="parrafo">Perfil de riesgo de la iniciativa emprendedora y la innovación.</p>
+        <p class="parrafo_2">La tecnología como clave de la innovación empresarial:</p>
+        <p class="parrafo_2">Áreas de aplicación de la tecnología.</p>
+        <p class="parrafo">Innovaciones tecnológicas por sectores económicos.</p>
+        <p class="parrafo">Consecuencias en la empresa de los cambios tecnológicos.</p>
+        <p class="parrafo_2">La internacionalización de las empresas como oportunidad de desarrollo e innovación.</p>
+        <p class="parrafo_2">Áreas.</p>
+        <p class="parrafo">Cambios en la organización.</p>
+        <p class="parrafo">Redes internas y externas.</p>
+        <p class="parrafo_2">Ayudas y herramientas para la innovación empresarial:</p>
+        <p class="parrafo_2">Planes nacionales y territoriales de apoyo a empresas.</p>
+        <p class="parrafo">Redes de experiencias.</p>
+        <p class="parrafo">Ayudas institucionales públicas y privadas (Asesoramiento, financiación de ideas y premios, entre otros).</p>
+        <p class="parrafo_2">b) El concepto jurídico de empresa y empresario:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Concepto de empresario.</p>
+        <p class="parrafo">Persona física.</p>
+        <p class="parrafo">Persona jurídica.</p>
+        <p class="parrafo">Empresas individuales.</p>
+        <p class="parrafo">El empresario autónomo.</p>
+        <p class="parrafo">Tipos de sociedades.</p>
+        <p class="parrafo_2">c) El sistema tributario:</p>
+        <p class="parrafo_2">Concepto de tributo.</p>
+        <p class="parrafo">Los tributos y su finalidad socioeconómica.</p>
+        <p class="parrafo">Normas y tipos de tributos.</p>
+        <p class="parrafo">Clases de impuestos.</p>
+        <p class="parrafo">Elementos de la declaración-liquidación.</p>
+        <p class="parrafo">Formas de extinción de la deuda tributaria.</p>
+        <p class="parrafo">Infracciones y sanciones tributarias.</p>
+        <p class="parrafo_2">d) Obligaciones fiscales de la empresa:</p>
+        <p class="parrafo_2">El Índice de Actividades Económicas.</p>
+        <p class="parrafo">La Declaración Censal. Alta en el Censo de Actividades Económicas.</p>
+        <p class="parrafo">El IVA:</p>
+        <p class="parrafo_2">Tipos de IVA.</p>
+        <p class="parrafo">Operaciones exentas y no sujetas.</p>
+        <p class="parrafo">El régimen General. Obligaciones formales y contables.</p>
+        <p class="parrafo">El régimen simplificado.</p>
+        <p class="parrafo">El régimen de recargo de equivalencia.</p>
+        <p class="parrafo">Modelos de liquidación del IVA.</p>
+        <p class="parrafo">Plazos de declaración-liquidación.</p>
+        <p class="parrafo_2">Naturaleza y ámbito de aplicación del IRPF.</p>
+        <p class="parrafo">Actividades empresariales y profesionales.</p>
+        <p class="parrafo">Formas de estimación de la renta.</p>
+        <p class="parrafo">Las retenciones de IRPF.</p>
+        <p class="parrafo">Modelos y plazos de declaración-liquidación.</p>
+        <p class="parrafo">Naturaleza y elementos del Impuesto de Sociedades.</p>
+        <p class="parrafo_2">e) Estructura funcional y jurídica de la Administración Pública:</p>
+        <p class="parrafo_2">El Derecho.</p>
+        <p class="parrafo">Las fuentes del Derecho. La separación de poderes.</p>
+        <p class="parrafo">La Unión Europea.</p>
+        <p class="parrafo">Órganos de la Administración Central.</p>
+        <p class="parrafo">Instituciones de la Comunidad Autónoma.</p>
+        <p class="parrafo">La Administración Local.</p>
+        <p class="parrafo">Los funcionarios públicos.</p>
+        <p class="parrafo">Los fedatarios públicos.</p>
+        <p class="parrafo_2">f) Las relaciones entre administrado y Administración Pública:</p>
+        <p class="parrafo_2">El acto administrativo. Tipos. Condiciones.</p>
+        <p class="parrafo">Clasificación de los actos administrativos.</p>
+        <p class="parrafo">El silencio administrativo.</p>
+        <p class="parrafo">El procedimiento administrativo. Fases.</p>
+        <p class="parrafo">Los contratos administrativos.</p>
+        <p class="parrafo">Los recursos administrativos. Tipos. Condiciones.</p>
+        <p class="parrafo">Actos recurribles y no recurribles.</p>
+        <p class="parrafo">La jurisdicción contencioso-administrativa.</p>
+        <p class="parrafo_2">g) Gestión de la documentación ante la Administración Pública:</p>
+        <p class="parrafo_2">Los documentos en la Administración.</p>
+        <p class="parrafo">Los Archivos Públicos.</p>
+        <p class="parrafo">Los Registros Públicos.</p>
+        <p class="parrafo">El Derecho a la información, atención y participación del ciudadano.</p>
+        <p class="parrafo">Límites al derecho de información.</p>
+        <p class="centro_cursiva">4. Módulo Profesional: Tratamiento informático de la información</p>
+        <p class="centro_redonda">Código: 0440</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Proceso de textos alfanuméricos en teclados extendidos:</p>
+        <p class="parrafo_2">Organización del tiempo y del espacio de trabajo.</p>
+        <p class="parrafo">Postura corporal ante el terminal:</p>
+        <p class="parrafo_2">Prevención de vicios posturales y tensiones.</p>
+        <p class="parrafo">Posición de los brazos, muñecas y manos.</p>
+        <p class="parrafo_2">La ergonomía en el puesto de trabajo. Los riesgos laborales.</p>
+        <p class="parrafo">Composición de un terminal informático:</p>
+        <p class="parrafo_2">Hardware.</p>
+        <p class="parrafo">Periféricos de entrada: teclados, escáner.</p>
+        <p class="parrafo">Software: programas para el procesamiento de textos, reconocimiento de voz.</p>
+        <p class="parrafo_2">Conocimiento del teclado extendido.</p>
+        <p class="parrafo">Colocación de dedos.</p>
+        <p class="parrafo">Desarrollo de la destreza mecanográfica:</p>
+        <p class="parrafo_2">Escritura de palabras simples.</p>
+        <p class="parrafo">Escritura de palabras de dificultad progresiva.</p>
+        <p class="parrafo">Mayúsculas, numeración y signos de puntuación.</p>
+        <p class="parrafo">Copia de textos con velocidad controlada.</p>
+        <p class="parrafo">Escritura de textos en inglés.</p>
+        <p class="parrafo_2">Corrección de errores.</p>
+        <p class="parrafo">Técnicas y normas gramaticales.</p>
+        <p class="parrafo_2">b) Instalación y actualización de aplicaciones:</p>
+        <p class="parrafo_2">Requerimientos mínimos de un equipo informático:</p>
+        <p class="parrafo_2">El procesador. Memoria. Tarjeta gráfica. Unidades de almacenamiento interno y externo.</p>
+        <p class="parrafo">Sistemas operativos.</p>
+        <p class="parrafo">Funciones básicas de un sistema operativo.</p>
+        <p class="parrafo">Sistemas operativos monousuario y multiusuario.</p>
+        <p class="parrafo">Los entornos de usuario.</p>
+        <p class="parrafo">Redes locales.</p>
+        <p class="parrafo">Medios para compartir y actualizar recursos.</p>
+        <p class="parrafo">Descarga, instalación, configuración y actualización de aplicaciones programas y utilidades a través soportes físicos y de la red.</p>
+        <p class="parrafo">Tipos de aplicaciones ofimáticas.</p>
+        <p class="parrafo">Tipos de licencias software:</p>
+        <p class="parrafo_2">Software propietario.</p>
+        <p class="parrafo">Software libre.</p>
+        <p class="parrafo_2">Procedimientos de instalación y configuración.</p>
+        <p class="parrafo">Necesidades de los entornos de explotación.</p>
+        <p class="parrafo">Requerimientos de las aplicaciones.</p>
+        <p class="parrafo">Componentes y complementos de las aplicaciones.</p>
+        <p class="parrafo">El respaldo de la información.</p>
+        <p class="parrafo">Diagnóstico y resolución de problemas.</p>
+        <p class="parrafo">Los manuales de usuario.</p>
+        <p class="parrafo">Técnicas de asistencia al usuario.</p>
+        <p class="parrafo_2">c) Elaboración de documentos y plantillas mediante hojas de cálculo:</p>
+        <p class="parrafo_2">Introducción a la hoja de cálculo:</p>
+        <p class="parrafo_2">Celdas, rangos y libros.</p>
+        <p class="parrafo">Edición de datos: Copiar, mover y borrar datos.</p>
+        <p class="parrafo">Abrir y guardar documentos.</p>
+        <p class="parrafo">Uso de la ayuda.</p>
+        <p class="parrafo_2">Estructura de una hoja de cálculo:</p>
+        <p class="parrafo_2">Filas y columnas.</p>
+        <p class="parrafo">Selección.</p>
+        <p class="parrafo">Modificación de tamaño.</p>
+        <p class="parrafo">Inserción y supresión.</p>
+        <p class="parrafo_2">Formatos:</p>
+        <p class="parrafo_2">Fuentes.</p>
+        <p class="parrafo">Bordes.</p>
+        <p class="parrafo">Tipos de datos.</p>
+        <p class="parrafo">Autoformato.</p>
+        <p class="parrafo">Protección.</p>
+        <p class="parrafo_2">Estilos.</p>
+        <p class="parrafo">Utilización de fórmulas y funciones.</p>
+        <p class="parrafo">Utilidad de las funciones.</p>
+        <p class="parrafo">Gestión de datos en hojas de cálculo.</p>
+        <p class="parrafo">Verificación ortográfica.</p>
+        <p class="parrafo">Creación de tablas y gráficos dinámicos.</p>
+        <p class="parrafo">Uso de plantillas y asistentes.</p>
+        <p class="parrafo">Importación y exportación de hojas de cálculo.</p>
+        <p class="parrafo">La impresión de las hojas de cálculo.</p>
+        <p class="parrafo">Utilización de opciones de trabajo en grupo, control de versiones, verificación de cambios, entre otros.</p>
+        <p class="parrafo">Elaboración de distintos tipos de documentos (presupuestos, facturas, inventarios, entre otros).</p>
+        <p class="parrafo">Automatización de procesos en las hojas de cálculo. Macros.</p>
+        <p class="parrafo">Diseño y creación de macros.</p>
+        <p class="parrafo_2">d) Elaboración de documentos y plantillas mediante procesadores de texto:</p>
+        <p class="parrafo_2">Introducción al procesador de textos:</p>
+        <p class="parrafo_2">El entorno de trabajo.</p>
+        <p class="parrafo">Desplazamiento por el texto.</p>
+        <p class="parrafo">Selección.</p>
+        <p class="parrafo_2">Edición de textos.</p>
+        <p class="parrafo">El formato del texto.</p>
+        <p class="parrafo">Estructura de los documentos. Divisiones y secciones.</p>
+        <p class="parrafo">Impresión de documentos.</p>
+        <p class="parrafo">Estilos.</p>
+        <p class="parrafo">Formularios.</p>
+        <p class="parrafo">Acceso a datos.</p>
+        <p class="parrafo">Verificación ortográfica.</p>
+        <p class="parrafo">Combinar documentos.</p>
+        <p class="parrafo">Creación y uso de plantillas.</p>
+        <p class="parrafo">Formatos de los documentos.</p>
+        <p class="parrafo">Importación y exportación de documentos.</p>
+        <p class="parrafo">Trabajo en grupo: comparar documentos, versiones de documento, verificar cambios, entre otros.</p>
+        <p class="parrafo">Automatización de procesos en procesadores de texto. Macros.</p>
+        <p class="parrafo">Diseño y creación de macros.</p>
+        <p class="parrafo">Elaboración de distintos tipos de documentos (manuales y partes de incidencias entre otros).</p>
+        <p class="parrafo">El reconocimiento óptico de caracteres.</p>
+        <p class="parrafo">Utilización de software y hardware para introducir textos e imágenes.</p>
+        <p class="parrafo_2">e) Utilización de bases de datos ofimáticas:</p>
+        <p class="parrafo_2">Las bases de datos:</p>
+        <p class="parrafo_2">Elementos generales.</p>
+        <p class="parrafo">Aplicaciones de la base de datos.</p>
+        <p class="parrafo_2">Elementos de las bases de datos relacionales:</p>
+        <p class="parrafo_2">Tipos de relaciones.</p>
+        <p class="parrafo">Integridad.</p>
+        <p class="parrafo">Consultas múltiples.</p>
+        <p class="parrafo_2">Creación de bases de datos.</p>
+        <p class="parrafo">Edición de una bases de datos.</p>
+        <p class="parrafo">Creación de consultas.</p>
+        <p class="parrafo">Creación de formularios.</p>
+        <p class="parrafo">Creación de informes.</p>
+        <p class="parrafo">Manejo de asistentes.</p>
+        <p class="parrafo">Búsqueda y filtrado de la información.</p>
+        <p class="parrafo">Diseño y creación de macros.</p>
+        <p class="parrafo_2">f) Integración de imágenes y vídeos en documentos:</p>
+        <p class="parrafo_2">La imagen digital.</p>
+        <p class="parrafo">Propiedades de las imágenes digitales.</p>
+        <p class="parrafo">Elaboración de imágenes:</p>
+        <p class="parrafo_2">Formatos y resolución de imágenes.</p>
+        <p class="parrafo">Conversión de formatos.</p>
+        <p class="parrafo">Manipulación de selecciones, máscaras y capas.</p>
+        <p class="parrafo">Utilización de retoque fotográfico, ajustes de imagen y de color.</p>
+        <p class="parrafo">Inserción de textos.</p>
+        <p class="parrafo">Aplicación de filtros y efectos.</p>
+        <p class="parrafo">Importación y exportación de imágenes.</p>
+        <p class="parrafo">Utilización de dispositivos para obtener imágenes.</p>
+        <p class="parrafo">Creación de publicaciones.</p>
+        <p class="parrafo_2">Manipulación de vídeos:</p>
+        <p class="parrafo_2">El video digital.</p>
+        <p class="parrafo">Captura de video.</p>
+        <p class="parrafo">Tratamiento de la imagen.</p>
+        <p class="parrafo">Formatos de vídeo. Codecs.</p>
+        <p class="parrafo">Manipulación de la línea de tiempo.</p>
+        <p class="parrafo">Selección de escenas y transiciones.</p>
+        <p class="parrafo">Introducción de títulos y audio.</p>
+        <p class="parrafo">Importación y exportación de vídeos.</p>
+        <p class="parrafo_2">Montaje de proyectos con imágenes y videos.</p>
+        <p class="parrafo_2">g) Elaboración de presentaciones:</p>
+        <p class="parrafo_2">Utilidades de los programas de presentación.</p>
+        <p class="parrafo">La interfaz de trabajo.</p>
+        <p class="parrafo">Creación de presentaciones.</p>
+        <p class="parrafo">Diseño y edición de diapositivas.</p>
+        <p class="parrafo">Reglas básicas de composición.</p>
+        <p class="parrafo">Formateo de diapositivas, textos y objetos.</p>
+        <p class="parrafo">Aplicación de efectos de animación y efectos de transición.</p>
+        <p class="parrafo">La interactividad.</p>
+        <p class="parrafo">Aplicación de sonido y vídeo.</p>
+        <p class="parrafo">Importación y exportación de presentaciones.</p>
+        <p class="parrafo">Utilización de plantillas y asistentes. Patrones de diapositivas.</p>
+        <p class="parrafo">Diseño y creación de macros.</p>
+        <p class="parrafo">Visualización de la presentación.</p>
+        <p class="parrafo">Impresión de la presentación.</p>
+        <p class="parrafo">Presentación para el público: conexión a un proyector y configuración.</p>
+        <p class="parrafo">La sincronización de la narración.</p>
+        <p class="parrafo_2">h) Gestión de correo y agenda electrónica:</p>
+        <p class="parrafo_2">La función del correo electrónico y la agenda electrónica.</p>
+        <p class="parrafo">Instalación y configuración de aplicaciones de correo electrónico y agenda electrónica.</p>
+        <p class="parrafo">El correo web.</p>
+        <p class="parrafo">Tipos de cuentas de correo electrónico.</p>
+        <p class="parrafo">Entorno de trabajo: configuración y personalización.</p>
+        <p class="parrafo">Plantillas y firmas corporativas.</p>
+        <p class="parrafo">Foros de noticias (news): configuración, uso y sincronización de mensajes.</p>
+        <p class="parrafo">La libreta de direcciones: importar, exportar, añadir contactos, crear listas de distribución y poner la lista a disposición de otras aplicaciones ofimáticas.</p>
+        <p class="parrafo">Gestión de correos: enviar, borrar, guardar y copias de seguridad, entre otros.</p>
+        <p class="parrafo">Gestión de la agenda: contactos, citas, calendario, avisos, tareas, entre otros.</p>
+        <p class="parrafo">Gestión en dispositivos móviles del correo y la agenda.</p>
+        <p class="parrafo">Sincronización con dispositivos móviles.</p>
+        <p class="parrafo">Seguridad en la gestión del correo: Filtros. Tratamiento del correo o deseado.</p>
+        <p class="parrafo">Gestión de archivos y seguridad de las aplicaciones de correo y agenda electrónica.</p>
+        <p class="parrafo">Técnicas de asistencia al usuario.</p>
+        <p class="centro_cursiva">5. Módulo Profesional: Técnica contable</p>
+        <p class="centro_redonda">Código: 0441</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Elementos patrimoniales de las organizaciones económicas:</p>
+        <p class="parrafo_2">La actividad económica y el ciclo económico.</p>
+        <p class="parrafo">La contabilidad.</p>
+        <p class="parrafo">Usuarios de la contabilidad.</p>
+        <p class="parrafo">El patrimonio de la empresa.</p>
+        <p class="parrafo">Elementos patrimoniales y masas patrimoniales.</p>
+        <p class="parrafo">El Activo, el Pasivo y el Patrimonio Neto de una empresa.</p>
+        <p class="parrafo">El equilibrio patrimonial.</p>
+        <p class="parrafo_2">b) La metodología contable:</p>
+        <p class="parrafo_2">Las operaciones mercantiles desde la perspectiva contable.</p>
+        <p class="parrafo">Teoría de las cuentas: tipos de cuentas; terminología de las cuentas; convenios de cargo y abono.</p>
+        <p class="parrafo">El método por partida doble.</p>
+        <p class="parrafo">Desarrollo del ciclo contable: ciclo contable y ejercicio económico; inventario inicial y asiento de apertura; asientos en el diario; traspaso de información al mayor; balance de comprobación; proceso de regularización; balance de situación y asiento de cierre.</p>
+        <p class="parrafo_2">c) El Plan General de Contabilidad PYME:</p>
+        <p class="parrafo_2">Normalización contable. El P.G.C.</p>
+        <p class="parrafo">Marco Conceptual del P.G.C.</p>
+        <p class="parrafo">Normas de valor.</p>
+        <p class="parrafo">Cuentas anuales.</p>
+        <p class="parrafo">Cuadro de cuentas.</p>
+        <p class="parrafo">Definiciones y relaciones contables.</p>
+        <p class="parrafo_2">d) Contabilización de los hechos económicos básicos de la empresa:</p>
+        <p class="parrafo_2">Compra de mercaderías.</p>
+        <p class="parrafo">Venta de mercaderías.</p>
+        <p class="parrafo">Almacén.</p>
+        <p class="parrafo">Otros gastos e ingresos.</p>
+        <p class="parrafo">Inmovilizado material.</p>
+        <p class="parrafo">Fuentes de financiación.</p>
+        <p class="parrafo">Operaciones fin de ejercicio. Cierre contable.</p>
+        <p class="parrafo_2">e) Operaciones de contabilización mediante operaciones informáticas específicas:</p>
+        <p class="parrafo_2">Gestión de las partidas contables en una aplicación informática contable.</p>
+        <p class="parrafo">Operaciones de mantenimiento básico de aplicaciones.</p>
+        <p class="parrafo">Los asientos predefinidos.</p>
+        <p class="parrafo">Copia de seguridad de los datos.</p>
+        <p class="centro_cursiva">6. Módulo Profesional: Operaciones administrativas de recursos humanos</p>
+        <p class="centro_redonda">Código: 0442</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Tramitación administrativa de los procesos de captación y selección de personal:</p>
+        <p class="parrafo_2">Fuentes de la normativa laboral.</p>
+        <p class="parrafo">Funciones del departamento de recursos humanos.</p>
+        <p class="parrafo">Políticas y procedimientos de administración y gestión del capital humano en la empresa: selección, formación y motivación:</p>
+        <p class="parrafo_2">Sistemas de comunicación interna del personal.</p>
+        <p class="parrafo">Valoración de puestos.</p>
+        <p class="parrafo">La promoción profesional.</p>
+        <p class="parrafo">Los incentivos a los trabajadores.</p>
+        <p class="parrafo">Técnicas de modificación de conductas en la organización.</p>
+        <p class="parrafo_2">El perfil de competencias y los candidatos.</p>
+        <p class="parrafo">Las fuentes de reclutamiento: externas e internas.</p>
+        <p class="parrafo">Las ofertas de trabajo.</p>
+        <p class="parrafo">La presentación del candidato: La carta de presentación, la solicitud de empleo y el currículum vitae.</p>
+        <p class="parrafo">Métodos de selección de personal: pruebas de selección, la entrevista, dinámica de grupos, centros de evaluación.</p>
+        <p class="parrafo">Adaptación al nuevo empleo.</p>
+        <p class="parrafo_2">b) Tramitación administrativa de la formación, desarrollo y compensación del personal:</p>
+        <p class="parrafo_2">Políticas y procedimientos administrativos relacionados con la motivación y la formación:</p>
+        <p class="parrafo_2">Formación y desarrollo de los recursos humanos.</p>
+        <p class="parrafo">Gestión y organización de la formación: enfoque de orientación al cliente, presupuesto, metodología, técnicas de formación. Planes de carrera.</p>
+        <p class="parrafo">Objetivos y clases de formación.</p>
+        <p class="parrafo_2">Principales técnicas de formación empresarial.</p>
+        <p class="parrafo">Entidades de formación:</p>
+        <p class="parrafo_2">Formación y subvenciones a la formación.</p>
+        <p class="parrafo_2">Políticas y procedimientos administrativos relacionados con las compensaciones, los incentivos y los beneficios del personal:</p>
+        <p class="parrafo_2">Tipología.</p>
+        <p class="parrafo">Control administrativo.</p>
+        <p class="parrafo_2">c) Confección de la documentación del contrato de trabajo, modificaciones y extinción del mismo:</p>
+        <p class="parrafo_2">Forma del contrato.</p>
+        <p class="parrafo">Modalidades de contratación.</p>
+        <p class="parrafo">Tipos de contrato.</p>
+        <p class="parrafo">Jornada de trabajo, calendario laboral.</p>
+        <p class="parrafo">Proceso y procedimiento de contratación laboral.</p>
+        <p class="parrafo">Documentación y formalización del contrato de trabajo.</p>
+        <p class="parrafo">Suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">El finiquito.</p>
+        <p class="parrafo_2">d) Elaboración de la documentación correspondiente al pago del salario y obligaciones inherentes:</p>
+        <p class="parrafo_2">Regímenes del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Entidades gestoras y colaboradoras.</p>
+        <p class="parrafo">Obligaciones del empresario con la Seguridad Social.</p>
+        <p class="parrafo">Tablas y referencias.</p>
+        <p class="parrafo">Sistemas de remisión y gestión electrónica de datos con los organismos públicos.</p>
+        <p class="parrafo">Confección del recibo de Salarios.</p>
+        <p class="parrafo">Requisitos de forma.</p>
+        <p class="parrafo">Devengos. Percepciones salariales:</p>
+        <p class="parrafo_2">Salario base.</p>
+        <p class="parrafo">Complementos salariales.</p>
+        <p class="parrafo_2">Devengos. Percepciones no salariales: indemnizaciones y prestaciones de la Seguridad Social.</p>
+        <p class="parrafo">Deducciones.</p>
+        <p class="parrafo">Retención del IRPF.</p>
+        <p class="parrafo">Cotizaciones a la Seguridad Social.</p>
+        <p class="parrafo">Tipos y bases de cotización.</p>
+        <p class="parrafo_2">e) Elaboración de la documentación relativa a las Incidencias en la relación laboral:</p>
+        <p class="parrafo_2">Control horario.</p>
+        <p class="parrafo">Absentismo.</p>
+        <p class="parrafo">Gestión de situaciones especiales: incapacidad laboral, excedencias, permisos y viajes.</p>
+        <p class="parrafo">Formularios de recogida de datos.</p>
+        <p class="parrafo">Cálculos, estadísticas e informes.</p>
+        <p class="parrafo_2">f) Aplicación de procedimientos de calidad de gestión integral de los recursos humanos:</p>
+        <p class="parrafo_2">Prevención de riesgos laborales: salud, daño, riesgo. Proceso de identificación y evaluación de riesgos.</p>
+        <p class="parrafo">Fundamentos y principios básicos de un modelo de Calidad Total.</p>
+        <p class="parrafo">Normas aplicables al aseguramiento de la calidad y de las relaciones existentes con los procesos y actividades más significativas del ámbito administrativo.</p>
+        <p class="parrafo">Problemas y medidas de protección medio ambiental en la empresa.</p>
+        <p class="parrafo">Normativa de protección de datos de carácter personal y confidencialidad.</p>
+        <p class="centro_cursiva">7. Módulo Profesional: Tratamiento de la documentación contable</p>
+        <p class="centro_redonda">Código: 0443</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Preparación de documentación soporte de hechos económicos:</p>
+        <p class="parrafo_2">La documentación mercantil y contable:</p>
+        <p class="parrafo_2">Albarán.</p>
+        <p class="parrafo">Factura.</p>
+        <p class="parrafo">Cheque.</p>
+        <p class="parrafo">Letra de cambio.</p>
+        <p class="parrafo">Nómina.</p>
+        <p class="parrafo">Extractos bancarios: liquidación de intereses, amortización de préstamos, liquidación de una remesa de efectos.</p>
+        <p class="parrafo">Impuestos.</p>
+        <p class="parrafo_2">Interpretación contable de los documentos justificantes de la información contable.</p>
+        <p class="parrafo">Documentos-justificantes mercantiles tipo.</p>
+        <p class="parrafo">Organización y archivo de los documentos mercantiles para los fines de la contabilidad.</p>
+        <p class="parrafo">La legislación mercantil aplicable al tratamiento de la documentación.</p>
+        <p class="parrafo_2">b) Registro contable de hechos económicos habituales:</p>
+        <p class="parrafo_2">Operaciones relacionadas con compras y ventas.</p>
+        <p class="parrafo">Gastos e ingresos.</p>
+        <p class="parrafo">Financiación.</p>
+        <p class="parrafo">Inmovilizado Material:</p>
+        <p class="parrafo_2">Libro de bienes de inversión.</p>
+        <p class="parrafo">Amortizaciones.</p>
+        <p class="parrafo_2">Deterioros de valor, regularización y reclasificaciones.</p>
+        <p class="parrafo">Liquidación de IVA.</p>
+        <p class="parrafo">Cálculo del resultado.</p>
+        <p class="parrafo">Registro contable informático de los hechos económicos habituales.</p>
+        <p class="parrafo_2">c) Contabilización de operaciones de un ejercicio económico completo:</p>
+        <p class="parrafo_2">Asiento de apertura.</p>
+        <p class="parrafo">Registro contable de operaciones diarias.</p>
+        <p class="parrafo">Registros contables en el libro mayor.</p>
+        <p class="parrafo">Balance de comprobación de sumas y saldos.</p>
+        <p class="parrafo">Regularización.</p>
+        <p class="parrafo">Cuenta de Pérdidas y Ganancias.</p>
+        <p class="parrafo">Balance de situación final.</p>
+        <p class="parrafo">Asiento de cierre.</p>
+        <p class="parrafo_2">d) Comprobación de cuentas:</p>
+        <p class="parrafo_2">La comprobación de los registros contables:</p>
+        <p class="parrafo_2">Comprobación de la documentación comercial.</p>
+        <p class="parrafo">Comprobación de la documentación laboral.</p>
+        <p class="parrafo">Comprobación de la documentación bancaria.</p>
+        <p class="parrafo_2">La conciliación bancaria.</p>
+        <p class="parrafo">El punteo.</p>
+        <p class="parrafo">La casación.</p>
+        <p class="parrafo">La comprobación en las aplicaciones informáticas.</p>
+        <p class="centro_cursiva">8. Módulo Profesional: Inglés</p>
+        <p class="centro_redonda">Código: 0156</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Análisis de mensajes orales:</p>
+        <p class="parrafo_2">Comprensión de mensajes profesionales y cotidianos:</p>
+        <p class="parrafo_2">Mensajes directos, telefónicos, radiofónicos, grabados.</p>
+        <p class="parrafo">Terminología específica de la gestión administrativa.</p>
+        <p class="parrafo">Ideas principales y secundarias.</p>
+        <p class="parrafo">Recursos gramaticales: Tiempos verbales, preposiciones, locuciones, expresión de la condición y duda, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos preposicionales, verbos modales y otros.</p>
+        <p class="parrafo">Otros recursos lingüísticos. Funciones: gustos y preferencias, sugerencias, argumentaciones, instrucciones acuerdos y desacuerdos, hipótesis y especulaciones, opiniones y consejos, persuasión y advertencia.</p>
+        <p class="parrafo">Diferentes acentos de lengua oral.</p>
+        <p class="parrafo">Identificación de registros con mayor o menor grado de formalidad en función de la intención comunicativa y del contexto de comunicación.</p>
+        <p class="parrafo">Utilización de estrategias para comprender e inferir significados por el contexto de palabras, expresiones desconocidas e información implícita en textos orales sobre temas profesionales.</p>
+        <p class="parrafo_2">b) Interpretación de mensajes escritos:</p>
+        <p class="parrafo_2">Predicción de información a partir de elementos textuales y no textuales en textos escritos sobre temas diversos.</p>
+        <p class="parrafo">Recursos digitales, informáticos y bibliográficos, para solucionar problemas de comprensión o para buscar información específica necesaria para la realización de una tarea.</p>
+        <p class="parrafo">Comprensión de mensajes, textos, artículos básicos profesionales y cotidianos.</p>
+        <p class="parrafo_2">Soportes telemáticos: fax, e-mail, burofax.</p>
+        <p class="parrafo">Terminología específica de la gestión administrativa. Análisis de los errores más frecuentes.</p>
+        <p class="parrafo">Idea principal e ideas secundarias: identificación del propósito comunicativo, de los elementos textuales y de la forma de organizar la información distinguiendo las partes del texto.</p>
+        <p class="parrafo">Recursos gramaticales: tiempos verbales, preposiciones, verbos preposicionales, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos modales y otros.</p>
+        <p class="parrafo_2">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad, resultado.</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad, simultaneidad.</p>
+        <p class="parrafo_2">c) Producción de mensajes orales:</p>
+        <p class="parrafo_2">Registros utilizados en la emisión de mensajes orales según el grado de formalidad.</p>
+        <p class="parrafo">Terminología específica de la gestión administrativa.</p>
+        <p class="parrafo">Recursos gramaticales: Tiempos verbales, preposiciones, verbos preposicionales, locuciones, expresión de la condición y duda, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos modales y otros.</p>
+        <p class="parrafo">Otros recursos lingüísticos. Finalidad: gustos y preferencias, sugerencias, argumentaciones, instrucciones, acuerdos y desacuerdos, hipótesis y especulaciones, opiniones y consejos, persuasión y advertencia.</p>
+        <p class="parrafo">Fonética. Sonidos y fonemas vocálicos y sus combinaciones y sonidos y fonemas consonánticos y sus agrupaciones.</p>
+        <p class="parrafo">Marcadores lingüísticos de relaciones sociales, normas de cortesía y diferencias de registro.</p>
+        <p class="parrafo">Mantenimiento y seguimiento del discurso oral:</p>
+        <p class="parrafo_2">Conversaciones informales improvisadas sobre temas cotidianos y de su ámbito profesional. Participación. Opiniones personales. Intercambio de información de interés personal.</p>
+        <p class="parrafo">Recursos utilizados en la planificación elemental del mensaje oral para facilitar la comunicación. Secuenciación del discurso oral.</p>
+        <p class="parrafo">Toma, mantenimiento y cesión del turno de palabra.</p>
+        <p class="parrafo">Apoyo, demostración de entendimiento, petición de aclaración, etc.</p>
+        <p class="parrafo">Entonación como recurso de cohesión del texto oral: uso de los patrones de entonación.</p>
+        <p class="parrafo_2">d) Emisión de textos escritos:</p>
+        <p class="parrafo_2">Elaboración de un texto. Planificación. Uso de las estrategias necesarias: ideas, párrafos cohesionados y revisión de borradores.</p>
+        <p class="parrafo">Expresión y cumplimentación de mensajes y textos profesionales y cotidianos:</p>
+        <p class="parrafo_2">Currículo vitae y soportes telemáticos: fax, e-mail, burofax.</p>
+        <p class="parrafo">Terminología específica de la gestión administrativa.</p>
+        <p class="parrafo">Idea principal e ideas secundarias. Propósito comunicativo de los elementos textuales y de la forma de organizar la información distinguiendo las partes del texto.</p>
+        <p class="parrafo">Recursos gramaticales: tiempos verbales, preposiciones, verbos preposicionales, verbos modales, locuciones, uso de la voz pasiva, oraciones de relativo, estilo indirecto. Nexos: «because of», «since», «although», «even if», «in spite of», «despite», «however», «in contrast» y otros.</p>
+        <p class="parrafo">Secuenciación del discurso escrito: «first», «after», «then», «finally».</p>
+        <p class="parrafo">Derivación: sufijos para formar adjetivos y sustantivos.</p>
+        <p class="parrafo_2">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad, resultado, consecuencia.</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad, simultaneidad.</p>
+        <p class="parrafo">Coherencia textual:</p>
+        <p class="parrafo_2">Adecuación del texto al contexto comunicativo.</p>
+        <p class="parrafo">Tipo y formato de texto.</p>
+        <p class="parrafo">Variedad de lengua. Registro.</p>
+        <p class="parrafo">Selección léxica, de estructuras sintácticas y de contenido relevante.</p>
+        <p class="parrafo">Inicio del discurso e introducción del tema. Desarrollo y expansión:</p>
+        <p class="parrafo">Ejemplificación.</p>
+        <p class="parrafo">Conclusión y/ o resumen del discurso.</p>
+        <p class="parrafo">Uso de los signos de puntuación.</p>
+        <p class="parrafo">Escritura, en soporte papel y digital, de descripciones de experiencias profesionales y acontecimientos, narración de hechos reales o imaginados, correspondencia, informes, resúmenes, noticias o instrucciones, con claridad, lenguaje sencillo y suficiente adecuación gramatical y léxica.</p>
+        <p class="parrafo">Elementos gráficos para facilitar la comprensión: ilustraciones, tablas, gráficos o tipografía y en soporte papel y digital.</p>
+        <p class="parrafo_2">e) Identificación e interpretación de los elementos culturales más significativos de los países de lengua extranjera (inglesa):</p>
+        <p class="parrafo_2">Valoración de las normas socioculturales y protocolarias en las relaciones internacionales.</p>
+        <p class="parrafo">Uso de los recursos formales y funcionales en situaciones que requieren un comportamiento socioprofesional con el fin de proyectar una buena imagen de la empresa.</p>
+        <p class="parrafo">Reconocimiento de la lengua extranjera para profundizar en conocimientos que resulten de interés a lo largo de la vida personal y profesional.</p>
+        <p class="parrafo">Uso de registros adecuados según el contexto de la comunicación, el interlocutor y la intención de los interlocutores.</p>
+        <p class="parrafo">Interés por la buena presentación de los textos escritos tanto en soporte papel como digital, con respeto a las normas gramaticales, ortográficas y tipográficas.</p>
+        <p class="centro_cursiva">9. Módulo Profesional: Empresa en el aula</p>
+        <p class="centro_redonda">Código: 0446</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Características del proyecto de la empresa en el aula:</p>
+        <p class="parrafo_2">Actividad, estructura y organización de la empresa en el aula.</p>
+        <p class="parrafo">Definición de puestos y tareas.</p>
+        <p class="parrafo">Relaciones internas y externas de la empresa.</p>
+        <p class="parrafo">Responsabilidades y puntos críticos de los procesos.</p>
+        <p class="parrafo">Proceso de acogida e integración.</p>
+        <p class="parrafo_2">b) Trasmisión de la información en la empresa en el aula:</p>
+        <p class="parrafo_2">La comunicación interpersonal.</p>
+        <p class="parrafo">Atención a clientes.</p>
+        <p class="parrafo">Comunicación con proveedores y empleados.</p>
+        <p class="parrafo">La escucha. Técnicas de recepción de mensajes orales.</p>
+        <p class="parrafo">La comunicación telefónica.</p>
+        <p class="parrafo">La comunicación escrita.</p>
+        <p class="parrafo">Las comunicaciones a través de Internet, correo electrónico, mensajería instantánea y navegadores.</p>
+        <p class="parrafo">Aspectos legales en la atención al cliente.</p>
+        <p class="parrafo_2">c) Organización de la información en la empresa en el aula:</p>
+        <p class="parrafo_2">Acceso a la información.</p>
+        <p class="parrafo">Criterios de selección de la información.</p>
+        <p class="parrafo">Sistemas de gestión y tratamiento de la información.</p>
+        <p class="parrafo">Archivo y registro.</p>
+        <p class="parrafo">Técnicas de organización de la información.</p>
+        <p class="parrafo">Bases de datos en la atención al cliente.</p>
+        <p class="parrafo_2">d) Elaboración de la documentación administrativa de la empresa en el aula:</p>
+        <p class="parrafo_2">Documentos relacionados con el área de aprovisionamiento.</p>
+        <p class="parrafo">Documentos relacionados con el área comercial.</p>
+        <p class="parrafo">Documentos relacionados con el área laboral.</p>
+        <p class="parrafo">Documentos relacionados con el área financiera.</p>
+        <p class="parrafo">Documentos relacionados con el área fiscal.</p>
+        <p class="parrafo">Documentos relacionados con el área contable.</p>
+        <p class="parrafo">Aplicaciones informáticas específicas.</p>
+        <p class="parrafo">Gestión de los documentos en un sistema de red informática.</p>
+        <p class="parrafo_2">e) Actividades de política comercial de la empresa en el aula:</p>
+        <p class="parrafo_2">Producto y cartera de productos.</p>
+        <p class="parrafo">Precios.</p>
+        <p class="parrafo">Publicidad y promoción.</p>
+        <p class="parrafo">Cartera de clientes.</p>
+        <p class="parrafo">Venta. Organización de la venta.</p>
+        <p class="parrafo">Técnicas de venta.</p>
+        <p class="parrafo">El comercio electrónico (B2B, B2C).</p>
+        <p class="parrafo_2">f) Atención de incidencias y resolución de problemas en la empresa en el aula:</p>
+        <p class="parrafo_2">Resolución de conflictos.</p>
+        <p class="parrafo">La escucha y la negociación. Asertividad. Empatía.</p>
+        <p class="parrafo">Resolución de reclamaciones.</p>
+        <p class="parrafo">Procedimientos de recogidas de reclamaciones y quejas.</p>
+        <p class="parrafo">Documentos o pruebas de una reclamación.</p>
+        <p class="parrafo">Seguimiento post-venta. Procedimientos utilizados y servicios ofrecidos</p>
+        <p class="parrafo_2">g) El trabajo en equipo en la empresa en el aula:</p>
+        <p class="parrafo_2">El pensamiento de equipo.</p>
+        <p class="parrafo">Equipos y grupos de trabajo.</p>
+        <p class="parrafo">Integración y puesta en marcha de los equipos en la empresa.</p>
+        <p class="parrafo">Objetivos, proyectos y plazos.</p>
+        <p class="parrafo">Roles: jefes y delegación.</p>
+        <p class="parrafo">La planificación.</p>
+        <p class="parrafo">Toma de decisiones.</p>
+        <p class="parrafo">Las reuniones.</p>
+        <p class="parrafo">Ineficiencias y conflictos.</p>
+        <p class="parrafo">Gratificaciones y sanciones.</p>
+        <p class="centro_cursiva">10. Módulo Profesional: Operaciones auxiliares de gestión de Tesorería</p>
+        <p class="centro_redonda">Código: 0448</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Aplicación de métodos de control de tesorería:</p>
+        <p class="parrafo_2">Finalidad y métodos del control de gestión de tesorería.</p>
+        <p class="parrafo">Documentos relativos a medios de cobro y pago internos y externos de la empresa.</p>
+        <p class="parrafo">Libros de registros de tesorería. Caja, bancos, cuentas de clientes y proveedores, efectos a pagar y a cobrar.</p>
+        <p class="parrafo">Control de caja. Flujos de caja. Arqueos y cuadre de caja.</p>
+        <p class="parrafo">Control del banco. Finalidad y procedimiento de la conciliación bancaria.</p>
+        <p class="parrafo">Aplicaciones informáticas de gestión de tesorería.</p>
+        <p class="parrafo_2">b) Tramite de instrumentos financieros básicos de financiación, inversión y servicios:</p>
+        <p class="parrafo_2">Instituciones financieras bancarias: Banco Central Europeo, Banco de España, banca privada y Cajas de Ahorro.</p>
+        <p class="parrafo">Instituciones financieras no bancarias: Entidades aseguradoras.</p>
+        <p class="parrafo">Sociedades de arrendamiento financiero, entidades de financiación y factoring y sociedades de garantía recíproca.</p>
+        <p class="parrafo">Mercados financieros. Mercado de capitales. Mercado de materias primas. Mercado monetario. Mercado de derivados o futuros. Mercado de seguros, Mercado de divisas.</p>
+        <p class="parrafo">Instrumentos financieros bancarios de financiación, inversión y servicios. Cuentas de crédito, préstamo, descuento comercial, cartera de valores, imposiciones a plazo, transferencias, domiciliaciones, gestión de cobros y pagos y banca on-line.</p>
+        <p class="parrafo">Instrumentos financieros no bancarios de financiación, inversión y servicios. Operaciones de cambio de divisas, leasing, renting, factoring, bonos y obligaciones del estado, letras del tesoro, obligaciones de empresas, inversiones en bolsa y seguros de la empresa.</p>
+        <p class="parrafo">Otros instrumentos de financiación. Subvenciones, proveedores, avales y fondos de capital de riesgo.</p>
+        <p class="parrafo">Rentabilidad de la inversión.</p>
+        <p class="parrafo">Coste de financiación.</p>
+        <p class="parrafo_2">c) Cálculos financieros básicos:</p>
+        <p class="parrafo_2">Capitalización simple. Interés simple.</p>
+        <p class="parrafo">Capitalización compuesta. Interés compuesto.</p>
+        <p class="parrafo">Actualización simple. Descuento comercial simple.</p>
+        <p class="parrafo">Tipo de interés efectivo o tasa anual equivalente. Tantos equivalentes.</p>
+        <p class="parrafo">Comisiones bancarias. Identificación y cálculo.</p>
+        <p class="parrafo_2">d) Operaciones bancarias básicas:</p>
+        <p class="parrafo_2">Operaciones bancarias de capitalización a interés simple. Cuentas bancarias. Cuentas corrientes y de ahorro. Cuenta de crédito.</p>
+        <p class="parrafo">Operaciones bancarias de descuento a interés simple. Negociación de efectos.</p>
+        <p class="parrafo">Operaciones bancarias de capitalización a interés compuesto. Préstamos y su amortización.</p>
+        <p class="parrafo">Documentación relacionada con las operaciones bancarias.</p>
+        <p class="parrafo">Aplicaciones informáticas de operativa bancaria.</p>
+        <p class="parrafo">Servicios bancarios on-line más habituales.</p>
+        <p class="centro_cursiva">11. Módulo Profesional: Formación y orientación laboral</p>
+        <p class="centro_redonda">Código: 0449</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico en gestión administrativa.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico en gestión administrativa:</p>
+        <p class="parrafo_2">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título técnico en gestión administrativa.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass y Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector administrativo según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico en gestión administrativa.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación, teletrabajo entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad, beneficios sociales entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El Sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del Sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad preventiva.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psico-sociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector administrativo.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="centro_cursiva">12. Módulo Profesional: Formación en Centros de Trabajo</p>
+        <p class="centro_redonda">Código: 0451</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la gestión administrativa.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la gestión administrativa.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas, instrucciones de trabajo, procedimientos normalizados de trabajo y otros, de la empresa.</p>
+        <p class="parrafo_2">c) Recepción de órdenes, documentos y comunicaciones:</p>
+        <p class="parrafo_2">Identificación de las comunicaciones.</p>
+        <p class="parrafo">Interpretación de la información contenida en las comunicaciones. Determinación de tareas asociadas.</p>
+        <p class="parrafo">Priorización de tareas en relación con comunicaciones y órdenes recibidas.</p>
+        <p class="parrafo">Clasificación y derivación por departamentos.</p>
+        <p class="parrafo_2">d) Elaboración de documentos y comunicaciones:</p>
+        <p class="parrafo_2">Normativa interna para la elaboración de documentos.</p>
+        <p class="parrafo">Recopilación de datos y comprobación de los mismos.</p>
+        <p class="parrafo">Lenguaje y formato propio de la empresa para las comunicaciones escritas y orales.</p>
+        <p class="parrafo">Realización de cálculos y cumplimentación de datos propios de los documentos.</p>
+        <p class="parrafo">Identificación de receptores. Plazos y tiempos.</p>
+        <p class="parrafo">Tecnologías de la información y la comunicación aplicables.</p>
+        <p class="parrafo_2">e) Tramitación y gestión de la documentación administrativa:</p>
+        <p class="parrafo_2">Comprobación y revisión de la documentación elaborada. Clasificación por área y prioridades.</p>
+        <p class="parrafo">Presentación interna ante superiores.</p>
+        <p class="parrafo">Presentación ante otras organizaciones externas y administraciones públicas.</p>
+        <p class="parrafo">Normativa aplicable.</p>
+        <p class="parrafo">Tecnologías de la información y la comunicación aplicables.</p>
+        <p class="parrafo_2">f) Registro y archivo de la documentación:</p>
+        <p class="parrafo_2">Sistemas de archivo y registro de la empresa.</p>
+        <p class="parrafo">Criterios de precisión y rigor en el registro y archivo de documentos en la empresa.</p>
+        <p class="parrafo">Normativa aplicable.</p>
+        <p class="parrafo">Tecnologías de la información y la comunicación aplicables.</p>
+        <p class="parrafo_2">g) Venta, promoción de productos y atención al cliente en la empresa:</p>
+        <p class="parrafo_2">Elaboración de productos y servicios propios de la empresa.</p>
+        <p class="parrafo">Técnicas de venta y normas de atención al cliente en la empresa.</p>
+        <p class="parrafo">Aplicación de habilidades sociales en la venta y la transmisión de información en la empresa.</p>
+        <p class="parrafo">Tratamiento de sugerencias, quejas y reclamaciones según la normativa o usos internos de la empresa.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Medio: Gestión Administrativa</p>
+        <table class="tabla_ancha">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración <br/>(horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso <br/>(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Dos trimestres <br/>(h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Un trimestre <br/>(horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0437 Comunicación empresarial y atención al cliente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0438 Operaciones administrativas de compra-venta</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0439 Empresa y Administración(1)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0440 Tratamiento informático de la información</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">230</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0441 Técnica contable</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0156 Inglés(2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">160</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0451 Formación y orientación laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0442 Operaciones administrativas de recursos humanos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0443 Tratamiento de la documentación contable</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0446 Empresa en el aula(1)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0448 Operaciones auxiliares de gestión de tesorería</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0451 Formación en Centros de Trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1): Módulos profesionales soporte.</p>
+        <p class="cita">(2): Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller Administrativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">75</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Treinta PCs instalados en red, con conexión a Internet para alumnos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Un Pc para el profesor.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Un escáner.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Una impresora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Mobiliario de aula.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cañón de proyección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Pantalla de proyección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Reproductor audiovisual.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Pizarra electrónica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Dispositivos de almacenamiento de datos, memorias USB, discos duros portátiles, CD y DVD.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licencias de sistema operativo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licencia de uso de aplicaciones informáticas generales: procesador de textos, hoja de cálculo, base de datos, presentaciones, correo electrónico, retoque fotográfico, cortafuegos, antivirus, compresores, edición de páginas web.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licencias de uso de aplicaciones informáticas de gestión administrativa: Paquetes integrados de gestión de personal, compra venta, contabilidad, almacén, etc.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Diccionarios profesionales de idiomas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller administrativo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Un ordenador del profesor, integrado en la red, con conexión a Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cañón de proyección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Pizarra electrónica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Licencias de sistema operativo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Mesas de oficinas con monopuestos de trabajo, equipadas con:</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PC instalado en la red común con conexión a Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Aplicaciones informáticas de propósito general: procesador de textos, hoja de cálculo, base de datos, presentaciones, correo electrónico, retoque fotográfico, compresores, antivirus, edición de páginas Web.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Aplicaciones informáticas de gestión administrativa: Paquetes integrados de gestión de personal, compra venta, contabilidad, almacén.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Sistemas de tramitación electrónica</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Sillas de oficina.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Dispositivos electrónicos de almacenamiento de datos, memorias USB, discos duros portátiles, CD y DVD.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Impresora multifunción en red.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Scanner.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Fotocopiadora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Teléfono Centralitas telefónicas o teléfonos multifunciones.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Fax.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Terminal de punto de venta (TPV).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Mobiliario y material diverso de oficina archivos de documentación convencionales, carpetas de archivo, grapadoras, taladros, tijeras, papel, etiquetas, otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Documentación oficial de las diversas administraciones publicas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Diccionarios profesionales de idiomas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Documentación oficial de las diversas administraciones publicas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Diccionarios profesionales de idiomas.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 13/07/2010</li>
+  <li>Fecha de publicación: 26/07/2010</li>
+  <li>Fecha de entrada en vigor: 27/07/2010</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+  <li>CORRECCIÓN de errores en BOE núm. 284 de 27 de noviembre de 2021 (Ref. <a href="/buscar/doc.php?id=BOE-A-2021-19609">BOE-A-2021-19609</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+  <li>CORRECCIÓN de errores en BOE núm. 284 de 27 de noviembre de 2021 (Ref. <a href="/buscar/doc.php?id=BOE-A-2021-19609">BOE-A-2021-19609</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1631/2009, de 30 de octubre (Ref. <a href="/buscar/doc.php?id=BOE-A-2009-19148">BOE-A-2009-19148</a>).</li>
+  <li>CITA Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Contabilidad</li>
+  <li>Currículo</li>
+  <li>Empresas</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Títulos académicos y profesionales</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>
