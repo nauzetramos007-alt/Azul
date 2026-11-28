@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2013-959 Orden ECD/77/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Obras de Interior, Decoración y Rehabilitación." />
+    <title>BOE-A-2013-959 Orden ECD/77/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Obras de Interior, Decoración y Rehabilitación.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2013-959"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2013-959" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#date_document" content="2013-01-23" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#number" content="ecd77" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2277"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5181"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2013-959" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2013-01-23" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#number" content="ecd77" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2277"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5181"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden ECD/77/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Obras de Interior, Decoración y Rehabilitación." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2013-01-31" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd77/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2013-959" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2013-959" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2013-959" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2013-959" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2013-959" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2013-959" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2013-959" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2013-959</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2013-958"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2013-960"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2013-959</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden ECD/77/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Obras de Interior, Decoración y Rehabilitación.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 27, de 31 de enero de 2013, páginas 7480 a 7515 (36 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Cultura y Deporte</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2013-959</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2013/01/23/ecd77" title="Permalink ELI">https://www.boe.es/eli/es/o/2013/01/23/ecd77</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2013/01/31/pdfs/BOE-A-2013-959.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2013-959" href="/diario_boe/epub.php?id=BOE-A-2013-959">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2013-959">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1689/2011, de 18 de noviembre, establece el título de Técnico en Obras de Interior, Decoración y Rehabilitación y sus enseñanzas mínimas, de conformidad con el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, y define en el artículo 9 la estructura de los títulos de formación profesional y de los cursos de especialización, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 1689/2011, de 18 de noviembre, en su Disposición derogatoria única, deroga el Real Decreto 141/1994, de 4 de febrero, por el que se establece el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Acabados de Construcción, establecido al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 1689/2011, de 18 de noviembre, ha fijado el perfil profesional del título de Técnico en Obras de Interior, Decoración y Rehabilitación, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, Cultura y Deporte, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico en Obras de Interior, Decoración y Rehabilitación, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico en Obras de Interior, Decoración y Rehabilitación.</p>
+        <p class="parrafo">En el proceso de elaboración de esta orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo_2">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta orden tiene por objeto determinar el currículo del ciclo formativo de grado medio correspondiente al título de Técnico en Obras de Interior, Decoración y Rehabilitación establecido en el Real Decreto 1689/2011, de 18 de noviembre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico en Obras de Interior, Decoración y Rehabilitación, establecido en el Real Decreto 1689/2011, de 18 de noviembre, queda determinado en los términos fijados en esta orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico en Obras de Interior, Decoración y Rehabilitación, referido en el apartado anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico en Obras de Interior, Decoración y Rehabilitación, referido en el apartado 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2.000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, señalados como tales en el anexo II.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 48.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional, para permitir el desarrollo de las actividades de enseñanza, son los establecidos en el anexo III de esta orden y deberán cumplir lo establecido en el artículo 11 del Real Decreto 1689/2011, de 18 de noviembre, así como la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, prevención de riesgos laborales y seguridad y salud en el puesto de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los anexos III A y III B del Real Decreto 1689/2011, de 18 de noviembre, por el que se establece el título de Técnico en Obras de Interior, Decoración y Rehabilitación.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12. 6 del Real Decreto 1689/2011, de 18 de noviembre, por el que se establece el título de Técnico en Obras de Interior, Decoración y Rehabilitación, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 1689/2011, de 18 de noviembre, citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">• Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">• Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">• Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">• En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 7. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 8. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación, Cultura y Deporte desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 9. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 10. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 11. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo I del título IV del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas para cumplir lo dispuesto en el artículo 41 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación, Cultura y Deporte podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2014-2015 se implantará el primer curso del ciclo formativo al que hace referencia el artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al título de Técnico en Acabados de Construcción.</p>
+        <p class="parrafo">2. En el curso 2015-2016 se implantará el segundo curso del ciclo formativo al que hace referencia el artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes al título de Técnico en Acabados de Construcción.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2013-2014, cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico en Acabados de Construcción, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso del mencionado título, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2016-2017, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 14 del Real Decreto 1689/2011, de 18 de noviembre, por el que se establece el título de Técnico en Obras de Interior, Decoración y Rehabilitación, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2013-2014, no cumpla las condiciones requeridas para cursar el segundo curso del título de Técnico en Acabados de Construcción, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 14 del Real Decreto 1689/2011, de 18 de noviembre, por el que se establece el título de Técnico en Obras de Interior, Decoración y Rehabilitación, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2014-2015, no cumpla las condiciones requeridas para obtener el título de Técnico en Acabados de Construcción, amparado por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de Formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 14 del Real Decreto 1689/2011, de 18 de noviembre, por el que se establece el título de Técnico en Obras de Interior, Decoración y Rehabilitación, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 23 de enero de 2013.–El Ministro de Educación, Cultura y Deporte, José Ignacio Wert Ortega.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos profesionales</h5>
+        <h5 class="articulo">1. Módulo Profesional: Construcción.</h5>
+        <p class="parrafo">Código: 0995</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de las principales tipologías de obras de construcción:</p>
+        <p class="parrafo_2">Tipologías de obras de edificación residencial. Edificaciones aisladas, agrupaciones adosadas y superpuestas en altura.</p>
+        <p class="parrafo">Tipologías de obras de edificación no residencial. Equipamientos, industriales, comerciales y de servicios.</p>
+        <p class="parrafo">Tipologías de obra civil. Obras de urbanización, obras lineales (carreteras, ferrocarriles, tendidos), obras singulares (puertos, viaductos, depósitos, depuradoras, producción de energía eléctrica).</p>
+        <p class="parrafo">Características constructivas según situación y entorno. Latitud, clima y orografía, entorno urbano y rural. Accesibilidad.</p>
+        <p class="parrafo">Procesos constructivos de obras de edificación y obra civil.</p>
+        <p class="parrafo">Formas de promoción de obras de construcción. Promoción pública y privada.</p>
+        <p class="parrafo_2">b) Documentación de proyectos de construcción:</p>
+        <p class="parrafo_2">Memorias y anejos. Contenido, tipos y documentación asociada.</p>
+        <p class="parrafo">Pliegos de condiciones. Técnicas, facultativas, económicas y legales.</p>
+        <p class="parrafo">Planos de proyecto.</p>
+        <p class="parrafo">Presupuesto. Estado de mediciones. Cuadros de precios. Precios descompuestos. Presupuestos parciales. Presupuesto de ejecución material.</p>
+        <p class="parrafo_2">c) Caracterización de los agentes que intervienen en las obras de construcción:</p>
+        <p class="parrafo_2">Promotor. Atribuciones, responsabilidades, derechos y obligaciones.</p>
+        <p class="parrafo">Constructor. Atribuciones, responsabilidades, derechos y obligaciones.</p>
+        <p class="parrafo">Proyectista.</p>
+        <p class="parrafo">Dirección facultativa. Director de obra. Director de ejecución de obra. Atribuciones, responsabilidades, derechos y obligaciones.</p>
+        <p class="parrafo">Coordinador de seguridad y salud.</p>
+        <p class="parrafo">Oficinas técnicas de supervisión, seguimiento y control.</p>
+        <p class="parrafo">Sistemas de promoción pública y privada.</p>
+        <p class="parrafo">Sistemas de contratación y adjudicación de obras. Empresas constructoras, subcontratas. UTE.</p>
+        <p class="parrafo">Organismos y administraciones competentes en obras de construcción. Trámites y permisos.</p>
+        <p class="parrafo_2">d) Identificación de profesionales y oficios que ejecutan los trabajos de edificación:</p>
+        <p class="parrafo_2">Obras de cimentación superficiales y profundas. Excavaciones. Sistemas y procedimientos constructivos. Maquinaria y equipos. Ocupaciones y especialidades.</p>
+        <p class="parrafo">Obras de hormigón. In situ y prefabricados pesados. Elementos y procedimientos constructivos y de montaje. Equipos y medios auxiliares. Ocupaciones y especialidades.</p>
+        <p class="parrafo">Obras de albañilería. Tipos, elementos y procedimientos constructivos. Herramientas, equipos y medios auxiliares. Ocupaciones, oficios y especialidades.</p>
+        <p class="parrafo">Montaje de prefabricados ligeros. Muros cortina y fachadas ventiladas. Techos y divisiones interiores. Soluciones constructivas y de montaje. Equipos, medios auxiliares y andamios. Ocupaciones, oficios y especialidades.</p>
+        <p class="parrafo">Acabados interiores y exteriores. Solados y pavimentos por piezas o continuos. Revestimientos verticales por piezas o continuos. Acabados superficiales. Técnicas y procedimientos constructivos. Herramientas, equipos y medios auxiliares. Ocupaciones, oficios y especialidades.</p>
+        <p class="parrafo_2">e) Identificación de profesionales y oficios que ejecutan los trabajos de obra civil:</p>
+        <p class="parrafo_2">Obras de tierra. Desmontes, terraplenados, explanaciones y excavaciones. Procedimientos constructivos. Maquinaria y equipos. Ocupaciones y especialidades.</p>
+        <p class="parrafo">Obras de fábrica. Tipologías. Elementos y soluciones constructivas de cimentaciones, estribos, pilas y tableros. Procedimientos constructivos in situ y mediante uso de elementos prefabricados. Materiales, maquinaria y equipos. Ocupaciones y especialidades.</p>
+        <p class="parrafo">Obras de drenaje transversales y longitudinales. Tipos, elementos y soluciones constructivas. Ocupaciones.</p>
+        <p class="parrafo">Construcción de firmes asfálticos y de hormigón. Maquinaria y equipos. Ocupaciones.</p>
+        <p class="parrafo">Obras de urbanización. Construcción de viales, calzadas y aceras. Servicios urbanos. Elementos y soluciones constructivas. Materiales, maquinaria y equipos. Ocupaciones.</p>
+        <p class="parrafo_2">f) Identificación de los principales materiales empleados en construcción:</p>
+        <p class="parrafo_2">Materiales de construcción. Características, aplicaciones y propiedades.</p>
+        <p class="parrafo">Materiales pétreos naturales. Rocas y granulares. Clasificación, características, procedencia y aplicaciones.</p>
+        <p class="parrafo">Aglomerantes aéreos, hidráulicos e hidrocarbonados. Características y aplicaciones.</p>
+        <p class="parrafo">Aglomerados. Morteros, hormigones y asfálticos. Aplicaciones. Componentes. Dosificación. Fabricación y transporte.</p>
+        <p class="parrafo">Acero. Perfiles laminados, barras y cables para armaduras.</p>
+        <p class="parrafo">Aluminio. Perfiles, características y aplicaciones.</p>
+        <p class="parrafo">Aleaciones. Tipos y aplicaciones.</p>
+        <p class="parrafo">Cerámicos. Fabricación. Elementos, denominación, dimensiones y aplicaciones.</p>
+        <p class="parrafo">Madera. Tipos, procedencia, propiedades y aplicaciones.</p>
+        <p class="parrafo">Bituminosos. Tipos, propiedades y aplicaciones.</p>
+        <p class="parrafo">Aislantes. Aislamiento acústico y térmico. Materiales empleados. Características, formas de uso y aplicaciones.</p>
+        <p class="parrafo">Plásticos. Tipos, propiedades y aplicaciones.</p>
+        <p class="parrafo">Vidrio. Tipos, características y aplicaciones.</p>
+        <h5 class="articulo">2. Módulo Profesional: Interpretación de planos de construcción.</h5>
+        <p class="parrafo">Código: 0996</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Representación de elementos constructivos:</p>
+        <p class="parrafo_2">Normas generales en la elaboración de croquis. Útiles. Soportes.</p>
+        <p class="parrafo">Técnicas y proceso de elaboración de croquis.</p>
+        <p class="parrafo">Proporciones.</p>
+        <p class="parrafo">Rotulación. Normalizada y libre.</p>
+        <p class="parrafo">Representaciones de vistas. Selección de vistas. Cortes y secciones. Rayados. Elección del plano de corte. Roturas.</p>
+        <p class="parrafo">Perspectiva axonométrica. Dibujo isométrico. Representación en corte.</p>
+        <p class="parrafo">Perspectiva caballera. Líneas de fuga, inclinación y dirección.</p>
+        <p class="parrafo">Representación de elementos arquitectónicos.</p>
+        <p class="parrafo">Muros y paredes.</p>
+        <p class="parrafo">Puertas y ventanas.</p>
+        <p class="parrafo">Escaleras y rampas.</p>
+        <p class="parrafo">Cubiertas y azoteas.</p>
+        <p class="parrafo">El suelo y su estructura.</p>
+        <p class="parrafo">Detalles de elementos constructivos.</p>
+        <p class="parrafo">Sección constructiva.</p>
+        <p class="parrafo_2">b) Representación de espacios construidos:</p>
+        <p class="parrafo_2">Normalización de elementos constructivos. Simbología.</p>
+        <p class="parrafo">Representación de elementos arquitectónicos, plantas, alzados y secciones.</p>
+        <p class="parrafo">Criterios de representación.</p>
+        <p class="parrafo">Elementos particulares de la representación arquitectónica.</p>
+        <p class="parrafo">Acotación. Elementos de cotas. Tipos de cota. Sistemas de acotación. Técnicas de acotado.</p>
+        <p class="parrafo">Toma de medidas de espacios interiores y exteriores.</p>
+        <p class="parrafo">Instrumentos de medición. Cinta métrica. Flexómetro. Distanciómetro láser.</p>
+        <p class="parrafo_2">c) Identificación de elementos constructivos de cimentación y estructuras:</p>
+        <p class="parrafo_2">Documentación gráfica de un proyecto.</p>
+        <p class="parrafo">Criterios de representación y simbología.</p>
+        <p class="parrafo">Planos arquitectónicos.</p>
+        <p class="parrafo">Plantas de replanteo, cimentación y saneamiento.</p>
+        <p class="parrafo">Cuadro de pilares.</p>
+        <p class="parrafo">Plantas de estructuras. Cuadros de características.</p>
+        <p class="parrafo">Planos de dimensionamiento de vigas y pórticos.</p>
+        <p class="parrafo">Estructura de escalera.</p>
+        <p class="parrafo">Detalles de estructura. Forjados. Pilares. Encuentros.</p>
+        <p class="parrafo">Concepto de escala, proporcionalidad, razón o proporción.</p>
+        <p class="parrafo">Cálculo de una escala. Escalas normalizadas. Escalas más utilizadas:</p>
+        <p class="sangrado_2">Escala numérica y escala gráfica.</p>
+        <p class="sangrado">Útiles adecuados para el trabajo con escalas.</p>
+        <p class="sangrado">Conversión de escalas.</p>
+        <p class="sangrado">Acotación de planos.</p>
+        <p class="parrafo_2">d) Identificación de elementos constructivos de la envolvente y distribución de edificios:</p>
+        <p class="parrafo_2">Tipos de planos de edificación. Criterios de representación y simbología.</p>
+        <p class="parrafo">Formatos de papel. Uso y aplicación.</p>
+        <p class="parrafo">Dibujo arquitectónico. Tipos de línea. Rótulos. Disposición de vistas y cortes.</p>
+        <p class="parrafo">Planos arquitectónicos.</p>
+        <p class="parrafo">Simbología de las plantas.</p>
+        <p class="parrafo">Criterios de representación de carpinterías, huecos de forjado, comunicaciones verticales, accesibilidad, solados y acabados.</p>
+        <p class="parrafo">Simbología de los alzados y secciones.</p>
+        <p class="parrafo">Plantas de albañilería. Plantas de acabados.</p>
+        <p class="parrafo">Plantas de mobiliario. Memorias de carpintería.</p>
+        <p class="parrafo">Plantas de cubierta. Detalles.</p>
+        <p class="parrafo">Sección transversal y longitudinal.</p>
+        <p class="parrafo">Alzados.</p>
+        <p class="parrafo">Planos de detalle. Detalle de sección constructiva.</p>
+        <p class="parrafo_2">e) Identificación de elementos constructivos de terrenos, viales y obras de urbanización:</p>
+        <p class="parrafo_2">Tipos de planos de obra civil. Criterios de representación y simbología.</p>
+        <p class="parrafo">Simbología de las plantas.</p>
+        <p class="parrafo">Planos acotados. Planimetría y altimetría. Procedimientos de representación.</p>
+        <p class="parrafo">Planos de obra civil.</p>
+        <p class="parrafo">Situación y emplazamiento.</p>
+        <p class="parrafo">Plano topográfico.</p>
+        <p class="parrafo">Plano de trazado. Zonificación y parcelación.</p>
+        <p class="parrafo">Perfiles longitudinales y transversales. Interpretación de los datos de la guitarra.</p>
+        <p class="parrafo">Detalles. Secciones tipo.</p>
+        <p class="parrafo_2">f) Identificación de elementos de las instalaciones y servicios con los trabajos de albañilería y hormigón:</p>
+        <p class="parrafo_2">La documentación gráfica de un proyecto.</p>
+        <p class="parrafo">Tipos de proyectos.</p>
+        <p class="parrafo">Tipos de planos de instalaciones y servicios. Criterios de representación y simbología.</p>
+        <p class="parrafo">Instalaciones:</p>
+        <p class="sangrado_2">Fontanería y saneamiento.</p>
+        <p class="sangrado">Electricidad.</p>
+        <p class="sangrado">Telecomunicaciones.</p>
+        <p class="sangrado">Ventilación y aire acondicionado.</p>
+        <p class="sangrado">Gas y calefacción.</p>
+        <p class="sangrado">Detección y extinción de incendios.</p>
+        <p class="sangrado">Planos de seguridad. Detalles.</p>
+        <p class="sangrado">Esquemas de instalaciones.</p>
+        <p class="sangrado">Detalles de instalaciones.</p>
+        <p class="sangrado_2">Servicios:</p>
+        <p class="sangrado_2">Alcantarillado.</p>
+        <p class="sangrado">Abastecimientos de aguas.</p>
+        <p class="sangrado">Energía eléctrica.</p>
+        <p class="sangrado">Alumbrado público.</p>
+        <p class="sangrado">Telecomunicaciones.</p>
+        <p class="parrafo_2">g) Obtención de información en planos de construcción:</p>
+        <p class="parrafo_2">Diseño asistido por ordenador:</p>
+        <p class="sangrado_2">Interfaz de usuario. Inicio, organización y guardado. Elección del proceso de trabajo. Edición. Consulta. Anotación de dibujos. Escala. Trazado y publicación de dibujos. Datos compartidos entre dibujos y aplicaciones. Trabajo con otros usuarios y organizaciones. Periféricos.</p>
+        <p class="parrafo_2">Sistemas de unidades de medida. Tipos y aplicaciones.</p>
+        <p class="parrafo">Mediciones lineales y de superficie sencillas.</p>
+        <p class="parrafo">Cálculo de áreas planas.</p>
+        <p class="parrafo">Capacidades y superficies de revolución.</p>
+        <p class="parrafo">Cálculo de volúmenes.</p>
+        <p class="parrafo">Toma de datos y otras mediciones.</p>
+        <h5 class="articulo">3. Módulo Profesional: Solados, alicatados y chapados.</h5>
+        <p class="parrafo">Código: 1003</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de la ejecución de los trabajos de solados, alicatados y chapados:</p>
+        <p class="parrafo_2">Análisis del proyecto. Fases de obra. Documentación gráfica. Locales que hay que revestir. Superficies. Mediciones. Elección del sistema de ejecución. Presupuestos.</p>
+        <p class="parrafo">Estado de los soportes. Tratamientos previos y tratamientos auxiliares del soporte y elementos asociados. Selección de personal. Selección de materiales. Útiles y herramientas. Equipos manuales y mecánicos. Medios auxiliares. Útiles y medios de replanteo.</p>
+        <p class="parrafo">Pedido, recepción y acopio de recursos. Comprobación, producción, seguridad, manejo y mantenimiento de equipos.</p>
+        <p class="parrafo">Secuencia de trabajo. Fases de los trabajos de revestimiento. Preparación del soporte, aplicación/colocación del material, realización de labores complementarias y repaso. Coordinación con tajos y oficios relacionados. Interferencias entre actividades. Acondicionamiento de los tajos. Planificación a corto plazo del tajo y seguimiento del plan de obra. Desviaciones de los trabajos. Rendimientos de los recursos.</p>
+        <p class="parrafo">Cumplimentación de partes de producción, incidencia, suministro, entrega y otros.</p>
+        <p class="parrafo">Procesos, condiciones de elaboración y preparación de materiales de unión, recrecido, tratamiento, revestimiento y rejuntado. Identificación y control de componentes. Dosificación en peso y volumen. Correcciones de dosificación. Amasado con medios manuales y mecánicos. Propiedades.</p>
+        <p class="parrafo">Factores de innovación tecnológica y organizativa. Materiales, técnicas y equipos innovadores de reciente implantación. Sistemas innovadores en el contexto de la edificación sostenible.</p>
+        <p class="parrafo_2">b) Replanteo de colocación de piezas:</p>
+        <p class="parrafo_2">Planos para solados, alicatados y chapados. Planos y croquis relacionados y planos de instalaciones y equipamientos.</p>
+        <p class="parrafo">Modularidad y combinabilidad de solados alicatados y chapados.</p>
+        <p class="parrafo">Selección de aparejos. Tendencias actuales en Interiorismo y Decoración. Influencia de las tolerancias dimensionales de las piezas. Condiciones apropiadas del soporte. Optimización de material.</p>
+        <p class="parrafo">Tratamiento de encuentros y cambios de plano. Piezas especiales. Criterios de posición de los cortes. Ingleteado. Tratamiento de arranques. Cambios de plano. Planeidad.</p>
+        <p class="parrafo">Tratamiento de equipamientos e instalaciones. Taladrado. Tratamiento de registros. Ubicación de perforaciones en piezas.</p>
+        <p class="parrafo">Preparación de útiles y medios de replanteo.</p>
+        <p class="parrafo">Establecimiento de superficie-ejemplo. Posición piezas enteras, piezas partidas y piezas maestras de replanteo.</p>
+        <p class="parrafo">Ejecución del replanteo. Ejecución de maestras. Posición, alineación, nivelación y planeidad.</p>
+        <p class="parrafo_2">c) Realización de solados, alicatados y chapados:</p>
+        <p class="parrafo_2">Consideración de las condiciones ambientales de ejecución.</p>
+        <p class="parrafo">Colocación de capa de desolidarización en solados en capa gruesa. Control de la humedad y granulometría de áridos u otros materiales.</p>
+        <p class="parrafo">Colocación de solados en capa gruesa al tendido y a punta paleta. Colocación de reglas y tientos. Preparación y ejecución del puente de unión. Colocación de las piezas. Sentido de avance. Juntas propias. Colocación de rodapié. Limpieza.</p>
+        <p class="parrafo">Colocación de piezas de solados en capa media y fina. Sentido de avance. Comprobación de la capacidad humectante. Juntas propias. Colocación, en su caso, de rodapié. Limpieza.</p>
+        <p class="parrafo">Procesos, condiciones y ejecución de solados de escaleras, de calefacción radiante eléctrica y con estanquidad y resistencia química.</p>
+        <p class="parrafo">Procesos, condiciones y ejecución de alicatados. Comprobaciones y tratamientos previos del soporte y elementos asociados en la ejecución de alicatados. Soportes prefabricados.</p>
+        <p class="parrafo">Colocación de alicatados. Colocación de reglas y tientos. Colocación de piezas. Sentido de avance. Juntas propias. Limpieza.</p>
+        <p class="parrafo">Comprobaciones y tratamientos previos del soporte y elementos asociados en la ejecución de chapados.</p>
+        <p class="parrafo">Comprobación de anclajes. Comprobación de piezas. Ejecución de anclajes. Colocación de reglas y tientos. Perforación del soporte. Colocación de piezas. Sentido de avance. Juntas propias. Limpieza.</p>
+        <p class="parrafo">Calidad final. Planeidad, niveles, alineación y homogeneidad de juntas. Limpieza.</p>
+        <p class="parrafo">Defectos de aplicación: causas y efectos.</p>
+        <p class="parrafo">Mantenimiento de equipos de trabajo, herramientas y medios auxiliares.</p>
+        <p class="parrafo_2">d) Realización de los trabajos de acabado de solados, alicatados y chapados:</p>
+        <p class="parrafo_2">Limpieza de la superficie y de las juntas.</p>
+        <p class="parrafo">Consideración de las condiciones ambientales de ejecución.</p>
+        <p class="parrafo">Elección del método y la secuencia de trabajo en las operaciones de rejuntado, limpieza final y, en su caso, protección del revestimiento.</p>
+        <p class="parrafo">Relleno de juntas. Sellado y rematado de juntas. Estanqueidad.</p>
+        <p class="parrafo">Rejuntado de mosaico premontado y de solados con especiales requisitos de resistencia y estanquidad químicas.</p>
+        <p class="parrafo">Tratamientos de las superficies.</p>
+        <p class="parrafo">Recogida de materiales, útiles, herramientas y medios auxiliares. Material sobrante y servible. Usos posteriores.</p>
+        <p class="parrafo">Limpieza de la superficie terminada de forma manual y mecánica. Limpieza de recursos. Útiles, herramientas y medios auxiliares. Condiciones de uso posterior.</p>
+        <p class="parrafo">Desmontaje de los medios auxiliares y limpieza.</p>
+        <p class="parrafo">Limpieza de los locales o espacios revestidos.</p>
+        <p class="parrafo_2">e) Prevención de riesgos laborales y protección ambiental en los procesos de ejecución de solados, alicatados y chapados:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de solados, alicatados y chapados.</p>
+        <p class="parrafo">Factores físicos del entorno del trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno del trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las máquinas relacionadas con los trabajos de solados, alicatados y chapados.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental. Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <h5 class="articulo">4. Módulo Profesional: Revestimientos continuos.</h5>
+        <p class="parrafo">Código: 1194</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de los tajos para la ejecución de revestimientos continuos:</p>
+        <p class="parrafo_2">Documentación de proyecto relacionada con los trabajos de revestimiento continuo. Plantas de acabados, presupuesto, plan de obra, plan de calidad, plan de seguridad.</p>
+        <p class="parrafo">Documentación técnica e instrucciones del fabricante (fichas técnicas). Marcas homologadas.</p>
+        <p class="parrafo">Útiles, herramientas, equipos y medios auxiliares asociados a los trabajos de revestimiento continuo. Tipos, características, uso, aplicaciones, selección, manejo y mantenimiento.</p>
+        <p class="parrafo">Planificación a corto plazo y seguimiento del plan de obra. Determinación de la obra que hay que ejecutar y recursos necesarios. Acopio del material. Pedido, recepción y acopio. Cálculo de acopios.</p>
+        <p class="parrafo">Ordenación de trabajos y distribución de operarios, materiales y equipos. Acondicionamiento de la zona de trabajo. Delimitación, señalización, montaje y desmontaje de medios auxiliares. Ubicación de acopios.</p>
+        <p class="parrafo">Fases y condiciones de ejecución de los trabajos de revestimiento continuo. Control de calidad. Planeidad de acabados.</p>
+        <p class="parrafo">Secuenciación de los trabajos. Coordinación con tajos y oficios relacionados. Interferencias con actividades simultáneas y/o sucesivas. Revestimientos continuos conglomerados. Tipos de revestimientos. Revestimientos continuos, discontinuos, en láminas, pinturas. Funciones. Revestimientos sintéticos, revestimientos monocapa y bicapa. Propiedades. Tipos de soportes adecuados. Propiedades y aplicaciones.</p>
+        <p class="parrafo">Relaciones de las operaciones de revestimiento con otros elementos y tajos de obra. Condiciones previas del soporte.</p>
+        <p class="parrafo">Operaciones de mantenimiento de fin de jornada.</p>
+        <p class="parrafo">Medición de la obra ejecutada y valoración. Cumplimentación de partes de producción, incidencias, suministros y entrega.</p>
+        <p class="parrafo">Factores de innovación tecnológica y organizativa: materiales, técnicas y equipos innovadores de reciente implantación. Sistemas innovadores en el contexto de la edificación sostenible.</p>
+        <p class="parrafo_2">b) Realización de enfoscados y guarnecidos a buena vista:</p>
+        <p class="parrafo_2">Procesos y condiciones de ejecución de enfoscados y guarnecidos a buena vista.</p>
+        <p class="parrafo">Condiciones ambientales para la puesta en obra de revestimientos continuos conglomerados.</p>
+        <p class="parrafo">Procesos y condiciones de manipulación y tratamiento de residuos.</p>
+        <p class="parrafo">Defectos de ejecución habituales: causas y efectos.</p>
+        <p class="parrafo">Equipos para ejecución de enfoscados y guarnecidos.</p>
+        <p class="parrafo">Factores de innovación tecnológica.</p>
+        <p class="parrafo_2">c) Ejecución de revocos, enlucidos y revestimientos maestreados:</p>
+        <p class="parrafo_2">Revestimientos continuos conglomerados de acabado final. Tipos. Soportes. Campos de aplicación. Equipos y máquinas.</p>
+        <p class="parrafo">Condiciones del soporte. Materiales. Juntas. Comprobaciones y tratamientos previos del soporte.</p>
+        <p class="parrafo">Preparación de pastas. Rendimiento. Número de capas. Continuidad entre jornadas.</p>
+        <p class="parrafo">Dosificación de morteros para revestimientos. Tipos de morteros. Condiciones de mezclas. Tipos y condiciones de áridos.</p>
+        <p class="parrafo">Condiciones ambientales durante la aplicación y endurecido.</p>
+        <p class="parrafo">Calidad final de los revestimientos. Defectos de aplicación. Causas y efectos.</p>
+        <p class="parrafo">Ejecución de enlucidos. Enlucidos de yeso fino.</p>
+        <p class="parrafo">Ejecución de revocos con morteros mixtos y de cal.</p>
+        <p class="parrafo">Realización de acabados texturados y en relieve.</p>
+        <p class="parrafo">Ejecución de acabados esgrafiados en revocos de cal. Plantillas. Marcado. Motivos.</p>
+        <p class="parrafo">Aplicación de morteros monocapa. Fijación de junquillos. Acabados proyectados. Acabados raspados.</p>
+        <p class="parrafo">Imitación de sillería en esquina, recercados, molduras y otros.</p>
+        <p class="parrafo">Aplicación de sellados en fachadas de edificación. Función. Materiales de sellado. Profundidad. Tratamiento de labios. Calidad final del sellado. Defectos de aplicación. Causas y efectos.</p>
+        <p class="parrafo_2">d) Revestimientos mediante pastas y morteros especiales de aislamiento, impermeabilización y reparación:</p>
+        <p class="parrafo_2">Aislamiento térmico y acústico: materiales y sistemas. Puentes térmicos. Aislamiento térmico y acústico en edificación. Corrección acústica.</p>
+        <p class="parrafo">Protección pasiva contra el fuego. Elementos constructivos que se desean proteger. Compartimentación en sectores. Materiales y sistemas de protección pasiva.</p>
+        <p class="parrafo">Acción del agua sobre las edificaciones y otras construcciones. Tipos de humedades y efectos del agua. Impermeabilización: materiales y sistemas. Soluciones estancas y soluciones transpirables o porosas.</p>
+        <p class="parrafo">Patologías del hormigón armado. Tratamientos protectores y de reparación. Refuerzo de estructuras de hormigón armado. Operaciones de recrecido y refuerzo. Dosificación y comprobación de pastas y morteros para aislamiento, impermeabilización y refuerzo. Componentes. Tipos. Campos de aplicación. Etiquetado y marcado CE. Elementos y materiales de soporte: comprobaciones y tratamientos previos. Puntos singulares.</p>
+        <p class="parrafo">Organización del tajo: tajos previos y posteriores, coordinación entre tajos.</p>
+        <p class="parrafo">Calidad final. Nivel, espesor, planeidad, aplomado y textura. Defectos de aplicación. Causas y efectos.</p>
+        <p class="parrafo">Equipos para aplicación de pastas y morteros de aislamiento, impermeabilización o refuerzo. Tipos y funciones. Selección, comprobación y manejo. Medios de protección individual y colectiva. Medios auxiliares. Máquinas de proyección de pastas y morteros.</p>
+        <p class="parrafo">Sellados de penetraciones en impermeabilización: función, materiales y sistemas. Campos de aplicación.</p>
+        <p class="parrafo">Operaciones de reparación. Picado de elementos disgregados. Saneado y pasivación de armaduras. Suplementado o sustitución de armaduras.</p>
+        <p class="parrafo">Operaciones de recrecido. Preparación del soporte. Perforación de la estructura y anclaje de armaduras.</p>
+        <p class="parrafo">Operaciones de refuerzo. Preparación del soporte, aplicación de adhesivo al soporte y fijación de la armadura complementaria.</p>
+        <p class="parrafo">Aplicación de puentes de unión entre hormigón y mortero de relleno, relleno por colada o por capas, tratamientos de acabado superficial y protección.</p>
+        <p class="parrafo_2">e) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de revestimiento continuo.</p>
+        <p class="parrafo">Factores físicos del entorno del trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno del trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las herramientas y maquinas para la realización de revestimiento continuo.</p>
+        <p class="parrafo">Equipos de protección individual. Medios de protección colectiva.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental. Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <h5 class="articulo">5. Módulo Profesional: Particiones prefabricadas.</h5>
+        <p class="parrafo">Código: 1195</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de los trabajos de particiones prefabricadas:</p>
+        <p class="parrafo_2">Sistemas de particiones prefabricadas en el mercado. Marcas homologadas. Análisis de la documentación técnica del fabricante. Fichas técnicas. Instrucciones y condiciones de montaje y otros.</p>
+        <p class="parrafo">Análisis del proyecto técnico de particiones prefabricadas. Planos, memorias, mediciones, detalles constructivos.</p>
+        <p class="parrafo">Útiles, herramientas, equipos y medios auxiliares asociados a los tajos de particiones prefabricadas. Tipos, características, uso, aplicaciones, selección, manejo y mantenimiento.</p>
+        <p class="parrafo">Planificación a corto plazo de los trabajos y seguimiento del plan de obra.</p>
+        <p class="parrafo">Determinación de la cantidad de obra que hay que ejecutar y los recursos necesarios.</p>
+        <p class="parrafo">Acopio del material. Pedido, recepción y acopio. Cálculo de acopios.</p>
+        <p class="parrafo">Ordenación de los trabajos y distribución de trabajadores, materiales y equipos.</p>
+        <p class="parrafo">Acondicionamiento de la zona de trabajo. Delimitación, señalización, montaje desmontaje de medios auxiliares y acopios.</p>
+        <p class="parrafo">Fases y condiciones de ejecución de los trabajos de particiones prefabricadas.</p>
+        <p class="parrafo">Control de calidad. Muestras ensayos, comprobaciones y partes de control.</p>
+        <p class="parrafo">Secuenciación de los trabajos. Coordinación con tajos y oficios relacionados. Interferencias con actividades simultáneas y/o sucesivas.</p>
+        <p class="parrafo">Operaciones de mantenimiento al final de la jornada.</p>
+        <p class="parrafo">Medición y valoración de la obra ejecutada. Cumplimentación de partes de producción, incidencias, suministro y entrega.</p>
+        <p class="parrafo">Factores de innovación tecnológica y organizativa: materiales, técnicas y equipos innovadores de reciente implantación. Sistemas innovadores en el contexto de la edificación sostenible.</p>
+        <p class="parrafo_2">b) Replanteo de particiones prefabricadas:</p>
+        <p class="parrafo_2">Ejercicios sencillos de trazado en geometría plana. Paralelismo, perpendicularidad, ángulos, triángulos, bisectriz, mediatriz. Intersección de planos.</p>
+        <p class="parrafo">Interpretación de la documentación técnica para el replanteo.</p>
+        <p class="parrafo">Útiles de trabajo: cintas de medir, flexómetros, tijeras, niveles y destornillador manual y eléctrico.</p>
+        <p class="parrafo">Identificación de puntos singulares.</p>
+        <p class="parrafo">Procedimientos de replanteo por métodos manuales.</p>
+        <p class="parrafo">Replanteo de tabiques y trasdosados.</p>
+        <p class="parrafo">Replanteo de formatos curvos, trampillas y pilares.</p>
+        <p class="parrafo">Replanteo de puntos y alineaciones. Trazado in situ de perpendiculares, paralelas y bisectrices.</p>
+        <p class="parrafo">Útiles y elementos de señalización: plomadas, clavos, varillas, marcas y miras, entre otros.</p>
+        <p class="parrafo_2">c) Montaje de estructuras de soporte y sistemas de unión:</p>
+        <p class="parrafo_2">Materiales soporte de las placas de yeso laminado.</p>
+        <p class="parrafo">Canales soporte: formas y medidas.</p>
+        <p class="parrafo">Montantes soportes: formas y medidas.</p>
+        <p class="parrafo">Condiciones de fijación de canales y montantes.</p>
+        <p class="parrafo">Estructuras soporte de madera.</p>
+        <p class="parrafo">Herramientas de corte de estructuras soporte.</p>
+        <p class="parrafo">Tornillería de unión para placa-metal, metal-metal y placa madera.</p>
+        <p class="parrafo">Corte de perfiles.</p>
+        <p class="parrafo">Colocación de los canales, sistema de fijación, distancia entre tornillos, separación entre canales en esquinas y zonas de pasos.</p>
+        <p class="parrafo">Colocación de montantes, replanteo, distancia entre montantes y modulación. Colocación de refuerzos.</p>
+        <p class="parrafo">Montantes fijos: esquinas, arranques, cruces y remates.</p>
+        <p class="parrafo">Particiones de gran altura. Arriostramiento de montantes. Suplemento de canales: contrapeado de juntas horizontales.</p>
+        <p class="parrafo">Refuerzos estructurales en puntos singulares.</p>
+        <p class="parrafo_2">d) Colocación de placas prefabricadas:</p>
+        <p class="parrafo_2">Placas de yeso. Formación. Componentes. Cara. Borde. Dimensiones normalizadas.</p>
+        <p class="parrafo">Tipos de borde de las placas. Borde cuadrado, biselado, afinado, semi-redondo, semi-redondo afinado y redondo.</p>
+        <p class="parrafo">Características de las placas. Peso, estabilidad, resistencia y flexibilidad. Conductividad térmica y aislamiento acústico. Reacción ante el fuego. Higroscopia de las capas.</p>
+        <p class="parrafo">Cajas y mecanismos que se deben colocar sobre los tabiques, medidas comerciales.</p>
+        <p class="parrafo">Corte, perforación y curvado de placas.</p>
+        <p class="parrafo">Tipos de placa de yeso laminado: división de las placas atendiendo a su función, tipo STD, H, MO, AD, BV, estándar, con tratamiento hidrófugo, con aislamiento acústico, térmico e incombustible, entre otras.</p>
+        <p class="parrafo">Condiciones de fijación de las placas de las PYL.</p>
+        <p class="parrafo">Colocación de las placas. Sistemas sencillos y múltiples. Uniones a suelo y techo.</p>
+        <p class="parrafo">Tratamiento de puntos singulares: esquinas, rincones y huecos.</p>
+        <p class="parrafo">Reparación de superficies.</p>
+        <p class="parrafo">Calidad final. Comprobación de nivel, planeidad, aplomado y anchura entre placas.</p>
+        <p class="parrafo">Colocación de los tornillos, en diferentes situaciones de tabiques sencillos o placas dobles. Distancia entre ellos.</p>
+        <p class="parrafo">Fijación de las placas a la estructura soporte. Distancia entre tornillos.</p>
+        <p class="parrafo">Tipos de tabiques: sencillos, múltiples, dobles y especiales.</p>
+        <p class="parrafo">Distribución de las placas sobre los elementos de apoyo.</p>
+        <p class="parrafo_2">e) Colocación de trasdosados:</p>
+        <p class="parrafo_2">Sistemas de trasdosados: tipos y representación.</p>
+        <p class="parrafo">Trasdosado directo con pasta de agarre.</p>
+        <p class="parrafo">Trasdosado directo con perfilaría auxiliar.</p>
+        <p class="parrafo">Trasdosado autoportante.</p>
+        <p class="parrafo">Propiedades de la pasta de agarre.</p>
+        <p class="parrafo">Distribución de las pelladas sobre el muro soporte.</p>
+        <p class="parrafo">Condiciones de aplicación de la pasta de agarre.</p>
+        <p class="parrafo">Tipo de estructura para trasdosados. Modos de encuentro y fijación.</p>
+        <p class="parrafo">Tipos de aislamientos. Fijación de los aislamientos.</p>
+        <p class="parrafo">Tipos de pasta. Pasta de agarre para trasdosados. Pastas de juntas para unión de placas. Pastas de acabado para emplaste.</p>
+        <p class="parrafo">Tratamiento de puntos singulares: esquinas, rincones y huecos.</p>
+        <p class="parrafo">Trasdosado directo con pasta de agarre, estudio de las diferentes superficies de apoyo, nivelación y distribución de las pelladas.</p>
+        <p class="parrafo">Trasdosado directo con perfilaría auxiliar.</p>
+        <p class="parrafo">Trasdosado autoportante: con estructura arriostrada o con estructura libre.</p>
+        <p class="parrafo">Colocación de los tornillos, en situaciones de tabiques sencillos o placas dobles. Distancia entre ellos.</p>
+        <p class="parrafo">Calidad final: comprobación de nivel, planeidad, aplomado, anchura entre placas.</p>
+        <p class="parrafo_2">f) Tratamiento de juntas entre placas prefabricadas:</p>
+        <p class="parrafo_2">Pastas: tipos, campos de aplicación. Dosificación de agua. Tiempo de vida útil. Fraguado.</p>
+        <p class="parrafo">Cintas: tipos y aplicaciones, de papel o celulosa microperforada para la unión entre placas y perfiles guardavivos para proteger los cantos.</p>
+        <p class="parrafo">Tratamiento manual de las juntas: número de manos y anchura de las juntas.</p>
+        <p class="parrafo">Tratamiento superficiales finales: repaso de tornillos y reparación de desperfectos.</p>
+        <p class="parrafo">Condiciones ambientales durante la aplicación y curado.</p>
+        <p class="parrafo">Tratamiento de puntos singulares: curvas, aristas, encuentros con otros paramentos.</p>
+        <p class="parrafo">Tratamiento mecánico de juntas.</p>
+        <p class="parrafo">Aplicación de la pasta y cinta a las uniones entre placas.</p>
+        <p class="parrafo_2">g) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones relacionadas con la ejecución de particiones prefabricadas.</p>
+        <p class="parrafo">Factores físicos del entorno de trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno de trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las máquinas, herramientas, equipos y útiles utilizados en la ejecución de sistemas de particiones prefabricadas.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental. Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <h5 class="articulo">6. Módulo Profesional: Mamparas y suelos técnicos.</h5>
+        <p class="parrafo">Código: 1196</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de las operaciones de instalación de mamparas, paneles autoportantes y suelos técnicos:</p>
+        <p class="parrafo_2">Reglamentación de los trabajos de particiones con mamparas y paneles desmontables y pavimentos elevados registrables.</p>
+        <p class="parrafo">Marcas homologadas y sellos de calidad de productos para la construcción de particiones desmontables y suelos registrables.</p>
+        <p class="parrafo">Documentación de proyecto relacionada con el montaje de empanelados y mamparas desmontables y pavimentos elevados registrables. Plantas de distribución, planos de obra, de montaje, de despiece y detalles constructivos; presupuesto, plan de obra, plan de calidad, plan de seguridad.</p>
+        <p class="parrafo">Documentación técnica e instrucciones del fabricante (fichas técnicas).</p>
+        <p class="parrafo">Útiles, herramientas, equipos y medios auxiliares asociados a los trabajos: tipos, características, uso, aplicaciones, selección, manejo, y mantenimiento.</p>
+        <p class="parrafo">Planificación a corto plazo de los trabajos y seguimiento del plan de obra.</p>
+        <p class="parrafo">Determinación de las cantidades de obra que hay que ejecutar y los recursos necesarios. Cálculo de acopios.</p>
+        <p class="parrafo">Ordenación de los trabajos y distribución de operarios, materiales y equipos.</p>
+        <p class="parrafo">Acondicionamiento de la zona de trabajo. Delimitación, señalización, montaje y desmontaje de medios auxiliares, ubicación de acopios.</p>
+        <p class="parrafo">Fases y condiciones de instalación de mamparas desmontables y paneles autoportantes. Comprobaciones previas, replanteo, acopio, anclaje de perfiles y montaje de paneles.</p>
+        <p class="parrafo">Fases y condiciones de instalación de pavimentos elevados registrables. Comprobaciones previas, replanteo, acopio, anclaje de soportes y montaje del pavimento.</p>
+        <p class="parrafo">Control de calidad. Planeidad, aplomado, nivelación, alineación y anchura de juntas. Defectos de instalación.</p>
+        <p class="parrafo">Secuenciación de los trabajos. Coordinación con tajos y oficios relacionados. Interferencias con actividades simultáneas y/o sucesivas.</p>
+        <p class="parrafo">Operaciones de mantenimiento de fin de jornada.</p>
+        <p class="parrafo">Medición de obra ejecutada y valoración. Cumplimentación de partes de producción, incidencias, suministros y entregas.</p>
+        <p class="parrafo">Factores de innovación tecnológica y organizativa. Materiales, técnicas y equipos innovadores de reciente implantación. Sistemas innovadores en el contexto de la edificación sostenible.</p>
+        <p class="parrafo_2">b) Replanteo de mamparas, paneles y suelos técnicos:</p>
+        <p class="parrafo_2">Replanteo de unidades de obra.</p>
+        <p class="parrafo">Lectura e interpretación de planos de distribución y montaje. Croquis y esquemas de modulación, despiece y colocación.</p>
+        <p class="parrafo">Instrumentos de medida directa (flexómetros, cintas métricas y otros).</p>
+        <p class="parrafo">Instrumentos de medida indirecta (distanciómetros, niveles y otros).</p>
+        <p class="parrafo">Útiles para replanteo.</p>
+        <p class="parrafo">Utilización de plomadas, niveles de mano, trípodes, escuadras, cuerdas, miras y elementos de señalización. Medios de marcaje.</p>
+        <p class="parrafo">Medición de distancias. Nivelaciones.</p>
+        <p class="parrafo">Referencias a replantear. Modulaciones.</p>
+        <p class="parrafo">Replanteo: cotas generales de referencia de suelo y techo; alineaciones y niveles de referencia.</p>
+        <p class="parrafo">Marcado de puntos, ejes, alineaciones rectas y curvas. Obtención de paralelas, perpendiculares y bisectrices. Procedimientos de marcado.</p>
+        <p class="parrafo">Alineación de perfiles según modulación.</p>
+        <p class="parrafo">Alineación de pedestales y separación de paramentos verticales.</p>
+        <p class="parrafo_2">c) Realización de particiones con mamparas y/o paneles autoportantes:</p>
+        <p class="parrafo_2">Materiales y sistemas constructivos de particiones con mamparas desmontables y paneles autoportantes: clasificación y campos de aplicación.</p>
+        <p class="parrafo">Soluciones técnicas de mamparas desmontables y empanelados: componentes y estructuras.</p>
+        <p class="parrafo">Componentes de mamparas y empanelados. Paneles. Hojas de vidrio. Perfiles. Aislamientos. Anclajes y fijaciones. Herrajes. Conductos y elementos de instalaciones. Accesorios.</p>
+        <p class="parrafo">Estructuras de mamparas y empanelados. Perfiles perimetrales. Perfiles intermedios, verticales y horizontales. Aislamiento. Paneles. Carpinterías. Accesorios.</p>
+        <p class="parrafo">Perfiles: materiales, secciones, tipos y condiciones de arriostramiento. Rodapié. Rodatecho. Perfiles de arranque, maineles y riostras. Marcos.</p>
+        <p class="parrafo">Elementos de anclaje y fijación.</p>
+        <p class="parrafo">Arriostrado de sistemas autoportantes de empanelados.</p>
+        <p class="parrafo">Composición de los paneles. Cuerpo y revestimiento visto, soluciones simples y sandwich.</p>
+        <p class="parrafo">Vidrios: tipos comerciales, condiciones de manipulación y acabados.</p>
+        <p class="parrafo">Mamparas de cristal: perfilería y estructura.</p>
+        <p class="parrafo">Aislamientos: tipos, funciones, materiales y formatos.</p>
+        <p class="parrafo">Mecanizado de perfiles para paso de conductos de instalaciones.</p>
+        <p class="parrafo">Mecanizado de paneles para montaje de accesorios, elementos de instalaciones y complementos para cargas pesadas.</p>
+        <p class="parrafo">Técnicas y procesos de instalación de mamparas y empanelados: anclaje de la estructura de perfiles; colocación del aislamiento; montaje y fijación de paneles y tapajuntas; instalación de elementos de carpinteria interior (puertas, ventanas y paneles practicables o registrables), resolución de puntos singulares (esquinas, pilares, paramentos irregulares, anclaje a techo, encuentros con huecos e instalaciones) y otros.</p>
+        <p class="parrafo">Ejecución de registros y montaje de elementos de instalaciones y accesorios.</p>
+        <p class="parrafo_2">d) Instalación de pavimentos elevados registrables</p>
+        <p class="parrafo_2">Soluciones técnicas y campos de aplicación de pavimentos elevados registrables. Materiales, capas, elementos y estructura de soporte.</p>
+        <p class="parrafo">Elementos de la estructura de soporte. Pedestales, travesaños y sistemas de fijación.</p>
+        <p class="parrafo">Piezas de la capa de pavimento. Materiales y formatos. Tablas, baldosas, paneles y piezas especiales.</p>
+        <p class="parrafo">Mecanizado de piezas para hileras de contorno, registros y elementos de instalaciones.</p>
+        <p class="parrafo">Técnicas de colocación de pavimentos elevados registrables: comprobación de las condiciones del soporte; fijación de pedestales y colocación de travesaños; disposición y fijación, en su caso, de las piezas de pavimento; tratamiento de encuentros y juntas perimetrales y de dilatación; tapajuntas y rodapiés; resolución de puntos singulares. Esquinas. Pilares Paramentos irregulares y otros.</p>
+        <p class="parrafo">Técnicas de revestimiento de peldaños y rampas en continuidad con PER y con los mismos materiales.</p>
+        <p class="parrafo">Ejecución de registros y montaje de elementos de instalaciones y accesorios.</p>
+        <p class="parrafo_2">e) Prevención de riesgos laborales y de protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de montaje de mamparas, paneles y suelos técnicos.</p>
+        <p class="parrafo">Factores físicos del entorno del trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las herramientas, útiles y equipos para el montaje e instalación de mamparas, paneles autoportantes y pavimentos elevados registrables.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Medios de protección colectiva.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental. Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <h5 class="articulo">7. Módulo Profesional: Techos suspendidos.</h5>
+        <p class="parrafo">Código: 1197</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de los trabajos de sistemas de techos suspendidos:</p>
+        <p class="parrafo_2">Sistemas de techos suspendidos.</p>
+        <p class="parrafo">Marcas homologadas y sellos de calidad de productos utilizados en techos suspendidos.</p>
+        <p class="parrafo">Documentación de proyecto relativa a techos suspendidos. Planos, procesos constructivos, materiales, calidad y seguridad.</p>
+        <p class="parrafo">Interpretación y utilización de planos de techos suspendidos.</p>
+        <p class="parrafo">Útiles, herramientas, equipos y medios auxiliares asociados a los tajos de techos suspendidos.</p>
+        <p class="parrafo">Ordenación del tajo y distribución de trabajadores, materiales y equipos.</p>
+        <p class="parrafo">Planificación a corto plazo del tajo y seguimiento del plan de obra.</p>
+        <p class="parrafo">Procesos y condiciones de ejecución de sistemas de techos suspendidos.</p>
+        <p class="parrafo">Control de calidad. Muestras, ensayos, comprobaciones y partes de control.</p>
+        <p class="parrafo">Determinación de las cantidades de obra a ejecutar y los recursos necesarios. Valoración de la obra ejecutada.</p>
+        <p class="parrafo">Cumplimentación de partes de producción, incidencia, suministro y entrega.</p>
+        <p class="parrafo_2">b) Replanteo del montaje de techos suspendidos:</p>
+        <p class="parrafo_2">Replanteo de unidades de obra.</p>
+        <p class="parrafo">Lectura e interpretación de planos de replanteo de sistemas de techos suspendidos.</p>
+        <p class="parrafo">Instrumentos de medida directa (flexómetros, cintas métricas y otros).</p>
+        <p class="parrafo">Instrumentos de medida indirecta (distanciómetros, niveles y otros).</p>
+        <p class="parrafo">Útiles para replanteo.</p>
+        <p class="parrafo">Utilización de plomadas, gomas de agua, niveles de mano, trípodes, escuadras, cuerdas, miras y elementos de señalización; medios de marcaje.</p>
+        <p class="parrafo">Planimetría. Nivelaciones.</p>
+        <p class="parrafo">Referencias a replantear. Modulaciones.</p>
+        <p class="parrafo">Marcado de puntos, ejes, alineaciones paralelas, perpendiculares, bisectrices, curvas.</p>
+        <p class="parrafo_2">c) Realización de techos continuos suspendidos, con placas de escayola y estructura portante oculta:</p>
+        <p class="parrafo_2">Placas de escayola para techos lisos. Composición. Fabricación, características, formatos comerciales.</p>
+        <p class="parrafo">Placas para techos decorados.</p>
+        <p class="parrafo">Piezas perimetrales.</p>
+        <p class="parrafo">Equipos y medios auxiliares: tipos y funciones; criterios de selección, comprobación y manejo.</p>
+        <p class="parrafo">Pasos, cajas y mecanismos que se desean instalar. Formatos y dimensiones. Criterios de ubicación.</p>
+        <p class="parrafo">Operaciones para la ejecución de los techos fijos continuos con placas de escayola:</p>
+        <p class="sangrado_2">Comprobaciones y tratamientos previos del soporte.</p>
+        <p class="sangrado">Desarrollo del replanteo. Disposición de puntales y reglas.</p>
+        <p class="sangrado">Soluciones perimetrales. Apoyo en elementos prefabricados. Junta elástica.</p>
+        <p class="sangrado">Amasado de la escayola.</p>
+        <p class="sangrado">Elementos de fijación. Anclajes metálicos. Tirantes con escayola y fibras.</p>
+        <p class="sangrado">Colocación y unión de placas.</p>
+        <p class="sangrado">Tratamiento de puntos singulares.</p>
+        <p class="sangrado">Calidad final (nivel, planeidad, tratamiento de juntas).</p>
+        <p class="parrafo_2">Patologías (grietas, fracturas, humedades y otros) y realización de reparaciones.</p>
+        <p class="parrafo">Coordinación con profesionales de otros oficios para el montaje de instalaciones.</p>
+        <p class="parrafo_2">d) Instalación de techos continuos de yeso laminado mediante perfilería oculta:</p>
+        <p class="parrafo_2">Placas de yeso laminado: tipología, composición y dimensiones normalizadas. Características. Aplicaciones.</p>
+        <p class="parrafo">Perfilería: composición, tipos y usos.</p>
+        <p class="parrafo">Elementos de techos: anclajes, suspensiones y cuelgues.</p>
+        <p class="parrafo">Tornillería: tipos y usos.</p>
+        <p class="parrafo">Pastas: tipos y utilización. Técnicas de preparación.</p>
+        <p class="parrafo">Materiales para aislamiento.</p>
+        <p class="parrafo">Equipos y medios auxiliares para la instalación: tipos y funciones; selección, comprobación y manejo.</p>
+        <p class="parrafo">Pasos, cajas y mecanismos que se desean instalar. Formatos y dimensiones. Criterios de ubicación.</p>
+        <p class="parrafo">Operaciones para la ejecución de techos continuos semidirectos con maestras:</p>
+        <p class="sangrado_2">Comprobaciones y tratamientos previos del soporte.</p>
+        <p class="sangrado">Desarrollo del replanteo.</p>
+        <p class="sangrado">Condiciones de fijación de perfiles y atornillado de placas.</p>
+        <p class="sangrado">Tratamiento de puntos singulares.</p>
+        <p class="sangrado">Calidad final (nivel, planeidad, tratamiento de juntas).</p>
+        <p class="parrafo_2">Operaciones para la ejecución de techos continuos suspendidos mediante perfilería:</p>
+        <p class="sangrado_2">Comprobaciones y tratamientos previos del soporte.</p>
+        <p class="sangrado">Desarrollo del replanteo.</p>
+        <p class="sangrado">Condiciones de fijación de los elementos sustentantes: horquillas, varillas, montantes, canales y otros.</p>
+        <p class="sangrado">Atornillado de placas.</p>
+        <p class="sangrado">Tratamiento de puntos singulares.</p>
+        <p class="sangrado">Calidad final (nivel, planeidad, tratamiento de juntas).</p>
+        <p class="parrafo_2">Patologías y realización de reparaciones:</p>
+        <p class="sangrado_2">Corte y apertura de la placa.</p>
+        <p class="sangrado">Recercado de refuerzo.</p>
+        <p class="sangrado">Recolocación de la pieza cortada.</p>
+        <p class="sangrado">Preparación de la junta.</p>
+        <p class="parrafo_2">Coordinación con profesionales de otros oficios para el montaje de instalaciones.</p>
+        <p class="parrafo_2">e) Instalación de techos suspendidos desmontables de placas o lamas con juntas ocultas y aparentes:</p>
+        <p class="parrafo_2">Placas para techos registrables. Tipología, composición y dimensiones. Características. Aplicaciones.</p>
+        <p class="parrafo">Perfilería vista y oculta: composición, tipos y usos.</p>
+        <p class="parrafo">Equipos y medios auxiliares para la instalación: tipos y funciones; selección, comprobación y manejo.</p>
+        <p class="parrafo">Pasos, cajas y mecanismos que se desean instalar. Formatos y dimensiones. Criterios de ubicación.</p>
+        <p class="parrafo">Operaciones para la ejecución de techos continuos suspendidos mediante perfilería:</p>
+        <p class="sangrado_2">Comprobaciones y tratamientos previos del soporte.</p>
+        <p class="sangrado">Desarrollo del replanteo.</p>
+        <p class="sangrado">Condiciones de fijación de los perfiles perimetrales, primarios y secundarios.</p>
+        <p class="sangrado">Colocación de las piezas o placas.</p>
+        <p class="sangrado">Colocación del aislamiento.</p>
+        <p class="sangrado">Tratamiento de puntos singulares (esquinas, rincones, huecos y juntas).</p>
+        <p class="sangrado">Calidad final (nivel, flecha, juntas entre piezas).</p>
+        <p class="parrafo_2">Patologías y realización de reparaciones.</p>
+        <p class="parrafo">Coordinación con profesionales de otros oficios para el montaje de instalaciones.</p>
+        <p class="parrafo_2">f) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones relacionadas con la ejecución de techos suspendidos.</p>
+        <p class="parrafo">Factores físicos del entorno del trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno del trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las máquinas, herramientas, equipos y útiles utilizados en la ejecución de sistemas de techos suspendidos.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental. Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <h5 class="articulo">8. Módulo Profesional: Revestimientos ligeros.</h5>
+        <p class="parrafo">Código: 1198</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de la ejecución de los trabajos de revestimientos en láminas:</p>
+        <p class="parrafo_2">Análisis del proyecto. Fases de obra. Documentación gráfica. Locales que hay que revestir. Superficies. Mediciones. Elección del sistema de ejecución. Presupuestos. Efectos producidos por los colores, textura y volumen.</p>
+        <p class="parrafo">Estado de los soportes. Tratamientos previos y tratamientos auxiliares del soporte y elementos asociados. Selección de personal. Selección de materiales. Útiles y herramientas. Equipos manuales y mecánicos. Medios auxiliares. Útiles y medios de replanteo.</p>
+        <p class="parrafo">Pedido, recepción y acopio de recursos. Comprobación, producción, seguridad, manejo y mantenimiento de equipos.</p>
+        <p class="parrafo">Secuencia de trabajo. Fases de los trabajos de revestimiento. Coordinación con tajos y oficios relacionados. Interferencias entre actividades. Acondicionamiento de los tajos.</p>
+        <p class="parrafo">Planificación a corto plazo del tajo y seguimiento del plan de obra. Desviaciones de los trabajos. Rendimientos de los recursos.</p>
+        <p class="parrafo">Cumplimentación de partes de producción, incidencias, suministros, entregas y otros.</p>
+        <p class="parrafo">Procesos, condiciones de elaboración y preparación de materiales de tratamiento de la superficie, materiales soporte o de base, de unión, de aislamiento y de revestimiento. Identificación y control de componentes. Dosificación. Amasado con medios manuales y mecánicos. Dimensiones. Cortes. Propiedades.</p>
+        <p class="parrafo">Factores de innovación tecnológica y organizativa. Materiales, técnicas y equipos innovadores de reciente implantación. Sistemas innovadores en el contexto de la edificación sostenible.</p>
+        <p class="parrafo_2">b) Replanteo de la colocación de elementos:</p>
+        <p class="parrafo_2">Conformado de piezas y elementos. Tratamiento de equipamientos e instalaciones.</p>
+        <p class="parrafo">Planos de revestimientos en láminas. Planos y croquis relacionados y planos de instalaciones y equipamientos.</p>
+        <p class="parrafo">Posición de perfiles de base o soporte. Dimensiones.</p>
+        <p class="parrafo">Selección del tipo de revestimiento. Dimensiones de las piezas de revestimiento. Modularidad y combinabilidad de revestimientos ligeros. Tendencias actuales en interiorismo y decoración.</p>
+        <p class="parrafo">Influencia de las tolerancias dimensionales de las piezas. Condiciones apropiadas del soporte. Optimización de material.</p>
+        <p class="parrafo">Tratamiento de encuentros y cambios de plano. Piezas especiales. Criterios de posición de los cortes. Tratamiento de arranques. Cambios de plano. Planeidad.</p>
+        <p class="parrafo">Tratamiento de equipamientos e instalaciones. Taladrado. Tratamiento de registros. Ubicación de perforaciones en piezas.</p>
+        <p class="parrafo">Preparación de útiles y medios de replanteo.</p>
+        <p class="parrafo">Posición de piezas enteras, piezas partidas y piezas maestras de replanteo.</p>
+        <p class="parrafo">Ejecución del replanteo. Ejecución de maestras. Posición, alineación, nivelación y planeidad.</p>
+        <p class="parrafo_2">c) Colocación de elementos de revestimientos de materiales flexibles y textiles en forma de rollos y placas:</p>
+        <p class="parrafo_2">Preparación y acondicionamiento de la superficie soporte. Limpieza, saneamiento, regularización y mejora de adherencia.</p>
+        <p class="parrafo">Materiales de unión. Adhesivos y pastas. Aislamientos térmicos y acústicos. Material base y material de revestimiento. Rollos y placas de papel, micromadera, microcorcho, PVC, caucho, linóleo, materiales textiles, fibras de vidrio y fibras sintéticas. Materiales auxiliares y complementarios.</p>
+        <p class="parrafo">Dosificación de adhesivos. Ficha del fabricante. Preparación.</p>
+        <p class="parrafo">Preparación de piezas. Dimensiones y cortes.</p>
+        <p class="parrafo">Ejecución de los procesos. Aplicación de materiales de unión. Colocación de aislamientos. Colocación de capas base. Colocación de elementos de revestimiento. Extendido y compactación. Uniones entre placas.</p>
+        <p class="parrafo">Ejecución de elementos singulares.</p>
+        <p class="parrafo">Comprobación de las superficies. Adherencia. Planeidad. Verticalidad. Horizontalidad. Tiempo de secado del material de agarre. Remates.</p>
+        <p class="parrafo">Recogida de materiales, útiles, herramientas y medios auxiliares. Material sobrante y servible. Usos posteriores.</p>
+        <p class="parrafo">Limpieza de recursos. Útiles, herramientas y medios auxiliares. Condiciones de uso posterior.</p>
+        <p class="parrafo">Desmontaje de los medios auxiliares y limpieza.</p>
+        <p class="parrafo">Limpieza de los locales o superficies revestidas.</p>
+        <p class="parrafo_2">d) Ejecución de revestimiento de materiales ligeros:</p>
+        <p class="parrafo_2">Preparación y acondicionamiento de la superficie soporte. Limpieza, saneamiento, regularización y mejora de adherencia.</p>
+        <p class="parrafo">Materiales de base o soporte. Listones y perfiles. Materiales de unión. Adhesivos y pastas. Clavos y tornillos. Aislamientos térmicos y acústicos. Material de revestimiento. Planchas rígidas, lamas, tablas, tableros, placas y perfiles de madera, de corcho, de PVC, de plásticos reforzados, de fibras de vidrio, de fibras sintéticas, de caucho, de linóleo, metálicas. Materiales auxiliares y complementarios.</p>
+        <p class="parrafo">Perfiles de base o soportes. Dimensiones y cortes.</p>
+        <p class="parrafo">Preparación de piezas. Dimensiones y cortes.</p>
+        <p class="parrafo">Preparación de materiales de unión.</p>
+        <p class="parrafo">Ejecución de los procesos. Colocación de los perfiles de base o soporte. Uniones entre perfiles. Aplicación de materiales de unión. Colocación de aislamientos. Colocación de elementos de revestimiento. Uniones entre placas, lamas y tablas, entre otras.</p>
+        <p class="parrafo">Ejecución de elementos singulares.</p>
+        <p class="parrafo">Comprobación de las superficies. Fijación. Planeidad. Verticalidad. Horizontalidad. Remates.</p>
+        <p class="parrafo">Recogida de materiales, útiles, herramientas y medios auxiliares. Material sobrante y servible. Usos posteriores.</p>
+        <p class="parrafo">Limpieza de recursos. Útiles, herramientas y medios auxiliares. Condiciones de uso posterior.</p>
+        <p class="parrafo">Desmontaje de los medios auxiliares y limpieza.</p>
+        <p class="parrafo">Limpieza de los locales o superficies revestidas.</p>
+        <p class="parrafo_2">e) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de revestimientos ligeros.</p>
+        <p class="parrafo">Factores físicos del entorno del trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno del trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las herramientas relacionadas con los trabajos de revestimientos ligeros.</p>
+        <p class="parrafo">Equipos de protección individual.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental. Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <h5 class="articulo">9. Módulo Profesional: Pintura decorativa en construcción.</h5>
+        <p class="parrafo">Código: 1199</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de los tajos para la realización de acabados decorativos de pintura en construcción:</p>
+        <p class="parrafo_2">Documentación de proyecto relacionada con los trabajos de pintura decorativa. Plantas de acabados, presupuesto, plan de obra, plan de calidad y plan de seguridad.</p>
+        <p class="parrafo">Documentación técnica e instrucciones del fabricante. Fichas técnicas. Marcas homologadas y sellos de calidad de pinturas, esmaltes y barnices.</p>
+        <p class="parrafo">Útiles, herramientas, equipos y medios auxiliares asociados a los trabajos de pintura decorativa. Tipos, características, uso, aplicaciones, selección, manejo y mantenimiento.</p>
+        <p class="parrafo">Planificación a corto plazo de los trabajos y seguimiento del plan de obra.</p>
+        <p class="parrafo">Determinación de las cantidades de obra que se van a ejecutar y los recursos necesarios.</p>
+        <p class="parrafo">Acopio del material. Pedido, recepción y acopio. Cálculo de acopios.</p>
+        <p class="parrafo">Ordenación de los trabajos y distribución de operarios, materiales y equipos.</p>
+        <p class="parrafo">Acondicionamiento de la zona de trabajo. Delimitación, señalización, montaje y desmontaje de medios auxiliares, ubicación de acopios y otros.</p>
+        <p class="parrafo">Fases y condiciones de ejecución de los trabajos de pintura.</p>
+        <p class="parrafo">Control de calidad. Regularidad de tono y textura. Esmaltes y barnices. Defectos de aplicación de pinturas.</p>
+        <p class="parrafo">Secuenciación de los trabajos. Coordinación con tajos y oficios relacionados. Interferencias con actividades simultáneas y/o sucesivas.</p>
+        <p class="parrafo">Operaciones de mantenimiento de fin de jornada.</p>
+        <p class="parrafo">Medición de obra ejecutada y valoración. Cumplimentación de partes de producción, incidencias, suministros y entregas.</p>
+        <p class="parrafo">Factores de innovación tecnológica y organizativa. Materiales, técnicas y equipos innovadores de reciente implantación. Sistemas innovadores en el contexto de la edificación sostenible.</p>
+        <p class="parrafo_2">b) Acondicionamiento de superficies para trabajos de pintura:</p>
+        <p class="parrafo_2">Estado de los soportes. Tratamientos previos y tratamientos auxiliares del soporte. Elementos asociados.</p>
+        <p class="parrafo">Tipos de superficies para pintar: cerámicas (fábricas de ladrillos, alicatados y solados con baldosas), de hormigón (bloques y elementos de hormigón in situ o prefabricados), de yeso, de morteros (cemento y mixtos), metálicas, de madera y otras.</p>
+        <p class="parrafo">Pinturas. Tratamientos especiales: impermeabilizantes, protectores de fachada e imprimaciones.</p>
+        <p class="parrafo">Estado y condiciones previas del soporte. Humedad. Limpieza. Acabados preexistentes. Contornos. Instalaciones.</p>
+        <p class="parrafo">Patología en superficies: detección, identificación y tratamiento de las anomalías.</p>
+        <p class="parrafo">Materiales para tratamientos de saneamiento y limpieza. Tipos, funciones y propiedades.</p>
+        <p class="parrafo">Técnicas de saneamiento y limpieza de soportes: lavado, cepillado, raspado, lijado y decapado, entre otros.</p>
+        <p class="parrafo">Materiales para tratamientos de regularización y adherencia. Tipos, funciones y propiedades.</p>
+        <p class="parrafo">Técnicas para tratamientos de regularización: raspado, lijado, plastecido y vendado, entre otros.</p>
+        <p class="parrafo">Ejecución de tratamiento de contornos y cubrición. Enmascaramiento: materiales y aplicación.</p>
+        <p class="parrafo">Ejecución de tratamientos de adherencia: picado y mallas.</p>
+        <p class="parrafo_2">c) Realización de mezclas de componentes de pinturas, esmaltes y barnices:</p>
+        <p class="parrafo_2">Pinturas, esmaltes y barnices. Tipos y propiedades.</p>
+        <p class="parrafo">Componentes, pigmentos, catalizadores, disolventes y diluyentes para pinturas que hay que elaborar en obra.</p>
+        <p class="parrafo">Composición y dosificación según aplicaciones y recomendaciones de fabricantes.</p>
+        <p class="parrafo">Fichas técnicas. Contenidos genéricos. Criterios ecológicos.</p>
+        <p class="parrafo">Interpretación de catálogos comerciales de pinturas y cartas de colores.</p>
+        <p class="parrafo">Sellos de calidad y marcas homologadas en componentes y pinturas de construcción. Marcado europeo. Documentos de calidad.</p>
+        <p class="parrafo">Mezclas de colores. Procedimientos y temporalidad.</p>
+        <p class="parrafo">El color. La carta de colores. Color de terminación. La luz. Estudio de mezclas. Rendimientos.</p>
+        <p class="parrafo">Muestras de pintura. Ubicación, número y dimensiones.</p>
+        <p class="parrafo">Procesos y condiciones de manipulación y almacenamiento de pinturas y mezclas: identificación y control de componentes.</p>
+        <p class="parrafo">Dosificación en peso y volumen. Correcciones de dosificación. Agitación.</p>
+        <p class="parrafo">Mezclado con medios manuales y mecánicos. Llenado de contenedores de transporte.</p>
+        <p class="parrafo">Condiciones ambientales para la preparación y elaboración de mezclas.</p>
+        <p class="parrafo">Almacenamiento y manipulación de envases.</p>
+        <p class="parrafo">Procesos y condiciones de manipulación y tratamiento de residuos.</p>
+        <p class="parrafo_2">d) Aplicación de pintura en superficies interiores y exteriores:</p>
+        <p class="parrafo_2">Tipos de pinturas para acabados lisos: al temple, plásticos y al silicato. Técnicas de aplicación.</p>
+        <p class="parrafo">Tipos de pinturas para acabados en capa gruesa: al temple y plásticos. Técnicas de aplicación.</p>
+        <p class="parrafo">Tipos de aplicaciones: acabados lisos normales y afinados; acabados en capa gruesa, en plásticos o pasta (gotelé, arpillera, pasta rayada y picado, entre otros). Técnicas de aplicación.</p>
+        <p class="parrafo">Interpretación de fichas técnicas y de seguridad de pinturas decorativas. Recomendaciones técnicas de fabricantes.</p>
+        <p class="parrafo">Aplicación mediante pistola, rodillo o brocha. Rendimiento de la aplicación. Número de capas. Continuación entre jornadas. Mano de fondo. Capa final de protección.</p>
+        <p class="parrafo">Condiciones ambientales durante la aplicación y secado.</p>
+        <p class="parrafo">Condiciones de manipulación y almacenamiento de pinturas.</p>
+        <p class="parrafo">Niveles de calidad. Acabados normales y afinados.</p>
+        <p class="parrafo">Comprobaciones posteriores: regularidad de tono y texturas. Control del espesor.</p>
+        <p class="parrafo">Condiciones estéticas. Alternativas. Efectos producidos por los colores y la textura. Elementos estéticos. Estilos decorativos. Ornamentaciones. Muestrarios. Campo de aplicación de los materiales innovadores. Otros.</p>
+        <p class="parrafo">Defectos de aplicación: causas y efectos. Defectos de volumen, defectos ópticos y defectos superficiales.</p>
+        <p class="parrafo">Patologías de las pinturas: causas y efectos. Factores técnicos, fisicoquímicos y biológicos.</p>
+        <p class="parrafo_2">e) Aplicación de esmaltes y barnices en superficies y elementos de construcción:</p>
+        <p class="parrafo_2">Tipos de pinturas para esmaltado: óleos, esmaltes y barnices grasos. Pinturas sintéticas y otras pinturas no acuosas.</p>
+        <p class="parrafo">Tipos de barnices: acuosos, oleaginosos y piroxilina, entre otros. Disolventes: características, aplicación y mezclas.</p>
+        <p class="parrafo">Acabado de esmaltes y barnices. Acabado mate, satinado y brillo.</p>
+        <p class="parrafo">Interpretación de las instrucciones de los fabricantes. Catálogos comerciales. Cartas de colores.</p>
+        <p class="parrafo">Selección del tipo de pintura. Características del soporte, uso y modo de aplicación. Condiciones de las mezclas que se van a aplicar: dosificación, selección de colores, ajustes de tono y dilución.</p>
+        <p class="parrafo">Aplicación mediante pistola, rodillo o brocha. Rendimiento de la aplicación. Número de capas. Continuación entre jornadas. Secado. Espesor.</p>
+        <p class="parrafo">Condiciones ambientales para la aplicación de esmaltes y barnices.</p>
+        <p class="parrafo">Defectos de ejecución habituales. Causas y efectos.</p>
+        <p class="parrafo">Almacenamiento y manipulación de envases.</p>
+        <p class="parrafo">Niveles de calidad: acabados normales y afinados.</p>
+        <p class="parrafo">Comprobaciones posteriores: regularidad de tono y texturas, lisura y espesor.</p>
+        <p class="parrafo">Defectos de aplicación, causas y efectos: defectos ópticos y defectos superficiales.</p>
+        <p class="parrafo">Patologías de los esmaltes y barnices. Causas y efectos. Factores técnicos, fisicoquímicos y biológicos.</p>
+        <p class="parrafo_2">f) Realización de acabados decorativos y ornamentaciones:</p>
+        <p class="parrafo_2">Tipos de acabados y terminaciones singulares: revestimientos plásticos (estuco veneciano y otros), veladuras y patinados, tamponados y estarcidos. Difuminado. Esponjado. Técnicas de aplicación. Acabados rústicos de pintura en relieve.</p>
+        <p class="parrafo">Selección del tipo de pintura. Condiciones ambientales, características del acabado previo, uso y modo de aplicación.</p>
+        <p class="parrafo">Cenefas. Elaboración de plantillas. Replanteo y fijación de plantillas. Técnica de pintado.</p>
+        <p class="parrafo">Técnica de imitaciones a mármol, piedra y madera.</p>
+        <p class="parrafo">Adornos decorativos con pintura.</p>
+        <p class="parrafo">Colocación de vinilos decorativos.</p>
+        <p class="parrafo">Condiciones del soporte. Tipo de acabado previo. Secado de aplicaciones anteriores.</p>
+        <p class="parrafo">Aplicación mediante rodillo o brocha. Rendimiento de la aplicación. Continuación entre jornadas. Número de capas. Capa final de protección.</p>
+        <p class="parrafo">Condiciones ambientales durante la aplicación y secado.</p>
+        <p class="parrafo">Comprobaciones posteriores: regularidad de tono, efectos, textura, lisura y espesor, entre otros.</p>
+        <p class="parrafo_2">g) Prevención de riesgos laborales y protección ambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Prevención de riesgos laborales en las operaciones de mezclas y aplicación de pinturas y barnices.</p>
+        <p class="parrafo">Factores físicos del entorno del trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno del trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las herramientas y equipos para aplicación de pinturas y barnices.</p>
+        <p class="parrafo">Equipos de protección individual. Medios de protección colectiva.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Protección ambiental. Recogida y selección de residuos.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <h5 class="articulo">10. Módulo Profesional: Organización de trabajos de interior, decoración y rehabilitación.</h5>
+        <p class="parrafo">Código: 1200</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de los procesos de ejecución de obras de interior, decoración y rehabilitación:</p>
+        <p class="parrafo_2">Reglamentación de obras de interior, decoración y rehabilitación: normativas, pliegos generales de recepción, marcas homologadas y sellos de calidad en los productos. Condiciones de habitabilidad. Limitaciones constructivas.</p>
+        <p class="parrafo">Sistemas constructivos de obras de interior: tipos, características de los materiales, sistemas de fijación y anclaje, tolerancias admisibles y otros. Unidades, ensayos y normativa.</p>
+        <p class="parrafo">Particiones prefabricadas. Sistema de trasdosado directo con pastas de agarre, trasdosado indirecto mediante perfilería, trasdosado autoportante, instalación de tabiques PYL. Tratamiento manual de juntas de PYL. Reparación de desperfectos superficiales. Materiales. Placa de yeso laminado y transformados. Pastas de agarre. Perfiles metálicos. Materiales aislantes. Anclajes. Elementos especiales.</p>
+        <p class="parrafo">Acabados decorativos: pinturas. Aplicaciones de fondo y manos de acabado sobre todo tipo de superficies. Tratamientos previos e imprimaciones a la superficie soporte. Acabados de pintura decorativa lisos, en capa gruesa, revestimientos acrílicos, esmaltes, terminaciones y adornos. Materiales. Pinturas al agua, resinosas, no acuosas. Masillas y productos de plastecido.</p>
+        <p class="parrafo">Revestimientos en láminas. Instalación de pavimentos ligeros con apoyo continuo, pegado o flotante sobre aislamientos. Materiales. Rollos y losetas de material resiliente. Materiales textiles y de corcho. Losetas y paneles premontados de parqué. Lamas. Adhesivos y disolventes. Aislamientos. Láminas sintéticas e impermeabilizaciones. Imprimaciones. Perfiles para juntas y rodapiés.</p>
+        <p class="parrafo">Revestimientos continuos. Revestimiento con mortero monocapa, revoco y enlucidos. Materiales: pastas de yeso, morteros mixtos y de cal, monocapas, plantillas para esgrafiados, materiales sellantes, pastas y morteros de aislamiento e impermeabilización.</p>
+        <p class="parrafo">Revestimientos discontinuos. Colocación de solados en capa gruesa, en capa media y fina. Colocación de alicatados. Tratamientos previos al soporte. Acabado y rejunteado en solados, alicatados y chapados. Materiales: baldosas cerámicas, mosaicos, morteros, adhesivos y masillas, entre otros.</p>
+        <p class="parrafo">Mamparas y suelos técnicos. Instalación de sistemas de mampara y especiales (pilares, curvas y otros). Instalación de pavimentos elevados registrables (PER). Materiales. Paneles y tableros de diversos materiales, aglomerado, chapa, PVC y vidrios. Aislamientos y bandas estancas y acústicas. Fijaciones, anclajes y herrajes. Adhesivos y disolventes. Diferentes tipos de acabados y piezas especiales. Tratamiento de juntas.</p>
+        <p class="parrafo">Techos suspendidos. Instalación de falsos techos continuos de PYL, suspendidos y adosados. Instalación de falsos techos registrables de escayola, madera, metal y otros materiales. Materiales. Placas de yesos laminados y especiales. Piezas para revestimientos de techos registrables. Perfiles metálicos, anclajes y tacos de unión. Cuelgues, piezas de suspensión y tornillería. Tratamiento manual de juntas de PYL. Reparación de desperfectos superficiales.</p>
+        <p class="parrafo">Definición de fase, unidad y actividad de obra. Descomposición en fases y actividades de los procesos de construcción de obras de interior, decoración y rehabilitación.</p>
+        <p class="parrafo">Definición de recursos. Tipos de recursos: recursos humanos y materiales.</p>
+        <p class="parrafo">Profesionales cualificados para ejecutar actividades. Agrupación del personal. Cuadrillas. Bases de datos. Producción.</p>
+        <p class="parrafo">Instalaciones auxiliares. Definición y clasificación: destinadas al personal de obra, a oficinas y/o a almacenes de materiales, maquinaria o medios auxiliares.</p>
+        <p class="parrafo">Gestión y control de la calidad. Métodos y procesos de control de los materiales, la ejecución y los acabados de los trabajos de obras de interior, decoración y rehabilitación.</p>
+        <p class="parrafo">Gestión y control de la seguridad. Factores de riesgo en la actividad de realización. Instalaciones y medidas de prevención y protección individual y colectiva. Señalización.</p>
+        <p class="parrafo_2">b) Recopilación de la información para ejecutar los trabajos de obras de interior, decoración y rehabilitación:</p>
+        <p class="parrafo_2">Documentación grafica y escrita de proyectos de construcción, decoración y rehabilitación.</p>
+        <p class="parrafo">Documentación complementaria y asociada a los sistemas constructivos de obras de interior, decoración y rehabilitación. Plan de obra, plan de calidad, plan de seguridad. Relación entre documentos. Orden de prevalencia.</p>
+        <p class="parrafo">Relación de los trabajos que se han de realizar. Determinación de los trabajos previos, de ejecución y auxiliares.</p>
+        <p class="parrafo">Comprobaciones de las condiciones de partida. Desperfectos, patologías y disfunciones: humedades, suciedad, grietas y fisuras, eflorescencias, oxidación y corrosión, desprendimientos y erosiones. Causas, repercusiones y soluciones.</p>
+        <p class="parrafo">Medición de unidades de obra. Medición sobre plano y sobre obra ejecutada. Formas, procedimientos y útiles de medición. Unidades de medida. Hojas de medición.</p>
+        <p class="parrafo">Medios de seguridad: cuantificación de las protecciones individuales y colectivas.</p>
+        <p class="parrafo">Ordenación de los trabajos y distribución de operarios, materiales y equipos.</p>
+        <p class="parrafo">Elaboración de croquis sencillos con los datos obtenidos.</p>
+        <p class="parrafo">Soluciones decorativas para el diseño de espacios de interior de poca complejidad.</p>
+        <p class="parrafo">Control de ejecución. Ensayos y pruebas.</p>
+        <p class="parrafo_2">c) Planificación de trabajos de obras de interior, decoración y rehabilitación:</p>
+        <p class="parrafo_2">Plan de obra: métodos y principios básicos de la planificación.</p>
+        <p class="parrafo">Descomposición en fases y actividades de los procesos de ejecución.</p>
+        <p class="parrafo">Secuenciación de actividades. Relaciones de precedencia y simultaneidad. Coordinación de tajos y oficios relacionados. Previsión de desviaciones.</p>
+        <p class="parrafo">Duración de las actividades. Plazos de ejecución. Duración máxima, mínima y probable.</p>
+        <p class="parrafo">Determinación y distribución de recursos humanos y materiales según rendimientos. Optimización de los recursos. Cálculo de tiempos.</p>
+        <p class="parrafo">Manejo de bases de datos a través de aplicaciones informáticas.</p>
+        <p class="parrafo">Cálculo del plazo final en función de los tiempos estimados para cada actividad y las prelaciones que hay entre actividades.</p>
+        <p class="parrafo">Secuencia de trabajos. Asignación de tareas. Coordinación de tajos y oficios relacionados.</p>
+        <p class="parrafo">Seguimiento de la planificación. Técnicas de control de la productividad. Desviaciones. Corrección de desviaciones.</p>
+        <p class="parrafo">Herramientas informáticas para realizar la planificación.</p>
+        <p class="parrafo_2">d) Elaboración de presupuestos de trabajos de interior, decoración y rehabilitación:</p>
+        <p class="parrafo_2">Medición de unidades de obra: medición sobre plano y sobre obra ejecutada. Formas, procedimientos y útiles de medición. Unidades de medida. Hojas de medición.</p>
+        <p class="parrafo">Tipos de costes: directos e indirectos. Gastos generales. Costes complementarios. Beneficios.</p>
+        <p class="parrafo">Precios. Precio de mano de obra, materiales, transportes y medios auxiliares y de seguridad.</p>
+        <p class="parrafo">Valoraciones de ofertas y de obra ejecutada. Valoraciones de contratas, subcontratas y trabajos a destajo. Comparativo de ofertas. Agrupación de recursos para su contratación.</p>
+        <p class="parrafo">Seguimiento de los costes. Rendimientos.</p>
+        <p class="parrafo">Presupuestos: concepto y tipos. Presupuesto de ejecución material, presupuesto por contrato, presupuesto de licitación y presupuesto de adjudicación.</p>
+        <p class="parrafo">Aplicaciones informáticas para obtener un presupuesto. Presentación del presupuesto. Contrato para ejecutar trabajos de obras de interior, decoración y rehabilitación.</p>
+        <p class="parrafo">Bases de datos de recursos y precios.</p>
+        <p class="parrafo_2">e) Organización de la ejecución de las actividades de los distintos tajos:</p>
+        <p class="parrafo_2">Comprobaciones previas a la ejecución de los trabajos. Accesos, acometida para las instalaciones, circunstancias que rodean el emplazamiento de la obra y finalización de las unidades de obra precedentes. Condicionantes para llevar a cabo la ejecución.</p>
+        <p class="parrafo">Criterios para la situación de las instalaciones auxiliares, maquinaria, almacenes y zonas de acopio.</p>
+        <p class="parrafo">Condiciones para el transporte, recepción, descarga y acopio de los materiales. Albaranes. Prescripciones sobre los productos.</p>
+        <p class="parrafo">Registro de los materiales empleados, acopiados y previstos. Libro de entradas y salidas.</p>
+        <p class="parrafo">Registro de la maquinaria utilizada. Fichas de situación de la maquinaria. Fichas de control de maquinaria. Partes de horas de maquinaria.</p>
+        <p class="parrafo">Registro de herramientas y medios auxiliares: inventarios. Fichas de situación de los medios auxiliares. Control de la cantidad de obra ejecutada. Partes diarios de trabajo. Partes semanales de las unidades de obra ejecutadas.</p>
+        <p class="parrafo">Cumplimiento de las prescripciones de ejecución de las unidades de obra. Tolerancias admisibles. Condiciones de terminación. Control de ejecución, ensayos y pruebas.</p>
+        <p class="parrafo">Actuaciones posteriores a la ejecución de los trabajos. Limpieza, desmontaje de instalaciones, equipos y medios. Retirada de escombros.</p>
+        <p class="parrafo_2">f) Identificación de riesgos y medidas de seguridad y salud asociados a los trabajos de obra de interior:</p>
+        <p class="parrafo_2">Riesgos específicos de las obras de construcción. Verificación, identificación y vigilancia del lugar de trabajo y entorno. Instalaciones provisionales. Locales higiénicos sanitarios.</p>
+        <p class="parrafo">Riesgos específicos de las distintas fases de obra. Demoliciones. Estructura. Instalaciones. Cerramientos. Acabados.</p>
+        <p class="parrafo">Riesgos específicos derivados del uso de medios auxiliares, equipos y herramientas.</p>
+        <p class="parrafo">Gestión de la prevención de riesgos. Comunicación de órdenes de trabajo. Rutinas básicas.</p>
+        <p class="parrafo">Técnicas de evaluación de riesgos.</p>
+        <p class="parrafo">Técnicas preventivas específicas. Medidas preventivas. Protecciones colectivas e individuales.</p>
+        <p class="parrafo">Simultaneidad de trabajos en obra. Riesgos derivados de la interferencia de actividades. Identificación y prevención.</p>
+        <p class="parrafo">La seguridad en el proyecto de construcción. Análisis de estudios de seguridad y salud.</p>
+        <p class="parrafo">Planes de seguridad y salud. Contenido. Documentos.</p>
+        <p class="parrafo">Agentes que intervienen en materia de seguridad y salud. Competencias, responsabilidades y obligaciones. Inspecciones de seguridad. Coordinador en materia de seguridad y salud. Delegados de prevención. Trabajadores designados.</p>
+        <p class="parrafo">Incorporación en el programa de obra de las medidas preventivas y las protecciones colectivas e individuales.</p>
+        <h5 class="articulo">11. Módulo Profesional: Formación y orientación laboral.</h5>
+        <p class="parrafo">Código: 1201</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico en Obras de Interior, Decoración y Rehabilitación.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico en Obras de Interior, Decoración y rehabilitación.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico en Obras de Interior, Decoración y Rehabilitación.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="sangrado_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="sangrado">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la construcción según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico en Obras de Interior, Decoración y Rehabilitación.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la construcción.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <h5 class="articulo">12. Módulo Profesional: Empresa e iniciativa emprendedora.</h5>
+        <p class="parrafo">Código: 1202</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de la construcción (materiales, tecnología y organización de la producción, entre otras).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con las obras de interior, decoración y rehabilitación.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la construcción.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la construcción.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de las obras de interior, decoración y rehabilitación en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con las obras de interior, decoración y rehabilitación.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con las obras de interior, decoración y rehabilitación.</p>
+        <p class="parrafo">Relaciones de una empresa de construcción con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de construcción con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la construcción.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la construcción.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la construcción.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con las obras de interior, decoración y rehabilitación.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la construcción.</p>
+        <h5 class="articulo">13. Módulo Profesional: Formación en centros de trabajo.</h5>
+        <p class="parrafo">Código: 1203</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la construcción.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la construcción.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Organización de la ejecución de los trabajos de interior, decoración y rehabilitación:</p>
+        <p class="parrafo_2">Análisis del trabajo que se va a ejecutar. Identificación y proceso constructivo según la documentación técnica. Procesos y condiciones de ejecución.</p>
+        <p class="parrafo">Acondicionamiento de la zona de trabajo: zona de acopio, almacenes, talleres, instalaciones auxiliares. Necesidades, características y ubicación.</p>
+        <p class="parrafo">Condiciones de transporte, recepción, descarga y acopio de materiales.</p>
+        <p class="parrafo">Ordenación del tajo y distribución de trabajo. Máquinas, equipos y medios auxiliares asociados a los trabajos de ejecución.</p>
+        <p class="parrafo">Determinación de los recursos necesarios: materiales, humanos, equipos, medios auxiliares y de seguridad.</p>
+        <p class="parrafo">Planificación de la ejecución de unidades de obra: actuaciones previas y posteriores.</p>
+        <p class="parrafo">Identificación de las unidades de obra y partidas alzadas que se van a realizar y/o que ya han sido realizadas. Superficies y mediciones. Presupuesto de los diferentes capítulos y presupuestos.</p>
+        <p class="parrafo">Métodos/ normas de orden y limpieza de los distintos equipos y espacios de trabajo.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales y de protección ambiental. Identificación de los riesgos asociados y de las medidas y equipos de prevención de los mismos.</p>
+        <p class="parrafo_2">d) Ejecución de revestimientos continuos, discontinuos y ligeros:</p>
+        <p class="parrafo_2">Replanteo de unidades de obra.</p>
+        <p class="parrafo">Elaboración de pastas, morteros y adhesivos. Correcciones de dosificación.</p>
+        <p class="parrafo">Preparación y acondicionamiento de superficies de soporte. Limpieza, saneamiento, control de humedad, regularización y adherencia.</p>
+        <p class="parrafo">Ejecución de enfoscados y guarnecidos a buena vista. Colocación de reglas o miras. Proyección de la masa. Extendido, raseado y llagueado de juntas.</p>
+        <p class="parrafo">Ejecución de enlucidos. Aplicación de enlucidos de yeso fino.</p>
+        <p class="parrafo">Aplicación de revocos con morteros mixtos y de cal. Acabados texturados. Ejecución de acabados en relieve o de acabados esgrafiados.</p>
+        <p class="parrafo">Aplicación de morteros monocapa. Replanteo de juntas de trabajo y de efectos decorativos en relieve. Colocación de junquillos.</p>
+        <p class="parrafo">Aplicación de revestimientos especiales de aislamiento, impermeabilización y reparación. Sellados, operaciones de reparación, recrecido y refuerzo.</p>
+        <p class="parrafo">Ejecución de trabajos de solados, alicatados y chapados. Replanteo de piezas. Aparejos. Juntas de colocación. Conformado de piezas. Colocación, compactación y nivelado de las piezas: fijación, situación y alineación. Operaciones de rejunteado, limpieza final y/o protección del revestimiento.</p>
+        <p class="parrafo">Ejecución de revestimientos de materiales flexibles y textiles. Preparación de las piezas. Aplicación de materiales de unión. Colocación de aislantes y de capas base. Colocación de elementos de revestimiento. Extendido y compactación. Uniones entre placas.</p>
+        <p class="parrafo">Ejecución de revestimientos de materiales ligeros. Preparación de las piezas. Colocación de perfiles de soporte. Aplicación de materiales de unión. Colocación de aislantes y de capas base. Colocación de elementos de revestimiento. Extendido y compactación. Uniones entre placas.</p>
+        <p class="parrafo_2">e) Instalación de particiones prefabricadas, paneles autoportantes y mamparas:</p>
+        <p class="parrafo_2">Replanteo de particiones prefabricadas y mamparas. Referencias que se van a replantear. Modulaciones.</p>
+        <p class="parrafo">Montaje de estructuras de soporte.</p>
+        <p class="parrafo">Ejecución de registros y montaje de elementos de instalaciones y accesorios. Aperturas de huecos para los pasos y carpintería. Fijación de aislamientos.</p>
+        <p class="parrafo">Colocación de placas prefabricadas. Distribución de las placas sobre los elemento de apoyo.</p>
+        <p class="parrafo">Colocación de trasdosados. Fijación de canales y montantes.</p>
+        <p class="parrafo">Tratamiento de juntas entre placas de yeso laminado. Tratamientos superficiales finales y de puntos singulares.</p>
+        <p class="parrafo">Ejecución de particiones con mamparas. Anclaje de la estructura con perfiles. Colocación del aislamiento. Montaje y fijación de paneles. Colocación de tapajuntas. Tratamiento de puntos singulares.</p>
+        <p class="parrafo_2">f) Instalación de pavimentos elevados registrables:</p>
+        <p class="parrafo_2">Replanteo de pavimentos elevados registrables. Referencias que se van a replantear. Modulaciones.</p>
+        <p class="parrafo">Colocación de pavimentos elevados registrables. Comprobación de la condición del soporte. Fijación de pedestales y colocación de travesaños. Disposición y fijación de las piezas de pavimento.</p>
+        <p class="parrafo">Tratamiento de puntos singulares, esquinas, pilares y paramentos irregulares.</p>
+        <p class="parrafo">Tratamiento de encuentros y juntas, tapajuntas y rodapiés.</p>
+        <p class="parrafo">Ejecución de registros y montaje de elementos de instalaciones y accesorios.</p>
+        <p class="parrafo">Revestimiento de peldaños y rampas en continuidad con PER.</p>
+        <p class="parrafo_2">g) Realización de acabados decorativos con pintura en construcción:</p>
+        <p class="parrafo_2">Tratamientos previos y tratamientos auxiliares del soporte y elementos asociados. Saneamiento y limpieza de soportes.</p>
+        <p class="parrafo">Preparación de superficies para trabajos de pintura. Tratamientos de regularización: raspado, lijado, plastecido y vendado, entre otros.</p>
+        <p class="parrafo">Realización de mezclas de componentes de pinturas y barnices. Mezclas de colores. Muestras de pinturas. Métodos manuales y mecánicos.</p>
+        <p class="parrafo">Aplicación de pintura en superficies interiores y exteriores.</p>
+        <p class="parrafo">Aplicación de esmaltes y barnices en superficies y elementos de construcción.</p>
+        <p class="parrafo">Aplicación de acabados decorativos y ornamentaciones. Revestimientos plásticos, veladuras, patinados, estarcidos y/o cenefas, entre otros.</p>
+        <p class="parrafo_2">h) Instalación de techos suspendidos con piezas prefabricas:</p>
+        <p class="parrafo_2">Replanteo de techos suspendidos. Referencias que se van a replantear. Modulaciones.</p>
+        <p class="parrafo">Realización de techos continuos suspendidos con placas de escayola y estructura portante oculta. Comprobaciones y tratamientos previos del soporte. Disposición de puntales y reglas. Soluciones perimetrales. Apoyo en elementos prefabricados. Junta elástica. Amasado de escayola. Elementos de fijación. Colocación y unión de las placas.</p>
+        <p class="parrafo">Ejecución de techos continuos de yeso laminado mediante perfilería oculta. Comprobaciones y tratamientos previos del soporte. Fijación de los sustentables o perfiles. Atornillado de placas. Tratamiento de puntos singulares.</p>
+        <p class="parrafo">Ejecución de techos suspendidos desmontables de placas o lamas con juntas ocultas y aparentes. Comprobaciones y tratamientos previos del soporte. Fijación de los perfiles perimetrales, primarios y secundarios. Colocación de piezas y placas. Colocación de aislamiento. Tratamiento de puntos singulares.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Medio: Obras de Interior, Decoración y Rehabilitación</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso (h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0995. Construcción. <sup>(1) (2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0996. Interpretación de planos de construcción. <sup>(1) (2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1003. Solados, alicatados y chapados.<sup> (2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1194. Revestimientos continuos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1195. Particiones prefabricadas.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">260</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1201. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1196. Mamparas y suelos técnicos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1197. Techos suspendidos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1198. Revestimientos ligeros.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">110</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1199. Pintura decorativa en construcción.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">8</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1200. Organización de trabajos de interior, decoración y rehabilitación.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">110</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1202. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1203. Formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita"><sup>(1)</sup> Módulos profesionales soporte.</p>
+        <p class="cita"><sup>(2)</sup> Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de técnicas de construcción.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">180</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de acabados de construcción.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">180</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Almacén.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">20</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla_ancha">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PC instalados en red.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Cañón de proyección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de técnicas de construcción.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Útiles y herramientas de albañilería: macetas (de albañil, de goma, de cantero), martillos, cortafríos, punteros, paletas planas, maletines de punta, espátulas, tenazas, serruchos, alcotanas o piquetas, llaves inglesas, rayonas/raederas, destornilladores, llagueadores de juntas, palas (cuadradas y redondas), tamiz o criba para arena, gatos de apriete, mazas, rastrillo, barras de uña, cepillos, entre otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Útiles y herramientas para replanteos y nivelación: nivel láser, jalones, flexómetros, nivel de manguera, nivel de burbuja, plomada, bota de marcar, miras, reglas, escuadras, cordeles, entre otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Útiles, herramientas y equipos auxiliares de propósito general: mesas de trabajo, andamios metálicos de sección tubular, borriquetas plegables, puntales, carretillas, tablones y tabloncillos, escaleras, cortadoras, hormigoneras, tronzadoras, lijadoras, vibradores, batidoras, artesas, espuertas, cubos, gavetas, rastrillos, cono de Abrams, moldes para probetas, pisones manuales, bombas de achique, bandejas vibratorias para compactación, taladros, dobladoras, radiales, entre otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de acabados de construcción.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Útiles y herramientas para aplicación de revestimientos: mazos de goma, tenazas de alicatador, talochas, escobillas de raíces, llanas, cepillos, fratás, rascadores, entre otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Útiles, herramientas y equipos auxiliares de propósito general: mesas de trabajo, andamios metálicos de sección tubular, borriquetas plegables, carretillas, escaleras, cortadoras, tronzadoras, lijadoras, batidoras, equipo para la proyección de morteros, pastas y pinturas, artesas, espuertas, cubos, gavetas, rastrillos, taladros, radiales y otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Almacén.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos para la prevención de riesgos laborales y protección medioambiental.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 23/01/2013</li>
+  <li>Fecha de publicación: 31/01/2013</li>
+  <li>Fecha de entrada en vigor: 01/02/2013</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/657/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13179">BOE-A-2024-13179</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1689/2011, de 18 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-19604">BOE-A-2011-19604</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Decoración</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Obras</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

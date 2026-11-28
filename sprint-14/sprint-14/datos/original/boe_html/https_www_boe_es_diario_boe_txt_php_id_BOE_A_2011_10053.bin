@@ -1,0 +1,1948 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2011-10053 Orden EDU/1563/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Educación y Control Ambiental." />
+    <title>BOE-A-2011-10053 Orden EDU/1563/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Educación y Control Ambiental.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-10053"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-10053" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#date_document" content="2011-06-01" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#number" content="edu1563" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4918"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-10053" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2011-06-01" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#number" content="edu1563" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/4918"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/1563/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Educación y Control Ambiental." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2011-06-10" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1563/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2011-10053" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2011-10053" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2011-10053" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2011-10053" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2011-10053" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2011-10053" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2011-10053" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2011-10053</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-10052"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-10054"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2011-10053</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/1563/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Educación y Control Ambiental.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 138, de 10 de junio de 2011, páginas 59039 a 59071 (33 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2011-10053</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2011/06/01/edu1563" title="Permalink ELI">https://www.boe.es/eli/es/o/2011/06/01/edu1563</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2011/06/10/pdfs/BOE-A-2011-10053.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2011-10053" href="/diario_boe/epub.php?id=BOE-A-2011-10053">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2011-10053">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 384/2011, de 18 de marzo, establece el título de Técnico Superior en Educación y Control Ambiental y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 384/2011, de 18 de marzo, ha fijado el perfil profesional del título de Técnico Superior en Educación y Control Ambiental, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Educación y Control Ambiental, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros, incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico superior en Educación y Control Ambiental.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Educación y Control Ambiental, establecido en el Real Decreto 384/2011, de 18 de marzo.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Educación y Control Ambiental, establecido en el Real Decreto 384/2011, de 18 de marzo, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Educación y Control Ambiental referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Educación y Control Ambiental referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, señalados como tales en el anexo II.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Educación y Control Ambiental.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el profesorado que ejerce la tutoría de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de Formación en centros de trabajo. El profesorado responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.</p>
+        <p class="parrafo">4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutoría individual y colectiva. En cualquier caso, al menos el 50% de la duración total se llevará a cabo de forma presencial, completándose con la tutoría a distancia empleando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de Formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada en al menos dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada, se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas, en su horario individual, al menos tres horas semanales para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria hasta el año 2020, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales, compartirá un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso con un profesor o una profesora de la especialidad de inglés. En este supuesto la programación de dicho módulo incluirá, al menos, una unidad de trabajo o didáctica que se desarrollará exclusivamente en lengua inglesa y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos o de alumnas con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza, cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el anexo IV de esta Orden.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los anexos III A y III B del Real Decreto 384/2011, de 18 de marzo, por el que se establece el título de Técnico Superior en Educación y Control Ambiental.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.6 del Real Decreto 384/2011, de 18 de marzo, por el que se establece el título de Técnico Superior en Educación y Control Ambiental, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III C del Real Decreto 384/2011, de 18 de marzo, citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socioproductivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2012-2013 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <p class="parrafo">2. En el curso 2013-2014 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos de formación en lengua inglesa destinados a todo el profesorado de formación profesional que vaya a impartir docencia en módulos profesionales susceptibles de ser impartidos en lengua inglesa, quienes tendrán la obligación de asistir a los mismos hasta que consigan la habilitación requerida. Estas medidas serán aplicables, al menos, hasta 2020.</p>
+        <p class="parrafo">La formación que se oferte será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el periodo de realización del módulo profesional de Formación en centros de trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, que a ser posible incluirán visitas culturales y a instituciones y asistencia a conferencias, que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 1 de junio de 2011.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos profesionales</h5>
+        <p class="centro_redonda">1. Módulo profesional: Estructura y dinámica del medio ambiente</p>
+        <p class="centro_cursiva">Código: 0785</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Clasificación de los principios fundamentales de la ecología:</p>
+        <p class="parrafo_2">Estructura de un ecosistema.</p>
+        <p class="parrafo">Tipos de ecosistemas. Terrestres y acuáticos.</p>
+        <p class="parrafo">Principales factores ambientales.</p>
+        <p class="parrafo">Productividad primaria.</p>
+        <p class="parrafo">Cadenas, redes y niveles tróficos.</p>
+        <p class="parrafo">Determinación de la concentración de sustancias tóxicas en las cadenas tróficas.</p>
+        <p class="parrafo">Factor limitante y ambiente físico. Desarrollo y evolución de un ecosistema.</p>
+        <p class="parrafo_2">b) Caracterización de las actividades humanas que influyen en el medio ambiente:</p>
+        <p class="parrafo_2">Influencia de actividades humanas en el medio natural.</p>
+        <p class="parrafo">Interacciones entre organismo y ambiente.</p>
+        <p class="parrafo">Nicho ecológico.</p>
+        <p class="parrafo">Impacto ambiental. Actividades sujetas a estudio.</p>
+        <p class="parrafo">Establecimiento de medidas correctoras para reducir el impacto ambiental.</p>
+        <p class="parrafo_2">c) Interpretación de los factores que influyen en los ecosistemas:</p>
+        <p class="parrafo_2">Procesos de erosión y desertización.</p>
+        <p class="parrafo">Pérdida de suelo y ecuaciones. Erosión actual y potencial.</p>
+        <p class="parrafo">Petrología y mineralogía.</p>
+        <p class="parrafo">Formaciones y estructuras geológicas básicas.</p>
+        <p class="parrafo">Edafología: Origen, tipos, características y componentes.</p>
+        <p class="parrafo">El suelo como recurso natural.</p>
+        <p class="parrafo">El suelo. Textura y estructura. Composición mecánica del suelo. Elementos gruesos y finos. Textura. Análisis granulométrico.</p>
+        <p class="parrafo">Propiedades físicas y químicas.</p>
+        <p class="parrafo">Actividad biológica del suelo.</p>
+        <p class="parrafo">Muestreo de suelos. Técnicas y métodos.</p>
+        <p class="parrafo">Análisis de suelos: pH. Capacidad de campo. Capacidad de cambio. Materia orgánica total. Nitrógeno total. Elementos asimilables. Carbonatos.</p>
+        <p class="parrafo">Remediación de un suelo contaminado. Biorremediación y fitorremediación.</p>
+        <p class="parrafo">Influencia de los meteoros sobre el medio natural y social.</p>
+        <p class="parrafo">Clima y suelo. Cambio climático. Efecto invernadero. Lluvia ácida y alteraciones en la capa de ozono.</p>
+        <p class="parrafo_2">d) Caracterización de los elementos abióticos que componen el medio ambiente:</p>
+        <p class="parrafo_2">Métodos de identificación de elementos abióticos.</p>
+        <p class="parrafo">Características físicas o químicas que afectan a los organismos.</p>
+        <p class="parrafo">La luz y su influencia en los ecosistemas.</p>
+        <p class="parrafo">La temperatura, la humedad y el viento. Su influencia en la distribución de las diferentes especies de seres vivos.</p>
+        <p class="parrafo">Altitud y latitud. Su influencia en la adaptación de los seres vivos.</p>
+        <p class="parrafo">Características físicas del agua.</p>
+        <p class="parrafo">Parámetros bioclimáticos.</p>
+        <p class="parrafo">Interpretación de mapas meteorológicos.</p>
+        <p class="parrafo">Métodos de predicción meteorológicos.</p>
+        <p class="parrafo_2">e) Caracterización de las relaciones entre organismos de una misma especie:</p>
+        <p class="parrafo_2">Modelos de crecimiento poblacional.</p>
+        <p class="parrafo">Interacciones. Tipos.</p>
+        <p class="parrafo">Modelos de competencia.</p>
+        <p class="parrafo">Depredación.</p>
+        <p class="parrafo">Índices de diversidad y biodiversidad.</p>
+        <p class="parrafo">Análisis de dinámicas poblacionales.</p>
+        <p class="parrafo">Ciclo del agua. Caudal ecológico. Cuencas hidrográficas. Recursos hídricos.</p>
+        <p class="parrafo">Calidad del agua.</p>
+        <p class="parrafo">Usos del agua y normativa.</p>
+        <p class="parrafo">Riberas y humedales.</p>
+        <p class="parrafo_2">f) Comprobación de la influencia de los factores antrópicos.</p>
+        <p class="parrafo_2">Factores antrópicos.</p>
+        <p class="parrafo">Interrelaciones entre los distintos elementos clima-suelo, vegetación y hombre.</p>
+        <p class="parrafo">Desertización.</p>
+        <p class="parrafo">El paisaje. La influencia del ser humano en su modelado.</p>
+        <p class="parrafo">Métodos de producción agraria y perturbaciones que producen. Uso de plaguicidas.</p>
+        <p class="parrafo">Alteraciones producidas en el medio por determinadas infraestructuras y actividades extractivas a cielo abierto.</p>
+        <p class="parrafo">Contaminación difusa.</p>
+        <p class="parrafo">Desarrollo sostenible de producción agrícola y ganadera.</p>
+        <p class="parrafo">Turismo tradicional, turismo sostenible o ecoturismo.</p>
+        <p class="centro_redonda">2. Módulo profesional: Medio natural</p>
+        <p class="centro_cursiva">Código: 0786</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de los principales Hábitat de España:</p>
+        <p class="parrafo_2">Hábitat y biodiversidad:</p>
+        <p class="parrafo_2">Regiones biogeográficas de España.</p>
+        <p class="parrafo">Hábitat prioritarios. Directiva Hábitat Europea.</p>
+        <p class="parrafo">Inventario Nacional de Biodiversidad.</p>
+        <p class="parrafo">Catálogo Nacional de Especies Amenazadas.</p>
+        <p class="parrafo">Atlas y manual de los Hábitat de España.</p>
+        <p class="parrafo">Bancos de datos de biodiversidad nacionales y autonómicos.</p>
+        <p class="parrafo">SIG públicos sobre biodiversidad. Realización de búsquedas.</p>
+        <p class="parrafo_2">Hábitat en España:</p>
+        <p class="parrafo_2">Clasificación.</p>
+        <p class="parrafo">Especies animales y vegetales representativas.</p>
+        <p class="parrafo">Parámetros para evaluar el estado de un hábitat.</p>
+        <p class="parrafo">Metodologías de evaluación.</p>
+        <p class="parrafo_2">Los bosques en España:</p>
+        <p class="parrafo_2">Principales formaciones boscosas.</p>
+        <p class="parrafo">La sucesión vegetal y la vegetación clímax.</p>
+        <p class="parrafo">Estructura y características generales de los distintos Hábitat de bosque en España.</p>
+        <p class="parrafo">Bosques de la Europa templada.</p>
+        <p class="parrafo">Bosques mediterráneos caducifolios.</p>
+        <p class="parrafo">Bosques esclerófilos mediterráneos.</p>
+        <p class="parrafo">Bosques de las coníferas de las montañas templadas.</p>
+        <p class="parrafo">Bosques de coníferas de las montañas mediterráneas.</p>
+        <p class="parrafo">Bosques macaronésicos.</p>
+        <p class="parrafo_2">Brezales y matorrales de zona templada: estructura y características generales.</p>
+        <p class="parrafo">Matorrales esclerófilos: estructura y características generales.</p>
+        <p class="parrafo">Matorrales submediterráneos y de zona templada.</p>
+        <p class="parrafo">Matorrales arborescentes mediterráneos.</p>
+        <p class="parrafo">Matorrales termomediterráneos y preestéticos. Otros matorrales de interés.</p>
+        <p class="parrafo">Formaciones herbosas naturales y seminaturales. Estructura y características generales.</p>
+        <p class="parrafo">Prados naturales. Formaciones herbosas secas seminaturales.</p>
+        <p class="parrafo">Bosques esclerófilos de pastoreo. Dehesas.</p>
+        <p class="parrafo">Prados húmedos seminaturales y prados mesófilos.</p>
+        <p class="parrafo">Hábitat de agua dulce. Estructura y características generales.</p>
+        <p class="parrafo">Aguas estancadas.</p>
+        <p class="parrafo">Aguas corrientes.</p>
+        <p class="parrafo">Turberas y áreas pantanosas. Estructura y características generales.</p>
+        <p class="parrafo">Hábitat rocosos y cuevas: estructura y características generales.</p>
+        <p class="parrafo">Desprendimientos rocosos.</p>
+        <p class="parrafo">Pendientes rocosas.</p>
+        <p class="parrafo">Otros Hábitat rocosos.</p>
+        <p class="parrafo">Hábitat costeros y vegetación halófila. Estructura y características generales.</p>
+        <p class="parrafo">Aguas marinas y medios de mareas.</p>
+        <p class="parrafo">Acantilados marítimos y playas de guijarros.</p>
+        <p class="parrafo">Marismas y pastizales salinos.</p>
+        <p class="parrafo">Estepas continentales halófilas y gipsófilas.</p>
+        <p class="parrafo">Dunas marítimas y continentales. Estructura y características generales.</p>
+        <p class="parrafo">Dunas marítimas de costas atlánticas y mediterráneas.</p>
+        <p class="parrafo_2">b) Clasificación de las principales especies animales y vegetales de los medios natural y urbano:</p>
+        <p class="parrafo_2">Taxonomía práctica:</p>
+        <p class="parrafo_2">Taxonomía y definición. Historia y orígenes.</p>
+        <p class="parrafo">Categorías taxonómicas. El nombre científico.</p>
+        <p class="parrafo">Identificación de especies. Clasificación taxonómica.</p>
+        <p class="parrafo">Normas y códigos.</p>
+        <p class="parrafo">Registro de nombres científicos.</p>
+        <p class="parrafo_2">El medio natural:</p>
+        <p class="parrafo_2">Equilibrio de un espacio natural: Conceptos.</p>
+        <p class="parrafo_2">Biología, ecología y conservación de las principales especies vegetales y fúngicas de los hábitat españoles:</p>
+        <p class="parrafo_2">Árboles y arbustos. Principales especies.</p>
+        <p class="parrafo">Principales aprovechamientos forestales y agropecuarios. Problemática ambiental.</p>
+        <p class="parrafo">Otra flora vascular de interés.</p>
+        <p class="parrafo">Especies fúngicas de interés.</p>
+        <p class="parrafo">Recolección y comercialización. Problemática ambiental.</p>
+        <p class="parrafo">Flora no vascular de interés.</p>
+        <p class="parrafo">Principales líquenes de interés.</p>
+        <p class="parrafo_2">Biología, ecología y conservación de las principales especies de animales de los Hábitat españoles:</p>
+        <p class="parrafo_2">Mamíferos. Principales especies.</p>
+        <p class="parrafo">Aves. Principales grupos y especies.</p>
+        <p class="parrafo">Anfibios y reptiles. Principales especies.</p>
+        <p class="parrafo">Fauna invertebrada de interés.</p>
+        <p class="parrafo_2">Fauna y flora metropolitana:</p>
+        <p class="parrafo_2">El medio urbano. Concepto y tipologías.</p>
+        <p class="parrafo">El ecosistema urbano. Concepto. Técnicas de estudio.</p>
+        <p class="parrafo">Principales especies vegetales y animales presentes en el medio urbano.</p>
+        <p class="parrafo">Biología y distribución de las especies. Dinámica de poblaciones.</p>
+        <p class="parrafo">Fauna y flora exótica.</p>
+        <p class="parrafo">Principales especies invasoras. Problemática ambiental.</p>
+        <p class="parrafo">Localización y técnicas de erradicación.</p>
+        <p class="parrafo">Fauna y flora abandonada. Problemáticas y conflictos.</p>
+        <p class="parrafo_2">La fotografía como herramienta en el estudio del medio natural: principios y técnicas básicas.</p>
+        <p class="parrafo_2">c) Reconocimiento de las principales especies cinegéticas y piscícolas de España:</p>
+        <p class="parrafo_2">Especies cinegéticas españolas:</p>
+        <p class="parrafo_2">Especie cinegética. Definición y concepto legal.</p>
+        <p class="parrafo">La actividad cinegética. Problemática social y medioambiental.</p>
+        <p class="parrafo">Especies de caza mayor y menor. Descripción y ecología de las especies.</p>
+        <p class="parrafo">Enfermedades de las especies cinegéticas. Problemática y control.</p>
+        <p class="parrafo">Identificación de sexo y edad en mano.</p>
+        <p class="parrafo_2">Especies piscícolas españolas:</p>
+        <p class="parrafo_2">Especies pescables y no pescables. Definiciones y concepto legal.</p>
+        <p class="parrafo">La actividad piscícola. Problemática social y medioambiental.</p>
+        <p class="parrafo">Especies de aguas continentales. Descripción y ecología de las especies.</p>
+        <p class="parrafo">Principales enfermedades. Problemática y control.</p>
+        <p class="parrafo_2">La actividad cinegética y piscícola:</p>
+        <p class="parrafo_2">El patrimonio cinegético y piscícola español.</p>
+        <p class="parrafo">La gestión del patrimonio cinegético y piscícola.</p>
+        <p class="parrafo">Tipos de espacios cinegéticos y piscícolas. Reglamentación y funcionamiento.</p>
+        <p class="parrafo">Planes de aprovechamiento cinegético y piscícola. Aplicación.</p>
+        <p class="parrafo">Cotos industriales. Problemática.</p>
+        <p class="parrafo">Modalidades de caza y pesca. Características.</p>
+        <p class="parrafo">Perros de caza. Principales razas y usos.</p>
+        <p class="parrafo">Técnicas de caza tradicionales.</p>
+        <p class="parrafo">Artes de pesca artesanal, industrial y deportiva.</p>
+        <p class="parrafo">Tipos de armas y de municiones.</p>
+        <p class="parrafo">Licencias y revisiones.</p>
+        <p class="parrafo">Federaciones y sociedades de cazadores y pescadores. Características.</p>
+        <p class="parrafo">Reglamentación y funcionamiento.</p>
+        <p class="parrafo">Valoración de trofeos.</p>
+        <p class="parrafo">Valoración en mano y en campo. Técnicas y procedimientos.</p>
+        <p class="parrafo">Prácticas ilegales de caza y pesca. Furtivismo. Detección.</p>
+        <p class="parrafo">Informe de la infracción.</p>
+        <p class="parrafo_2">Repoblaciones y mejoras de Hábitat:</p>
+        <p class="parrafo_2">Procedimientos de mejora del hábitat de las especies cinegéticas y de aguas continentales.</p>
+        <p class="parrafo">Mejora de la vegetación arbustiva y arbórea. Tratamientos.</p>
+        <p class="parrafo">Plantación y conservación de la vegetación de ribera y acuática.</p>
+        <p class="parrafo">Construcciones e instalaciones. Materiales utilizados. Equipos y medios.</p>
+        <p class="parrafo">Siembras en el espacio cinegético. Especies.</p>
+        <p class="parrafo">Repoblaciones de especies cinegéticas y de aguas continentales.</p>
+        <p class="parrafo">Problemática ambiental.</p>
+        <p class="parrafo">Repoblaciones. Sistemas, técnicas y procedimientos.</p>
+        <p class="parrafo">Cría en cautividad. Granjas cinegéticas y piscifactorías.</p>
+        <p class="parrafo">Instalaciones, maquinaria, equipos y medios.</p>
+        <p class="parrafo_2">d) Caracterización de rastros, huellas y señales de la fauna:</p>
+        <p class="parrafo_2">Observación indirecta de fauna. La lectura del entorno:</p>
+        <p class="parrafo_2">Toma de muestras en campo. Técnicas y formas de proceder.</p>
+        <p class="parrafo">Catalogación y conservación de rastros.</p>
+        <p class="parrafo">Realización de informes.</p>
+        <p class="parrafo_2">Rastros, huellas y señales de aves:</p>
+        <p class="parrafo_2">Egagrópilas y excrementos. Tipos y morfologías.</p>
+        <p class="parrafo">Huellas. Tipos y morfologías. Sendas.</p>
+        <p class="parrafo">Señales de alimentación y de comportamiento.</p>
+        <p class="parrafo">Nidos y dormideros. Huevos.</p>
+        <p class="parrafo">Plumas: Principales morfologías.</p>
+        <p class="parrafo">Cráneos: Principales morfologías.</p>
+        <p class="parrafo_2">Rastros, huellas y señales de mamíferos:</p>
+        <p class="parrafo_2">Excrementos.</p>
+        <p class="parrafo">Huellas y pisadas. Sendas y recorridos.</p>
+        <p class="parrafo">Cráneos y cornamentas: principales morfologías.</p>
+        <p class="parrafo">Señales de alimentación y de comportamiento.</p>
+        <p class="parrafo">Madrigueras y cubiles.</p>
+        <p class="parrafo_2">Otros rastros y señales:</p>
+        <p class="parrafo_2">Rastros y señales típicas de reptiles.</p>
+        <p class="parrafo_2">Daños de animales salvajes y domésticos:</p>
+        <p class="parrafo_2">Reconocimiento de daños y síntomas. Medidas preventivas.</p>
+        <p class="parrafo">Daños producidos por herbívoros. Principales tipos.</p>
+        <p class="parrafo">Daños producidos por carnívoros. Principales tipos.</p>
+        <p class="parrafo">Informes y valoración.</p>
+        <p class="parrafo_2">e) Realización de operaciones de control y seguimiento de fauna y flora:</p>
+        <p class="parrafo_2">Estudios básicos de flora y vegetación:</p>
+        <p class="parrafo">Inventarios y muestreos. Tipos, protocolos y métodos.</p>
+        <p class="parrafo">Estimación de poblaciones. Metodologías.</p>
+        <p class="parrafo">Informes de diversidad vegetal.</p>
+        <p class="parrafo">Procedimientos de vigilancia y control.</p>
+        <p class="parrafo">Equipos para el control y seguimiento.</p>
+        <p class="parrafo_2">Estimación de poblaciones y seguimientos de fauna:</p>
+        <p class="parrafo_2">Censos y muestreos. Tipos, protocolos y métodos.</p>
+        <p class="parrafo">Estimaciones de poblaciones. Metodologías.</p>
+        <p class="parrafo">Seguimientos y tipos. Procedimientos de vigilancia y control.</p>
+        <p class="parrafo">Equipos para el control y seguimiento de fauna.</p>
+        <p class="parrafo">Fototrampeo.</p>
+        <p class="parrafo">Informes de diversidad y densidad.</p>
+        <p class="parrafo">Definiciones de áreas de distribución y comportamiento.</p>
+        <p class="parrafo_2">Marcajes y anillamientos. Señalamientos:</p>
+        <p class="parrafo_2">Tipos y fundamentos. Principales métodos.</p>
+        <p class="parrafo_2">Protección y captura de animales:</p>
+        <p class="parrafo_2">Métodos, técnicas y fundamentos.</p>
+        <p class="parrafo">Protocolos de envío y recepción de especies.</p>
+        <p class="parrafo">Centros de recuperación de fauna.</p>
+        <p class="parrafo">Centros de cría en cautividad.</p>
+        <p class="parrafo_2">Toma de muestras de restos de animales:</p>
+        <p class="parrafo_2">Formas de recogida, conservación y transporte de muestras.</p>
+        <p class="parrafo">Protocolos y preparaciones para envíos a laboratorio.</p>
+        <p class="parrafo_2">Control sanitario de la fauna:</p>
+        <p class="parrafo_2">Principales enfermedades.</p>
+        <p class="parrafo">Identificación de síntomas y agentes patógenos más comunes.</p>
+        <p class="parrafo">Medidas y métodos de control sanitario de fauna.</p>
+        <p class="parrafo">Informes y avisos. Formas de proceder.</p>
+        <p class="parrafo_2">Control de la depredación. Definición y conceptos:</p>
+        <p class="parrafo_2">Predadores. Principales especies y pautas de comportamiento.</p>
+        <p class="parrafo">Criterios de selectividad y de bienestar animal.</p>
+        <p class="parrafo">La eliminación de predadores. Ventajas e inconvenientes.</p>
+        <p class="parrafo">Técnicas de trampeo. Medios tradicionales y homologados.</p>
+        <p class="parrafo">Trampas, lazos y jaulas.</p>
+        <p class="parrafo">Perros de madriguera y armas de fuego utilizadas.</p>
+        <p class="parrafo">Personal cualificado para la realización del control. Formación.</p>
+        <p class="parrafo_2">Tenencias de fauna no autorizadas:</p>
+        <p class="parrafo_2">Naturalización. Problemática.</p>
+        <p class="parrafo">Tráfico, comercio y exposición pública.</p>
+        <p class="parrafo_2">Planes de recuperación de fauna y conservación de especies protegidas:</p>
+        <p class="parrafo_2">Tipos. Actuaciones básicas.</p>
+        <p class="parrafo">Técnicas básicas de reintroducción y de recuperación. Experiencias autonómicas.</p>
+        <p class="parrafo">Proyectos de organismos públicos y de entidades privadas.</p>
+        <p class="parrafo">Proyectos mixtos, gestión delegada y gestión consorciada.</p>
+        <p class="parrafo">La custodia del territorio en España.</p>
+        <p class="parrafo_2">f) Aplicación de la legislación básica sobre biodiversidad y conservación de espacios naturales:</p>
+        <p class="parrafo_2">Legislación básica sobre la biodiversidad y la conservación:</p>
+        <p class="parrafo_2">Ley de los Espacios Naturales y de la Flora y Fauna Silvestres.</p>
+        <p class="parrafo">Legislación autonómica.</p>
+        <p class="parrafo">Estados legales de las especies.</p>
+        <p class="parrafo_2">Legislación básica de montes:</p>
+        <p class="parrafo_2">Ley de montes.</p>
+        <p class="parrafo">Leyes forestales de las Comunidades Autónomas.</p>
+        <p class="parrafo_2">Legislación cinegética y piscícola. Nacional y autonómica:</p>
+        <p class="parrafo_2">Reglamento de armas.</p>
+        <p class="parrafo_2">Normativa de referencia estatal y autonómica sobre biodiversidad y conservación:</p>
+        <p class="parrafo_2">Legislación aplicable a reservas de fauna y microreservas de flora.</p>
+        <p class="parrafo_2">Normativa de referencia europea sobre biodiversidad y conservación:</p>
+        <p class="parrafo_2">Tratados internacionales, convenios, acuerdos y declaraciones.</p>
+        <p class="parrafo">Red Natura 2000 y ZEPA.</p>
+        <p class="parrafo">Proyectos Life.</p>
+        <p class="centro_redonda">3. Módulo profesional: Actividades humanas y problemática ambiental</p>
+        <p class="centro_cursiva">Código: 0787</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Clasificación de las actividades humanas en función de las alteraciones medioambien-tales:</p>
+        <p class="parrafo_2">Clasificación de actividades humanas que causan perturbaciones en el medio natural.</p>
+        <p class="parrafo">Clasificación de actividades industriales que causan perturbaciones en el medio natural.</p>
+        <p class="parrafo">Trabajos agrícolas y ganaderos que alteran el medio.</p>
+        <p class="parrafo">Niveles máximos permitidos de contaminantes.</p>
+        <p class="parrafo">Contaminantes biodegradables y no biodegradables. Acción y permanencia en el medio.</p>
+        <p class="parrafo">Construcciones urbanas. Influencia en el medio socio-natural.</p>
+        <p class="parrafo">Alteraciones en especies vegetales y animales por la construcción de grandes obras.</p>
+        <p class="parrafo">Impacto: Tipos y magnitud.</p>
+        <p class="parrafo">Estrategias de corrección de alteraciones. Minimización.</p>
+        <p class="parrafo">Actividades extractivas que alteran el medio y producen pérdida de calidad de vida.</p>
+        <p class="parrafo">Pérdida de la biodiversidad. Especies invasoras.</p>
+        <p class="parrafo">Uso de plaguicidas en la agricultura.</p>
+        <p class="parrafo_2">b) Caracterización de la normativa ambiental:</p>
+        <p class="parrafo_2">Ley de libre acceso a la información ambiental.</p>
+        <p class="parrafo">Directiva europea sobre gestión del ruido. Medida. Minimización.</p>
+        <p class="parrafo">Reglamento de actividades molestas, insalubres, nocivas y peligrosas.</p>
+        <p class="parrafo">Ley sobre protección del medio ambiente atmosférico. Calidad del aire.</p>
+        <p class="parrafo">Decreto sobre calidad de las aguas de uso público.</p>
+        <p class="parrafo">Normas sobre tratamiento de residuos urbanos e industriales.</p>
+        <p class="parrafo">Legislación de protección de incendios forestales.</p>
+        <p class="parrafo">Legislación de planeamiento urbanístico (planificación territorial).</p>
+        <p class="parrafo">Ley de costas.</p>
+        <p class="parrafo">Niveles máximos permitidos de parámetros ambientales.</p>
+        <p class="parrafo_2">c) Propuesta de alternativas sostenibles a problemas ambientales:</p>
+        <p class="parrafo_2">Desarrollo sostenible.</p>
+        <p class="parrafo">Pérdida de calidad ambiental. Repercusiones socioeconómicas de un problema ambiental.</p>
+        <p class="parrafo">Repercusiones naturales y sociales de los problemas ambientales.</p>
+        <p class="parrafo">Ecoauditorías.</p>
+        <p class="parrafo">Manual de buenas prácticas ambientales.</p>
+        <p class="parrafo">Usos de nuevas tecnologías y procesos no dañinos para el medio ambiente.</p>
+        <p class="parrafo">Uso de energías alternativas para la realización de procesos de producción.</p>
+        <p class="parrafo">Actividades extractivas que alteran el medio natural.</p>
+        <p class="parrafo">Clasificación de las industrias químico-farmacéuticas que emplean nuevos métodos de producción menos lesivos para el medio.</p>
+        <p class="parrafo">Tipos de contaminantes producidos por la utilización de combustibles fósiles.</p>
+        <p class="parrafo_2">d) Definición de propuestas de gestión industrial:</p>
+        <p class="parrafo_2">Identificación de impactos generados por una determinada actividad.</p>
+        <p class="parrafo">Clasificación de industrias químico-farmacéuticas que producen contaminación. Nuevos métodos productivos.</p>
+        <p class="parrafo">Contaminación directa e indirecta. Capa de ozono. Lluvia ácida. Efecto invernadero.</p>
+        <p class="parrafo">Sistemas de gestión de residuos urbanos e industriales. Aprovechamiento de residuos. Fabricación de compost.</p>
+        <p class="parrafo">Aprovechamiento y reutilización de aguas residuales y urbanas.</p>
+        <p class="parrafo">Contaminación de suelos.</p>
+        <p class="parrafo">Tratamiento de lixiviados.</p>
+        <p class="parrafo">Deforestación y desertización.</p>
+        <p class="parrafo">Comercio internacional de especies amenazadas de fauna y flora silvestres.</p>
+        <p class="parrafo_2">e) Impacto ambiental:</p>
+        <p class="parrafo_2">Leyes vigentes de evaluación de impacto ambiental.</p>
+        <p class="parrafo">Definición de proyecto de impacto.</p>
+        <p class="parrafo">Acciones previas que hay que realizar.</p>
+        <p class="parrafo">Actuaciones auxiliares y correctoras.</p>
+        <p class="parrafo">Ficha del proyecto de impacto.</p>
+        <p class="parrafo">Repercusiones socio-económicas.</p>
+        <p class="parrafo">Zonas y elementos afectados por la actividad causante del impacto.</p>
+        <p class="parrafo">Matrices de evaluación de impacto.</p>
+        <p class="parrafo">Evaluación de impactos ambientales en obra pública y civil, planeamiento urbanístico, activi-dades extractivas, obras de restauración paisajística y forestal y correcciones hidrológicas.</p>
+        <p class="parrafo">Medidas correctoras propuestas que minimizan los impactos.</p>
+        <p class="centro_redonda">4. Módulo profesional: Gestión ambiental</p>
+        <p class="centro_cursiva">Código: 0788</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Diseño del proceso de verificación de los límites legales de la contaminación atmos-férica:</p>
+        <p class="parrafo_2">Naturaleza de los contaminantes atmosféricos. Clasificación según su origen (naturales y artificiales), su naturaleza (físicos y otros) y su generación (primarios y secundarios).</p>
+        <p class="parrafo">Focos de emisión de contaminantes: Medios de locomoción, focos de combustión y focos industriales.</p>
+        <p class="parrafo">Dispersión de contaminantes en la atmósfera. Modelos de difusión de contaminantes en la atmósfera.</p>
+        <p class="parrafo">Efectos de la contaminación atmosférica: Sobre la salud humana, animales, plantas, materiales y efectos globales.</p>
+        <p class="parrafo">Toma de muestras en emisión y en inmisión. Conservación y transporte de muestras.</p>
+        <p class="parrafo">Tecnologías de reducción de la contaminación atmosférica: procesos de absorción-desorción, de adsorción y de eliminación de partículas y polvo; catalizadores en automóviles.</p>
+        <p class="parrafo">Legislación y normas específicas. Evaluación de la contaminación atmosférica.</p>
+        <p class="parrafo_2">b) Diseño del proceso de verificación de los límites legales de la contaminación acústica:</p>
+        <p class="parrafo_2">Características de la contaminación acústica: Ondas sonoras, medidas, índices y parámetros de medición.</p>
+        <p class="parrafo">Equipos de medida y cálculos básicos. Mapas de ruidos. Factores que hay que considerar en la realización de mediciones.</p>
+        <p class="parrafo">Informes de medición: contenido de un informe.</p>
+        <p class="parrafo">Medidas correctoras de la contaminación acústica: aislamiento acústico, apantallamientos y medidas antivibratorias.</p>
+        <p class="parrafo">Legislación y normas específicas.</p>
+        <p class="parrafo_2">c) Diseño del proceso de verificación del cumplimiento de la normativa en la gestión de residuos:</p>
+        <p class="parrafo_2">Residuos urbanos y asimilables a urbanos: Tipos, generación y sistemas de gestión.</p>
+        <p class="parrafo">Residuos industriales (inertes, tóxicos y peligrosos): tipos, generación y sistemas de gestión.</p>
+        <p class="parrafo">Residuos sanitarios: tipos, generación y sistemas de gestión.</p>
+        <p class="parrafo">Residuos agropecuarios, forestales y pesqueros: Tipos, generación y sistemas de gestión.</p>
+        <p class="parrafo">Medidas y actuaciones preventivas.</p>
+        <p class="parrafo">Minimización de residuos.</p>
+        <p class="parrafo">Almacenamiento, etiquetado y transporte de residuos y sustancias peligrosas.</p>
+        <p class="parrafo">Legislación y normas específicas.</p>
+        <p class="parrafo_2">d) Diseño del proceso de verificación de los límites legales de la contaminación de las aguas:</p>
+        <p class="parrafo_2">Aguas residuales: generación, tipos y características. Agentes contaminantes más importantes.</p>
+        <p class="parrafo">Composición y parámetros básicos de las aguas residuales (caudal, características físicas, químicas y biológicas).</p>
+        <p class="parrafo">Técnicas básicas de muestreo, conservación y transporte de muestras para la caracterización de vertidos.</p>
+        <p class="parrafo">Depuración de aguas residuales: tratamientos primario, secundario y terciario.</p>
+        <p class="parrafo">Plantas depuradoras de vertidos industriales.</p>
+        <p class="parrafo">Legislación y normas específicas. Evaluación de vertidos.</p>
+        <p class="parrafo_2">e) Diseño del proceso de verificación de los límites legales de la contaminación del suelo:</p>
+        <p class="parrafo_2">Origen y formación de los suelos. Estructura. Propiedades físico-químicas del suelo.</p>
+        <p class="parrafo">Contaminación de los suelos. Causas de la contaminación de los suelos.</p>
+        <p class="parrafo">Muestreo de suelos.</p>
+        <p class="parrafo">Tratamiento y recuperación de los suelos: aislamiento, inmovilización, recuperación in situ y recuperación ex situ, entre otros.</p>
+        <p class="parrafo">Legislación y normas específicas. Evaluación de suelos.</p>
+        <p class="parrafo_2">f) Diseño del proceso de verificación de la reducción del consumo de materias primas y recursos naturales:</p>
+        <p class="parrafo_2">Legislación relativa a materiales restringidos para distintos usos: envases, automoción, construcción y otros.</p>
+        <p class="parrafo">Medidas y actuaciones preventivas. Estudio de ratios de consumo: agua, combustibles y energía eléctrica, en función de las características propias del proceso productivo.</p>
+        <p class="parrafo_2">g) Aspectos medioambientales: gestión en organizaciones:</p>
+        <p class="parrafo_2">Conceptos de aspecto e impacto medioambiental de la organización.</p>
+        <p class="parrafo">Metodologías de identificación de aspectos medioambientales.</p>
+        <p class="parrafo">Metodologías de valoración de aspectos medioambientales: incidencia, naturaleza, magnitud, requisitos de la legislación y riesgos, entre otros.</p>
+        <p class="parrafo">Establecimiento del nivel de significancia de aspectos medioambientales.</p>
+        <p class="parrafo_2">h) Sistemas de gestión ambiental:</p>
+        <p class="parrafo_2">Estructura de las normas y entidades normalizadoras.</p>
+        <p class="parrafo">Análisis de las normas más habituales que regulan los sistemas de gestión ambiental.</p>
+        <p class="parrafo">Procedimiento para la certificación de sistemas de gestión ambiental.</p>
+        <p class="parrafo">Manual de gestión ambiental.</p>
+        <p class="parrafo">Procedimientos generales del SGA.</p>
+        <p class="parrafo">Instrucciones operativas.</p>
+        <p class="parrafo">Objetivos y metas. Programa de gestión ambiental.</p>
+        <p class="parrafo">Evaluación periódica del cumplimiento de la legislación y reglamentación medioambiental aplicable.</p>
+        <p class="parrafo">Elaboración de informes medioambientales.</p>
+        <p class="parrafo">Auditorías medioambientales.</p>
+        <p class="parrafo">Definición. Conceptos básicos. Objetivos y alcance.</p>
+        <p class="parrafo">No conformidades. Acciones correctivas y preventivas.</p>
+        <p class="parrafo">Planes de emergencia.</p>
+        <p class="parrafo">Legislación básica de protección civil para el control y planificación ante el riesgo de accidentes graves en los que intervienen sustancias peligrosas.</p>
+        <p class="centro_redonda">5. Módulo profesional: Métodos y productos cartográficos</p>
+        <p class="centro_redonda">Código: 0789</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Selección de fuentes de información cartográfica:</p>
+        <p class="parrafo_2">La cartografía.</p>
+        <p class="parrafo">Historia y evolución.</p>
+        <p class="parrafo">La ciencia cartográfica y los cartógrafos.</p>
+        <p class="parrafo">Cartografía topográfica y temática.</p>
+        <p class="parrafo">Conceptos, usos y aplicaciones.</p>
+        <p class="parrafo">Conceptos de mapa y plano.</p>
+        <p class="parrafo">Toponimia.</p>
+        <p class="parrafo">Topónimos. Definiciones.</p>
+        <p class="parrafo">Normalización de la toponimia.</p>
+        <p class="parrafo">Fuentes de información cartográfica.</p>
+        <p class="parrafo">Institutos cartográficos nacionales y autonómicos.</p>
+        <p class="parrafo">Series cartográficas nacionales. Series históricas. Cartografías temáticas. Editoriales.</p>
+        <p class="parrafo">Aplicaciones informáticas básicas para manejo de cartografía.</p>
+        <p class="parrafo">Representación del terreno.</p>
+        <p class="parrafo">Escalas.</p>
+        <p class="parrafo">Curvas de nivel. Formas del terreno. Altimetría.</p>
+        <p class="parrafo">Modelos digitales del terreno. Aplicaciones.</p>
+        <p class="parrafo">Simbología y leyendas.</p>
+        <p class="parrafo">Coordenadas geodésicas y UTM.</p>
+        <p class="parrafo">Sistemas de referencia y representación.</p>
+        <p class="parrafo">Los sistemas de referencia: ED50, WGS 84 y ETRS89S.</p>
+        <p class="parrafo_2">b) Elaboración de documentación cartográfica:</p>
+        <p class="parrafo_2">Imágenes de satélite y teledetección.</p>
+        <p class="parrafo">Conceptos básicos.</p>
+        <p class="parrafo">Información vectorial y raster.</p>
+        <p class="parrafo">Trabajo con ortofotos y ortofotomapas.</p>
+        <p class="parrafo">Sistemas de Información Geográfica (SIG).</p>
+        <p class="parrafo">Concepto, elementos y funciones.</p>
+        <p class="parrafo">Tipos de SIG. Operaciones básicas con SIG.</p>
+        <p class="parrafo">Realización de consultas en SIG.</p>
+        <p class="parrafo">Capas cartográficas. Metadatos.</p>
+        <p class="parrafo">Tablas de datos.</p>
+        <p class="parrafo">Elaboración de documentación cartográfica.</p>
+        <p class="parrafo">Programas informáticos aplicados.</p>
+        <p class="parrafo">Servidores de cartografía.</p>
+        <p class="parrafo">Servidores públicos. Manejo y aplicaciones.</p>
+        <p class="parrafo">Visores cartográficos. Manejo y aplicaciones.</p>
+        <p class="parrafo">Productos cartográficos básicos. Maquetaciones.</p>
+        <p class="parrafo">Producción de mapas y cartografías temáticas aplicadas.</p>
+        <p class="parrafo">Infraestructuras de datos espaciales (IDE): europea, nacional y autonómica.</p>
+        <p class="parrafo">Determinación de necesidades cartográficas.</p>
+        <p class="parrafo">Necesidades cartográficas en los trabajos en el medio natural.</p>
+        <p class="parrafo">Necesidades cartográficas en los trabajos de educación ambiental.</p>
+        <p class="parrafo_2">c) Representación de recorridos e itinerarios:</p>
+        <p class="parrafo_2">Itinerarios y senderos. Tipos y funciones.</p>
+        <p class="parrafo">Simbología internacional de señalización de senderos.</p>
+        <p class="parrafo">Diseño de itinerarios.</p>
+        <p class="parrafo">Técnicas de diseño de itinerarios. Metodologías.</p>
+        <p class="parrafo">Fases del itinerario.</p>
+        <p class="parrafo">Estimación temporal.</p>
+        <p class="parrafo">Determinación de accesos.</p>
+        <p class="parrafo">Planes alternativos.</p>
+        <p class="parrafo">Representaciones gráficas. Perfiles y croquis.</p>
+        <p class="parrafo_2">d) Planificación de la adaptación de recorridos e itinerarios:</p>
+        <p class="parrafo_2">Valoración técnica del itinerario.</p>
+        <p class="parrafo">Homologación de recorridos.</p>
+        <p class="parrafo">Normativa y reglamentación aplicable en el diseño de itinerarios.</p>
+        <p class="parrafo_2">e) Caracterización de los métodos de orientación:</p>
+        <p class="parrafo_2">Orientación aplicada. Métodos.</p>
+        <p class="parrafo">Instrumentos de orientación sobre el terreno: brújula y altímetro.</p>
+        <p class="parrafo">Brújula: características, funcionamiento, tipos y limitaciones.</p>
+        <p class="parrafo">Altímetros: características, funcionamiento, tipos y limitaciones.</p>
+        <p class="parrafo">Aparatos complementarios: podómetro, clinómetro y curvímetro.</p>
+        <p class="parrafo">Elementos geográficos.</p>
+        <p class="parrafo">Nortes. Tipos.</p>
+        <p class="parrafo">Declinación: magnética y UTM.</p>
+        <p class="parrafo">Convergencias.</p>
+        <p class="parrafo">Técnicas de orientación.</p>
+        <p class="parrafo">Rumbo y azimut.</p>
+        <p class="parrafo">Navegación terrestre.</p>
+        <p class="parrafo">Aplicaciones de la brújula.</p>
+        <p class="parrafo">Uso de mapas en campo.</p>
+        <p class="parrafo">GPS. Características y funcionamiento. Tipos y limitaciones.</p>
+        <p class="parrafo">Coordenadas para el GPS.</p>
+        <p class="parrafo">Manejo y funciones básicas de GPS.</p>
+        <p class="parrafo">Aplicaciones informáticas para GPS. Calibración de mapas.</p>
+        <p class="parrafo">Toma e introducción en el GPS. Recorridos y puntos singulares. Toma de datos.</p>
+        <p class="parrafo">Métodos expeditos de orientación.</p>
+        <p class="centro_redonda">6. Módulo profesional: Técnicas de educación ambiental</p>
+        <p class="centro_redonda">Código: 0790</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Características de la educación ambiental:</p>
+        <p class="parrafo_2">Principios básicos de educación ambiental: Conceptos básicos y definiciones.</p>
+        <p class="parrafo">Fines y objetivos de la educación ambiental. Origen e historia de la educación ambiental en el mundo.</p>
+        <p class="parrafo">Perfil profesional del educador ambiental.</p>
+        <p class="parrafo">La educación ambiental en España. El libro blanco y estrategias autonómicas y locales.</p>
+        <p class="parrafo">Instrumentos de intervención en educación ambiental: Información y comunicación. Formación y capacitación. Participación. Investigación y evaluación.</p>
+        <p class="parrafo">Marcos de intervención de la educación ambiental: Comunidad general, asociaciones y ciudadanía. Administración. Empresas. Sistema Educativo.</p>
+        <p class="parrafo_2">b) Recopilación de documentación ambiental:</p>
+        <p class="parrafo_2">Centros de recursos de información y documentación ambiental: Fuentes de información y dinámica de los mismos.</p>
+        <p class="parrafo">Bases de datos de recursos y fondos documentales: Monografías, revistas y documentos audiovisuales. Redes españolas y europeas de información ambiental: EIONET.</p>
+        <p class="parrafo">Formatos de la información ambiental en Internet: Búsqueda de información ambiental. Internet y desarrollo sostenible. Directorios y portales virtuales con contenido ambiental.</p>
+        <p class="parrafo">Técnicas de recopilación, sistematización, archivo y actualización de la información ambiental.</p>
+        <p class="parrafo">Herramientas informáticas aplicadas al manejo de documentación.</p>
+        <p class="parrafo">Técnicas de análisis de la información: criterios y estrategias en el tratamiento de la información.</p>
+        <p class="parrafo_2">c) Elaboración de recursos y materiales de difusión ambiental:</p>
+        <p class="parrafo_2">Materiales didáctico-divulgativos.</p>
+        <p class="parrafo">Medios impresos: folletos, esquemas, láminas y manuales.</p>
+        <p class="parrafo">Medios visuales fijos no proyectables: paneles informativos, posters, fotografías y murales.</p>
+        <p class="parrafo">Medios visuales fijos proyectados: presentaciones y diapositivas.</p>
+        <p class="parrafo">Medios auditivos: programas de audio y CD.</p>
+        <p class="parrafo">Medios audiovisuales: vídeo, cine y CD interactivos.</p>
+        <p class="parrafo">Elaboración de materiales de información ambiental: características. Diseño conceptual del mensaje. Diseño artístico.</p>
+        <p class="parrafo">Elaboración de documentos y manuales de buenas prácticas.</p>
+        <p class="parrafo">Diseño y elaboración de campañas publicitarias.</p>
+        <p class="parrafo_2">d) Metodologías e instrumentos de difusión de la información ambiental:</p>
+        <p class="parrafo_2">Concepto de información y comunicación.</p>
+        <p class="parrafo">Recursos didácticos para la difusión de la información.</p>
+        <p class="parrafo">Recursos expresivos para la comunicación: desarrollo expresivo y comunicativo. Técnicas de expresión oral, escrita y plástica. Talleres de expresión en los proyectos de trabajo. Organización de los recursos para la expresión y la comunicación. Campañas de sensibilización.</p>
+        <p class="parrafo">Participación: modelos de participación ciudadana. Proceso de toma de decisiones en actuaciones de los problemas ambientales.</p>
+        <p class="parrafo">Utilización y valoración de las tecnologías de la información y la comunicación (TIC) como recurso para la difusión ambiental.</p>
+        <p class="parrafo">Difusión de la información ambiental a través de la web.</p>
+        <p class="parrafo">Futuro de la comunicación ambiental en Internet.</p>
+        <p class="parrafo_2">e) Interpretación ambiental:</p>
+        <p class="parrafo_2">Concepto de interpretación, como herramienta de educación ambiental en el medio visitado.</p>
+        <p class="parrafo">Características de la interpretación ambiental.</p>
+        <p class="parrafo">Tipos de Interpretación: Auto-guiada y personal o guiada.</p>
+        <p class="parrafo">Diseño de programas y de exhibiciones interpretativas: análisis del entorno. Objetivos. Selección y preparación de medios.</p>
+        <p class="parrafo">Actividades y materiales de interpretación ambiental: Objetivos, planificación, implementación del programa y evaluación.</p>
+        <p class="parrafo">Medios interpretativos: publicaciones, itinerarios, exposiciones y simulaciones Dispositivos audiovisuales, equipamientos especiales y observatorios.</p>
+        <p class="parrafo">Itinerarios de interpretación: urbana y rural.</p>
+        <p class="parrafo">Posibilidades del entorno: análisis, valor y puntos de interés. Puntos de interés relacionados con el medio físico. Puntos de interés relacionados con la vegetación y fauna. Puntos de interés históricos y culturales: intervención humana.</p>
+        <p class="parrafo">Equipamientos de interpretación ambiental: centros de interpretación en la naturaleza y en el medio urbano. Centros de visitantes. Aulas de la naturaleza y jardines botánicos. Centros de recursos ambientales, huertos escolares y granjas escuelas.</p>
+        <p class="centro_redonda">7. Módulo profesional: Programas de educación ambiental</p>
+        <p class="centro_redonda">Código: 0791</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Diseño de programas de educación ambiental:</p>
+        <p class="parrafo_2">Marco teórico donde se encuadra el diseño. Argumentación de los principios teóricos que articulan y dan sentido al programa.</p>
+        <p class="parrafo">Características del contexto donde se lleva a cabo el programa: análisis de la problemática socio-ambiental relacionada con el marco teórico.</p>
+        <p class="parrafo">Redacción de objetivos: puntos de interés de la temática seleccionada.</p>
+        <p class="parrafo">Metodología de trabajo y técnicas: principios metodológicos. Líneas estratégicas de actuación: Modelos de referencia. Tácticas: Programas de intervención.</p>
+        <p class="parrafo">Diseño de actividades: conceptos, procedimientos y valores que hay que adoptar como referente en el diseño de las mismas.</p>
+        <p class="parrafo">Temporalización: planificación temporal de cada una de las fases del proyecto.</p>
+        <p class="parrafo">Planificación de recursos humanos y materiales.</p>
+        <p class="parrafo">Implementación del programa.</p>
+        <p class="parrafo">Evaluación y seguimiento investigativo del programa: valoración de las intervenciones realizadas, de acuerdo con los objetivos propuestos.</p>
+        <p class="parrafo">b) Elaboración de actividades de intervención en educación ambiental:</p>
+        <p class="parrafo_2">Etapas del diseño de actividades: Características de grupo, objetivos y metas. Estrategias instructivas. Técnicas y medios. Evaluación.</p>
+        <p class="parrafo">Métodos y técnicas para el diseño de actividades de educación ambiental:</p>
+        <p class="parrafo">Métodos de solución de problemas: grupos de discusión, talleres de demostración experimental y proyectos de investigación-acción.</p>
+        <p class="parrafo">Técnicas basadas en la estrategia del modelo del proceso productivo: técnicas de recuperación, reciclaje y reutilización, y técnicas de educación para un consumo responsable.</p>
+        <p class="parrafo">Técnicas lúdico-recreativas: valor del juego en educación ambiental.</p>
+        <p class="parrafo">Tipología de juegos en educación ambiental.</p>
+        <p class="parrafo">Técnicas de simulación: talleres de participación. Taller de emociones.</p>
+        <p class="parrafo">Técnicas para la formación de actitudes: técnicas de motivación y sensibilización. Técnicas de estimulación de la capacidad de percepción.</p>
+        <p class="parrafo">Proyectos de acción operacional: participación guiada en la gestión global y organización de comisiones de trabajo, para el desarrollo de las acciones proyectadas.</p>
+        <p class="parrafo_2">Comunicación ambiental:</p>
+        <p class="parrafo_2">Proceso de comunicación: información y comunicación. Comunicación social. Persuasión.</p>
+        <p class="parrafo">Características de la comunicación ambiental: Sinceridad, pericia, agrado, similitud, fuentes múltiples y elementos no verbales.</p>
+        <p class="parrafo">Tipologías de comunicación. Procedimientos comunicativos: Verbales y no verbales. Interpersonales y sociales.</p>
+        <p class="parrafo">Planificación de la comunicación. El acto comunicativo: análisis de contenidos, medios y audiencia. Efectos.</p>
+        <p class="parrafo">Efectos de la comunicación: Nivel cognitivo (informacional), nivel actitudinal y nivel conductual.</p>
+        <p class="parrafo_2">c) Organización de la secuencia del desarrollo de las actuaciones previstas en un programa en educación ambiental:</p>
+        <p class="parrafo_2">Modelos de secuencia de actividades de educación ambiental.</p>
+        <p class="parrafo">Principios metodológicos de secuenciación.</p>
+        <p class="parrafo">Fases de secuenciación de las actuaciones en educación ambiental:</p>
+        <p class="parrafo_2">Fase de motivación y sensibilización: descubrimiento del medio a través de los sentidos. Actividades en torno a acontecimientos y conflictos ambientales. Juegos de sensibilización y motivación.</p>
+        <p class="parrafo">Fase de investigación y conocimiento: caracterización del problema socio-ambiental. Aspectos metodológicos a la hora de investigar: observación y experimentación. Búsqueda de información efectiva. Análisis e interpretación de los resultados.</p>
+        <p class="parrafo">Fase de reflexión crítica: reconocimiento crítico de la realidad. Análisis de los problemas ambientales.</p>
+        <p class="parrafo">Fase de acción-comunicación: toma de decisiones responsables. Resolución de problemas concretos. Propuestas de acción y transformación del medio.</p>
+        <p class="parrafo_2">Métodos de aplicación de actividades: colectivos (informativa), en grupo (participativa), individualizada o adaptada y experimental.</p>
+        <p class="parrafo_2">d) Implementación de actividades para el desarrollo de programas de educación ambiental:</p>
+        <p class="parrafo_2">Principios metodológicos de aplicación de un programa de educación ambiental:</p>
+        <p class="parrafo_2">Delimitación del problema y especificación de finalidades.</p>
+        <p class="parrafo">Delimitación del grupo objetivo.</p>
+        <p class="parrafo">Definiciones de mensaje.</p>
+        <p class="parrafo">Verificación del programa.</p>
+        <p class="parrafo">Análisis de estrategias y ámbitos de actuación de la educación ambiental:</p>
+        <p class="parrafo_2">Comunidad y ciudadanía: población en general. Asociaciones.</p>
+        <p class="parrafo">Administración: General, autonómica y local (ayuntamientos, mancomunidades y consejos comarcales).</p>
+        <p class="parrafo">Sistema educativo: educación infantil, primaria, secundaria y formación profesional. Enseñanza universitaria.</p>
+        <p class="parrafo">Equipamientos de educación ambiental: Aulas de la naturaleza, centros de recursos, centros de interpretación y granjas escuelas, entre otros.</p>
+        <p class="parrafo">Empresas.</p>
+        <p class="parrafo">Medios de comunicación.</p>
+        <p class="parrafo_2">Participación ciudadana. Modelos de participación-acción. Programas de intervención socio-comunitaria de mejora de espacios comunes. Agendas. Locales 21. Ecoauditorías. Planes de urbanismos. Planes de gestión. Voluntariado.</p>
+        <p class="parrafo_2">e) Evaluación del proceso de la intervención en los distintos marcos de actuación en educación ambiental:</p>
+        <p class="parrafo_2">Concepto de evaluación en educación ambiental.</p>
+        <p class="parrafo">Procesos de valoración y seguimiento investigativo del programa: Evaluación inicial, evaluación en ejecución y evaluación de los logros del programa.</p>
+        <p class="parrafo">Características de la evaluación: Evaluación crítica, evaluación sistémica y evaluación investigativa.</p>
+        <p class="parrafo">Criterios de evaluación. Indicadores de evaluación.</p>
+        <p class="parrafo">Modelos, métodos y procedimientos de evaluación y seguimiento aplicados a la educación ambiental.</p>
+        <p class="parrafo">Técnicas e instrumentos de evaluación: diseño de actividades de evaluación. Observación y recogida de datos.</p>
+        <p class="parrafo">Registro de datos de evaluación.</p>
+        <p class="parrafo">Resultados de evaluación: interpretación de los resultados de evaluación.</p>
+        <p class="parrafo">Coordinación del trabajo en equipo en la evaluación. Evaluación externa.</p>
+        <p class="centro_redonda">8. Módulo profesional: Actividades de uso público</p>
+        <p class="centro_redonda">Código: 0792</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Diseño de actividades de uso público en los espacios naturales:</p>
+        <p class="parrafo_2">Los espacios naturales y el uso público.</p>
+        <p class="parrafo">Espacios de uso público.</p>
+        <p class="parrafo">Recurso y vocación para el uso público.</p>
+        <p class="parrafo">Uso público y turismo activo. Problemática.</p>
+        <p class="parrafo">Figuras de protección de los espacios naturales: europeas, nacionales, autonómicas y municipales.</p>
+        <p class="parrafo">Instrumentos de gestión.</p>
+        <p class="parrafo">Planes de ordenación de los recursos naturales.</p>
+        <p class="parrafo">Planes rectores de uso y gestión.</p>
+        <p class="parrafo">Gestión de uso público en espacios naturales.</p>
+        <p class="parrafo">Plan director de uso público.</p>
+        <p class="parrafo">Modelos de uso público.</p>
+        <p class="parrafo">Estrategia regional de uso público.</p>
+        <p class="parrafo">Plan de uso público.</p>
+        <p class="parrafo">Programas de uso público.</p>
+        <p class="parrafo">Seguimiento y evaluación. Cuestionarios.</p>
+        <p class="parrafo">Programas de investigación aplicada al uso público.</p>
+        <p class="parrafo">Normativa aplicable a la gestión del uso público del medio natural.</p>
+        <p class="parrafo">Legislación internacional, europea, nacional y autonómica.</p>
+        <p class="parrafo">Convenio Europeo del Paisaje.</p>
+        <p class="parrafo">Otras normativas de protección aplicables.</p>
+        <p class="parrafo">Técnicas de diseño de actividades.</p>
+        <p class="parrafo">Tipos de actividades de uso público.</p>
+        <p class="parrafo">Características de los diferentes usos.</p>
+        <p class="parrafo">Evaluación del potencial del entorno.</p>
+        <p class="parrafo">Compatibilidad de los usos con el entorno.</p>
+        <p class="parrafo">Capacidad de acogida. Tipos.</p>
+        <p class="parrafo">Normativa aplicable al diseño de actividades.</p>
+        <p class="parrafo">Impacto ambiental de las actividades de uso público.</p>
+        <p class="parrafo">Daños ecológicos producidos por las actividades de uso público.</p>
+        <p class="parrafo">Impacto de los visitantes.</p>
+        <p class="parrafo">Precauciones y medidas que hay que adoptar para evitar o minimizar los daños.</p>
+        <p class="parrafo">Evaluación de actividades.</p>
+        <p class="parrafo">Control y seguimiento de las actividades diseñadas.</p>
+        <p class="parrafo">Diseño y valoración de encuestas.</p>
+        <p class="parrafo">Elaboración de materiales gráficos. Tipos y materiales.</p>
+        <p class="parrafo">Materiales compatibles con el entorno en la elaboración de cartelería y señalizaciones.</p>
+        <p class="parrafo">Grafías y diseños.</p>
+        <p class="parrafo">Folletos informativos.</p>
+        <p class="parrafo">Folletos interpretativos.</p>
+        <p class="parrafo">Guías y paneles.</p>
+        <p class="parrafo_2">b) Elementos y técnicas de construcción en las obras de preparación y acondicionamiento en un entorno natural:</p>
+        <p class="parrafo_2">Construcciones y obras en el medio natural.</p>
+        <p class="parrafo">Características generales.</p>
+        <p class="parrafo">Impacto ambiental de las construcciones en el medio natural.</p>
+        <p class="parrafo">Corrección de daños. Técnicas.</p>
+        <p class="parrafo">Interpretación de proyectos y planos de construcciones y obras.</p>
+        <p class="parrafo">Técnicas de construcción compatibles con el entorno.</p>
+        <p class="parrafo">Técnicas de construcción tradicionales en la zona.</p>
+        <p class="parrafo">Maquinaria, equipos y medios compatibles con el entorno.</p>
+        <p class="parrafo">Materiales compatibles con el entorno.</p>
+        <p class="parrafo">Materiales rústicos tradicionales en la zona.</p>
+        <p class="parrafo">Especies vegetales de aplicación en obras en el medio natural.</p>
+        <p class="parrafo">Accesibilidad. Equipamientos y dotaciones de uso público.</p>
+        <p class="parrafo">Equipamientos de acogida e información.</p>
+        <p class="parrafo">Equipamientos de educación.</p>
+        <p class="parrafo">Equipamientos recreativos.</p>
+        <p class="parrafo">Equipamientos de apoyo.</p>
+        <p class="parrafo">Impacto de equipamientos. Corrección de daños.</p>
+        <p class="parrafo">Señalizaciones de uso público.</p>
+        <p class="parrafo">Tipos y materiales utilizados.</p>
+        <p class="parrafo">Simbología y normativa.</p>
+        <p class="parrafo">Impacto de la señalizaciones en el medio natural.</p>
+        <p class="parrafo">Informes de evaluación de equipamientos y dotaciones.</p>
+        <p class="parrafo">Partes del informe. Metodología.</p>
+        <p class="parrafo">Normativa aplicable en obras y construcciones en el medio natural.</p>
+        <p class="parrafo">Normas de calidad de materiales y especies vegetales.</p>
+        <p class="parrafo">Normativa medioambiental aplicable a los trabajos en el medio natural.</p>
+        <p class="parrafo">Prevención de riesgos laborales en los trabajos en el medio natural.</p>
+        <p class="parrafo_2">c) Aspectos significativos de un espacio o itinerario natural:</p>
+        <p class="parrafo_2">Atención a visitantes.</p>
+        <p class="parrafo">Visita y frecuentación.</p>
+        <p class="parrafo">Visitantes. Turistas. Residentes y población local.</p>
+        <p class="parrafo">Perfil del visitante.</p>
+        <p class="parrafo">Atención a grupos de visitantes.</p>
+        <p class="parrafo">Programas para visitantes. Regulación.</p>
+        <p class="parrafo">Comunicación y atención al público.</p>
+        <p class="parrafo">Promoción y extensión de un espacio natural.</p>
+        <p class="parrafo">Técnicas de información y promoción aplicadas.</p>
+        <p class="parrafo">Interpretación del patrimonio natural e histórico en el medio natural.</p>
+        <p class="parrafo">Principios, objetivos y fines.</p>
+        <p class="parrafo">Evaluación del potencial interpretativo. Limitaciones.</p>
+        <p class="parrafo">Planificación interpretativa.</p>
+        <p class="parrafo">Impacto del recurso.</p>
+        <p class="parrafo">Ejecución, gestión y seguimiento.</p>
+        <p class="parrafo">Protección del recurso.</p>
+        <p class="parrafo">Mecanismos de deterioro. Prevención y correcciones.</p>
+        <p class="parrafo_2">d) Operaciones de vigilancia en un espacio natural:</p>
+        <p class="parrafo_2">Accesos a un espacio natural.</p>
+        <p class="parrafo">Controles de acceso de visitantes.</p>
+        <p class="parrafo">Accesos controlados, restringidos y libres. Tarifas.</p>
+        <p class="parrafo">Patrullaje terrestre.</p>
+        <p class="parrafo">Control de infracciones.</p>
+        <p class="parrafo">Procedimientos sancionadores.</p>
+        <p class="parrafo">Redacción de informes.</p>
+        <p class="parrafo">Técnicas de vigilancia y control.</p>
+        <p class="parrafo">Técnicas básicas y manejo de aparatos.</p>
+        <p class="parrafo">Prismáticos y catalejos terrestres.</p>
+        <p class="parrafo">Formas y puntos de detección.</p>
+        <p class="parrafo">Técnicas de comunicación en operaciones de vigilancia.</p>
+        <p class="parrafo">Protocolos de comunicación.</p>
+        <p class="parrafo">Aparatos de comunicación. Operaciones básicas de mantenimiento.</p>
+        <p class="parrafo">Manejo de radiotransmisores. Frecuencias.</p>
+        <p class="parrafo">Redes de radiocomunicación, características y mantenimiento.</p>
+        <p class="parrafo">Normativa de aplicación a las operaciones de vigilancia y control de los espacios naturales.</p>
+        <p class="parrafo_2">e) Definición de impactos y consecuencias contaminantes por vertidos y residuos:</p>
+        <p class="parrafo_2">Residuos y vertidos en el medio natural.</p>
+        <p class="parrafo">Contaminantes del medio físico en los espacios naturales.</p>
+        <p class="parrafo">Tipificación. Causas y orígenes.</p>
+        <p class="parrafo">Procesos contaminantes de residuos y vertidos.</p>
+        <p class="parrafo">Impacto y consecuencias medioambientales.</p>
+        <p class="parrafo">Toma de muestras de residuos y vertidos en espacios naturales.</p>
+        <p class="parrafo">Metodologías y protocolos.</p>
+        <p class="parrafo">Preparaciones para envíos.</p>
+        <p class="parrafo">Legislación aplicable en materia de contaminación en el medio natural. Normativa europea, nacional, autonómica y municipal.</p>
+        <p class="parrafo_2">f) Información de límites de dominio público y estado de patrimonio:</p>
+        <p class="parrafo_2">Límites de carácter público. Conceptos básicos.</p>
+        <p class="parrafo">Protección de los límites públicos. Principales agresiones.</p>
+        <p class="parrafo">Información cartográfica. Cartografía catastral.</p>
+        <p class="parrafo">El catastro nacional como fuente de información de los límites públicos. Uso de la cartografía catastral. Aplicaciones informáticas básicas.</p>
+        <p class="parrafo">Otras fuentes de información.</p>
+        <p class="parrafo">Las vías pecuarias y los caminos históricos como elementos de integración del mundo rural.</p>
+        <p class="parrafo">Vías pecuarias: tipología, límites y catalogación. Valoración como patrimonio. Principales agresiones, ocupaciones y deterioros.</p>
+        <p class="parrafo">Caminos históricos: tipología, límites y catalogación. Valoración como patrimonio. Principales agresiones, ocupaciones y deterioros.</p>
+        <p class="parrafo">Inventarios y catalogación.</p>
+        <p class="parrafo">Norma y protocolo de catalogación.</p>
+        <p class="parrafo">Normativa aplicable a vías pecuarias y a caminos históricos.</p>
+        <p class="parrafo">Patrimonio emplazado en el medio natural. Caracterización.</p>
+        <p class="parrafo">Protección del patrimonio. Agresiones y deterioros.</p>
+        <p class="parrafo">El planeamiento urbanístico como elemento de protección del patrimonio.</p>
+        <p class="parrafo">Patrimonio paleontológico. Cronología. Tipificación.</p>
+        <p class="parrafo">Yacimientos paleontológicos. Principales características e identificación.</p>
+        <p class="parrafo">Cronología histórica básica de España.</p>
+        <p class="parrafo">Cultura material y modos de ocupación del territorio.</p>
+        <p class="parrafo">Yacimientos arqueológicos. Principales características e identificación.</p>
+        <p class="parrafo">Patrimonio etnológico. Tipificación.</p>
+        <p class="parrafo">Principales construcciones rurales relacionadas con el doblamiento disperso, ganadería, agricultura e industria local.</p>
+        <p class="parrafo">Inventarios y catalogación de elementos protegidos.</p>
+        <p class="parrafo">Búsquedas y consultas en catálogos y bases de datos.</p>
+        <p class="parrafo">Norma y protocolo.</p>
+        <p class="parrafo">Legislación aplicable. Normativa europea, nacional y autonómica.</p>
+        <p class="parrafo">Ley de Patrimonio Histórico Nacional.</p>
+        <p class="parrafo">BIC e inventarios de patrimonio.</p>
+        <p class="centro_redonda">9. <em>Módulo profesional: Desenvolvimiento en el medio</em></p>
+        <p class="centro_redonda">Código: 0793</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Preparación de la guía de grupos de usuarios por el medio:</p>
+        <p class="parrafo_2">Espacios en el medio urbano y rural. Espacios naturales protegidos: introducción y tipología.</p>
+        <p class="parrafo">Normativa básica.</p>
+        <p class="parrafo">Tipos de itinerarios en el medio natural. Características y formas de uso.</p>
+        <p class="parrafo">Técnicas básicas de aire libre. Equipamiento básico personal: ropa y calzado, bebida y alimentación, material de acampada.</p>
+        <p class="parrafo_2">b) Técnicas de intervención ante contingencias en el medio:</p>
+        <p class="parrafo_2">Interpretación de planos y orientación en el medio natural.</p>
+        <p class="parrafo">Aparatos de comunicación. Redes de radiocomunicación.</p>
+        <p class="parrafo">Técnicas de supervivencia.</p>
+        <p class="parrafo">Normas de comportamiento en espacios naturales. Legislación de aplicación.</p>
+        <p class="parrafo_2">c) Determinación de protocolos de intervención en una emergencia:</p>
+        <p class="parrafo_2">Objetivos. Características. Problemas sanitarios comunes. Problemas sanitarios inmediatos según el tipo de agente agresor.</p>
+        <p class="parrafo">La aproximación al lugar del accidentado. El control del escenario y la valoración inicial del incidente: objetivos. Evaluación inicial del escenario. Valoración de los riesgos. Medidas de autoprotección personal. Transmisión de la información al centro médico.</p>
+        <p class="parrafo">Asistencia sanitaria inicial: Botiquín de primeros auxilios. Prioridades de actuación en múltiples víctimas.</p>
+        <p class="parrafo">Signos y síntomas de urgencia. Valoración del nivel de consciencia. Toma de constantes vitales.</p>
+        <p class="parrafo_2">d) Aplicación de técnicas básicas de ayuda a la persona accidentada:</p>
+        <p class="parrafo_2">Técnicas de soporte vital: control de la permeabilidad de las vías aéreas. Resucitación cardio-pulmonar básica. Atención en lesiones por agentes físicos (traumatismos, calor o frío, electricidad). Atención en lesiones por agentes químicos y biológicos. Atención en patología orgánica de urgencia.</p>
+        <p class="parrafo">Procedimientos de inmovilización y movilización. Confección de camillas y materiales de inmovilización.</p>
+        <p class="parrafo">Técnicas de apoyo psicológico y de autocontrol.</p>
+        <p class="centro_redonda">10. Módulo profesional: Habilidades sociales</p>
+        <p class="centro_redonda">Código: 0017</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Implementación de estrategias y técnicas que favorezcan la relación social y la comunicación:</p>
+        <p class="parrafo_2">Habilidades sociales y conceptos afines.</p>
+        <p class="parrafo">Análisis de la relación entre comunicación y calidad de vida en los ámbitos de intervención.</p>
+        <p class="parrafo">El proceso de comunicación. La comunicación verbal y no verbal. Estilos comunicativos.</p>
+        <p class="parrafo">Valoración comunicativa del contexto: facilitadores y obstáculos en la comunicación.</p>
+        <p class="parrafo">Valoración de la importancia de las actitudes en la relación de ayuda.</p>
+        <p class="parrafo">La inteligencia emocional. La educación emocional. Las emociones y los sentimientos.</p>
+        <p class="parrafo">Los mecanismos de defensa.</p>
+        <p class="parrafo">Programas y técnicas de comunicación y habilidades sociales.</p>
+        <p class="parrafo_2">b) Dinamización del trabajo en grupo:</p>
+        <p class="parrafo_2">El grupo. Tipos y características. Desarrollo grupal. El liderazgo.</p>
+        <p class="parrafo">Análisis de la estructura y procesos de grupos.</p>
+        <p class="parrafo">Técnicas para el análisis de los grupos.</p>
+        <p class="parrafo">Valoración de la importancia de la comunicación en el desarrollo del grupo.</p>
+        <p class="parrafo">La comunicación en los grupos. Estilos de comunicación. Comunicación verbal y gestual. Otros lenguajes: icónico, audiovisual, las TIC. Obstáculos y barreras. Cooperación y competencia en los grupos.</p>
+        <p class="parrafo">Dinámicas de grupo. Técnicas y enfoques:</p>
+        <p class="parrafo">Dinámicas de presentación, conocimiento y confianza.</p>
+        <p class="parrafo">Cohesión y colaboración.</p>
+        <p class="parrafo">Habilidades sociales y resolución de conflictos.</p>
+        <p class="parrafo">Conducción de dinámicas de grupo.</p>
+        <p class="parrafo">Fundamentos psicosociológicos aplicados a las dinámicas de grupo.</p>
+        <p class="parrafo">El equipo de trabajo. Estrategias de trabajo cooperativo. Organización y reparto de tareas. El liderazgo.</p>
+        <p class="parrafo">El trabajo individual y el trabajo en grupo.</p>
+        <p class="parrafo">La confianza en el grupo.</p>
+        <p class="parrafo">Valoración del papel de la motivación en la dinámica grupal.</p>
+        <p class="parrafo">Toma de conciencia acerca de la importancia de respetar las opiniones no coincidentes con la propia.</p>
+        <p class="parrafo_2">c) Conducción de reuniones:</p>
+        <p class="parrafo_2">La reunión como instrumento de trabajo en grupo.</p>
+        <p class="parrafo">Tipos de reuniones y funciones.</p>
+        <p class="parrafo">Técnicas para hablar en público.</p>
+        <p class="parrafo">Etapas en el desarrollo de una reunión.</p>
+        <p class="parrafo">Técnicas de moderación de reuniones.</p>
+        <p class="parrafo">Uso de dinámicas de grupo en reuniones.</p>
+        <p class="parrafo">La motivación. Técnicas y estrategias.</p>
+        <p class="parrafo">Identificación de la tipología de participantes en una reunión.</p>
+        <p class="parrafo">Análisis de factores que afectan al comportamiento de un grupo: boicoteadores y colaboradores.</p>
+        <p class="parrafo">Instrumentos de recogida de datos.</p>
+        <p class="parrafo_2">d) Implementación de estrategias de gestión de conflictos y toma de decisiones:</p>
+        <p class="parrafo_2">Valoración del conflicto en las dinámicas grupales.</p>
+        <p class="parrafo">Análisis de técnicas de resolución de problemas.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Gestión de conflictos grupales. Causas, negociación y mediación. Habilidades y técnicas.</p>
+        <p class="parrafo">Aplicación de las estrategias de resolución de conflictos grupales.</p>
+        <p class="parrafo">Valoración del papel del respeto y la tolerancia en la resolución de problemas y conflictos.</p>
+        <p class="parrafo_2">e) Evaluación de la competencia social y los procesos de grupo:</p>
+        <p class="parrafo_2">Recogida de datos. Técnicas.</p>
+        <p class="parrafo">Identificación de indicadores de evaluación.</p>
+        <p class="parrafo">Evaluación de la competencia social.</p>
+        <p class="parrafo">Evaluación de la estructura y procesos grupales.</p>
+        <p class="parrafo">Aplicación de las técnicas de investigación social al trabajo con grupos.</p>
+        <p class="parrafo">Análisis de estrategias e instrumentos para el estudio de grupos.</p>
+        <p class="parrafo">Sociometría básica.</p>
+        <p class="parrafo">Valoración de la autoevaluación como estrategia para la mejora de la competencia social.</p>
+        <p class="parrafo">Informes: estructura y elaboración.</p>
+        <p class="centro_redonda">11. Módulo profesional: Proyecto de educación y control ambiental</p>
+        <p class="centro_redonda">Código: 0794</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guion de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad del proyecto.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="centro_redonda">12. Módulo profesional: Formación y orientación laboral</p>
+        <p class="centro_redonda">Código: 0795</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Educación y Control Ambiental.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico superior en Educación y Control Ambiental.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico Superior en Educación y Control Ambiental.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la educación ambiental, según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en Educación y Control Ambiental.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles en la protección por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la educación ambiental.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primeros auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="centro_redonda">13. Módulo profesional: Empresa e iniciativa emprendedora</p>
+        <p class="centro_redonda">Código: 0796</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de la educación ambiental (materiales, tecnología y organización de la producción, entre otros).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la educación ambiental.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector medioambiental.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la educación ambiental.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de la educación ambiental en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la educación ambiental.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con la educación ambiental.</p>
+        <p class="parrafo">Relaciones de una empresa de educación ambiental con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de educación ambiental con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector medioambiental.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa.</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la educación ambiental.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la educación ambiental.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con la educación ambiental.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa.</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la educación ambiental.</p>
+        <p class="centro_redonda">14. Módulo profesional: Formación en centros de trabajo</p>
+        <p class="centro_redonda">Código: 0797</p>
+        <p class="parrafo_2">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector del medio ambiente</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector medioambiental.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía y puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Elaboración de actividades de informador ambiental:</p>
+        <p class="parrafo_2">Identificación de las características de la información ambiental.</p>
+        <p class="parrafo">Búsqueda de información ambiental.</p>
+        <p class="parrafo">Recopilación, archivo y actualización de la información.</p>
+        <p class="parrafo">Análisis e interpretación de la información recogida.</p>
+        <p class="parrafo">Elaboración de materiales de información ambiental.</p>
+        <p class="parrafo">Elaboración de actividades de interpretación ambiental.</p>
+        <p class="parrafo">Aplicación de técnicas de comunicación para la difusión ambiental.</p>
+        <p class="parrafo_2">d) Implementación de actividades de educación ambiental:</p>
+        <p class="parrafo_2">Identificación del marcos de actuación de los programas.</p>
+        <p class="parrafo">Organización de los recursos y temporalización.</p>
+        <p class="parrafo">Secuenciación de actividades previstas en el programa.</p>
+        <p class="parrafo">Selección de metodología y técnicas de actuación.</p>
+        <p class="parrafo">Análisis de estrategias de intervención y aplicación de estrategias metodológicas.</p>
+        <p class="parrafo">Aplicación de los instrumentos de evaluación.</p>
+        <p class="parrafo">Control y seguimiento de las actividades de evaluación.</p>
+        <p class="parrafo">Elaboración de informes de evaluación.</p>
+        <p class="parrafo_2">e) Diseño de itinerarios y recorridos:</p>
+        <p class="parrafo_2">Caracterización de mapas y planos.</p>
+        <p class="parrafo">Simbología de señalización de senderos.</p>
+        <p class="parrafo">Fases en el diseño de itinerario.</p>
+        <p class="parrafo">Valoración técnica de recorridos e itinerarios.</p>
+        <p class="parrafo">Determinación de accesos.</p>
+        <p class="parrafo">Temporalización de recorridos.</p>
+        <p class="parrafo_2">f) Actividades de uso público en entornos rurales y naturales:</p>
+        <p class="parrafo_2">Uso público de los espacios naturales.</p>
+        <p class="parrafo">Gestión de las actividades de uso público.</p>
+        <p class="parrafo">Diseño de actividades de uso público.</p>
+        <p class="parrafo">Impacto ambiental de las actividades.</p>
+        <p class="parrafo">Normativa aplicable en las actividades de uso público.</p>
+        <p class="parrafo">Atención a grupos de visitantes.</p>
+        <p class="parrafo">Programación de actividades para visitantes.</p>
+        <p class="parrafo">Planificación interpretativa.</p>
+        <p class="parrafo_2">g) Aspectos medioambientales: gestión en organizaciones:</p>
+        <p class="parrafo_2">Conceptos de aspecto e impacto.</p>
+        <p class="parrafo">Planificación medioambiental de la organización.</p>
+        <p class="parrafo">Aplicación de métodos de identificación de aspectos medioambientales.</p>
+        <p class="parrafo">Aplicación de métodos de valoración de riesgos medioambientales.</p>
+        <p class="parrafo">Medidas y actuaciones preventivas en gestión ambiental.</p>
+        <p class="parrafo">Aplicación de legislación ambiental.</p>
+        <p class="parrafo">Establecimiento del nivel de significancia de aspectos medioambientales.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Superior: Educación y Control Ambiental</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración</p>
+          <p class="cabeza_tabla">–</p>
+          <p class="cabeza_tabla">Horas</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso</p>
+          <p class="cabeza_tabla">–</p>
+          <p class="cabeza_tabla">h/semana</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres</p>
+          <p class="cabeza_tabla">–</p>
+          <p class="cabeza_tabla">h/semana</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre</p>
+          <p class="cabeza_tabla">–</p>
+          <p class="cabeza_tabla">Horas</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0785. Estructura y dinámica del medio ambiente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">135</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0786. Medio natural.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0787. Actividades humanas y problemática ambiental.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0788. Gestión ambiental <sup>(1)</sup>.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">170</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0789. Métodos y productos cartográficos.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0790. Técnicas de educación ambiental <sup>(2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">85</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0795. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0791. Programas de educación ambiental.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">180</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0792. Actividades de uso público.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0793. Desenvolvimiento en el medio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">80</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0017. Habilidades sociales <sup>(2)</sup></p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0796. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0797. Formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0794. Proyecto de educación y control ambiental.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1): Módulos profesionales soporte.</p>
+        <p class="cita">(2): Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa</h5>
+        <p class="parrafo_2">0786. Medio natural.</p>
+        <p class="parrafo">0788. Gestión ambiental.</p>
+        <p class="parrafo">0791. Programas de educación ambiental.</p>
+        <p class="parrafo">0792. Actividades de uso público.</p>
+        <p class="parrafo">0017. Habilidades sociales.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie</p>
+          <p class="cabeza_tabla">–</p>
+          <p class="cabeza_tabla">m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">90</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de educación ambiental.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">90</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales y cañón de proyección.</p>
+          <p class="cuerpo_tabla_izq">PC instalados en red e Internet.</p>
+          <p class="cuerpo_tabla_izq">Software de bases de datos y gestión de archivos.</p>
+          <p class="cuerpo_tabla_izq">Bibliografía de campo: guías de flora, fauna y hongos.</p>
+          <p class="cuerpo_tabla_izq">Cartografía elaborada. Ortofotos. Imágenes satélite.</p>
+          <p class="cuerpo_tabla_izq">Tecnologías de la información, equipos informáticos y software de aplicación en la cartografía, SIG y gestión de espacios naturales.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Material informático.</p>
+          <p class="cuerpo_tabla_izq">Material de marcaje de especies.</p>
+          <p class="cuerpo_tabla_izq">Equipos de protección individual.</p>
+          <p class="cuerpo_tabla_izq">Cámara frigorífica.</p>
+          <p class="cuerpo_tabla_izq">Arcón frigorífico.</p>
+          <p class="cuerpo_tabla_izq">Prismáticos y catalejo.</p>
+          <p class="cuerpo_tabla_izq">Lupas binoculares.</p>
+          <p class="cuerpo_tabla_izq">Microscopios biológicos.</p>
+          <p class="cuerpo_tabla_izq">Microscopio biológico triocular.</p>
+          <p class="cuerpo_tabla_izq">Brújulas.</p>
+          <p class="cuerpo_tabla_izq">GPS.</p>
+          <p class="cuerpo_tabla_izq">Equipos de comunicación.</p>
+          <p class="cuerpo_tabla_izq">Material de laboratorio.</p>
+          <p class="cuerpo_tabla_izq">Equipo de toma de muestras de gases.</p>
+          <p class="cuerpo_tabla_izq">Sonómetro.</p>
+          <p class="cuerpo_tabla_izq">Equipo de toma de muestras de aguas residuales que incluya:</p>
+          <p class="cuerpo_tabla_izq">Nevera portátil.</p>
+          <p class="cuerpo_tabla_izq">pHmetro portátil.</p>
+          <p class="cuerpo_tabla_izq">Oxímetro portátil.</p>
+          <p class="cuerpo_tabla_izq">Termómetro.</p>
+          <p class="cuerpo_tabla_izq">Equipo de toma de muestras de suelos.</p>
+          <p class="cuerpo_tabla_izq">Recipientes para la toma de muestras.</p>
+          <p class="cuerpo_tabla_izq">Aparato para determinación de C, S y N.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipo para análisis granulométrico.</p>
+          <p class="cuerpo_tabla_izq">Espectrofluorímetro.</p>
+          <p class="cuerpo_tabla_izq">Espectrofotómetro infrarrojo.</p>
+          <p class="cuerpo_tabla_izq">Equipo de prácticas de primeros auxilios.</p>
+          <p class="cuerpo_tabla_izq">Botiquín de urgencias.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller de educación ambiental.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos audiovisuales.</p>
+          <p class="cuerpo_tabla_izq">Cañón de proyección.</p>
+          <p class="cuerpo_tabla_izq">Ordenadores con conexión a Internet.</p>
+          <p class="cuerpo_tabla_izq">Equipo de música.</p>
+          <p class="cuerpo_tabla_izq">Cámaras fotográficas y de vídeo.</p>
+          <p class="cuerpo_tabla_izq">Colchonetas de gimnasio.</p>
+          <p class="cuerpo_tabla_izq">Equipo básico de iluminación escénica.</p>
+          <p class="cuerpo_tabla_izq">Material de impresión gráfica.</p>
+          <p class="cuerpo_tabla_izq">Material didáctico de habilidades.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 01/06/2011</li>
+  <li>Fecha de publicación: 10/06/2011</li>
+  <li>Fecha de entrada en vigor: 11/06/2011</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 384/2011, de 18 de marzo (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-6709">BOE-A-2011-6709</a>).</li>
+  <li>CITA Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Medio ambiente</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

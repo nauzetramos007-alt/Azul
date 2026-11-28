@@ -1,0 +1,2465 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2011-9990 Orden EDU/1545/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Paisajismo y Medio Rural." />
+    <title>BOE-A-2011-9990 Orden EDU/1545/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Paisajismo y Medio Rural.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-9990"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-9990" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#date_document" content="2011-06-01" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#number" content="edu1545" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/158"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2011-9990" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2011-06-01" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#number" content="edu1545" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/158"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden EDU/1545/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Paisajismo y Medio Rural." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2011-06-09" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2011/06/01/edu1545/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2011-9990" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2011-9990" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2011-9990" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2011-9990" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2011-9990" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2011-9990" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2011-9990" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2011-9990</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-9989"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2011-9991"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2011-9990</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden EDU/1545/2011, de 1 de junio, por la que se establece el currículo del ciclo formativo de Grado Superior correspondiente al título de Técnico Superior en Paisajismo y Medio Rural.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 137, de 9 de junio de 2011, páginas 57705 a 57744 (40 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2011-9990</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2011/06/01/edu1545" title="Permalink ELI">https://www.boe.es/eli/es/o/2011/06/01/edu1545</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2011/06/09/pdfs/BOE-A-2011-9990.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2011-9990" href="/diario_boe/epub.php?id=BOE-A-2011-9990">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2011-9990">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 259/2011, de 28 de febrero, establece el título de Técnico Superior en Paisajismo y Medio Rural y sus enseñanzas mínimas, de conformidad con el Real Decreto 1538/2006, de 15 de diciembre, que regula la ordenación general de la formación profesional en el sistema educativo, y define en el artículo 6 la estructura de los títulos de formación profesional, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">De conformidad con lo anterior y una vez que el Real Decreto 259/2011, de 28 de febrero, ha fijado el perfil profesional del título de Técnico Superior en Paisajismo y Medio Rural, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Paisajismo y Medio Rural, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros, incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en la lengua inglesa, dando respuesta a lo dispuesto en Real Decreto 1538/2006, de 15 de diciembre, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico superior en Paisajismo y Medio Rural.</p>
+        <p class="parrafo">En el proceso de elaboración de esta Orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta Orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Paisajismo y Medio Rural establecido en el Real Decreto 259/2011, de 28 de febrero.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta Orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Paisajismo y Medio Rural, establecido en el Real Decreto 259/2011, de 28 de febrero, queda determinado en los términos fijados en esta Orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Paisajismo y Medio Rural referido en el punto anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Paisajismo y Medio Rural referido en el punto 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el Anexo I de esta Orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el Anexo II de esta Orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, señalados como tales en el Anexo II.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 31.3 del Real Decreto 1538/2006.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Paisajismo y Medio Rural.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el profesorado que ejerce la tutoría de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el mismo periodo que el módulo profesional de Formación en centros de trabajo. El profesorado responsable de su desarrollo deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo posterior del módulo.</p>
+        <p class="parrafo">4. El desarrollo y seguimiento del módulo profesional de proyecto deberá compaginar la tutoría individual y colectiva. En cualquier caso, al menos el 50% de la duración total se llevará a cabo de forma presencial, completándose con la tutoría a distancia empleando las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de Formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada al menos en dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada, se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el Anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas, en su horario individual, al menos tres horas semanales para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria hasta el año 2020, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales, compartirá un total de tres horas semanales para módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso con un profesor o una profesora de la especialidad de inglés. En este supuesto, la programación de dicho módulo incluirá, al menos, una unidad de trabajo o didáctica que se desarrollará exclusivamente en lengua inglesa y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos o de alumnas con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional para permitir el desarrollo de las actividades de enseñanza, cumpliendo con la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, sobre prevención de riesgos laborales, así como con la normativa sobre seguridad y salud en el puesto de trabajo, son los establecidos en el Anexo IV de esta Orden.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta Orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas respectivamente en los Anexos III A y III B del Real Decreto 259/2011, de 28 de febrero, por el que se establece el título de Técnico Superior en Paisajismo y Medio Rural.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.3 del Real Decreto 259/2011, de 28 de febrero, por el que se establece el título de Técnico Superior en Paisajismo y Medio Rural, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a) Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el Anexo III C del Real Decreto 259/2011, de 28 de febrero, citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b) En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">• Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">• Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c) En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">• Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">• En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta Orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta Orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación desarrollarán el currículo establecido en esta Orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo VI del Real Decreto 1538/2006, de 15 de diciembre. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas dirigidas a personas adultas para cumplir lo dispuesto en el artículo 20 del Real Decreto 1538/2006, de 15 de diciembre, y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2012-2013 se implantará el primer curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <p class="parrafo">2. En el curso 2013-2014 se implantará el segundo curso del ciclo formativo al que hace referencia el Artículo 1 de la presente Orden.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos y actividades de formación en lengua inglesa destinados a todo el profesorado de formación profesional que vaya a impartir docencia en módulos profesionales susceptibles de ser impartidos en lengua inglesa, quienes tendrán la obligación de asistir a los mismos hasta que consigan la habilitación requerida. Estas medidas serán aplicables, al menos, hasta el año 2020.</p>
+        <p class="parrafo">La formación que se oferte será de tres tipos:</p>
+        <p class="parrafo_2">a) Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b) Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el periodo de realización del módulo profesional de Formación en centros de trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c) Formación en país anglófono, mediante cursos, que a ser posible incluirán visitas culturales y a instituciones y asistencia a conferencias, y que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la Orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta Orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta Orden entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Estado.</p>
+        <p class="parrafo_2">Madrid, 1 de junio de 2011.–El Ministro de Educación, Ángel Gabilondo Pujol.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <p class="parrafo">1. Módulo Profesional: Botánica agronómica.</p>
+        <p class="parrafo_2">Código: 0690.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de las plantas:</p>
+        <p class="parrafo_2">Sistemática y taxonomía. Nomenclatura.</p>
+        <p class="parrafo">Principales familias. Clasificación. Especies representativas.</p>
+        <p class="parrafo">Recolección. Materiales y métodos.</p>
+        <p class="parrafo">Aspectos que hay que observar en la identificación. Caracteres morfológicos.</p>
+        <p class="parrafo">Claves sistemáticas para la identificación de plantas. Tipos. Manejo. Encuadre taxonómico.</p>
+        <p class="parrafo">Instrumental y equipos ópticos utilizados en la identificación. Manejo.</p>
+        <p class="parrafo">Acondicionamiento de plantas y partes de las mismas. Conservación. Elaboración de herbarios. Papel de los herbarios. Usos de las colecciones.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">b) Ubicación geográfica de las diferentes especies vegetales:</p>
+        <p class="parrafo_2">Áreas biogeográficas. Clasificación. Tipos de áreas de distribución. Áreas cosmopolitas y continuas, disyuntas y vicariantes. Áreas endémicas y relictas. Artificiales y naturales.</p>
+        <p class="parrafo">Factores ecológicos que determinan la configuración de las áreas.</p>
+        <p class="parrafo">Áreas fitogeográficas en España. Especies características. Relación especie-área. Plantas invasoras.</p>
+        <p class="parrafo">Fuentes de información: datos, cartografía, tecnologías de la información y de la comunicación y otras. Uso.</p>
+        <p class="parrafo">Patrones globales y locales de riqueza florística. Endemismos.</p>
+        <p class="parrafo_2">c) Caracterización de las plantas cultivadas:</p>
+        <p class="parrafo_2">Domesticación de los vegetales. Proceso. Etnobotánica y conservación de los recursos fitogenéticos.</p>
+        <p class="parrafo">Procedencia de las plantas cultivadas. Especies naturales. Origen.</p>
+        <p class="parrafo">Aprovechamientos de las plantas cultivadas. Clasificación.</p>
+        <p class="parrafo">Aspectos morfológicos y fisiológicos más relevantes para la identificación del cultivo.</p>
+        <p class="parrafo">Principales especies vegetales cultivadas. Descripción.</p>
+        <p class="parrafo">Biología de las especies vegetales cultivadas. Diferencias regionales.</p>
+        <p class="parrafo">Variedades y patrones. Hibridación. Ingeniería genética. Plantas transgénicas.</p>
+        <p class="parrafo_2">d) Caracterización de las plantas de jardín:</p>
+        <p class="parrafo_2">Planta ornamental. Concepto. Orígenes. Diversidad. Plantas autóctonas y exóticas.</p>
+        <p class="parrafo">Clasificación de las plantas ornamentales. Árboles, palmeras, arbustos, vivaces, trepadoras, de temporada y otras.</p>
+        <p class="parrafo">Especies botánicas más frecuentes utilizadas en jardines. Descripción.</p>
+        <p class="parrafo">Aspectos morfológicos y fisiológicos más relevantes para la identificación de las plantas de jardín.</p>
+        <p class="parrafo">Características ecológicas y biogeográficas de las plantas ornamentales. Distribución. Procedencia y requerimientos.</p>
+        <p class="parrafo">Valor ornamental. Concepto. Especies.</p>
+        <p class="parrafo">Características morfológicas y de crecimiento. Forma y tamaño definitivos.</p>
+        <p class="parrafo">Especies autóctonas. Importancia.</p>
+        <p class="parrafo_2">e) Identificación de los caracteres culturales de las especies forestales:</p>
+        <p class="parrafo_2">Factores ecológicos: factores abióticos y bióticos. Clima, suelo, fisiografía y coacciones entre especies. Otros.</p>
+        <p class="parrafo">Habitación. Concepto. Clasificación de especies forestales según la habitación. Aplicación en el uso de especies forestales.</p>
+        <p class="parrafo">Estación. Calidad de estación e influencia sobre las especies forestales. Clasificación estacional. Aplicación en el uso de especies forestales.</p>
+        <p class="parrafo">Temperamento de las especies forestales. Reproducción. Consecuencias sobre la regeneración de las especies forestales, la poda natural y la morfología. Clasificaciones. Aplicación en el uso de especies forestales.</p>
+        <p class="parrafo">Porte. Porte específico y porte forestal. Diferentes tipos de portes.</p>
+        <p class="parrafo">Sistema radical de las especies forestales. Morfología. Clasificación de las especies forestales según el sistema radical. Aplicación en el uso de especies forestales.</p>
+        <p class="parrafo">Crecimiento de las especies forestales. Clasificación de las especies forestales según su crecimiento. Aplicación en el uso de especies forestales.</p>
+        <p class="parrafo">Longevidad de las especies forestales. Tipos de especies forestales según su longevidad. Aplicación en el uso de especies forestales.</p>
+        <p class="parrafo_2">2. Módulo Profesional: Gestión y organización del vivero.</p>
+        <p class="parrafo_2">Código: 0691.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de los procesos de recolección de frutos y semillas:</p>
+        <p class="parrafo_2">Selección de rodales y ejemplares sobresalientes.</p>
+        <p class="parrafo">Semillas y frutos. Identificación. Épocas y zonas de recogida.</p>
+        <p class="parrafo">Recolección. Programación. Técnicas. Sistemas. En suelo y en altura.</p>
+        <p class="parrafo">Materiales de recolección de altura y de suelo.</p>
+        <p class="parrafo">Trepa. Rappel. Otras técnicas.</p>
+        <p class="parrafo">Desplazamientos en copa. Anclajes y movimientos.</p>
+        <p class="parrafo">Señalización de los trabajos en altura.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la recolección de frutos y semillas.</p>
+        <p class="parrafo">Control de lotes de frutos y semillas. Materiales y métodos.</p>
+        <p class="parrafo">Maquinaria, equipos y herramientas. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">b) Organización de la preparación de frutos, semillas y material vegetal de propagación:</p>
+        <p class="parrafo_2">Selección de plantas madre.</p>
+        <p class="parrafo">Manipulación del fruto y semilla. Preprocesado.</p>
+        <p class="parrafo">Limpieza de semillas. Separación y fraccionamiento. Aventado vertical y horizontal. Cribado. Separación por longitud.</p>
+        <p class="parrafo">Material clonal de reproducción. Selección. Cuidados. Aprovechamiento.</p>
+        <p class="parrafo">Órganos de multiplicación asexual. Especies de reproducción vegetativa.</p>
+        <p class="parrafo">Manejo de la planta madre.</p>
+        <p class="parrafo">Proceso de obtención de semillas y plantas de vivero.</p>
+        <p class="parrafo">Almacenaje, conservación y transporte de frutos, semillas y material vegetal de propagación. Tratamientos de conservación.</p>
+        <p class="parrafo">Letargos y latencias. Características de las especies.</p>
+        <p class="parrafo">Cultivo in vitro. Técnicas. Materiales y medios.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de preparación de frutos, semillas y material vegetal de propagación.</p>
+        <p class="parrafo">Maquinaria y herramientas. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">c) Gestión de la obtención de semillas y plantas ecológicas:</p>
+        <p class="parrafo_2">Conversión de viveros convencionales a ecológicos. Estudio. Estrategias. Planificación.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en el proceso de obtención de semillas y plantas ecológicas.</p>
+        <p class="parrafo">Prospección de variedades locales. Bancos de semillas. Encuestas.</p>
+        <p class="parrafo">Sustratos ecológicos. Tipos. Preparación. Sistemas.</p>
+        <p class="parrafo">Técnicas ecológicas de preparación del suelo. Mejora de la fertilidad. Prevención de la erosión. Refuerzo de la estabilidad y biodiversidad edáficas.</p>
+        <p class="parrafo">Material de reproducción vegetativa ecológico. Obtención.</p>
+        <p class="parrafo">Técnicas ecológicas de siembra y propagación. Tipos. Fechas.</p>
+        <p class="parrafo">Cultivo ecológico de obtención de semillas y plantas. Riego. Fertilización. Labores ecológicas.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos autorizados. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Proceso de certificación ecológica. Registros. Procedimiento de inscripción.</p>
+        <p class="parrafo">Normativa ambiental, de producción ecológica, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">d) Coordinación del proceso de implantación del material vegetal en vivero:</p>
+        <p class="parrafo_2">Coordinación y organización de los recursos humanos y materiales en el proceso de implantación del material vegetal en vivero.</p>
+        <p class="parrafo">Organización de la toma de muestras. Tamaño de muestreo. Materiales. Época. Protocolo de envío. Análisis básicos.</p>
+        <p class="parrafo">Sustratos empleados en viverismo. Propiedades. Características. Tipos.</p>
+        <p class="parrafo">Mezcla de sustratos. Formulación de mezclas según especies.</p>
+        <p class="parrafo">Recipientes. Criterios de selección. Tipos y usos.</p>
+        <p class="parrafo">Preparación del terreno. Acondicionamiento. Mejoras. Preparación del terreno para tepes. Labores.</p>
+        <p class="parrafo">Técnicas de multiplicación vegetativa: estaquillado, esquejado, acodado, división de mata, separación de hijuelos, embriones foliares, tallos y raíces especializados e injertado.</p>
+        <p class="parrafo">Estimuladores de enraizamiento. Tipos. Características. Dosificación.</p>
+        <p class="parrafo">Siembra. Llenado de envases. Siembra manual. Siembra mecánica.</p>
+        <p class="parrafo">Rizosiembra. Colocación de propágalos. Métodos.</p>
+        <p class="parrafo">Germinación. Métodos para favorecer la germinación. Condiciones ambientales para el semillero. Cámaras de germinación. Cuidados a los semilleros/planteles.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">e) Gestión del transplante de las especies del vivero:</p>
+        <p class="parrafo_2">El sistema radicular según especie y tipo de suelo. Estructuras del sistema radicular.</p>
+        <p class="parrafo">Madurez de las plantas. Épocas para realizar el transplante según especies.</p>
+        <p class="parrafo">Criterios de selección de ejemplares. Estado fisiológico, sanitario y de formación.</p>
+        <p class="parrafo">Determinación del tamaño de cepellón. Técnicas. Marcado.</p>
+        <p class="parrafo">Condiciones para la extracción. Ambiente y suelo.</p>
+        <p class="parrafo">Transplante y acondicionamiento. Técnicas. Manejo del sistema radicular y de la parte aérea.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de transplante.</p>
+        <p class="parrafo">Manipulación y acondicionamiento de la planta extraída. Protección. Transporte.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">f) Programación del riego, de la fertirrigación y del control ambiental:</p>
+        <p class="parrafo_2">Coordinación y organización de los recursos humanos y materiales en la programación del riego, la fertirrigación y el control ambiental.</p>
+        <p class="parrafo">Factores ambientales: temperatura, humedad, iluminación y CO2.</p>
+        <p class="parrafo">Sistemas de control ambiental del vivero. Climatización en periodos fríos y en periodos cálidos. Iluminación. Fertilización carbónica. Sistemas integrales de control climático.</p>
+        <p class="parrafo">Control de los elementos de la instalación de riego, de control ambiental y fertirrigación. Parámetros.</p>
+        <p class="parrafo">Programador de riego. Elementos. Manejo. Ajustes.</p>
+        <p class="parrafo">Programador de control ambiental. Elementos. Manejo. Ajustes.</p>
+        <p class="parrafo">Planificación de la apertura y cierre manual del sistema de riego y de control ambiental. Condiciones climáticas que influyen.</p>
+        <p class="parrafo">Cálculo de necesidades nutritivas de las plantas en vivero.</p>
+        <p class="parrafo">Tipos de abonos usados en fertirrigación. Salinidad.</p>
+        <p class="parrafo">Preparación de solución madre.</p>
+        <p class="parrafo">Programador de fertirrigación. Elementos. Manejo. Ajustes.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Mantenimiento.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">g) Elaboración de un programa de las labores culturales sobre la planta:</p>
+        <p class="parrafo_2">Labores culturales sobre la planta en vivero. Repicado. Tutorado. Pinzado y otras.</p>
+        <p class="parrafo">Labores culturales según especie y estado de desarrollo/fisiológico. Criterios de selección de la labor.</p>
+        <p class="parrafo">Plagas y enfermedades de las plantas de vivero.</p>
+        <p class="parrafo">Factores desencadenantes de plagas y enfermedades en el vivero.</p>
+        <p class="parrafo">Calendarios de riesgo.</p>
+        <p class="parrafo">Tratamientos fitosanitarios en vivero. Productos. Métodos de aplicación. Pasaporte fitosanitario.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en las operaciones culturales.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">h) Organización de las operaciones de expedición de plantas y tepes:</p>
+        <p class="parrafo_2">Coordinación y organización de los recursos humanos y materiales en las operaciones de expedición de plantas y tepes.</p>
+        <p class="parrafo">Extracción de tepes. Técnicas.</p>
+        <p class="parrafo">Criterios de calidad en plantas y tepes. Desarrollo. Estado sanitario. Otros.</p>
+        <p class="parrafo">Lotificación y partidas. Sistemas. Categoría de la calidad.</p>
+        <p class="parrafo">Etiquetado. Normalización en el etiquetado. Etiquetado oficial y privado. Acondicionamiento y embalaje de pedidos. Daños durante el embalaje.</p>
+        <p class="parrafo">Protocolos de carga y transporte. Rutas.</p>
+        <p class="parrafo">Maquinaria y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental, de producción y comercialización de plantas y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">3. Módulo Profesional: Fitopatología.</p>
+        <p class="parrafo_2">Código: 0692.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización del seguimiento del estado sanitario de las plantas:</p>
+        <p class="parrafo_2">Clasificación de agentes beneficiosos y perjudiciales. Fauna beneficiosa y perjudicial. Morfología y fisiología de invertebrados, aves y mamíferos. Agentes bióticos beneficiosos y perjudiciales. Biología. Agentes abióticos.</p>
+        <p class="parrafo">Vegetación espontánea no deseada. Clasificación. Plantas parásitas. Elaboración y conservación de herbarios.</p>
+        <p class="parrafo">Concepto de enfermedad, plaga y fisiopatía. Enfermedad: transmisión, condiciones ambientales. Enfermedad de origen biótico: síntomas y daños. Plagas polífagas y específicas: clasificación, biología, síntomas y daños. Fisiopatía: síntomas.</p>
+        <p class="parrafo">Toma de muestras: representación en planos y croquis. Localización de los puntos de conteo. Procedimiento. Materiales y medios utilizados. Métodos de conteo. Concepto de umbral. Tipos.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">b) Programación del control fitosanitario:</p>
+        <p class="parrafo_2">Definición y clasificación de los métodos de control fitosanitario. Métodos físicos, biológicos y químicos. Métodos directos e indirectos. Tipos y características. Trampas, barreras, feromonas, desinfección de suelos y solarización.</p>
+        <p class="parrafo">Interés de la producción integrada. Normativa de producción integrada en materia de fitosanitarios. Tratamientos recomendados y prohibidos. Asociaciones de producción integrada en agricultura (APRIAS) y Agrupaciones de tratamientos integrados en agricultura (ATRIAS). Líneas de ayudas. Factores que se deben tener en cuenta en la lucha integrada. Métodos de control fitosanitario en lucha integrada.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la programación del control fitosanitario.</p>
+        <p class="parrafo">Acciones que reducen los daños económicos. Nivel de tolerancia. Umbral económico.</p>
+        <p class="parrafo">Normativa ambiental, de producción integrada y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">c) Supervisión del almacenamiento y manipulación de productos fitosanitarios:</p>
+        <p class="parrafo_2">Normativa general de transporte de productos fitosanitarios.</p>
+        <p class="parrafo">Manipulación de productos fitosanitarios. Carnet de manipulador de productos fitosanitarios.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en el almacenamiento y manipulación de productos fitosanitarios.</p>
+        <p class="parrafo">Características técnicas del almacén. Zonas de almacenamiento. Equipamiento básico de seguridad.</p>
+        <p class="parrafo">Normas para el almacenamiento de productos fitosanitarios. Incompatibilidades.</p>
+        <p class="parrafo">Transporte de productos químicos fitosanitarios. Documentación. Libro oficial de movimiento.</p>
+        <p class="parrafo">Normas de retirada de productos fitosanitarios de la explotación. Tratamiento de envases utilizados.</p>
+        <p class="parrafo">Medidas en caso de accidente durante el transporte y/o almacenamiento de productos fitosanitarios. Protocolo de actuación.</p>
+        <p class="parrafo">Normativa fitosanitaria, ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo">Normativa relativa al transporte, almacenaje y manipulación de productos fitosanitarios.</p>
+        <p class="parrafo_2">d) Establecimiento de las medidas de protección en la preparación y aplicación de productos fitosanitarios:</p>
+        <p class="parrafo_2">Concepto de manipulador y riesgo.</p>
+        <p class="parrafo">Factores de riesgo. Riesgos que dependen del producto, del manipulador, del ambiente de trabajo y del tipo de aplicación: antes, durante y después de la aplicación.</p>
+        <p class="parrafo">Riesgos a medio y largo plazo, para el ser humano, para la flora y fauna (alteraciones del equilibrio biológico, fauna silvestre y fitotoxicidad) y para el medio ambiente (contaminación del aire, del suelo y del agua). Resistencia a los productos químicos fitosanitarios. Medidas para disminuir el riesgo sobre la agricultura, medio ambiente y la salud.</p>
+        <p class="parrafo">Situación de la parcela. Cauces de agua, cultivos, flora y fauna próxima y viviendas colindantes.</p>
+        <p class="parrafo">Factores que influyen en la toxicidad. Vía de entrada de las sustancias tóxicas.</p>
+        <p class="parrafo">Plazo de seguridad. Límite máximo de residuo. Persistencia. Vida media residual.</p>
+        <p class="parrafo">Tipos de intoxicaciones. Primeros auxilios en caso de intoxicación.</p>
+        <p class="parrafo">Normativa ambiental, de producción integrada y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">e) Organización y realización de la preparación y aplicación del producto fitosanitario:</p>
+        <p class="parrafo_2">Caracterización de producto fitosanitario. Composición: ingredientes activo-técnicos o materia activa, ingredientes inertes, coadyuvantes y aditivos. Materias activas permitidas. Formulación: líquidos concentrados para diluir, sólidos concentrados para diluir, sólidos sin diluir y gases. Clasificación según el agente sobre el que actúan, composición química, vía de penetración en la planta, duración de su acción, espectro de acción y momento de aplicación.</p>
+        <p class="parrafo">Etiquetas y envases. Interpretación. Códigos y símbolos.</p>
+        <p class="parrafo">Cálculo de la cantidad de producto. Mezclas.</p>
+        <p class="parrafo">Condiciones climáticas en la aplicación del tratamiento. Precauciones.</p>
+        <p class="parrafo">Criterios para la elección del momento oportuno. Fases sensibles del parásito. Localización en la planta. Criterios para la elección de un producto adecuado.</p>
+        <p class="parrafo">Interacción entre productos. Incompatibilidades. Tipos de reacciones.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la preparación y aplicación del producto fitosanitario.</p>
+        <p class="parrafo">Etapas para la preparación del caldo. Precauciones.</p>
+        <p class="parrafo">Limpieza y regulación de equipos. Reducción del volumen de aplicación. Relación entre regulación y dosificación. Control del caudal de las boquillas.</p>
+        <p class="parrafo">Normativa ambiental, de producción integrada, de seguridad alimentaria y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">f) Coordinación de la gestión de residuos de productos químicos fitosanitarios:</p>
+        <p class="parrafo_2">Concepto de residuo peligroso.</p>
+        <p class="parrafo">Residuos químicos fitosanitarios generados en la empresa. Clasificación de los residuos. Elaboración de listado de residuos y su peligrosidad.</p>
+        <p class="parrafo">Registro de pequeños productores de residuos. Inscripción. Documentación que hay que presentar. Elaboración de la memoria. Elaboración del plan de residuos.</p>
+        <p class="parrafo">Contenedores de recogida de residuos. Ubicación e identificación.</p>
+        <p class="parrafo">Cuaderno control de recogida de residuos. Control de residuos: administración y agricultor.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la gestión de residuos.</p>
+        <p class="parrafo">Acciones para reducir los residuos. Medidas que hay que adoptar.</p>
+        <p class="parrafo">Eliminación de envases. Etapas. Gestión de los envases vacíos. SIGFITO agroenvases.</p>
+        <p class="parrafo_2">g) Organización y realización del manejo sanitario del agrosistema:</p>
+        <p class="parrafo_2">Rotaciones, asociaciones y policultivos. Efecto sobre el control de vegetación espontánea, plagas y enfermedades en el sistema ecológico. Biodepredadores. Vida microbiana: efectos sobre el estado sanitario del suelo.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la organización y realización del manejo sanitario del agrosistema.</p>
+        <p class="parrafo">Infraestructuras favorecedoras del equilibrio del agrosistema. Setos, estanques, nidos artificiales y refugios: diseño, tipos y características.</p>
+        <p class="parrafo">Hábitat y dinámica de poblaciones de los agentes beneficiosos y perjudiciales. Manejo de la vegetación espontánea. Beneficios. Condiciones que inciden en la presencia de hierbas no deseadas. Alelopatías.</p>
+        <p class="parrafo">Contaminación cruzada en el almacenamiento y transporte. Precauciones.</p>
+        <p class="parrafo">Métodos de control ecológico. Épocas de empleo. Lucha biológica. Aspectos importantes en producción ecológica.</p>
+        <p class="parrafo">Elección del tratamiento ecológico. Productos fitosanitarios ecológicos. Sustancias de origen vegetal. Decocciones y maceraciones. Productos minerales y químicos permitidos. Tratamiento: dosis, gasto y procedimientos de aplicación.</p>
+        <p class="parrafo">Certificación ecológica. Proceso. Cumplimentación de documentación.</p>
+        <p class="parrafo">Normativa ambiental, ecológica y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">4. Módulo Profesional: Topografía agraria.</p>
+        <p class="parrafo_2">Código: 0693.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Interpretación de planos, fotografías aéreas o mapas:</p>
+        <p class="parrafo_2">Orientación del plano.</p>
+        <p class="parrafo">Simbología y leyendas.</p>
+        <p class="parrafo">Caminos y vías. Interpretación.</p>
+        <p class="parrafo">Unidades de medida en topografía. Sistema acotado de representación: aplicación a la interpretación del relieve. Escalas normalizadas y gráficas.</p>
+        <p class="parrafo">El curvímetro y el planímetro. Fórmulas empleadas y procedimientos mecánicos o electrónicos. Aplicaciones informáticas al cálculo.</p>
+        <p class="parrafo">Curvas de nivel. Equidistancia.</p>
+        <p class="parrafo">Cota. Desnivel. Pendiente. Distancia natural, geométrica y reducida.</p>
+        <p class="parrafo">Esteroscopio. Manejo.</p>
+        <p class="parrafo">Elementos singulares en fotografía aérea. Nociones de fotogrametría.</p>
+        <p class="parrafo">Sistemas de coordenadas geométricas y UTM. Lectura. Transformación. Errores. Orientación: Norte astronómico y Norte magnético. Declinación magnética.</p>
+        <p class="parrafo">Rumbo.</p>
+        <p class="parrafo">Vaguadas y divisorias.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">b) Organización de la recogida de datos en campo:</p>
+        <p class="parrafo_2">Reconocimiento del terreno. Relieve. Obstáculos. Referencias del terreno.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la organización de la recogida de datos.</p>
+        <p class="parrafo">Croquis, esquemas y dibujos. Tipos. Realización, interpretación y detección de fallos.</p>
+        <p class="parrafo">Equipos topográficos. Tipos. Partes y componentes.</p>
+        <p class="parrafo">Instrumentos topográficos: cintas métricas, distanciómetros, brújulas, estaciones totales y receptores de posicionamiento por satélite (GPS). Útiles de topografía: equipos de comunicación, plomadas, niveles, escuadras, trípodes, miras y reflectores. Elementos de señalización. Partes y principios de funcionamiento. Precisión y aplicación.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">c) Manejo de aparatos y medios topográficos:</p>
+        <p class="parrafo_2">Funcionamiento de aparatos y sus componentes.</p>
+        <p class="parrafo">Manual de instrucciones. Interpretación.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en el manejo de aparatos y medios topográficos.</p>
+        <p class="parrafo">Estacionamiento y orientación. Procedimientos.</p>
+        <p class="parrafo">Métodos de medición. Selección.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">d) Representación de mapas y planos:</p>
+        <p class="parrafo_2">Volcado de datos. Revisión de datos y corrección de errores. Sistemas informáticos.</p>
+        <p class="parrafo">Plano a escala con simbología normalizada. Realización. Trazado de perpendiculares. Útiles y técnicas de dibujo.</p>
+        <p class="parrafo">Sistemas de representación asistidos por ordenador.</p>
+        <p class="parrafo">Razones trigonométricas para la triangulación. Ángulos: clases, unidades de medida y transformación. Medida de ángulos. Métodos planimétricos: por descomposición en triángulos, por abcisas y coordenadas, radiación por coordenadas polares. Métodos altimétricos: nivelación simple. Anotación de datos. Cálculo.</p>
+        <p class="parrafo">Viales. Trazado sin superar una determinada pendiente.</p>
+        <p class="parrafo">Perfiles longitudinales. Escalas horizontales y verticales, simbología y rotulación.</p>
+        <p class="parrafo">Límites de cuenca hidrográfica.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">e) Replanteo de puntos y figuras:</p>
+        <p class="parrafo_2">Interpretación del plano topográfico.</p>
+        <p class="parrafo">Objeto del replanteo.</p>
+        <p class="parrafo">Utilización de métodos y aparatos topográficos. Técnicas de medida directa, posicionamiento por satélite y fotogrametría.</p>
+        <p class="parrafo">Replanteo sobre el terreno y señalado y amojonado de elementos. Replanteo de puntos. Replanteo de alineaciones rectas paralelas y perpendiculares. Replanteo de curvas. Figuras geométricas.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en las operaciones topográficas. Programación del trabajo y secuenciación del mismo. Aparatos y medios utilizados. Comprobaciones y correcciones.</p>
+        <p class="parrafo">Labores de desmonte, terraplenado y nivelación.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">5. Módulo Profesional: Maquinaria e instalaciones agroforestales.</p>
+        <p class="parrafo_2">Código: 0694.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Organización de la instalación y gestión del taller agrario:</p>
+        <p class="parrafo_2">Zonas y espacios del taller agrario. Adecuación de las dimensiones a las necesidades de la explotación. Cálculo. Representación gráfica. Aplicaciones de diseño asistido por ordenador (CAD).</p>
+        <p class="parrafo">Equipos y herramientas. Descripción, funcionamiento, cuidados y preparación. Recambios y materiales del taller.</p>
+        <p class="parrafo">Ubicación e instalación de equipos, herramientas, recambios y otros materiales. Esquema sobre el plano y replanteo. Optimización de tiempos, espacios y desplazamientos. Documentación técnica para la organización del taller. Condiciones de almacenamiento y conservación. Registro y comprobación.</p>
+        <p class="parrafo">Importancia del orden y de la limpieza en el taller agrario.</p>
+        <p class="parrafo">Necesidades de aprovisionamiento de equipos, herramientas, recambios y otros materiales del taller: adecuación al plan productivo de la explotación. Cálculo. Momento de suministro. Verificación de stocks.</p>
+        <p class="parrafo">Adquisición de equipos, herramientas, recambios y otros materiales. Aprovisionamiento a corto y medio plazo. Trámites. Canales de comercialización. Información técnica de suministros y proveedores: registro y actualización. Comprobación del material recibido.</p>
+        <p class="parrafo">Gestión de residuos. Sistemas de almacenamiento y/o eliminación. Empresas y entidades encargadas de la recogida selectiva y reciclaje.</p>
+        <p class="parrafo">Registro de las operaciones realizadas en el taller. Libros de registro. Aplicaciones informáticas.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de instalación y gestión del taller agrario. Organización del trabajo: técnicas.</p>
+        <p class="parrafo_2">b) Supervisión de las operaciones de mecanizado básico y de soldadura:</p>
+        <p class="parrafo_2">Materiales mecanizables: metales, plásticos y cerámicos. Semiproductos. Propiedades y características. Aptitud para el mecanizado.</p>
+        <p class="parrafo">Operaciones de mecanización básica. Mecanizado manual: corte, entallado, limado, esmerilado, roscado, rectificado, pulido y otros. Mecanizado con máquinas herramientas especializadas: torneado, fresado y taladrado.</p>
+        <p class="parrafo">Planos de fabricación. Interpretación. Dimensiones y geometría de la pieza. Procedimientos de medida y trazado de piezas. Útiles y manejo.</p>
+        <p class="parrafo">Herramientas para el mecanizado. Selección. Manejo. Adecuación al tipo de pieza y proceso de mecanizado.</p>
+        <p class="parrafo">Métodos de soldadura: soldadura térmica por oxigás, con arco eléctrico, con arco bajo gas (TIG, MIG Y MAG) y otras. Procedimiento operativo.</p>
+        <p class="parrafo">Selección del tipo de soldadura. Adecuación a las características de los materiales que hay que unir.</p>
+        <p class="parrafo">Calidad del producto mecanizado. Adecuación a las especificaciones dadas. Útiles de medida: pie de rey, galgas y otros. Manejo. Tolerancias geométricas y superficiales. Ajustes.</p>
+        <p class="parrafo">Calidad de las piezas soldadas. Adecuación a las especificaciones dadas. Dimensiones, aspecto superficial, transición con el metal base, deformaciones y otras.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de mecanizado básico y soldadura.</p>
+        <p class="parrafo_2">c) Control del funcionamiento de la maquinaria y equipos agroforestales y de jardinería:</p>
+        <p class="parrafo_2">Componentes del tractor: bastidor, transmisión, dirección, tren de rodaje, frenos y sistema hidráulico. Elementos de trabajo. Tipos de transmisión y otros.</p>
+        <p class="parrafo">Tipología y clasificación de motores. Componentes y funcionamiento. Comparación de los ciclos de funcionamiento: otto, diésel, 4 tiempos y 2 tiempos. Elementos fundamentales y sistemas auxiliares del motor: sistema de distribución, sistema eléctrico y otros.</p>
+        <p class="parrafo">Tipos de tractores. Tractores agrarios y microtractores, compactos, viñeros y fruteros. Tractores de gran potencia, orugas metálicos y de gomas polivalentes. Tractores forestales y skidders.</p>
+        <p class="parrafo">Características técnicas: cotas de motor, relación de compresión, expresiones de potencia y curvas características.</p>
+        <p class="parrafo">Aperos acoplables al tractor. Aperos para laboreo, roturación y preparación del suelo: subsolador o ripper, arado de vertedera, grada de discos, arado de disco, arado chísel, cultivador, rotocultor y otros. Implementos: palas cargadoras, grúas y otros.</p>
+        <p class="parrafo">Máquinas y equipos agrícolas. Tipos y características técnicas. Abonadoras. Equipos para el manejo del estiércol. Sembradoras. Máquinas plantadoras y trasplantadoras. Maquinaria para protección de plantas: pulverizadores hidráulicos, hidroneumáticos, centrífugos y otros. Segadoras. Henificadoras. Picadoras de forraje y ensiladoras. Empacadoras y empastilladoras. Maquinaria para la recolección de granos. Maquinaria para la recolección de raíces y tubérculos. Maquinaria para la recolección de frutas y hortalizas. Maquinaria y equipos para carga, transporte y conservación de productos.</p>
+        <p class="parrafo">Máquinas y equipos forestales. Tipos y características técnicas. Taladoras-apiladores, procesadoras, autocargadores, cosechadoras-transportadoras de madera y otras. Maquinaria de prevención, control y extinción de incendios. Vehículo todoterreno. Vehículo motobomba. Medios aéreos. Helicópteros. Aviones anfibios. Aviones de carga en tierra. Aviones de observación. Otros.</p>
+        <p class="parrafo">Motoazada, motorrozadora, cortacésped, motosierra y otras máquinas a motor de explosión.</p>
+        <p class="parrafo">Funcionamiento de la maquinaria, aperos y equipos. Principios básicos. Tracción. Accionamiento mecánico e hidráulico. Mecanismos y automatismos. Anomalías: causas principales. Consecuencias.</p>
+        <p class="parrafo">Parámetros técnicos y variables de trabajo de la maquinaria en campo. Velocidad, anchura, altura y profundidad de trabajo. Enganche y transmisión a la toma de fuerza. Control de carga. Lastrado. Dosificación y uniformidad en sembradoras, abonadora y máquinas para tratamiento fitosanitario.</p>
+        <p class="parrafo">Utilización de la maquinaria y equipos: normas básicas. Sistemas y elementos de regulación. Acople y desacople. Dispositivos de seguridad de la maquinaria. Riesgos comunes y genéricos asociados al manejo de la maquinaria. Áreas de riesgo comunes a las máquinas agrícolas, forestales y de jardinería.</p>
+        <p class="parrafo">Requisitos de la maquinaría que circula por vías públicas. Luces, placas, elementos de seguridad y otros. Documentación de la maquinaria. Permisos de circulación y otros.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en el control del funcionamiento y utilización de la maquinaria y equipos. Métodos de programación y planificación de los trabajos. Aspectos generales de la organización de los trabajos mecanizados: tiempos de trabajo. Capacidad de trabajo: teórica y efectiva. Rendimientos de trabajo. Previsión y planificación del transporte y logística de la maquinaria y de los trabajadores. Reducción del impacto en el uso de máquinas. Partes de trabajo: diseño y registro. Tratamiento informático. Interpretación.</p>
+        <p class="parrafo">Normativa específica forestal, de agricultura y de jardinería.</p>
+        <p class="parrafo_2">d) Programación del funcionamiento y mantenimiento de las instalaciones:</p>
+        <p class="parrafo_2">Tipos de instalaciones. Características. Usos y aplicaciones:</p>
+        <p class="parrafo_2">Instalaciones para forzado de cultivos. Invernaderos: tipos. Estructura y cubierta. Materiales empleados: vidrio, plásticos y otros. Propiedades: transparencia, opacidad, rendimiento térmico, ligereza, flexibilidad, estanqueidad, duración y otras. Normas de calidad. Sistemas de calefacción. Necesidades de calefacción. Estufas. Generadores de aire. Aerotermos. Calefacción central por agua caliente y otros. Instalaciones de ventilación, climatización y acondicionamiento ambiental. Instalaciones de gas. Calefactores. Otros.</p>
+        <p class="parrafo">Instalaciones de riego. Riego localizado y riego por aspersión. Cabezal de riego, tuberías de conducción y distribución. Filtrado: hidrociclón, filtro de arena, filtro de malla, filtro de anillas y otros. Aparatos de manejo, control, medida y seguridad: manómetro, regulador de presión, limitadores de caudal, válvulas hidráulicas y electroválvulas. Emisores de agua: de bajo caudal (microtubo, helicoidal, de laberinto, de orificio, vortex, autocompensantes, manguera y cintas de exudación), de alto caudal (microaspersores y difusores). Instalaciones de abastecimiento de agua. Captación y grupos de bombeo. Tuberías y conducciones. Materiales empleados: policloruro de vinilo, polietileno y otros. Timbrado. Cálculo hidráulico en conducciones cerradas. Hidroponía y fertirrigación. Esquema del proceso de fertirrigación. Cabezal de riego. Filtrado. Inyección de fertilizantes: venturi, tanque de fertilización y bomba de inyección. Programación del riego. Elementos, medios y métodos.</p>
+        <p class="parrafo">Instalaciones para el drenaje y saneamiento.</p>
+        <p class="parrafo">Equipos de abonado: abonadora tanque, dosificador eléctrico y dosificador hidráulico.</p>
+        <p class="parrafo">Instalaciones eléctricas: tendidos de baja tensión de iluminación y de fuerza. Elementos de protección y medida. Generación autónoma de electricidad y energía.</p>
+        <p class="parrafo">Instalaciones de almacenaje y conservación. Graneros. Graneros con muros de gravedad. Silos metálicos para grano. Silos para forraje. Silo zanja. Silo trinchera. Silo torre. Almacén de maquinaria. Almacén de forrajes secos. Cámaras frigoríficas de conservación. Instalaciones para aprovechamiento de subproductos y eliminación de residuos. Otras instalaciones.</p>
+        <p class="parrafo">Instalaciones forestales.</p>
+        <p class="parrafo_2">Revisión y diagnosis del funcionamiento de las instalaciones. Mantenimiento y conservación. Programación de las operaciones.</p>
+        <p class="parrafo">Diario de mantenimiento e incidencias. Anotaciones.</p>
+        <p class="parrafo">Herramientas, útiles y equipos para el mantenimiento. Tipos.</p>
+        <p class="parrafo">Materiales para la limpieza, desinfección, desinsectación y desratización. Características. Periodicidad.</p>
+        <p class="parrafo">Normas básicas de seguridad en el manejo de las instalaciones. Dispositivos de seguridad. Tablas y equipos de medida y revisión de instalaciones. Mecanismos peligrosos y zonas de precaución. Ropa de protección.</p>
+        <p class="parrafo">Innovaciones utilizables en la explotación. Análisis de nuevos equipos y materiales.</p>
+        <p class="parrafo">Normativa específica forestal, de agricultura y de jardinería.</p>
+        <p class="parrafo_2">e) Evaluación de averías y supervisión de reparaciones y puesta a punto de instalaciones, maquinaria y equipos:</p>
+        <p class="parrafo_2">Respuesta ante contingencias o situaciones de emergencia. Plan de actuación. Valoración de la situación. Comunicación y coordinación de contingencias.</p>
+        <p class="parrafo">Averías del equipamiento agrario. Frecuencia y previsión. Diagnóstico. Tablas de diagnosis. Puntos de control. Valoración de su alcance: determinación y análisis de daños. Documentación y otras fuentes de información. Elaboración de informes técnicos. Reparaciones que hay que realizar en taller especializado y en el taller de la explotación.</p>
+        <p class="parrafo">Equipos de medida y prueba para el diagnóstico y reparación de averías. Descripción, funcionamiento, cuidados y preparación. Adecuación a las operaciones de diagnóstico y reparación de averías.</p>
+        <p class="parrafo">Coste de las reparaciones. Cálculo. Elaboración de presupuestos. Organización y registro de la documentación. Conveniencia o no de reparar: relación valor del equipamiento/coste de la reparación.</p>
+        <p class="parrafo">Verificación de los trabajos de reparación y/o sustitución de elementos y piezas averiadas. Manuales de operación. Comprobaciones en reparaciones acabadas. Puesta a punto. Parámetros de control.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de evaluación de averías y control de las reparaciones y puestas a punto. Procedimientos, métodos y tiempos. Órdenes de reparación y partes de trabajo.</p>
+        <p class="parrafo_2">f) Programación y supervisión del mantenimiento de la maquinaria y equipos:</p>
+        <p class="parrafo_2">Operaciones de mantenimiento. Tipos. Frecuencia y periodicidad.</p>
+        <p class="parrafo">Mantenimiento del tractor y equipos de tracción. Cuidados y conservación. Mantenimiento del motor diésel. Procedimientos: reglajes de taqués, cambio de aceite y filtros. Limpieza del circuito de refrigeración y elaboración de mezcla de anticongelantes. Purga del sistema de alimentación y cambio de filtros. Limpieza de filtros de aire. Conservación y cuidados de la batería. Comprobación y tarado de inyectores. Otras operaciones de mantenimiento.</p>
+        <p class="parrafo">Sistemas y elementos del tractor para detectar anomalías o averías. Análisis de funcionamiento.</p>
+        <p class="parrafo">Mantenimiento de equipos, aperos, implementos y herramientas. Cuidados y conservación. Procedimiento.</p>
+        <p class="parrafo">Mantenimiento de máquinas de motor a explosión. Mantenimiento periódico. Revisiones.</p>
+        <p class="parrafo">Equipos, útiles y herramientas para el mantenimiento. Identificación. Características. Preparación, manejo y conservación. Correspondencia con los manuales de mantenimiento e instrucciones de trabajo.</p>
+        <p class="parrafo">Plan de limpieza y conservación. Equipo y materiales de limpieza. Periodicidad.</p>
+        <p class="parrafo">Supervisión de los trabajos de mantenimiento. Tiempos, medios y forma. Fichas de trabajo.</p>
+        <p class="parrafo">Registro de las operaciones de mantenimiento. Partes de mantenimiento.</p>
+        <p class="parrafo">Costes de mantenimiento. Elaboración de informes. Medios y métodos. Análisis y evaluación de resultados.</p>
+        <p class="parrafo">Programas de mantenimiento. Elaboración. Manuales del fabricante y otra documentación técnica. Coordinación de las operaciones de mantenimiento con el resto de tareas de la explotación.</p>
+        <p class="parrafo">Aplicación en la programación y control del mantenimiento.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de mantenimiento de la maquinaria y equipos.</p>
+        <p class="parrafo">Obligaciones administrativas. Documentación. Revisiones. Organismos en instituciones implicadas.</p>
+        <p class="parrafo">Normativa específica forestal, de agricultura y de jardinería.</p>
+        <p class="parrafo_2">g) Elaboración de planes de adquisición, renovación o desecho de maquinaria, equipos e instalaciones agrícolas, forestales y de jardinería:</p>
+        <p class="parrafo_2">Necesidades de mecanización. Parque de maquinaria de una empresa agrícola, forestal o de jardinería. Cálculo. Factores dependientes del plan de producción: superficie cultivada, alternativa de cultivos, rotaciones, labores, volumen de producción y otras. Disponibilidad espacial y temporal. Polivalencia de máquinas y equipos. Mecanización en explotaciones de agricultura ecológica.</p>
+        <p class="parrafo">Criterios para adquirir, renovar o desechar máquinas y equipos. Tiempos de trabajo. Capacidad de trabajo. Análisis de rendimientos. Grado y coste de utilización. Costes fijos y variables. Umbrales de rentabilidad y sustitución. Incidencia en el parque de maquinaria y en el coste por unidad de producción. Contratación de servicios, arrendamiento y uso común (compartido). Análisis de la documentación técnica.</p>
+        <p class="parrafo">Registro de consumo, incidencias y tiempo de operación de la maquinaria y equipos. Aplicación práctica. Periodicidad. Medios y métodos. Partes de trabajo e incidencias. Aplicaciones informáticas.</p>
+        <p class="parrafo">Instalaciones agrícolas, forestales y de jardinería: características y dimensiones. Cálculo. Factores que hay que considerar: volúmenes esperados de producción, parámetros técnicos de alojamiento y/o almacenamiento, posibilidades de venta inmediata o diferida de la producción, compatibilidad para diversos usos y otros.</p>
+        <p class="parrafo">Adaptación de las instalaciones ya existentes al plan de producción. Grado de utilización y rentabilidad.</p>
+        <p class="parrafo">Informes técnico-económicos. Apartados: características técnicas, rentabilidad de la inversión, financiación y coste de la operación. Coste de adquisición o instalación y coste de funcionamiento. Elaboración. Momento de adquisición, renovación o desecho. Aplicaciones ofimáticas específicas.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de adquisición, sustitución (renovación) o desecho de maquinaria, equipos e instalaciones agroforestales y de jardinería.</p>
+        <p class="parrafo">Normativa de producción ecológica.</p>
+        <p class="parrafo_2">h) Prevención de riesgos laborales y protección medioambiental:</p>
+        <p class="parrafo_2">Identificación de riesgos.</p>
+        <p class="parrafo">Determinación de las medidas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Normativa de prevención de riesgos laborales en las operaciones de mantenimiento de vehículos.</p>
+        <p class="parrafo">Factores y situaciones de riesgo.</p>
+        <p class="parrafo">Factores físicos del entorno de trabajo.</p>
+        <p class="parrafo">Factores químicos del entorno de trabajo.</p>
+        <p class="parrafo">Sistemas de seguridad aplicados a las máquinas y equipos.</p>
+        <p class="parrafo">Seguridad en el taller.</p>
+        <p class="parrafo">Medios y equipos de protección individual.</p>
+        <p class="parrafo">Prevención y protección colectiva.</p>
+        <p class="parrafo">Normativa reguladora de la gestión de residuos.</p>
+        <p class="parrafo">Clasificación y almacenamiento de residuos.</p>
+        <p class="parrafo">Tratamiento y recogida de residuos.</p>
+        <p class="parrafo">Cumplimiento de la normativa de prevención de riesgos laborales.</p>
+        <p class="parrafo">Cumplimiento de la normativa de protección ambiental.</p>
+        <p class="parrafo">Métodos/normas de orden y limpieza.</p>
+        <p class="parrafo">Compromiso ético con los valores de conservación y defensa del patrimonio ambiental y cultural de la sociedad.</p>
+        <p class="parrafo">Gestión ambiental.</p>
+        <p class="parrafo_2">6. Módulo Profesional: Planificación de cultivos.</p>
+        <p class="parrafo_2">Código: 0695.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Determinación de las necesidades hídricas y nutritivas de los cultivos:</p>
+        <p class="parrafo_2">El clima. Radiación, precipitación, temperatura, humedad atmosférica, viento y accidentes meteorológicos. Tipos de clima.</p>
+        <p class="parrafo">Datos históricos climatológicos. Estudio. Valoración.</p>
+        <p class="parrafo">Heladas. Tipos. Determinación de periodos. Efectos sobre los cultivos.</p>
+        <p class="parrafo">Aparatos de medida y variables. Termómetros, higrómetros, anemómetros y estaciones meteorológicas.</p>
+        <p class="parrafo">Evapotranspiración. Cálculo. Sistemas.</p>
+        <p class="parrafo">Características físicas del suelo. El perfil. Textura y estructura.</p>
+        <p class="parrafo">Propiedades físico-químicas del suelo. El complejo arcillo-húmico. Capacidad de intercambio catiónico (CIC). La materia orgánica. El pH.</p>
+        <p class="parrafo">Fertilidad y evaluación del suelo. Macroelementos, microelementos. Tipos de suelo. Ácidos, básicos, salinos y calizos. Carbonatos y bicarbonatos. Contaminación del suelo.</p>
+        <p class="parrafo">Materia orgánica. Proceso de descomposición.</p>
+        <p class="parrafo">Toma de muestras de suelo. Análisis básico e interpretación de resultados.</p>
+        <p class="parrafo">Fertilizantes. Simples, complejos y compuestos. Fertilización de fondo.</p>
+        <p class="parrafo">El agua de riego. Procedencia de las aguas de riego. Características químicas.</p>
+        <p class="parrafo">Procedimientos de análisis. Protocolos.</p>
+        <p class="parrafo">Toma de muestras y análisis básico del agua de riego. Salinidad. Fosfatos, carbonatos, nitratos y materia orgánica.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la determinación de las necesidades de los cultivos.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">b) Planificación de cultivos, alternativas y rotaciones:</p>
+        <p class="parrafo_2">Interpretación de datos topográficos y orográficos. Curvas de nivel. Equidistancias y otros.</p>
+        <p class="parrafo">Especies y variedades de cultivo. Características y necesidades. Hortícolas, frutales, cereales, forrajeros e industriales. Cultivos anuales, bianuales, vivaces y perennes.</p>
+        <p class="parrafo">Factores de sostenibilidad en la planificación de cultivos.</p>
+        <p class="parrafo">Alternativas, rotaciones, asociaciones y policultivos. Criterios de elección.</p>
+        <p class="parrafo">Instrumentos y herramientas para la representación gráfica de la distribución de cultivos.</p>
+        <p class="parrafo">Representación de superficies agrícolas. Planos de distribución de hojas, amelgas y representación de rotaciones. Calendario de cultivo.</p>
+        <p class="parrafo">Estudios de viabilidad económica. Ayudas agrarias. Análisis de mercado.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la planificación de cultivos, alternativas y rotaciones.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">c) Organización de la ejecución de obras de infraestructura para el cultivo:</p>
+        <p class="parrafo_2">Movimientos de tierra. Nivelación, abancalamiento y despeje.</p>
+        <p class="parrafo">Drenajes y desagües. Tipos de redes de drenaje. Materiales de drenaje. Diseño.</p>
+        <p class="parrafo">Tipos y sistemas de riego. Riegos tradicionales, riego localizado y riego por aspersión.</p>
+        <p class="parrafo">Tipos y sistemas de forzado de cultivos. Selección. Montaje. Acolchados, umbráculos, túneles e invernaderos. Sistemas de protección frente a heladas. Aparatos de medida y control del ambiente. Componentes y automatismos del invernadero.</p>
+        <p class="parrafo">Cortavientos. Naturales y artificiales. Cerramientos y vallados. Viales y caminos. Montaje y construcción.</p>
+        <p class="parrafo">Electrificación rural.</p>
+        <p class="parrafo">Herramientas, equipos, maquinaria y aperos para la ejecución de obras. Selección. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la ejecución de obras e infraestructuras de cultivo.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">d) Coordinación del proceso de preparación del terreno:</p>
+        <p class="parrafo_2">Labores de acondicionamiento, mejora y preparación. Laboreo, subsolado, volteo y otras. Programación.</p>
+        <p class="parrafo">Preparación del terreno para el montaje de instalaciones. Anclajes. Cimentaciones.</p>
+        <p class="parrafo">Manejo del suelo contra la erosión. Técnicas de conservación.</p>
+        <p class="parrafo">Abonado. Abonado en verde. Cálculo.</p>
+        <p class="parrafo">Enmiendas. Enmiendas orgánicas. Enmienda caliza. Otros métodos de corrección. Cálculo.</p>
+        <p class="parrafo">Eliminación de vegetación espontánea. Sistemas y métodos.</p>
+        <p class="parrafo">Herramientas, equipos, maquinaria y aperos. Selección. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la preparación del terreno.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">e) Organización de las operaciones de siembra, transplante y plantación:</p>
+        <p class="parrafo_2">Siembra. Tipos. Criterios de elección. Cálculo de dosis.</p>
+        <p class="parrafo">Plantación y transplante. Marcos de plantación. Diseño. Criterios de elección.</p>
+        <p class="parrafo">Parámetros de calidad en el material vegetal. Documentos de recepción. Comprobación.</p>
+        <p class="parrafo">Puntos de replanteo. Localización.</p>
+        <p class="parrafo">Apertura de hoyos, surcos y caballones.</p>
+        <p class="parrafo">Entutorado, espalderas y otros elementos de apoyo.</p>
+        <p class="parrafo">Acondicionamiento del material vegetal.</p>
+        <p class="parrafo">Reposición de marras. Cálculo del porcentaje de marras. Coeficiente de cultivos.</p>
+        <p class="parrafo">Control del riego en las primeras etapas de cultivo.</p>
+        <p class="parrafo">Maquinaria y herramientas. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la siembra, el transplante y la plantación.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">f) Organización de la implantación de cultivos ecológicos:</p>
+        <p class="parrafo_2">Trasformación de explotaciones convencionales a ecológicas. Planificación del proceso.</p>
+        <p class="parrafo">Mercado y posibilidades de los productos ecológicos. Análisis de factores en agricultura ecológica.</p>
+        <p class="parrafo">Cultivo ecológico y adaptación de cultivos al sistema ecológico.</p>
+        <p class="parrafo">Especies y variedades de cultivo ecológico. Variedades locales.</p>
+        <p class="parrafo">Planificación de rotaciones, alternativas, asociaciones y policultivos.</p>
+        <p class="parrafo">Manejo del suelo en cultivos ecológicos. Mejora de la fertilidad. Prevención de la erosión. Refuerzo de la estabilidad y boidiversidad edáficas.</p>
+        <p class="parrafo">Técnicas ecológicas de preparación de siembra y trasplante.</p>
+        <p class="parrafo">Infraestructuras ecológicas. Diseño. Setos, estanques, refugios y otras.</p>
+        <p class="parrafo">Proceso de certificación ecológica.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en la implantación de cultivos ecológicos.</p>
+        <p class="parrafo">Normativa ambiental, de producción ecológica y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">7. Módulo Profesional: Gestión de cultivos.</p>
+        <p class="parrafo_2">Código: 0696.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Programación y control de las operaciones de riego y abonado:</p>
+        <p class="parrafo_2">Síntomas que evidencian el estado hídrico y nutritivo de las plantas. Medidas correctoras. Diagnóstico de nutrición. Análisis foliar, de savia, de flores y de frutos. Métodos.</p>
+        <p class="parrafo">Necesidades de agua de riego: netas y totales. Necesidades de lavado. Reserva de agua disponible y fácilmente accesible.</p>
+        <p class="parrafo">Dosis de riego: dosis neta y total. Intervalo entre riegos. Duración del riego. Caudal continuo e instantáneo. Jornada de riego. Módulo de riego.</p>
+        <p class="parrafo">Programación del riego: en tiempo real y en tiempo medio o fijo. Métodos basados en la medida del contenido de agua en el suelo, en la medida del estado hídrico de la planta o en la medida de parámetros climáticos. Manejo de los elementos de control del sistema de riego. Programadores, lisímetros, tensiómetros, watermarks, TDR (reflectometría en el tiempo) y otros.</p>
+        <p class="parrafo">Parámetros que determinan la eficacia del sistema de riego: eficiencia de la aplicación, coeficiente de déficit del riego y coeficiente de uniformidad.</p>
+        <p class="parrafo">Insumos para el abonado. Cálculo. Aprovisionamiento y capacidad de almacenamiento. Rentabilidad.</p>
+        <p class="parrafo">Criterios de elección del tipo de abono: estado fisiológico de los cultivos, suelo, calidad del agua, objetivos productivos, rentabilidad y otros.</p>
+        <p class="parrafo">Fertirrigación e hidroponía. Ventajas e inconvenientes. Fertilizantes empleados. Características específicas. Recomendaciones de abonado. Cálculo y preparación de disoluciones fertilizantes. Modificaciones de la disolución fertilizante por la interacción con el suelo o sustrato.</p>
+        <p class="parrafo">Selección de equipos y máquinas empleados en la distribución de abonos. Eficiencia y adecuación a las labores. Regulación. Dosis, uniformidad y anchura de la distribución. Equipos empleados en fertirrigación e hidroponía.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de programación y control del riego y abonado.</p>
+        <p class="parrafo">Normativa ambiental, de seguridad alimentaria y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">b) Organización y programación de labores y cuidados culturales del cultivo:</p>
+        <p class="parrafo_2">Labores entre líneas o calles: gradear, cultivar, escardar, rular, tablear, aporcar, descalzar y otras.</p>
+        <p class="parrafo">Aplicación de métodos fitosanitarios y control de hierbas no deseadas. Umbrales de tratamiento: verificación. Programa sanitario.</p>
+        <p class="parrafo">Intervención sobre la parte aérea de las plantas: aclareos, injertos, podas (formaciones vegetativas y fructíferas), despuntes, blanqueados, embolsados, entutorados, rayado, defoliación y otros.</p>
+        <p class="parrafo">No laboreo, laboreo reducido y mínimo.</p>
+        <p class="parrafo">Criterios de clasificación de labores: cronología del cultivo. Maquinaria, equipos y aperos utilizados. Otros criterios de clasificación.</p>
+        <p class="parrafo">Labores y cuidados culturales específicos en cultivos herbáceos extensivos, cultivos hortícolas, frutales, vid y en fertirrigación e hidroponía.</p>
+        <p class="parrafo">Calendario de labores y operaciones de cultivo. Ciclo vegetativo. Momentos críticos. Intenciones productivas y adecuación a mercados. Influencia de las condiciones meteorológicas.</p>
+        <p class="parrafo">Selección de maquinaria, equipos y aperos. Especificaciones técnicas. Adecuación a las labores. Criterios de rentabilidad. Regulación para las operaciones de cultivo.</p>
+        <p class="parrafo">Regulación y programación de elementos de control ambiental en las instalaciones de forzado de cultivos. Mecanismos y automatismos. Sensores de humedad, temperatura, velocidad y dirección del viento, radiación solar, nivel de CO2 y otros. Equipos informáticos y software específico de control.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de organización y programación de labores y cuidados del cultivo.</p>
+        <p class="parrafo">Normativa ambiental, de seguridad alimentaria y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">c) Programación y supervisión del aprovechamiento, cosecha y recolección:</p>
+        <p class="parrafo_2">Aprovechamiento de forrajes y praderas. A diente o en verde. Para ensilado o heno. Momento óptimo. Consideraciones para leguminosas, gramíneas y mezclas. Requerimientos para ensilado y henificación.</p>
+        <p class="parrafo">Madurez fisiológica y comercial. Adecuación a los mercados. Parámetros que la definen: índice de madurez, color, grados brix, pH, acidez titulable, sólidos solubles totales (SST), porcentaje de humedad, densidad, peso y calibre del fruto. Indicadores de calidad previos a la recolección. Toma de muestras. Medios y métodos de determinación: Peso, calibre, tabla de colores, potenciómetros, penetrómetros, refractómetros, colorímetros, ultrasonidos y otros.</p>
+        <p class="parrafo">Operaciones de cosecha y recolección. Momento óptimo. Cereales y leguminosas. Órganos subterráneos. Frutas, hortalizas y flor cortada.</p>
+        <p class="parrafo">Condiciones meteorológicas para el aprovechamiento, cosecha o recolección. Influencia en la calidad y requerimientos de tratamiento posterior.</p>
+        <p class="parrafo">Aprovechamiento de restos de cosecha. Mediante pastoreo. Para compostaje. Eliminación de restos y residuos de cosecha o recolección.</p>
+        <p class="parrafo">Selección de maquinaria, equipos y aperos. Regulaciones. Especificaciones técnicas. Adecuación a las labores. Criterios de rentabilidad.</p>
+        <p class="parrafo">Insumos para la cosecha o recolección. Cálculo de necesidades. Aprovisionamiento y capacidad de almacenamiento. Rentabilidad.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de programación y organización del aprovechamiento, cosecha y recolección.</p>
+        <p class="parrafo">Normativa ambiental, de seguridad alimentaria y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">d) Organización de la postcosecha:</p>
+        <p class="parrafo_2">Carga y transporte: dentro y fuera de la explotación. Condiciones según tipo de producto. Logística.</p>
+        <p class="parrafo">Criterios de selección de la maquinaria, equipos y aperos para la carga y transporte. Especificaciones técnicas. Adecuación al producto. Criterios de rentabilidad.</p>
+        <p class="parrafo">Operaciones previas al envasado, almacenaje y/o conservación. Requerimientos según tipo de producto y destino.</p>
+        <p class="parrafo">Envasado y embalaje. Materiales empleados: ventajas e inconvenientes. Adecuación al producto y mercado. Normalización. Cálculo de costes.</p>
+        <p class="parrafo">Secado de granos: almacenamiento de granos con alto contenido en humedad. Conservación de leguminosas de grano y de oleaginosas Conservación de la hierba y cultivos forrajeros: henificación natural y forzada. Deshidratación de forrajes. Ensilado. Precauciones para ensilar. Mejora del ensilado: correctores y conservadores. Ensilado de forrajes predesecados (henolado). Ensilado de otros productos. Almacenamiento y conservación de órganos subterráneos. Ventilación natural y forzada. Calefacción y refrigeración. Radiación. Conservantes. Conservación de la patata destinada a la siembra. Almacenamiento y conservación de frutas y hortalizas. Fisiología y bioquímica posrecolección. Patologías y fisiopatías poscosecha. Podredumbre. Terapéutica. Preenfriamiento o prerrefrigeración. Refrigeración. Atmósferas controladas. Desverdización y manipulación de la madurez. Congelación. Conservación por calor. Tratamiento y envasado aséptico. Esterilización. Otras técnicas de conservación (deshidratación, encurtidos, en azúcar, en aceite, en alcohol y otras). Cálculo de necesidades. Compatibilidad de los productos almacenados. Métodos, equipos e instalaciones según el tipo de producto. Elementos y sistemas de control. Regulación. Centrales hortofrutícolas.</p>
+        <p class="parrafo">Conveniencia de almacenamiento/venta. Producción continua y estacional. Adecuación a la demanda de los mercados. Coste de almacenamiento. Coste de conveniencia y coste de oportunidad.</p>
+        <p class="parrafo">Insumos para la poscosecha. Cálculo de necesidades. Aprovisionamiento y capacidad de almacenamiento. Rentabilidad.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de organización de la poscosecha.</p>
+        <p class="parrafo">Control de calidad. Normalización y tipificación de productos agrícolas. Producción de calidad frente a control de calidad. Sistemas de certificación. Figuras de calidad: Denominación de Origen, Denominación Específica, Denominación Geográfica y Especialidad Tradicional Garantizada. Equivalencia entre las figuras españolas y las comunitarias. Normas de calidad.</p>
+        <p class="parrafo">Documentación para el control de los procesos de poscosecha. Medios informáticos y software específico. Fichas de control.</p>
+        <p class="parrafo">Normativa ambiental, de seguridad alimentaria y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">e) Organización de los cuidados culturales, recolección y poscosecha de productos ecológicos:</p>
+        <p class="parrafo_2">Disponibilidad, origen, calidad y situación legal del agua de riego. Métodos de depuración autorizados: depuración por lagunaje y plantas acuáticas. Otros sistemas de depuración. Aguas de procedencia no autorizada.</p>
+        <p class="parrafo">Riego de lavado. Efectos sobre el suelo.</p>
+        <p class="parrafo">Cubiertas vegetales e inertes. Características. Manejo. Influencia sobre el aprovechamiento de agua y nutrientes.</p>
+        <p class="parrafo">Abonado en verde. Métodos y momento de aplicación de fertilizantes orgánicos y minerales autorizados. Influencia sobre las propiedades físicas, químicas y biológicas del suelo.</p>
+        <p class="parrafo">Labores y operaciones de cultivo en agricultura ecológica. Influencia sobre la estructura y fertilidad del suelo. Criterios de elección: cultivo y características agroecológicas de la explotación. Momento y profundidad.</p>
+        <p class="parrafo">Verificación de umbrales de control de plagas y enfermedades en agricultura ecológica. Aplicación de métodos de control. Programa sanitario.</p>
+        <p class="parrafo">Madurez, tamaño y calidad. Momento óptimo para cosechar o recolectar productos ecológicos. Minimización de daños en los cultivos.</p>
+        <p class="parrafo">Compostaje. Restos orgánicos que se pueden compostar. Elaboración: factores que la condicionan y fases del proceso. Propiedades. Aplicaciones. Ventajas.</p>
+        <p class="parrafo">Maquinaria, aperos, herramientas y equipos autorizados. Adecuación a las labores. Regulación.</p>
+        <p class="parrafo">Tratamientos poscosecha autorizados. Tratamientos con etileno y alumbre potásico. Productos sobre los que se pueden emplear. Finalidad.</p>
+        <p class="parrafo">Proceso de certificación ecológica. Entidades de control. Marca de conformidad.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los procesos de organización de los cuidados culturales, la recolección y la poscosecha de productos ecológicos.</p>
+        <p class="parrafo">Normativa ambiental, de producción ecológica, de seguridad alimentaria y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">8. Módulo Profesional: Diseño de jardines y restauración del paisaje.</p>
+        <p class="parrafo_2">Código: 0697.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Diseño de jardines y restauración del paisaje de interior y exterior:</p>
+        <p class="parrafo_2">Estilos de jardines. Historia de la jardinería.</p>
+        <p class="parrafo">Interpretación de planos topográficos. Orientación del plano. Escalas. Interpretación de curvas de nivel. Equidistancias.</p>
+        <p class="parrafo">Factores que determinan el diseño del jardín. Datos climatológicos. Microclima. Orientación. Vientos dominantes. Características edafológicas e hídricas. Estética.</p>
+        <p class="parrafo">Estudio de los alrededores, vías de comunicación y caminos.</p>
+        <p class="parrafo">El jardín de interior. Mediciones. Factores ambientales.</p>
+        <p class="parrafo">Funcionalidad del jardín. Zonificación. Usos. Armonía. Requisitos no técnicos.</p>
+        <p class="parrafo">Representación de redes eléctricas, de agua potable, de riego y desagües.</p>
+        <p class="parrafo">Criterios para la selección de plantas. Medioambientales. Paisajísticos. Estéticos. Temperamentales. Teoría del color. Texturas. Usos del color.</p>
+        <p class="parrafo">Elementos no vegetales del jardín. Estanques, piscinas, esculturas y otros.</p>
+        <p class="parrafo">Programas informáticos de diseño de jardines y restauración del paisaje.</p>
+        <p class="parrafo">Planos, croquis y bocetos. Grafismo en jardinería. Técnicas.</p>
+        <p class="parrafo">Normativa ambiental, urbanística y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">b) Organización de los trabajos de ejecución de un jardín de exterior:</p>
+        <p class="parrafo_2">Proyecto de ajardinamiento de exterior. Partes. Planos. Pliego de condiciones. Memoria. Presupuesto. Anejos.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los trabajos de ejecución de un jardín de exterior.</p>
+        <p class="parrafo">Calendario de actuaciones. Programación.</p>
+        <p class="parrafo">Puntos de replanteo. Localización. Puntos de desniveles. Taludes.</p>
+        <p class="parrafo">Operaciones de construcción del terreno. Movimiento de tierras.</p>
+        <p class="parrafo">Control de la instalación y el funcionamiento de la red de riego y drenaje.</p>
+        <p class="parrafo">Instalación de infraestructuras. Red eléctrica, caminos, estanques, muretes, rocallas y otros.</p>
+        <p class="parrafo">Mobiliario y equipamiento. Tipos y características. Instalación. Condiciones de seguridad.</p>
+        <p class="parrafo">Jardines en cubiertas y paredes verticales. Tipos. Materiales de impermeabilización y otros. Aerojardinería.</p>
+        <p class="parrafo">Criterios de calidad del material vegetal y no vegetal. Normas.</p>
+        <p class="parrafo">Implantación del material vegetal. Organización.</p>
+        <p class="parrafo">Programación del mantenimiento primario. Riego. Reposición. Primera siega de la pradera.</p>
+        <p class="parrafo">Maquinaria y herramientas. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">c) Organización de los trabajos de ejecución de un jardín de interior:</p>
+        <p class="parrafo_2">Proyecto de ajardinamiento interior. Peculiaridades.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los trabajos de ejecución de un jardín de interior.</p>
+        <p class="parrafo">Sustratos usados en jardinería de interior. Tipos. Características. Mezclas de sustratos. Contenedores. Tipos. Características.</p>
+        <p class="parrafo">Drenaje y riego de contenedores.</p>
+        <p class="parrafo">Condiciones ambientales. Iluminación. Temperatura. Humedad. Verificación.</p>
+        <p class="parrafo">Elementos de decoración e iluminación. Tipos. Características.</p>
+        <p class="parrafo">Creación de un ambiente artificial. Acondicionamiento ambiental. Equipos de control ambiental. Manejo.</p>
+        <p class="parrafo">Planificación del replanteo en un jardín de interior.</p>
+        <p class="parrafo">Programación del mantenimiento primario. Riego. Reposición. Limpieza de las plantas y otros.</p>
+        <p class="parrafo">Comprobación final. Calidad de ejecución.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">d) Coordinación de los trabajos de ejecución de un proyecto de revegetación del medio natural y de restauración del paisaje:</p>
+        <p class="parrafo_2">Interpretación de un proyecto de revegetación del medio natural y de restauración del paisaje.</p>
+        <p class="parrafo">Ámbitos de actuación. Restauración de canteras. Recuperación de escombreras. Recuperación de vertederos. Otros.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los trabajos de ejecución de un proyecto de revegetación del medio natural y de restauración del paisaje.</p>
+        <p class="parrafo">Planificación de los trabajos.</p>
+        <p class="parrafo">Organización de la siembra o plantación en obras públicas. Características de las obras públicas. Taludes, medianas, paredes y otros. Materiales y técnicas.</p>
+        <p class="parrafo">Recuperación de suelos. Técnicas.</p>
+        <p class="parrafo">Recuperación de espacios degradados. Bioingeniería.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">e) Planificación de un jardín ecológico:</p>
+        <p class="parrafo_2">Plantas autóctonas. Características ecológicas.</p>
+        <p class="parrafo">Sustratos de cobertura. Tipos. Usos. Ventajas.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los trabajos de ejecución de un jardín ecológico.</p>
+        <p class="parrafo">Plantas xerofíticas. Criterios de selección.</p>
+        <p class="parrafo">Infraestructuras ecológicas del jardín. Refugios y nidales.</p>
+        <p class="parrafo">Sistemas de eficiencia energética. Iluminación por energía solar, eólica e hidráulica.</p>
+        <p class="parrafo">Sistemas de recogida y acumulación de agua de lluvia. Canalones. Contenedores.</p>
+        <p class="parrafo">Sistemas de riego de bajo consumo en jardinería.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Criterios técnicos, económicos y de sostenibilidad.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">9. Módulo Profesional: Conservación de jardines y céspedes deportivos.</p>
+        <p class="parrafo_2">Código: 0698.</p>
+        <p class="parrafo">Contenidos</p>
+        <p class="parrafo_2">a) Organización y realización del mantenimiento y restauración de los elementos vegetales de un área ajardinada:</p>
+        <p class="parrafo_2">Documentación de un proyecto de mantenimiento y restauración. Planos y croquis del área ajardinada.</p>
+        <p class="parrafo">Inventario de los elementos vegetales del jardín. Protocolos. Inventario y evaluación de árboles y palmeras ornamentales.</p>
+        <p class="parrafo">Programa de mantenimiento de un área ajardinada. Calendario.</p>
+        <p class="parrafo">Trabajos de mantenimiento. Características. Reposición de marras y tutores. Mantenimiento de trepadoras, grupos de flor, rocallas y vivaces, setos y otros.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los trabajos de mantenimiento y restauración de los elementos vegetales.</p>
+        <p class="parrafo">Labores culturales. Preparación del suelo. Cava. Bina. Escarda. Abonado de mantenimiento. Riegos. Limpieza.</p>
+        <p class="parrafo">Nuevas especies vegetales. Implantación. Reposición.</p>
+        <p class="parrafo">Poda y restauración de árboles y arbustos. Análisis de las necesidades de poda. Técnicas de poda.</p>
+        <p class="parrafo">Prevención, detección y control de agentes nocivos.</p>
+        <p class="parrafo">Manipulación y aplicación de productos fitosanitarios.</p>
+        <p class="parrafo">Equipos y máquinas. Selección. Regulación. Uso.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales. Normativa específica de jardinería.</p>
+        <p class="parrafo_2">b) Organización de los trabajos de conservación y restauración de infraestructuras, equipamientos, mobiliario y de elementos no vegetales de un parque o área ajardinada:</p>
+        <p class="parrafo_2">Planificación de los trabajos. Calendario.</p>
+        <p class="parrafo">Elementos no vegetales. Inventario.</p>
+        <p class="parrafo">Infraestructuras. Equipamientos. Mobiliario. Elementos no vegetales. Caminos, puentes, estanques, piscinas y pistas deportivas. Bancos, papeleras y otros. Zonas infantiles. Redes de saneamiento y agua potable. Fuentes. Drenajes. Luminarias. Otras. Características. Mejoras.</p>
+        <p class="parrafo">Labores de conservación. Calendario.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en los trabajos de mantenimiento y restauración de infraestructuras, equipamientos y mobiliario.</p>
+        <p class="parrafo">Sustitución o instalación de nuevos elementos no vegetales. Estado de conservación actual. Estudio de necesidades. Criterios para la elección de nuevo material.</p>
+        <p class="parrafo">Labores de restauración. Características. Calendario.</p>
+        <p class="parrafo">Deterioro de las infraestructuras, equipamientos y mobiliario. Causas: climatológicas, por el uso, vandalismo y otras.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Normativa local, ambiental y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">c) Organización y control de las labores de mantenimiento y recuperación del césped en campos deportivos:</p>
+        <p class="parrafo_2">Proyectos de mantenimiento y recuperación del césped de un campo deportivo. Tipos. Partes de un proyecto. Interpretación.</p>
+        <p class="parrafo">Programas de mantenimiento. Características de las zonas deportivas. Calendario.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en labores de mantenimiento y recuperación del césped en campos deportivos.</p>
+        <p class="parrafo">Calendario de labores de mantenimiento. Características. Siega. Perfilado de bordes. Escarificado y aireado. Recebos. Resiembras. Otras. Ejecución de las labores. Elección del momento adecuado.</p>
+        <p class="parrafo">Labores de fin de temporada. Tipos. Calendario.</p>
+        <p class="parrafo">Labores de recuperación de céspedes muy deteriorados. Características. Técnicas empleadas.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales. Normativa específica de jardinería.</p>
+        <p class="parrafo_2">d) Programación de las operaciones de riego, abonado y control de agentes nocivos de un campo deportivo:</p>
+        <p class="parrafo_2">Aporte de agua de riego. Organización y control. Adecuación a las necesidades de las plantas. Técnicas de riego de bajo consumo.</p>
+        <p class="parrafo">El uso del agua. Gestión integral del agua. Reutilización de aguas residuales.</p>
+        <p class="parrafo">Coordinación y organización de los recursos humanos y materiales en las operaciones de riego, abonado y control de agentes nocivos de un campo deportivo.</p>
+        <p class="parrafo">Planificación de la toma de muestras de hoja, de agua y de suelo. Localización. Recogida. Determinación de algunos parámetros in situ. Preparación y conservación de la muestra. Envío al laboratorio.</p>
+        <p class="parrafo">Interpretación de análisis de hoja, de agua y de suelo. Parámetros de control.</p>
+        <p class="parrafo">Control de la fertilización y enmiendas en las etapas de desarrollo. Necesidades.</p>
+        <p class="parrafo">Sistemas de detección y prevención de plagas, enfermedades y vegetación adventicia.</p>
+        <p class="parrafo">Estado sanitario del césped. Toma de muestras. Preparación de muestras y envío al laboratorio. Interpretación de los niveles de presencia.</p>
+        <p class="parrafo">Control sanitario del césped. Medios y métodos.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Normativa ambiental y de prevención de riesgos laborales. Normativa específica de jardinería.</p>
+        <p class="parrafo_2">e) Programación y dirección de trabajos en altura:</p>
+        <p class="parrafo_2">Principios generales del trabajo en altura en árboles.</p>
+        <p class="parrafo">Equipos, útiles y materiales de trepa y corte. Arnés, cascos, cuerdas, cordinos y cintas, anclajes, mosquetones o conectores, descensor, bloqueadores, anticaídas, poleas, taladros, antirroces, material auxiliar, motosierra, sierra de mano y otros. Características.</p>
+        <p class="parrafo">Señalización de las zonas de trabajo. Tipos y materiales. Balizamientos, luminarias y otros.</p>
+        <p class="parrafo">Organización de los desplazamientos en la copa.</p>
+        <p class="parrafo">Lanzamiento de hondilla. Movimientos de ascensión. Progresión con prussik.</p>
+        <p class="parrafo">Técnicas de trepa. Técnicas de desplazamiento. Movimientos por la copa. Formas de asegurarse en la copa.</p>
+        <p class="parrafo">Trepa y descenso del árbol. Progresión con presa de pie y otros. Nudos. Sujeción y sistemas para detener la caída. Herramientas y equipo. Manejo. Movimientos de descenso. Utilización del descensor y otros. Otros medios y equipos para trabajos en altura.</p>
+        <p class="parrafo">Mantenimiento del equipo. Conservación y almacenamiento. Vida útil del material.</p>
+        <p class="parrafo">Técnicas de trabajo en árboles. Técnicas de poda del arbolado. Cirugía arbórea. Técnicas de eliminación de ramas completas. Técnicas de acortamiento de ramas. Podas de formación y mantenimiento de árboles ornamentales. Cortes de poda correctos e incorrectos. Tratamiento de cortes, heridas, golpes y desgarros de árboles. Uso en altura de la motosierra.</p>
+        <p class="parrafo">Descenso controlado de trozas y ramas. Características.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Situaciones de riesgo. Identificación. Plan de emergencia. Primeros auxilios.</p>
+        <p class="parrafo">Normativa ambiental, de prevención de riesgos laborales y normativa específica de las tareas que se van a realizar.</p>
+        <p class="parrafo_2">10. Módulo Profesional: Proyecto en paisajismo y medio rural.</p>
+        <p class="parrafo_2">Código: 0699.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector agrícola y paisajístico.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector agrícola y paisajístico.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector agrícola y paisajístico.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector agrícola y paisajístico:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guión de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad del proyecto.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <p class="parrafo_2">11. Módulo Profesional: Formación y orientación laboral.</p>
+        <p class="parrafo_2">Código: 0700.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Paisajismo y Medio Rural.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico superior en Paisajismo y Medio Rural.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico Superior en Paisajismo y Medio Rural.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="parrafo">Establecimiento de objetivos laborales a medio y largo plazo compatibles con necesidades y preferencias.</p>
+        <p class="parrafo">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector agrícola y de la jardinería según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en Paisajismo y Medio Rural.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector agrícola y de la jardinería.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Primero. auxilios. Urgencia médica. Conceptos básicos.</p>
+        <p class="parrafo">Aplicación de técnicas de primeros auxilios.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <p class="parrafo_2">12. Módulo Profesional: Empresa e iniciativa emprendedora.</p>
+        <p class="parrafo_2">Código: 0701.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la agricultura y la jardinería (materiales, tecnología y organización de la producción, entre otros).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la agricultura y la jardinería.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la agricultura y la jardinería.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la agricultura y de la jardinería.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad agrícola y en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la agricultura y la jardinería.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con la agricultura y la jardinería.</p>
+        <p class="parrafo">Relaciones de una empresa de agricultura y jardinería con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de agricultura y jardinería con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector agrícola y de la jardinería.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la agricultura y la jardinería.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa agrícola y de jardinería.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con la agricultura y la jardinería.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa agrícola.</p>
+        <p class="parrafo_2">13. Módulo Profesional: Formación en centros de trabajo.</p>
+        <p class="parrafo_2">Código: 0702.</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la agricultura y de la jardinería.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la agricultura y de la jardinería.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Organización de los trabajos de ejecución, conservación y recuperación de zonas ajardinadas, de campos deportivos y del medio natural:</p>
+        <p class="parrafo_2">Proyectos de ajardinamiento. Interpretación. Particularidades de los jardines ecológicos y de interior.</p>
+        <p class="parrafo">Proyectos de conservación, mantenimiento y/o restauración de zonas ajardinadas y campos deportivos. Interpretación. Particularidades de los jardines ecológicos y de interior.</p>
+        <p class="parrafo">Proyectos de revegetación del medio natural y de restauración del paisaje. Interpretación.</p>
+        <p class="parrafo">Calendario de actuaciones. Secuencia de operaciones. Elaboración.</p>
+        <p class="parrafo">Desmonte, terraplenado y nivelación. Métodos y medios.</p>
+        <p class="parrafo">Replanteo del proyecto. Planificación y realización.</p>
+        <p class="parrafo">Control de calidad de elementos vegetales y no vegetales del jardín.</p>
+        <p class="parrafo">Implantación de elementos vegetales. Instalación de infraestructuras, equipamiento y mobiliario de jardines. Planificación.</p>
+        <p class="parrafo">Comprobación final de los trabajos realizados. Calidad de ejecución.</p>
+        <p class="parrafo">Programa de mantenimiento de un zonas ajardinas y campos deportivos. Actuaciones según características y uso.</p>
+        <p class="parrafo">Poda y restauración de árboles, arbustos y palmeras. Medios y métodos. Análisis de las necesidades. Poda en altura.</p>
+        <p class="parrafo">Mantenimiento de elementos vegetales. Reposición de marras y tutores. Implantación de nuevas especies vegetales.</p>
+        <p class="parrafo">Deterioro de las infraestructuras, equipamientos y mobiliario. Causas. Labores de conservación y restauración.</p>
+        <p class="parrafo">Reposición o instalación de nuevos elementos no vegetales. Criterios para la elección de nuevo material.</p>
+        <p class="parrafo">Prevención, detección y control de agentes nocivos. Manipulación y aplicación de productos fitosanitarios.</p>
+        <p class="parrafo">Labores de revegetación o restauración del medio natural. Ámbitos de actuación.</p>
+        <p class="parrafo">Maquinaria, aperos y equipos. Selección. Uso. Regulación.</p>
+        <p class="parrafo">Normativa ambiental, de prevención de riesgos laborales y normativa específica de jardinería.</p>
+        <p class="parrafo_2">d) Organización de la producción de plantas y tepes:</p>
+        <p class="parrafo_2">Recolección de frutos y semillas. Épocas y zonas de recogida. Programación.</p>
+        <p class="parrafo">Control de lotes de frutos y semillas. Materiales y métodos.</p>
+        <p class="parrafo">Selección y manejo de plantas madre.</p>
+        <p class="parrafo">Sustratos empleados en viverismo. Mezcla de sustratos. Recipientes. Criterios de selección.</p>
+        <p class="parrafo">Preparación del terreno. Acondicionamiento. Mejoras. Preparación del terreno para tepes.</p>
+        <p class="parrafo">Técnicas de multiplicación vegetativa.</p>
+        <p class="parrafo">Siembra. Rizosiembra. Colocación de propágalos. Métodos para favorecer la germinación. Condiciones ambientales para el semillero.</p>
+        <p class="parrafo">Transplante. Técnicas. Condiciones para el trasplante: ambiente y suelo.</p>
+        <p class="parrafo">Programación de riego y fertirrigación. Ajustes.</p>
+        <p class="parrafo">Control ambiental del vivero. Sistemas. Manejo.</p>
+        <p class="parrafo">Labores culturales sobre la planta en vivero. Elección según especie y estado de desarrollo fisiológico.</p>
+        <p class="parrafo">Plagas y enfermedades de las plantas de vivero. Tratamientos fitosanitarios en vivero. Productos. Métodos de aplicación.</p>
+        <p class="parrafo">Extracción de plantas y tepes. Técnicas. Manipulación y acondicionamiento de la planta extraída. Transporte.</p>
+        <p class="parrafo">Proceso de certificación ecológica. Registros. Procedimiento de inscripción.</p>
+        <p class="parrafo">Normativa ambiental, de producción ecológica, de producción en vivero y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">e) Programación y supervisión del funcionamiento, mantenimiento y reparaciones de las instalaciones, equipos y maquinaria:</p>
+        <p class="parrafo_2">Funcionamiento. Parámetros técnicos y variables de trabajo de la maquinaria en campo.</p>
+        <p class="parrafo">Utilización de la maquinaria y equipos: normas básicas. Sistemas y elementos de regulación. Acople y desacople. Riesgos asociados al manejo de la maquinaria.</p>
+        <p class="parrafo">Operaciones de mantenimiento. Tipos. Frecuencia y periodicidad. Programación.</p>
+        <p class="parrafo">Supervisión de los trabajos de mantenimiento. Tiempos, medios y forma. Fichas de trabajo.</p>
+        <p class="parrafo">Averías del equipamiento agrario. Frecuencia y previsión. Diagnóstico. Valoración de su alcance: determinación y análisis de daños. Elaboración de informes técnicos.</p>
+        <p class="parrafo">Coste de las reparaciones. Cálculo. Elaboración de presupuestos. Conveniencia o no de reparar.</p>
+        <p class="parrafo">Verificación de los trabajos de reparación y/o sustitución de elementos y piezas averiadas. Manuales de operación. Comprobaciones en reparaciones acabadas.</p>
+        <p class="parrafo">Registro de las operaciones realizadas en el taller de la explotación. Sistemas. Partes de mantenimiento. Medios informáticos.</p>
+        <p class="parrafo">Normativa ambiental, de prevención de riesgos laborales y normativa específica forestal, de agricultura y jardinería.</p>
+        <p class="parrafo_2">f) Planificación de cultivos y organización de las operaciones de preparación del terreno, siembra, trasplante y plantación:</p>
+        <p class="parrafo_2">Medición de datos climáticos. Aparatos de medida y variables. Análisis de datos climáticos y tipos de clima.</p>
+        <p class="parrafo">Características físicas del suelo. Propiedades físico-químicas del suelo. Fertilidad y evaluación del suelo.</p>
+        <p class="parrafo">Procedencia de las aguas de riego. Características físico-químicas. Disponibilidad.</p>
+        <p class="parrafo">Toma de muestras de agua y suelo. Análisis básico. Interpretación de resultados y relación con el tipo de fertilizante.</p>
+        <p class="parrafo">Especies y variedades comerciales de cultivo y otras. Características y necesidades. Alternativas, rotaciones, asociaciones y policultivos. Criterios de elección. Factores de sostenibilidad en la planificación de cultivos. Estudios de viabilidad económica. Ayudas agrarias. Análisis de mercado.</p>
+        <p class="parrafo">Movimientos de tierra. Nivelación, abancalado y despeje.</p>
+        <p class="parrafo">Tipos y sistemas de riego. Criterios de selección.</p>
+        <p class="parrafo">Infraestructuras para el forzado y/o protección de cultivos. Criterios de selección. Secuencia temporal de construcción.</p>
+        <p class="parrafo">Labores de acondicionamiento, mejora y preparación del terreno. Programación.</p>
+        <p class="parrafo">Abonado de fondo. Enmiendas. Otros métodos de corrección. Cálculo. Aplicación.</p>
+        <p class="parrafo">Siembra, trasplante o plantación del material vegetal. Reposición de marras. Primeros cuidados del cultivo.</p>
+        <p class="parrafo">Maquinaria, equipos y aperos para la implantación de cultivos. Selección.</p>
+        <p class="parrafo">Proceso de certificación ecológica.</p>
+        <p class="parrafo">Normativa ambiental, de producción integrada, de producción ecológica y de prevención de riesgos laborales.</p>
+        <p class="parrafo_2">g) Programación y organización de los cuidados culturales y del aprovechamiento, recolección y poscosecha:</p>
+        <p class="parrafo_2">Momento, frecuencia y dosis de riego. Intervalo entre riegos. Duración del riego. Jornada de riego. Módulo de riego.</p>
+        <p class="parrafo">Abonado de cobertera. Abono foliar. Criterios de elección. Momento de aplicación. Fertirrigación e hidroponía.</p>
+        <p class="parrafo">Calendario de labores y operaciones de cultivo. Elaboración. Ciclo vegetativo y momentos críticos.</p>
+        <p class="parrafo">Labores y cuidados culturales específicos en cultivos herbáceos extensivos, cultivos hortícolas, frutales, vid y en fertirrigación e hidroponía. Supervisión.</p>
+        <p class="parrafo">Operaciones de control de plagas, enfermedades y fisiopatías. Umbrales de tratamiento: verificación. Programa sanitario.</p>
+        <p class="parrafo">Intervención sobre la parte aérea de las plantas. Adecuación al cultivo e intención productiva.</p>
+        <p class="parrafo">Regulación y programación de elementos de control ambiental en las instalaciones de forzado de cultivos. Equipos informáticos y software específico de control.</p>
+        <p class="parrafo">Momento óptimo para el aprovechamiento, cosecha o recolección. Madurez fisiológica y comercial. Adecuación a los mercados.</p>
+        <p class="parrafo">Aprovechamiento de forrajes y praderas. Operaciones de cosecha y recolección. Operaciones de poscosecha.</p>
+        <p class="parrafo">Selección de maquinaria, aperos y equipos. Criterios de rentabilidad. Regulaciones.</p>
+        <p class="parrafo">Técnicas de cultivo, recolección y poscosecha autorizadas en agricultura ecológica. Proceso de certificación ecológica.</p>
+        <p class="parrafo">Normativa ambiental, de producción integrada, de producción ecológica, de seguridad alimentaria y de prevención de riesgos laborales.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Superior: Paisajismo y Medio Rural</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso</p>
+          <p class="cabeza_tabla">(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres (h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0690. Botánica agronómica. (1)(2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0691. Gestión y organización del vivero</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0692. Fitopatología (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">105</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0693. Topografía agraria (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">80</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0694. Maquinaria e instalaciones agroforestales (2)</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">175</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0697. Diseño de jardines y restauración del paisaje</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">140</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0700. Formación y orientación laboral</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0695. Planificación de cultivos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">180</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0696. Gestión de cultivos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">190</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">9</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0698. Conservación de jardines y céspedes deportivos</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0701. Empresa e iniciativa emprendedora</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0699. Proyecto de paisajismo y medio rural</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0702. Formación en centros de trabajo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(1): Módulos profesionales soporte.</p>
+        <p class="cita">(2): Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa</h5>
+        <p class="parrafo">0691 Gestión y organización del vivero.</p>
+        <p class="parrafo">0694 Maquinaria e instalaciones agroforestales.</p>
+        <p class="parrafo">0695 Planificación de cultivos.</p>
+        <p class="parrafo">0696 Gestión de cultivos.</p>
+        <p class="parrafo">0698 Conservación de jardines y céspedes deportivos.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y Equipamientos mínimos</h5>
+        <p class="centro_cursiva">Espacios</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Laboratorio</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Taller agrícola, forestal y de jardinería</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Almacén de maquinaria</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">250</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">250</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Almacén agrícola y de jardinería</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">150</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Almacén de fitosanitarios</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">20</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">20</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie de invernadero</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">300</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">300</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie de jardín exterior</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">500</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">500</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie de jardín interior</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie protegida de vivero</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">300</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">300</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie exterior de vivero</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">1.000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">1.000</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">(*) Finca: superficie mínima de 5 Has.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita">(*) Espacio singular no necesariamente ubicado en el centro de formación.</p>
+        <p class="centro_cursiva">Equipamientos mínimos</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td rowspan="9">
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">PC’s instalados en red, cañón de proyección e Internet.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Medios audiovisuales. Televisor. Reproductor DVD.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Biblioteca de aula.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Vitrinas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Pizarra digital.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Programas informáticos de gestión. Material de oficina.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Software de representación gráfica y de topografía.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Material topográfico: mapas topográficos y ordenadores. Curvímetros y planímetros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Estereoscopios.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="46">
+          <p class="cuerpo_tabla_izq">Laboratorio.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Botiquín.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Extintor de polvo polivalente.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Servicios auxiliares de agua y energía eléctrica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Suelos, paredes, techos, protección de ventanas y desagües según la normativa técnico-sanitaria vigente.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Campana extractora vapores tóxicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Armario vitrina con puertas de cristal.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Armario con puertas de madera.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Mesas de trabajo con banquetas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Estantería metálica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Frigorífico.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Caseta meteorológica. Termómetro, higrómetro, anemómetro, pluviómetro y cubetas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Destilador.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Vidrio de laboratorio (pipetas, matraces y otros).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Reactivos de laboratorio.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">pH-metro digital portátil.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Tensiómetros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Agitador magnético.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Mecheros de laboratorio.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Balanzas electrónicas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipo de análisis de suelo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipo de análisis de agua.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Conductímetro portátil.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Batidora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horno.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Molino de muestras de suelo y material vegetal.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Trampas entomológicas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Armarios entomológicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Alfileres entomológicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Pinzas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Bisturís.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aspiradores entomológicos (tradicionales y eléctricos).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cajas para colecciones de insectos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Lupas cuentahílos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Lupas binoculares.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Microscopios.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Termómetros y cronómetros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Fregaderos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Ducha-lavaojos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cámara de germinación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cámara de flujo laminar.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Germinadores.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de toma de muestras.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de medida.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de fotografía.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Medios para determinar madurez y calidad: peso, calibre, tabla de colores, potenciómetros, penetrómetros, refractómetros, colorímetros y otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Prensas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="11">
+          <p class="cuerpo_tabla_izq">Taller agrícola, forestal y de jardinería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Botiquín.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Extintor de polvo polivalente.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Armario mural de mecánica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos y herramientas para mantenimiento y reparaciones de maquinaria. Repuestos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Herramientas específicas agrícolas y de jardinería (azadas, palines, palas, escardillos, plantadores, tijeras de podar, hachas y otras).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Máquina injertadora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Desbarbadora portátil.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de soldadura. Eléctrica y TIG.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Compresor.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Amoladora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos, útiles y herramientas para mecanizado básico.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="18">
+          <p class="cuerpo_tabla_izq">Almacén de maquinaria.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Estanterías de acero inoxidable.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Carrillos manuales.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Mochilas pulverizadoras fitosanitarias.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aplicadores ULV (a pilas).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Motocultores.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Máquina desbrozadora manual.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Máquinas sopladoras.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Máquina cortasetos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Máquinas corta césped (flotante y helicoidal).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Escarificador de césped.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Motosierras.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Atomizadores.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Pulverizadores.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Espolvoreadores.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de distribución de abonos, minerales y orgánicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Sembradoras.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Trituradora.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Máquinas y equipos de siembra de viveros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="15">
+          <p class="cuerpo_tabla_izq">Almacén agrícola y de jardinería.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Elementos de riego (aspersión y goteo).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de riego. Tuberías de conducción y drenaje, drenes y equipos de drenaje.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de fertirrigación e hidroponía.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Maquinaria para la recepción, clasificado, envasado y etiquetado de los productos agrícolas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cámara frigorífica.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Tutores, espalderas y túneles.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Herramientas de construcción (paletas, nivel, mazas, martillos y otras).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Escuadras y plomadas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Mobiliario de jardín.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Contenedores, bandejas y macetas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Material para trabajos en altura. Motosierra de poda. Herramientas adaptadas para trabajos en altura: serruchos, tijeras de poda y otras (arneses, cabos de anclaje, cascos, cuerdas, cordinos y cintas. Anclajes, mosquetones o conectores, descensotes, bloqueadores, anticaídas, poleas, antirroces y material auxiliar).</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos topográficos: brújulas, trípodes, niveles y estación total. Reflectores, receptores y GPS.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de comunicación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de marqueo: jalones, estaquillas, cuerdas y cintas métricas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Carteles de señalización. Balizamientos. Luminarias.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="3">
+          <p class="cuerpo_tabla_izq">Almacén de fitosanitarios.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Estanterías de acero inoxidable.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Medidores de líquidos y sólidos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de protección individual.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie de invernadero.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Invernaderos (ventilación lateral y cenital automatizada).</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="5">
+          <p class="cuerpo_tabla_izq">Superficie protegida de vivero.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Umbráculo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Programador de riego.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Mezcladoras de sustratos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos y mesas de propagación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cámara de cultivo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie de jardín exterior.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Elementos decorativos: fuentes, pasarelas de madera y puentes.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="4">
+          <p class="cuerpo_tabla_izq">Superficie de jardín interior</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Sistemas de humidificación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Sistemas de iluminación.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Sistemas de calefacción.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos e instalaciones de agua potable.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Superficie exterior de vivero.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Aperos de labranza.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Aperos de acondicionamiento de productos agrícolas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="8">
+          <p class="cuerpo_tabla_izq">Finca: superficie mínima de 5 Has.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Maquinaria de recolección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Remolques.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Desbrozadoras suspendidas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos de recolección.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Tractor.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Cabezal de riego.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Grupo de bombeo.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Compostadora.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 01/06/2011</li>
+  <li>Fecha de publicación: 09/06/2011</li>
+  <li>Fecha de entrada en vigor: 10/06/2011</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 259/2011, de 28 de febrero (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-6235">BOE-A-2011-6235</a>).</li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Agricultura</li>
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>

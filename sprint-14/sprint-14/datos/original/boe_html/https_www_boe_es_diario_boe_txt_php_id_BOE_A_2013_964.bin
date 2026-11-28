@@ -1,0 +1,2219 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="Description" content="BOE-A-2013-964 Orden ECD/82/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Animación Sociocultural y Turística." />
+    <title>BOE-A-2013-964 Orden ECD/82/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Animación Sociocultural y Turística.</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <base target="_top" />
+    <link type="text/css" href="/estilos/boe.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="/estilos/texto.css" type="text/css">
+    <link rel="stylesheet" href="/estilos/diario-boe.css" type="text/css">
+  
+    <link rel="canonical" href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2013-964"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2013-964" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#date_document" content="2013-01-23" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#number" content="ecd82" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5197"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6988"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82" property="http://data.europa.eu/eli/ontology#has_member" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" typeof="http://data.europa.eu/eli/ontology#LegalResource"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#jurisdiction" resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#type_document" resource="http://www.elidata.es/mdr/authority/resource-type/1/o"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#id_local" content="BOE-A-2013-964" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#date_document" content="2013-01-23" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#number" content="ecd82" datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/663"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/2263"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3217"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/3805"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/5197"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_about" resource="https://www.boe.es/legislacion/eli/materias/6988"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#version" resource="http://www.elidata.es/mdr/authority/version/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_member_of" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof" property="http://data.europa.eu/eli/ontology#is_realized_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" typeof="http://data.europa.eu/eli/ontology#LegalExpression"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#language" resource="http://www.elidata.es/mdr/authority/language/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#title" content="Orden ECD/82/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Animación Sociocultural y Turística." datatype="http://www.w3.org/2001/XMLSchema#string"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#publisher_agent" resource="https://www.boe.es"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#date_publication" content="2013-01-31" datatype="http://www.w3.org/2001/XMLSchema#date"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#realizes" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/epub"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa" property="http://data.europa.eu/eli/ontology#is_embodied_by" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/epub" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/epub" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/epub" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/html" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/html" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/text/html"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/html" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/pdf" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/pdf" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/xml" typeof="http://data.europa.eu/eli/ontology#Format"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/xml" property="http://data.europa.eu/eli/ontology#format" resource="http://www.iana.org/assignments/media-types/application/xml"/>
+<meta  about="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa/xml" property="http://data.europa.eu/eli/ontology#embodies" resource="https://www.boe.es/eli/es/o/2013/01/23/ecd82/dof/spa"/>
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/boe_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <div id="header">
+      <h1 class="fuera">Agencia Estatal Bolet&iacute;n Oficial del Estado</h1>
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenedor" tabindex="-1">Ir a contenido</a></li>
+        <li><a accesskey="5" href="/diario_boe/" tabindex="-1">Consultar el diario oficial BOE</a></li>
+      </ul>
+      <div id="logosInicio">
+        <span id="logoPresidenciaMovil"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPRmovil.png" srcset="/imagenes/logoMPRmovil.svg" alt="Ministerio de la Presidencia"></a></span>
+        <span id="logoPresidencia"><a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia"><img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia"></a></span>
+
+        <span id="logoAgencia"><a accesskey="1" href="/" title="Ir a la p&aacute;gina de inicio"><img src="/imagenes/logoBOE.gif" srcset="/imagenes/logoBOE.svg" alt="Agencia Estatal Bolet&iacute;n Oficial del Estado"></a></span>
+        
+      </div> <!-- #logosInicio -->
+    </div> <!-- #header -->
+    <div id="top" class="banda-menu">
+    <div class="menu-wrapper">
+      <div id="logo-movil-boe-container">
+        <a href="/" title="Ir a la p&aacute;gina de inicio"><img alt="Agencia Estatal Bolet&iacute;n Oficial del Estado" src="/imagenes/logoBlanco128.png"></a>
+      </div>
+      <ul class="menu">
+        <li class="menu-item menu-idiomas">
+          <div id="selector-idioma">
+            <span class="fuera">Idioma actual:</span>
+            <input id="activar-idiomas" type="checkbox" class="fuera">
+            <label class="idioma-actual" for="activar-idiomas" title="Idiomas: Haga clic o utilice barra espaciadora para abrir o cerrar opciones"><span class="descripcion-idioma pc tablet">Castellano</span><span class="fuera"> / </span><span class="descripcion-idioma movil">es</span><span class="triangulo"><span></span></span></label>
+            <p class="fuera">Puede seleccionar otro idioma:</p>
+            <ul id="lista-idiomas">
+              <li><a href="txt.php?lang=es&amp;id=BOE-A-2013-964" lang="es" hreflang="es"><span aria-hidden="true" class="idioma"><abbr title="espa&ntilde;ol/castellano">es</abbr><span class="fuera"> / </span><em>Castellano</em></span></a></li>
+              <li><a href="txt.php?lang=ca&amp;id=BOE-A-2013-964" lang="ca" hreflang="ca"><span aria-hidden="true" class="idioma"><abbr title="catal&agrave;">ca</abbr><span class="fuera"> / </span><em>Catal&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=gl&amp;id=BOE-A-2013-964" lang="gl" hreflang="gl"><span aria-hidden="true" class="idioma"><abbr title="galego">gl</abbr><span class="fuera"> / </span><em>Galego</em></span></a></li>
+              <li><a href="txt.php?lang=eu&amp;id=BOE-A-2013-964" lang="eu" hreflang="eu"><span aria-hidden="true" class="idioma"><abbr title="euskara">eu</abbr><span class="fuera"> / </span><em>Euskara</em></span></a></li>
+              <li><a href="txt.php?lang=va&amp;id=BOE-A-2013-964" lang="ca-valencia" hreflang="ca-valencia"><span aria-hidden="true" class="idioma"><abbr title="valenci&agrave;">va</abbr><span class="fuera"> / </span><em>Valenci&agrave;</em></span></a></li>
+              <li><a href="txt.php?lang=en&amp;id=BOE-A-2013-964" lang="en" hreflang="en"><span aria-hidden="true" class="idioma"><abbr title="english">en</abbr><span class="fuera"> / </span><em>English</em></span></a></li>
+              <li><a href="txt.php?lang=fr&amp;id=BOE-A-2013-964" lang="fr" hreflang="fr"><span aria-hidden="true" class="idioma"><abbr title="fran&ccedil;ais">fr</abbr><span class="fuera"> / </span><em>Fran&ccedil;ais</em></span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="menu-item resto">
+          <a accesskey="4" href="/buscar/"><span class="botonBuscar">Buscar</span></a>
+        </li>
+        <li class="menu-item resto">
+          <a href="/mi_boe/">
+            <span class="botonMiBOE">Mi BOE <span class="luz">Desconectado.<br/>Pulse para acceder al servicio 'Mi BOE'</span></span>
+          </a>
+        </li>
+        <li class="menu-item movil buscar">
+          <a href="/buscar/">
+            <img alt="Buscar" src="/imagenes/logoBuscar.png" srcset="/imagenes/logoBuscar.svg">
+          </a>
+        </li>
+        <li class="menu-item movil">
+          <a href="/mi_boe/">
+            <img alt="Mi BOE" src="/imagenes/logoMiBOE.png" srcset="/imagenes/logoMiBOE.svg">
+          </a>
+        </li>
+        <li class="menu-item menu-menu"><!--  -->
+          <input id="activar-menu" name="activar" type="checkbox" title="Desplegar men&uacute;" class="fuera">
+          <label class="click-desplegar resto" for="activar-menu" title="Men&uacute;: Haga clic o utilice barra espaciadora para abrir o cerrar opciones">Men&uacute;
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <input id="activar-menu-movil" name="activar" type="checkbox" title="Desplegar men&uacute;">
+          <label class="click-desplegar movil" for="activar-menu-movil"><em>Men&uacute;</em>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <div class="menu-container">
+            <ul class="menu-item-list">
+              <li class="menu-item first">
+                <p><a href="/index.php#diarios" class="inline">Diarios Oficiales</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/diario_boe">BOE</a></li>
+                  <li><a href="/diario_borme">BORME</a></li>
+                  <li><a href="/legislacion/otros_diarios_oficiales.php">Otros diarios oficiales</a></li>
+                </ul>
+              </li>
+              <li class="menu-item">
+                <p><a href="/index.php#juridico">Informaci&oacute;n Jur&iacute;dica</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/legislacion/">Todo el Derecho</a></li>
+                  <li><a href="/biblioteca_juridica/">Biblioteca Jur&iacute;dica Digital</a></li>
+                </ul>
+              </li>
+              <li class="menu-item last">
+                <p><a href="/index.php#servicios-adicionales">Otros servicios</a></p>
+                <ul class="sub-menu">
+                  <li><a href="/notificaciones">Notificaciones</a></li>
+                  <li><a href="/edictos_judiciales">Edictos judiciales</a></li>
+                  <li><a href="https://subastas.boe.es">Portal de subastas</a></li>
+                  <li><a href="/anuncios">Anunciantes</a></li>
+                  <li><a href="/datosabiertos/api/api.php">Datos abiertos</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div> <!-- .menu-container -->
+        </li><!--  -->
+      </ul>
+    </div> <!-- .menu-wrapper -->
+    </div> <!-- .banda-menu -->
+    <div id="franjaMigas">
+      <div class="contMigas">
+        <span class="fraseMigas">Est&aacute; <abbr title="usted">Vd.</abbr> en</span>
+        <ul class="migas">
+<li><a href="/">Inicio</a></li>
+<li><a href="/diario_boe/">BOE</a></li>
+<li class="destino">Documento BOE-A-2013-964</li>
+        </ul>
+        <div id="solapa">
+<div class="antPost">
+  <ul class="listaHoriz">
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2013-963"><span class="linkBack">anterior</span></a></li>
+    <li><a href="../diario_boe/txt.php?id=BOE-A-2013-965"><span class="linkFwd">siguiente</span></a></li>
+  </ul>
+</div> <!-- .andPost -->
+        </div><!-- solapa -->
+      </div><!-- contMigas -->
+    </div> <!-- #franjaMigas -->
+    <div id="contenedor">
+      <div id="contenido" class="poolAgencia">
+<h2 class="fuera">Documento BOE-A-2013-964</h2>
+<div class="enlacesDoc" id="barraSep">
+  <h3 class="documento-tit">Orden ECD/82/2013, de 23 de enero, por la que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Animación Sociocultural y Turística.</h3>
+  <div class="metadatosDoc">
+    <div class="metadatos">
+      <dl>
+        <dt>Publicado en:</dt>
+        <dd>«<abbr title="Boletín Oficial del Estado">BOE</abbr>» <abbr title="número">núm.</abbr> 27, de 31 de enero de 2013, páginas 7655 a 7698 (44 <abbr title="páginas">págs.</abbr>)</dd>
+        <dt>Sección:</dt>
+        <dd>I. Disposiciones generales</dd>
+        <dt>Departamento:</dt>
+        <dd>Ministerio de Educación, Cultura y Deporte</dd>
+        <dt>Referencia:</dt>
+        <dd>BOE-A-2013-964</dd>
+        <dt>Permalink ELI:</dt>
+        <dd>
+          <a href="https://www.boe.es/eli/es/o/2013/01/23/ecd82" title="Permalink ELI">https://www.boe.es/eli/es/o/2013/01/23/ecd82</a>
+        </dd>
+      </dl>
+    </div>
+    <ul class="enlaces-doc">
+      <li class="tit-enlaces">Otros formatos:</li>
+      <li class="puntoPDF">
+        <a title="Documento PDF de la publicación original" href="/boe/dias/2013/01/31/pdfs/BOE-A-2013-964.pdf">PDF</a>
+      </li>
+      <li class="puntoEpub">
+        <a title="Libro electrónico de BOE-A-2013-964" href="/diario_boe/epub.php?id=BOE-A-2013-964">EPUB</a>
+      </li>
+      <li class="puntoXML">
+        <a target="_blank" title="Texto y metadatos en formato XML" href="/diario_boe/xml.php?id=BOE-A-2013-964">XML</a>
+      </li>
+    </ul>
+  </div>
+  <!-- .metadatosDoc -->
+</div>
+<!-- .enlacesDoc -->
+<div class="pretexto">
+  <div class="tabs">
+    <input name="tabs" type="radio" id="tab-texto" class="input" checked="checked"/>
+    <label for="tab-texto" class="label">Texto</label>
+    <div id="DOdocText" class="panel">
+      <h4>TEXTO ORIGINAL</h4>
+      <div id="textoxslt">
+        <p class="parrafo">El Real Decreto 1684/2011, de 18 de noviembre, establece el título de Técnico Superior en Animación Sociocultural y Turística y sus enseñanzas mínimas, de conformidad con el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo, que define en el artículo 9 la estructura de los títulos de formación profesional y de los cursos de especialización, tomando como base el Catálogo Nacional de Cualificaciones Profesionales, las directrices fijadas por la Unión Europea y otros aspectos de interés social.</p>
+        <p class="parrafo">La Ley Orgánica 2/2006, de 3 de mayo, de Educación, dispone en el artículo 6.4 que las Administraciones educativas establecerán el currículo de las distintas enseñanzas reguladas en dicha Ley, del que formarán parte los aspectos básicos señalados en apartados anteriores del propio artículo 6. Los centros docentes desarrollarán y completarán, en su caso, el currículo de las diferentes etapas y ciclos en uso de su autonomía, tal como se recoge en el capítulo II del título V de la citada Ley.</p>
+        <p class="parrafo">La Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, establece en el artículo 10.2 que las Administraciones educativas, en el ámbito de sus competencias, podrán ampliar los contenidos de los correspondientes títulos de formación profesional.</p>
+        <p class="parrafo">El Real Decreto 1684/2011, de 18 de noviembre, en su disposición derogatoria única, deroga el Real Decreto 1264/1997, de 24 de julio, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Animación Sociocultural, y el Real Decreto 278/2003, de 7 de marzo, por el que se establece el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Animación Turística, establecidos al amparo de la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo.</p>
+        <p class="parrafo">De conformidad con lo anterior, y una vez que el Real Decreto 1684/2011, de 18 de noviembre, ha fijado el perfil profesional del título de Técnico Superior en Animación Sociocultural y Turística, sus enseñanzas mínimas y aquellos otros aspectos de la ordenación académica que constituyen los aspectos básicos del currículo que aseguran una formación común y garantizan la validez de los títulos en todo el territorio nacional, procede ahora determinar, en el ámbito de gestión del Ministerio de Educación, Cultura y Deporte, la ampliación y contextualización de los contenidos de los módulos profesionales incluidos en el título de Técnico Superior en Animación Sociocultural y Turística, respetando el perfil profesional del mismo.</p>
+        <p class="parrafo">Las necesidades de un mercado de trabajo integrado en la Unión Europea requieren que las enseñanzas de formación profesional presten especial atención a los idiomas de los países miembros, incorporándolos en su oferta formativa. En este sentido, este ciclo formativo incorpora en el currículo formación en lengua inglesa, dando respuesta a lo dispuesto en el Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional.</p>
+        <p class="parrafo">Asimismo, el currículo de este ciclo formativo se establece desde el respeto a la autonomía pedagógica, organizativa y de gestión de los centros que impartan formación profesional, impulsando estos el trabajo en equipo del profesorado y el desarrollo de planes de formación, investigación e innovación en su ámbito docente y las actuaciones que favorezcan la mejora continua de los procesos formativos.</p>
+        <p class="parrafo">Por otra parte, los centros de formación profesional desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado, con especial atención a las necesidades de las personas con discapacidad.</p>
+        <p class="parrafo">Finalmente, cabe precisar que el currículo de este ciclo formativo integra los aspectos científicos, tecnológicos y organizativos de las enseñanzas establecidas para lograr que el alumnado adquiera una visión global de los procesos productivos propios del perfil profesional del técnico superior en Animación Sociocultural y Turística.</p>
+        <p class="parrafo">En el proceso de elaboración de esta orden ha emitido informe el Consejo Escolar del Estado.</p>
+        <p class="parrafo">Por todo lo anterior, en su virtud, dispongo:</p>
+        <h5 class="capitulo_num">CAPÍTULO I</h5>
+        <h5 class="capitulo_tit">Disposiciones generales</h5>
+        <h5 class="articulo">Artículo 1. Objeto.</h5>
+        <p class="parrafo">Esta orden tiene por objeto determinar el currículo del ciclo formativo de grado superior correspondiente al título de Técnico Superior en Animación Sociocultural y Turística establecido en el Real Decreto 1684/2011, de 18 de noviembre.</p>
+        <h5 class="articulo">Artículo 2. Ámbito de aplicación.</h5>
+        <p class="parrafo">El currículo establecido en esta orden será de aplicación en el ámbito territorial de gestión del Ministerio de Educación, Cultura y Deporte.</p>
+        <h5 class="capitulo_num">CAPÍTULO II</h5>
+        <h5 class="capitulo_tit">Currículo</h5>
+        <h5 class="articulo">Artículo 3. Currículo.</h5>
+        <p class="parrafo">1. El currículo para las enseñanzas de formación profesional del sistema educativo correspondiente al título de Técnico Superior en Animación Sociocultural y Turística, establecido en el Real Decreto 1684/2011, de 18 de noviembre, queda determinado en los términos fijados en esta orden.</p>
+        <p class="parrafo">2. El perfil profesional del currículo, que viene expresado por la competencia general, las competencias profesionales, personales y sociales, y las cualificaciones y las unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales, es el incluido en el título de Técnico Superior en Animación Sociocultural y Turística, referido en el apartado anterior.</p>
+        <p class="parrafo">3. Los objetivos generales del currículo del ciclo formativo, los objetivos de los módulos profesionales expresados en términos de resultados de aprendizaje y sus criterios de evaluación son los incluidos en el título de Técnico Superior en Animación Sociocultural y Turística, referido en el apartado 1 de este artículo.</p>
+        <p class="parrafo">4. Los contenidos de los módulos profesionales que conforman el presente currículo, adaptados a la realidad socioeconómica así como a las perspectivas de desarrollo económico y social del entorno, son los establecidos en el anexo I de esta orden.</p>
+        <h5 class="articulo">Artículo 4. Duración y secuenciación de los módulos profesionales.</h5>
+        <p class="parrafo">1. La duración total de las enseñanzas correspondientes a este ciclo formativo, incluido el módulo profesional de Formación en centros de trabajo, es de 2000 horas.</p>
+        <p class="parrafo">2. Los módulos profesionales de este ciclo formativo, cuando se oferten en régimen presencial, se organizarán en dos cursos académicos y se ajustarán a la secuenciación y distribución horaria semanal determinadas en el anexo II de esta orden.</p>
+        <p class="parrafo">3. El primer curso académico se desarrollará íntegramente en el centro educativo. Para poder cursar el segundo curso, será necesario haber superado los módulos profesionales que supongan en su conjunto, al menos, el ochenta por ciento de las horas del primer curso y, en cualquier caso, todos los módulos profesionales soporte incluidos en el mismo, señalados como tales en el anexo II.</p>
+        <p class="parrafo">4. Se garantizará el derecho de matriculación de quienes hayan superado algún módulo profesional en otra Comunidad Autónoma en los términos establecidos en el artículo 48.3 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo.</p>
+        <p class="parrafo">5. Con carácter general, durante el tercer trimestre del segundo curso, y una vez alcanzada la evaluación positiva en todos los módulos profesionales realizados en el centro educativo, se desarrollará el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">6. Excepcionalmente, y con el fin de facilitar la adaptación del número de personas matriculadas a la disponibilidad de puestos formativos en las empresas, aproximadamente la mitad del alumnado de segundo curso podrá desarrollar dicho módulo profesional de Formación en centros de trabajo durante el segundo trimestre del segundo curso, siempre y cuando hayan superado positivamente todos los módulos profesionales del primer curso académico.</p>
+        <p class="parrafo">7. Sin perjuicio de lo anterior, y como consecuencia de la temporalidad de ciertas actividades económicas que puede impedir que el desarrollo del módulo profesional de Formación en centros de trabajo pueda ajustarse a los supuestos anteriores, este se podrá organizar en otros periodos coincidentes con el desarrollo de la actividad económica propia del perfil profesional del título.</p>
+        <p class="parrafo">8. En cualquier caso, la evaluación del módulo profesional de Formación en centros de trabajo quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo.</p>
+        <h5 class="articulo">Artículo 5. Módulo profesional de proyecto.</h5>
+        <p class="parrafo">1. El módulo profesional de proyecto tiene un carácter interdisciplinar e incorpora las variables tecnológicas y organizativas relacionadas con los aspectos esenciales de la competencia profesional del título de Técnico Superior en Animación Sociocultural y Turística.</p>
+        <p class="parrafo">2. Con carácter general este módulo será impartido por el profesorado que ejerce la tutoría de formación en centros de trabajo.</p>
+        <p class="parrafo">3. El módulo profesional de proyecto se desarrollará durante el último periodo del ciclo formativo, compaginando la tutoría individual y la colectiva, de forma que, al menos, el 50% de la duración total se lleve a cabo de forma presencial y se complete con la tutoría a distancia en la que se emplearán las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">4. En todo caso, y antes del inicio del módulo profesional de Formación en centros de trabajo, el profesorado responsable deberá anticipar las actividades de enseñanza y aprendizaje que faciliten el desarrollo del módulo profesional de proyecto.</p>
+        <p class="parrafo">5. La evaluación de este módulo profesional quedará condicionada a la evaluación positiva del resto de los módulos profesionales del ciclo formativo, incluido el de Formación en centros de trabajo.</p>
+        <h5 class="articulo">Artículo 6. Enseñanza bilingüe.</h5>
+        <p class="parrafo">1. El currículo de este ciclo formativo incorpora la lengua inglesa de forma integrada al menos en dos módulos profesionales de entre los que componen la totalidad del ciclo formativo. Estos módulos se impartirán por el profesorado con atribución docente en los mismos y que, además, posea la habilitación lingüística correspondiente al nivel B2 del Marco Común Europeo de referencia para las lenguas.</p>
+        <p class="parrafo">2. Al objeto de garantizar que la enseñanza bilingüe se imparta en los dos cursos académicos del ciclo formativo de forma continuada, se elegirán módulos profesionales de ambos cursos.</p>
+        <p class="parrafo">3. Los módulos susceptibles de ser impartidos en lengua inglesa son los señalados el anexo III.</p>
+        <p class="parrafo">4. Como consecuencia de la mayor complejidad que supone la transmisión y recepción de enseñanzas en una lengua diferente a la materna, los módulos profesionales impartidos en lengua inglesa incrementarán su carga horaria lectiva, en tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso. Además, el profesorado que imparta dichos módulos profesionales tendrá asignadas, en su horario individual, al menos tres horas semanales para su preparación. Estas horas tendrán el mismo carácter que las horas lectivas.</p>
+        <p class="parrafo">5. Con carácter excepcional y de forma transitoria hasta el año 2020, cuando el profesorado con atribución docente no cuente con el nivel de inglés exigido en estos módulos profesionales, compartirá un total de tres horas semanales para el conjunto de los módulos que se impartan en el primer año y dos horas para los que se desarrollen durante el segundo curso con un profesor o una profesora de la especialidad de inglés. En este supuesto, la programación de dichos módulos incluirán, al menos, una unidad de trabajo o didáctica que se desarrollará exclusivamente en lengua inglesa y el resto de unidades didácticas incorporarán actividades de enseñanza aprendizaje impartidas exclusivamente en inglés en ese tiempo asignado.</p>
+        <p class="parrafo">6. Con carácter excepcional, y para quienes lo soliciten, en el caso de alumnos o de alumnas con discapacidad que puedan presentar dificultades en su expresión oral (parálisis cerebral, sordera…) se establecerán medidas de flexibilización y/o alternativas en el requisito de impartición de módulos en lengua inglesa, de forma que puedan cursar todas las enseñanzas de los módulos profesionales en su lengua materna.</p>
+        <h5 class="articulo">Artículo 7. Espacios y equipamientos.</h5>
+        <p class="parrafo">Los espacios y equipamientos que deben reunir los centros de formación profesional, para permitir el desarrollo de las actividades de enseñanza, son los establecidos en el anexo IV de esta orden y deberán cumplir lo establecido en el artículo 11 del Real Decreto 1684/2011, de 18 de noviembre, así como la normativa sobre igualdad de oportunidades, diseño para todos y accesibilidad universal, prevención de riesgos laborales y seguridad y salud en el puesto de trabajo.</p>
+        <h5 class="articulo">Artículo 8. Titulaciones y acreditación de requisitos del profesorado.</h5>
+        <p class="parrafo">1. Las especialidades del profesorado con atribución docente en los módulos profesionales que constituyen las enseñanzas establecidas para el título referido en el artículo 1 de esta orden, así como las titulaciones equivalentes a efectos de docencia, son las recogidas, respectivamente, en los anexos III.A y III.B del Real Decreto 1684/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Animación Sociocultural y Turística.</p>
+        <p class="parrafo">2. Con objeto de garantizar el cumplimiento del artículo 12.6 del Real Decreto 1684/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Animación Sociocultural y Turística, para la impartición de los módulos profesionales que lo conforman, se deberá acreditar que se cumple con todos los requisitos establecidos en el citado artículo, aportando la siguiente documentación:</p>
+        <p class="parrafo_2">a)	Fotocopia compulsada del título académico oficial exigido, de conformidad a las titulaciones incluidas en el anexo III.C del Real Decreto 1684/2011, de 18 de noviembre, citado. Cuando la titulación presentada esté vinculada con el módulo profesional que se desea impartir, se considerará que engloba en sí misma los objetivos de dicho módulo. En caso contrario, además de la titulación, se aportarán los documentos indicados en el apartado b) o c).</p>
+        <p class="parrafo">b)	En el caso de que se desee justificar que las enseñanzas conducentes a la titulación aportada engloban los objetivos de los módulos profesionales que se pretende impartir:</p>
+        <p class="parrafo_2">• Certificación académica personal de los estudios realizados, original o fotocopia compulsada, expedida por un centro oficial, en la que consten las enseñanzas cursadas detallando las asignaturas.</p>
+        <p class="parrafo">• Programas de los estudios aportados y cursados por la persona interesada, original o fotocopia compulsada de los mismos, sellados por la propia Universidad o Centro docente oficial o autorizado correspondiente.</p>
+        <p class="parrafo_2">c)	En el caso de que se desee justificar mediante la experiencia laboral que, al menos durante tres años, ha desarrollado su actividad en el sector vinculado a la familia profesional, su duración se acreditará mediante el documento oficial justificativo correspondiente, al que se le añadirá:</p>
+        <p class="parrafo_2">• Certificación de la empresa u organismo empleador en la que conste específicamente la actividad desarrollada por la persona interesada. Esta actividad ha de estar relacionada implícitamente con los resultados de aprendizaje del módulo profesional que se pretende impartir.</p>
+        <p class="parrafo">• En el caso de quienes trabajan por cuenta propia, declaración de la persona interesada de las actividades más representativas relacionadas con los resultados de aprendizaje.</p>
+        <h5 class="capitulo_num">CAPÍTULO III</h5>
+        <h5 class="capitulo_tit">Adaptaciones del currículo</h5>
+        <h5 class="articulo">Artículo 9. Adaptación al entorno socio-productivo.</h5>
+        <p class="parrafo">1. El currículo del ciclo formativo regulado en esta orden se establece teniendo en cuenta la realidad socioeconómica y las características geográficas, socio-productivas y laborales propias del entorno de implantación del título.</p>
+        <p class="parrafo">2. Los centros de formación profesional dispondrán de la necesaria autonomía pedagógica, organizativa y de gestión económica para el desarrollo de las enseñanzas y su adaptación a las características concretas del entorno socioeconómico, cultural y profesional.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir este ciclo formativo concretarán y desarrollarán las medidas organizativas y curriculares que resulten más adecuadas a las características de su alumnado y de su entorno productivo, de manera flexible y en uso de su autonomía pedagógica, en el marco general del proyecto educativo, en los términos establecidos por la Ley Orgánica 2/2006, de Educación.</p>
+        <p class="parrafo">4. El currículo del ciclo formativo regulado en esta orden se desarrollará en las programaciones didácticas o desarrollo curricular, potenciando o creando la cultura de prevención de riesgos laborales en los espacios donde se impartan los diferentes módulos profesionales, así como promoviendo una cultura de respeto ambiental, la excelencia en el trabajo, el cumplimiento de normas de calidad, la creatividad, la innovación, la igualdad de géneros y el respeto a la igualdad de oportunidades, el diseño para todos y la accesibilidad universal, especialmente en relación con las personas con discapacidad.</p>
+        <h5 class="articulo">Artículo 10. Adaptación al entorno educativo.</h5>
+        <p class="parrafo">1. Los centros de formación profesional gestionados por el Ministerio de Educación, Cultura y Deporte desarrollarán el currículo establecido en esta orden, teniendo en cuenta las características del alumnado y del entorno, atendiendo especialmente a las personas con discapacidad, en condiciones de accesibilidad y con los recursos de apoyo necesarios para garantizar que este alumnado pueda cursar estas enseñanzas en las mismas condiciones que el resto.</p>
+        <p class="parrafo">2. Asimismo, las enseñanzas de este ciclo se impartirán con una metodología flexible y abierta, basada en el autoaprendizaje y adaptada a las condiciones, capacidades y necesidades personales del alumnado, de forma que permitan la conciliación del aprendizaje con otras actividades y responsabilidades.</p>
+        <h5 class="capitulo_num">CAPÍTULO IV</h5>
+        <h5 class="capitulo_tit">Otras ofertas y modalidad de estas enseñanzas</h5>
+        <h5 class="articulo">Artículo 11. Oferta a distancia.</h5>
+        <p class="parrafo">1. Los módulos profesionales ofertados a distancia, cuando por sus características lo requieran, asegurarán al alumnado la consecución de todos los objetivos expresados en resultados de aprendizaje, mediante actividades presenciales.</p>
+        <p class="parrafo">2. Las Direcciones Provinciales y las Consejerías de Educación adoptarán las medidas necesarias y dictarán las instrucciones precisas a los centros que estén autorizados para impartir este ciclo formativo en régimen presencial, para la puesta en marcha y funcionamiento de la oferta del mismo a distancia.</p>
+        <p class="parrafo">3. Los centros autorizados para impartir enseñanzas de formación profesional a distancia contarán con materiales curriculares adecuados que se adaptarán a lo dispuesto en la disposición adicional cuarta de la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Artículo 12. Oferta combinada.</h5>
+        <p class="parrafo">Con el objeto de responder a las necesidades e intereses personales y dar la posibilidad de compatibilizar la formación con la actividad laboral, con otras actividades o situaciones, la oferta de estas enseñanzas para las personas adultas y jóvenes en circunstancias especiales podrá ser combinada entre regímenes de enseñanza presencial y a distancia simultáneamente, siempre y cuando no se cursen los mismos módulos en las dos modalidades al mismo tiempo.</p>
+        <h5 class="articulo">Artículo 13. Oferta para personas adultas.</h5>
+        <p class="parrafo">1. Los módulos profesionales de este ciclo formativo asociados a unidades de competencia del Catálogo Nacional de Cualificaciones Profesionales podrán ser objeto de una oferta modular destinada a las personas adultas.</p>
+        <p class="parrafo">2. Esta formación se desarrollará con una metodología abierta y flexible, adaptada a las condiciones, capacidades y necesidades personales que les permita la conciliación del aprendizaje con otras actividades y responsabilidades, cumpliendo lo previsto en el capítulo I del título IV del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo. Además, dicha formación será capitalizable para conseguir un título de formación profesional, para cuya obtención será necesario acreditar los requisitos de acceso establecidos.</p>
+        <p class="parrafo">3. Con el fin de conciliar el aprendizaje con otras actividades y responsabilidades, las Direcciones Provinciales y las Consejerías de Educación podrán establecer medidas específicas para cumplir lo dispuesto en el artículo 41 del Real Decreto 1147/2011, de 29 de julio, por el que se establece la ordenación general de la formación profesional del sistema educativo y posibilitar una oferta presencial y a distancia de forma simultánea.</p>
+        <p class="parrafo">4. Con el fin de promover la formación a lo largo de la vida, la Dirección General de Formación Profesional del Ministerio de Educación, Cultura y Deporte podrá autorizar a las Direcciones Provinciales y a las Consejerías de Educación la impartición, en los centros de su competencia, de módulos profesionales organizados en unidades formativas de menor duración. En este caso, cada resultado de aprendizaje, con sus criterios de evaluación y su correspondiente bloque de contenidos, será la unidad mínima e indivisible de partición.</p>
+        <h5 class="articulo">Disposición adicional primera. Autorización para impartir estas enseñanzas.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación tramitarán ante la Dirección General de Formación Profesional la autorización para poder impartir las enseñanzas de este ciclo formativo, de forma completa o parcial, en régimen presencial y a distancia, de los centros que lo soliciten y cumplan los requisitos exigidos conforme a la legislación vigente.</p>
+        <h5 class="articulo">Disposición adicional segunda. Implantación de estas enseñanzas.</h5>
+        <p class="parrafo">1. En el curso 2014-2015 se implantará el primer curso del ciclo formativo al que hace referencia el artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de primer curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes a los títulos de Técnico Superior en Animación Sociocultural y Técnico Superior en Animación Turística.</p>
+        <p class="parrafo">2. En el curso 2015-2016 se implantará el segundo curso del ciclo formativo al que hace referencia el artículo 1 de la presente orden y dejarán de impartirse las enseñanzas de segundo curso amparadas por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, correspondientes a los títulos de Técnico Superior en Animación Sociocultural y Técnico Superior en Animación Turística.</p>
+        <h5 class="articulo">Disposición adicional tercera. Habilitación lingüística del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">El profesorado que vaya a impartir docencia en lengua inglesa deberá estar en posesión, antes de la fecha de inicio de cada curso académico, de la habilitación lingüística correspondiente, a cuyo efecto el Ministerio de Educación, Cultura y Deporte llevará a cabo un procedimiento de habilitación antes del comienzo de cada curso.</p>
+        <h5 class="articulo">Disposición adicional cuarta. Formación del profesorado de enseñanza bilingüe.</h5>
+        <p class="parrafo">Las Direcciones Provinciales y las Consejerías de Educación programarán cursos y actividades de formación en lengua inglesa destinados a todo el profesorado de formación profesional que vaya a impartir docencia en módulos profesionales susceptibles de ser impartidos en lengua inglesa, quienes tendrán la obligación de asistir a los mismos hasta que consigan la habilitación requerida. Estas medidas serán aplicables, al menos, hasta el año 2020.</p>
+        <p class="parrafo">La formación que se oferte será de tres tipos:</p>
+        <p class="parrafo_2">a)	Formación intensiva, mediante un curso realizado, preferentemente en la modalidad presencial, durante el mes de septiembre.</p>
+        <p class="parrafo">b)	Formación de larga duración a lo largo del año escolar, mediante un curso que combine la forma presencial y en línea, que se realizará fuera del horario de obligada permanencia en el centro formativo. Durante el periodo de realización del módulo profesional de Formación en centros de trabajo, este curso se intensificará y se realizará, en lo posible, dentro del horario de obligada permanencia en el centro.</p>
+        <p class="parrafo">c)	Formación en país anglófono, mediante cursos, que a ser posible incluirán visitas culturales y a instituciones y asistencia a conferencias, y que se realizará al final del curso una vez finalizadas las actividades escolares en los centros formativos.</p>
+        <h5 class="articulo">Disposición transitoria única. Sustitución de títulos relacionados con estas enseñanzas.</h5>
+        <p class="parrafo">1. El alumnado que, al finalizar el curso escolar 2013-2014, cumpla las condiciones requeridas para cursar el segundo curso de los títulos de Técnico Superior en Animación Sociocultural o de Técnico Superior en Animación Turística, amparados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, y que no haya superado alguno de los módulos profesionales del primer curso de los mencionados títulos, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales. Transcurrido dicho periodo, en el curso escolar 2016-2017, se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1684/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Animación Sociocultural y Turística, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">2. Al alumnado que, al finalizar el curso escolar 2013-2014, no cumpla las condiciones requeridas para cursar el segundo curso de los títulos de Técnico Superior en Animación Sociocultural o de Técnico Superior en Animación Turística, amparados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, se le aplicarán las convalidaciones establecidas en el artículo 15.1 del Real Decreto 1684/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Animación Sociocultural y Turística, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <p class="parrafo">3. El alumnado que, al finalizar el curso escolar 2014-2015, no cumpla las condiciones requeridas para obtener los títulos de Técnico Superior en Animación Sociocultural o de Técnico Superior en Animación Turística, amparados por la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, contará con dos convocatorias en cada uno de los dos años sucesivos para poder superar dichos módulos profesionales, a excepción del módulo de Formación en centro de trabajo para el que se dispondrá de un curso escolar suplementario. Al alumnado que transcurrido dicho periodo no hubiera obtenido el título se le aplicarán las convalidaciones, para los módulos superados, establecidas en el artículo 15.1 del Real Decreto 1684/2011, de 18 de noviembre, por el que se establece el título de Técnico Superior en Animación Sociocultural y Turística, regulado por la Ley Orgánica 2/2006, de 3 de mayo, de Educación.</p>
+        <h5 class="articulo">Disposición final primera. Aplicación de la orden.</h5>
+        <p class="parrafo">Se autoriza a la Dirección General de Formación Profesional, en el ámbito de sus competencias, para adoptar las medidas y dictar las instrucciones necesarias para la aplicación de lo dispuesto en esta orden.</p>
+        <h5 class="articulo">Disposición final segunda. Entrada en vigor.</h5>
+        <p class="parrafo">Esta orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+        <p class="parrafo_2">Madrid, 23 de enero de 2013.–El Ministro de Educación, Cultura y Deporte, José Ignacio Wert Ortega.</p>
+        <h5 class="anexo_num">ANEXO I</h5>
+        <h5 class="anexo_tit">Módulos Profesionales</h5>
+        <h5 class="articulo">1. Módulo Profesional: Primeros auxilios.</h5>
+        <p class="parrafo">Código: 0020</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a)	Valoración inicial de la asistencia en urgencia:</p>
+        <p class="parrafo_2">Sistemas de emergencias médicas.</p>
+        <p class="parrafo">Objetivos y límites de los primeros auxilios.</p>
+        <p class="parrafo">Marco legal, responsabilidad y ética profesional.</p>
+        <p class="parrafo">Tipos de accidentes y sus consecuencias.</p>
+        <p class="parrafo">Signos de compromiso vital en poblaciones adulta, infantil y lactante:</p>
+        <p class="sangrado_2">Parada cardiorespiratoria.</p>
+        <p class="sangrado">Trastornos del ritmo cardíaco.</p>
+        <p class="parrafo_2">Métodos y materiales de protección de la zona.</p>
+        <p class="parrafo">Medidas de seguridad y autoprotección personal.</p>
+        <p class="parrafo">Botiquín de primeros auxilios:</p>
+        <p class="sangrado_2">Clasificación de material: materiales básicos y complementos útiles.</p>
+        <p class="sangrado">Características de uso.</p>
+        <p class="sangrado">Sistemas de almacenaje.</p>
+        <p class="sangrado">Mantenimiento y revisión.</p>
+        <p class="parrafo_2">Prioridades de actuación en múltiples víctimas:</p>
+        <p class="sangrado_2">El triaje simple. Métodos de triaje simple.</p>
+        <p class="sangrado">Valoración por criterios de gravedad.</p>
+        <p class="parrafo_2">Signos y síntomas de urgencia:</p>
+        <p class="sangrado_2">Valoración del nivel de consciencia.</p>
+        <p class="sangrado">Toma de constantes vitales: pulso y respiración.</p>
+        <p class="parrafo_2">Exploración básica ante una urgencia:</p>
+        <p class="sangrado_2">Protocolos de exploración.</p>
+        <p class="sangrado">Métodos de identificación de alteraciones.</p>
+        <p class="sangrado">Signos y síntomas.</p>
+        <p class="parrafo_2">Terminología médico-sanitaria en primeros auxilios.</p>
+        <p class="parrafo">Protocolo de transmisión de la información.</p>
+        <p class="parrafo">Valoración de la actuación con seguridad y con confianza en sí mismo.</p>
+        <p class="parrafo_2">b)	Aplicación de técnicas de soporte vital:</p>
+        <p class="parrafo_2">Objetivo y prioridades del soporte vital básico.</p>
+        <p class="parrafo">Control de la permeabilidad de las vías aéreas:</p>
+        <p class="sangrado_2">Técnicas de apertura de la vía aérea.</p>
+        <p class="sangrado">Técnicas de limpieza y desobstrucción de la vía aérea.</p>
+        <p class="parrafo_2">Resucitación cardiopulmonar básica:</p>
+        <p class="sangrado_2">Respiración boca-boca.</p>
+        <p class="sangrado">Respiración boca-nariz.</p>
+        <p class="sangrado">Masaje cardiaco externo.</p>
+        <p class="parrafo_2">Desfibrilación externa semiautomática (DEA):</p>
+        <p class="sangrado_2">Funcionamiento y mantenimiento del desfibrilador externo semiautomático.</p>
+        <p class="sangrado">Protocolo de utilización.</p>
+        <p class="sangrado">Recogida de datos de un desfibrilador externo semiautomático.</p>
+        <p class="parrafo_2">Valoración del accidentado.</p>
+        <p class="parrafo">Atención inicial en lesiones por agentes físicos:</p>
+        <p class="sangrado_2">Traumatismos: fracturas, luxaciones y otras lesiones traumáticas; cuerpos extraños en ojo, oído y nariz; heridas y hemorragias. Atragantamiento.</p>
+        <p class="sangrado">Calor o frío: quemaduras, golpe de calor, hipertermia, hipotermia y congelación.</p>
+        <p class="sangrado">Electricidad: protocolos de actuación en electrocución.</p>
+        <p class="sangrado">Radiaciones.</p>
+        <p class="parrafo_2">Atención inicial en lesiones por agentes químicos y biológicos:</p>
+        <p class="sangrado_2">Tipos de agentes químicos y medicamentos.</p>
+        <p class="sangrado">Vías de entrada y lesiones.</p>
+        <p class="sangrado">Actuaciones según tóxico y vía de entrada.</p>
+        <p class="sangrado">Mordeduras y picaduras.</p>
+        <p class="sangrado">Shock anafiláctico.</p>
+        <p class="parrafo_2">Atención inicial en patología orgánica de urgencia:</p>
+        <p class="sangrado_2">Protocolos de actuación en trastornos cardiovasculares de urgencia: cardiopatía isquémica e insuficiencia cardiaca.</p>
+        <p class="sangrado">Protocolos de actuación en trastornos respiratorios: insuficiencia respiratoria y asma bronquial.</p>
+        <p class="sangrado">Protocolos de actuación en alteraciones neurológicas: accidente vascular cerebral, convulsiones en niños y adultos.</p>
+        <p class="parrafo_2">Actuación inicial en el parto inminente.</p>
+        <p class="parrafo">Actuación limitada al marco de sus competencias.</p>
+        <p class="parrafo">Aplicación de normas y protocolos de seguridad y de autoprotección personal.</p>
+        <p class="parrafo_2">c)	Aplicación de procedimientos de inmovilización y movilización:</p>
+        <p class="parrafo_2">Protocolo de manejo de víctimas.</p>
+        <p class="parrafo">Evaluación de la necesidad de traslado:</p>
+        <p class="sangrado_2">Situación en la zona.</p>
+        <p class="sangrado">Identificación de riesgos.</p>
+        <p class="sangrado">Indicaciones y contraindicaciones del traslado.</p>
+        <p class="parrafo_2">Posiciones de seguridad y espera.</p>
+        <p class="parrafo">Técnicas de inmovilización:</p>
+        <p class="sangrado_2">Fundamentos de actuación ante fracturas.</p>
+        <p class="sangrado">Indicaciones de la inmovilización.</p>
+        <p class="sangrado">Técnicas generales de inmovilización.</p>
+        <p class="parrafo_2">Técnicas de movilización:</p>
+        <p class="sangrado_2">Indicaciones de la movilización en situación de riesgo.</p>
+        <p class="sangrado">Técnicas de movilización simple.</p>
+        <p class="parrafo_2">Confección de camillas y materiales de inmovilización.</p>
+        <p class="parrafo">Protocolo de seguridad y autoprotección personal.</p>
+        <p class="parrafo_2">d)	Aplicación de técnicas de apoyo psicológico y de autocontrol:</p>
+        <p class="parrafo_2">Estrategias básicas de comunicación:</p>
+        <p class="sangrado_2">Elementos de la comunicación.</p>
+        <p class="sangrado">Tipos de comunicación.</p>
+        <p class="sangrado">Dificultades de la comunicación.</p>
+        <p class="sangrado">Técnicas básicas de comunicación en situaciones de estrés.</p>
+        <p class="sangrado">Comunicación con el accidentado.</p>
+        <p class="sangrado">Comunicación con familiares.</p>
+        <p class="parrafo_2">Valoración del papel del primer interviniente:</p>
+        <p class="sangrado_2">Reacciones al estrés.</p>
+        <p class="sangrado">Técnicas básicas de ayuda psicológica al interviniente.</p>
+        <p class="parrafo_2">Técnicas facilitadoras de la comunicación interpersonal: habilidades básicas que mejoran la comunicación.</p>
+        <p class="parrafo">Factores que predisponen a la ansiedad en situaciones de accidente o emergencia.</p>
+        <p class="parrafo">Mecanismos y técnicas de apoyo psicológico.</p>
+        <h5 class="articulo">2. Módulo Profesional: Inglés.</h5>
+        <p class="parrafo">Código: 0179</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a)	Análisis de mensajes orales:</p>
+        <p class="parrafo_2">Obtención de información global y específica de conferencias y discursos sobre temas concretos y con cierta abstracción.</p>
+        <p class="parrafo">Estrategias para comprender e inferir significados no explícitos: ideas principales. Claves contextuales en textos orales sobre temas diversos o para comprobar la comprensión.</p>
+        <p class="parrafo">Comprensión global de un mensaje, sin necesidad de entender todos y cada uno de los elementos del mismo.</p>
+        <p class="parrafo">Comprensión de mensajes profesionales y cotidianos:</p>
+        <p class="sangrado_2">Mensajes directos, telefónicos, radiofónicos y grabados.</p>
+        <p class="sangrado">Terminología específica de la actividad profesional.</p>
+        <p class="sangrado">Ideas principales y secundarias. Identificación del propósito comunicativo de los elementos del discurso oral.</p>
+        <p class="sangrado">Recursos gramaticales: tiempos verbales, preposiciones, pharasal verbs, locuciones, expresión de la condición y duda, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos preposicionales y verbos modales, entre otros.</p>
+        <p class="sangrado">Otros recursos lingüísticos: gustos y preferencias, sugerencias, argumentaciones, instrucciones, acuerdos y desacuerdos, hipótesis y especulaciones, opiniones y consejos y persuasión y advertencia.</p>
+        <p class="sangrado">Diferentes acentos de lengua oral.</p>
+        <p class="sangrado">Identificación de registros con mayor o menor grado de formalidad en función de la intención comunicativa y del contexto de comunicación.</p>
+        <p class="sangrado">Utilización de estrategias para comprender e inferir significados por el contexto de palabras, expresiones desconocidas e información implícita en textos orales sobre temas profesionales.</p>
+        <p class="parrafo_2">b)	Interpretación de mensajes escritos:</p>
+        <p class="parrafo_2">Predicción de información a partir de elementos textuales y no textuales en textos escritos sobre temas diversos.</p>
+        <p class="parrafo">Recursos digitales, informáticos y bibliográficos, para solucionar problemas de comprensión o para buscar información, ideas y opiniones necesarias para la realización de una tarea.</p>
+        <p class="parrafo">Comprensión de mensajes, textos, artículos básicos profesionales y cotidianos:</p>
+        <p class="sangrado_2">Soportes telemáticos: fax, e-mail, burofax.</p>
+        <p class="sangrado">Terminología específica de la actividad profesional. «False friends».</p>
+        <p class="sangrado">Análisis de los errores más frecuentes. Sinónimos y antónimos, adjetivos descriptivos.</p>
+        <p class="sangrado">Ideas principales e ideas secundarias. Identificación del propósito comunicativo de los elementos textuales y de la forma de organizar la información, distinguiendo las partes del texto.</p>
+        <p class="sangrado">Recursos gramaticales: tiempos verbales, preposiciones, verbos, preposicionales, phrasal verbs, I wish + pasado simple o perfecto, I wish + would, If Orly, uso de la voz pasiva, oraciones de relativo, estilo indirecto, verbos modales, verbos seguidos de infinitivo o formas en «-ing», usos de las formas en «-ing» después de ciertos verbos, preposiciones y con función de sujeto y participios en «-ing» o en «-ed» , entre otros.</p>
+        <p class="parrafo_2">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad y resultado.</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad y simultaneidad.</p>
+        <p class="parrafo">Comprensión de sentidos implícitos, posturas o puntos de vista en artículos e informes referidos a temas profesionales concretos o de actualidad.</p>
+        <p class="parrafo">Estrategias de lectura según el género textual, el contexto de comunicación y la finalidad que se persiga.</p>
+        <p class="parrafo_2">c)	Producción de mensajes orales:</p>
+        <p class="parrafo_2">Mensajes orales:</p>
+        <p class="sangrado_2">Registros utilizados en la emisión de mensajes orales según el grado de formalidad.</p>
+        <p class="sangrado">Terminología específica de la actividad profesional. «False friends».</p>
+        <p class="sangrado">Expresiones de uso frecuente e idiomáticas en el ámbito profesional. Fórmulas básicas de interacción socio-profesional en el ámbito internacional.</p>
+        <p class="sangrado">Recursos gramaticales: tiempos verbales, preposiciones, pharsal verbs, locuciones, expresión de la condición y de la duda, uso de la voz pasiva, oraciones de relativo, estilo indirecto y verbos modales, entre otros.</p>
+        <p class="sangrado">Otros recursos lingüísticos: gustos y preferencias, sugerencias, argumentaciones, instrucciones, acuerdos y desacuerdos, hipótesis y especulaciones, opiniones y consejos, persuasión y advertencia.</p>
+        <p class="sangrado">Fonética. Sonidos y fonemas vocálicos y sus combinaciones, y sonidos y fonemas consonánticos y sus agrupaciones.</p>
+        <p class="sangrado">Marcadores lingüísticos de relaciones sociales, normas de cortesía y diferencias de registro.</p>
+        <p class="parrafo_2">Mantenimiento y seguimiento del discurso oral:</p>
+        <p class="sangrado_2">Conversaciones informales improvisadas sobre temas cotidianos y de su ámbito profesional. Participación. Opiniones personales. Intercambio de información de interés personal.</p>
+        <p class="sangrado">Recursos utilizados en la planificación del mensaje oral para facilitar la comunicación. Secuenciación. Uso de circunloquios y paráfrasis para suplir carencias lingüísticas y mecanismos para dar coherencia y cohesión al discurso.</p>
+        <p class="sangrado">Discurso oral y medios para expresar lo que se quiere comunicar. Adaptación a la situación y al receptor, adoptando un registro adecuado.</p>
+        <p class="sangrado">Estrategias para participar y mantener la interacción y para negociar significados: elementos paratextuales, aclarar opiniones, resumir, preguntar o repetir con otras palabras parte de lo dicho para confirmar la comprensión mutua.</p>
+        <p class="sangrado">Toma, mantenimiento y cesión del turno de palabra.</p>
+        <p class="sangrado">Apoyo, demostración de entendimiento y petición de aclaración, entre otros.</p>
+        <p class="sangrado">Entonación como recurso de cohesión del texto oral: uso de los patrones de entonación.</p>
+        <p class="parrafo_2">d)	Emisión de textos escritos:</p>
+        <p class="parrafo_2">Composición de una variedad de textos de cierta complejidad. Planificación y revisión. Uso de mecanismos de organización, articulación y cohesión del texto.</p>
+        <p class="parrafo">Expresión y cumplimentación de mensajes y textos profesionales y cotidianos.</p>
+        <p class="sangrado_2">Currículum vitae y soportes telemáticos: fax, e-mail y burofax, entre otros.</p>
+        <p class="sangrado">Terminología específica de la actividad profesional.</p>
+        <p class="sangrado">Idea principal e ideas secundarias. Propósito comunicativo de los elementos textuales y de la forma de organizar la información distinguiendo las partes del texto.</p>
+        <p class="sangrado">Recursos gramaticales: tiempos verbales, preposiciones, verbos preposicionales (phrasal verbs), verbos modales, locuciones, uso de la voz pasiva, oraciones de relativo y estilo indirecto. Nexos: «because of», «since», «although», «even if», «in spite of», «despite», «however» e «in contrast», entre otros.</p>
+        <p class="parrafo">Relaciones lógicas: oposición, concesión, comparación, condición, causa, finalidad, resultado y consecuencia.</p>
+        <p class="parrafo">Secuenciación del discurso escrito: «first», «after», «then» y «finally».</p>
+        <p class="parrafo">Derivación: sufijos para formar adjetivos y sustantivos.</p>
+        <p class="parrafo">Relaciones temporales: anterioridad, posterioridad, simultaneidad.</p>
+        <p class="parrafo">Coherencia textual:</p>
+        <p class="sangrado_2">Adecuación del texto al contexto comunicativo.</p>
+        <p class="sangrado">Tipo y formato de texto.</p>
+        <p class="sangrado">Variedad de lengua. Registro. Uso apropiado al lector al que va dirigido el texto.</p>
+        <p class="sangrado">Selección léxica, de estructuras sintácticas y de contenido relevante.</p>
+        <p class="sangrado">Estructuras formales en los textos escritos. Selección y aplicación.</p>
+        <p class="sangrado">Ordenación lógica de frases y párrafos. Textos coherentes. Elementos de enlace adecuados.</p>
+        <p class="sangrado">Inversión: después de «neither», «nor» y de «so». Después de expresiones negativas y de «only».</p>
+        <p class="sangrado">Inicio del discurso e introducción del tema. Desarrollo y expansión: ejemplificación, conclusión y/ o resumen del discurso.</p>
+        <p class="sangrado">Uso de los signos de puntuación.</p>
+        <p class="parrafo_2">Redacción, en soporte papel y digital, de textos de cierta complejidad: correspondencia, informes, resúmenes, noticias o instrucciones, con claridad, razonable, corrección gramatical y adecuación léxica al tema.</p>
+        <p class="parrafo">Elementos gráficos para facilitar la comprensión: ilustraciones, tablas, gráficos o tipografía, en soporte papel y digital.</p>
+        <p class="parrafo">Argumentos: razonamientos a favor o en contra de un punto de vista concreto y explicación de las ventajas y desventajas de varias opciones.</p>
+        <p class="parrafo_2">e)	Identificación e interpretación de los elementos culturales más significativos de los países de lengua extranjera (inglesa):</p>
+        <p class="parrafo_2">Valoración de las normas socioculturales y protocolarias en las relaciones internacionales.</p>
+        <p class="parrafo">Uso de los recursos formales y funcionales en situaciones que requieren un comportamiento socioprofesional con el fin de proyectar una buena imagen de la empresa.</p>
+        <p class="parrafo">Reconocimiento de la lengua extranjera para profundizar en conocimientos que resulten de interés a lo largo de la vida personal y profesional.</p>
+        <p class="parrafo">Uso de registros adecuados según el contexto de la comunicación, la situación y la intención de los interlocutores.</p>
+        <p class="parrafo">Interés por la buena presentación de los textos escritos, tanto en soporte papel como digital, con respeto a las normas gramaticales, ortográficas y tipográficas.</p>
+        <h5 class="articulo">3. Módulo Profesional: Actividades de ocio y tiempo libre.</h5>
+        <p class="parrafo">Código: 1123</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a)	Planificación de proyectos de ocio y tiempo libre:</p>
+        <p class="parrafo_2">Ocio y tiempo libre:</p>
+        <p class="sangrado_2">Características del tiempo libre en la sociedad actual.</p>
+        <p class="sangrado">Análisis de la sociedad y el tiempo libre.</p>
+        <p class="sangrado">Diferencias entre ocio y tiempo libre.</p>
+        <p class="parrafo_2">Pedagogía del ocio:</p>
+        <p class="sangrado_2">Concepto.</p>
+        <p class="sangrado">Características de la pedagogía del ocio.</p>
+        <p class="sangrado">Finalidades de la pedagogía del ocio.</p>
+        <p class="parrafo_2">Fundamentos pedagógicos de la educación en el tiempo libre.</p>
+        <p class="parrafo">Ocio inclusivo. La ocupación del tiempo libre en las personas con discapacidad.</p>
+        <p class="parrafo">Planificación de proyectos de ocio y tiempo libre.</p>
+        <p class="parrafo">Planificación de proyectos de ocio y tiempo libre para colectivos específicos:</p>
+        <p class="sangrado_2">Infancia.</p>
+        <p class="sangrado">Juventud.</p>
+        <p class="sangrado">Edad adulta.</p>
+        <p class="sangrado">Personas de la tercera edad.</p>
+        <p class="sangrado">Personas con discapacidad.</p>
+        <p class="sangrado">Otros colectivos.</p>
+        <p class="parrafo_2">Metodología de la animación de ocio y tiempo libre. Estrategias y técnicas.</p>
+        <p class="parrafo">Análisis de recursos y equipamientos de ocio y tiempo libre. Centros de ocio y tiempo libre:</p>
+        <p class="sangrado_2">Ludotecas. Marco legislativo. Estructura organizativa y funcional.</p>
+        <p class="sangrado">Parques infantiles.</p>
+        <p class="sangrado">Espacios de juego privado.</p>
+        <p class="sangrado">Campamentos y granjas-escuelas.</p>
+        <p class="sangrado">Club de ocio.</p>
+        <p class="sangrado">Movimiento asociativo.</p>
+        <p class="sangrado">Actividades de respiro.</p>
+        <p class="sangrado">Hogares de mayores y club de ancianos.</p>
+        <p class="sangrado">Balnearios.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo_2">El papel del animador en las actividades de ocio y tiempo libre.</p>
+        <p class="parrafo">Dinamización y coordinación de actividades de ocio y tiempo libre.</p>
+        <p class="parrafo">Valoración del ocio y tiempo libre para la educación en valores.</p>
+        <p class="parrafo_2">b)	Organización de actividades de ocio y tiempo libre educativo:</p>
+        <p class="parrafo_2">Pedagogía del juego. El valor educativo del juego.</p>
+        <p class="parrafo">El juego:</p>
+        <p class="sangrado_2">Tipos y funciones.</p>
+        <p class="sangrado">Características.</p>
+        <p class="sangrado">Evolución del juego.</p>
+        <p class="parrafo_2">Uso del juego en la animación de ocio y tiempo libre.</p>
+        <p class="parrafo">El juguete:</p>
+        <p class="sangrado_2">Clasificación de los juguetes.</p>
+        <p class="sangrado">Juego y juguete tradicional.</p>
+        <p class="sangrado">Normativa de seguridad.</p>
+        <p class="parrafo_2">Espacios de juego:</p>
+        <p class="sangrado_2">Ludotecas. Marco legislativo. Estructura organizativa y funcional.</p>
+        <p class="sangrado">Parques infantiles de ocio: espacios abiertos y cerrados.</p>
+        <p class="parrafo_2">Tipos de actividades lúdicas:</p>
+        <p class="sangrado_2">Macromontajes o grandes juegos.</p>
+        <p class="sangrado">Actividades fuera de la escuela.</p>
+        <p class="sangrado">La fiesta.</p>
+        <p class="sangrado">Las veladas.</p>
+        <p class="sangrado">Los pasacalles.</p>
+        <p class="parrafo_2">Recursos lúdicos.</p>
+        <p class="parrafo">Organización de espacios de ocio:</p>
+        <p class="sangrado_2">Ludotecas.</p>
+        <p class="sangrado">Albergues, campamentos y granjas escuelas.</p>
+        <p class="sangrado">Espacios de juego en grandes superficies.</p>
+        <p class="sangrado">Otros espacios (centros hospitalarios y clubs de ocio, entre otros).</p>
+        <p class="parrafo_2">Organización y selección de materiales para las actividades de ocio y tiempo libre.</p>
+        <p class="parrafo">Prevención y seguridad en espacios de ocio y tiempo libre.</p>
+        <p class="parrafo">Valoración de la importancia de la generación de entornos seguros en las actividades de ocio y tiempo libre.</p>
+        <p class="parrafo_2">c)	Implementación de actividades de ocio y tiempo libre:</p>
+        <p class="parrafo_2">Animación y técnicas de expresión.</p>
+        <p class="parrafo">Creatividad, significado y recursos.</p>
+        <p class="parrafo">Aplicación de técnicas para el desarrollo de la expresión oral, plástica, motriz, musical y audiovisual.</p>
+        <p class="parrafo">Realización de actividades para el desarrollo de la expresión:</p>
+        <p class="sangrado_2">Realización de actividades de expresión oral.</p>
+        <p class="sangrado">Realización de actividades de expresión plástica.</p>
+        <p class="sangrado">Realización de actividades de expresión motriz.</p>
+        <p class="sangrado">Realización de actividades de expresión musical.</p>
+        <p class="sangrado">Realización de actividades de expresión audiovisual.</p>
+        <p class="parrafo_2">Juegos para el desarrollo de las habilidades sociales e intelectuales.</p>
+        <p class="parrafo">Juegos para el desarrollo motor de la persona:</p>
+        <p class="sangrado_2">Identificación de las habilidades motrices básicas: trepa, saltos, desplazamientos y lanzamientos.</p>
+        <p class="sangrado">Juegos específicos para el desarrollo motor.</p>
+        <p class="sangrado">Criterios de selección de los juegos según las posibilidades motrices de las personas usuarias.</p>
+        <p class="parrafo_2">Los talleres en la educación del tiempo libre.</p>
+        <p class="parrafo">Aplicaciones de los recursos audiovisuales e informáticos en la animación de ocio y tiempo libre.</p>
+        <p class="parrafo">Diseño de actividades para el ocio y tiempo libre a partir de recursos y técnicas expresivas.</p>
+        <p class="parrafo">Adecuación de los recursos expresivos a las diferentes necesidades de los usuarios.</p>
+        <p class="parrafo">Diseño de actividades de ocio y tiempo libre normalizadas para personas con discapacidad.</p>
+        <p class="parrafo_2">d)	Realización de actividades de ocio y tiempo libre en el medio natural:</p>
+        <p class="parrafo_2">Educación ambiental:</p>
+        <p class="sangrado_2">Características y principios de la educación ambiental.</p>
+        <p class="sangrado">Ecología. Meteorología.</p>
+        <p class="sangrado">Funciones del animador en la educación ambiental.</p>
+        <p class="sangrado">Educación ambiental y sostenibilidad.</p>
+        <p class="sangrado">Marco legislativo en las actividades al aire libre.</p>
+        <p class="parrafo_2">Uso y mantenimiento de los recursos en el medio natural.</p>
+        <p class="parrafo">Instalaciones para la práctica de actividades en el medio natural:</p>
+        <p class="sangrado_2">Marco legislativo de uso de las instalaciones.</p>
+        <p class="sangrado">Protocolos de seguridad e información a los usuarios.</p>
+        <p class="parrafo_2">Organización y desarrollo de actividades para el medio natural.</p>
+        <p class="parrafo">Técnicas de descubrimiento del entorno natural.</p>
+        <p class="sangrado_2">Orientación en la naturaleza: técnicas y procedimientos. Mapa y brújula.</p>
+        <p class="sangrado">Senderismo.</p>
+        <p class="parrafo_2">Análisis y aplicación de recursos de excursionismo:</p>
+        <p class="sangrado_2">Relieve.</p>
+        <p class="sangrado">Previsión de itinerarios.</p>
+        <p class="parrafo_2">Actividades de orientación en el medio natural:</p>
+        <p class="sangrado_2">Juegos y carreras de orientación.</p>
+        <p class="parrafo_2">Rutas y campamentos:</p>
+        <p class="sangrado_2">Diseño, organización, materiales y medidas de seguridad.</p>
+        <p class="sangrado">Rutas de reconocimiento del entorno.</p>
+        <p class="sangrado">Adaptación a personas con discapacidad.</p>
+        <p class="parrafo_2">Juegos y actividades medioambientales.</p>
+        <p class="parrafo">Ecosistema urbano.</p>
+        <p class="parrafo">Coordinación de los/as técnicos/as a su cargo:</p>
+        <p class="sangrado_2">Pautas de intervención para las actividades.</p>
+        <p class="parrafo_2">Prevención y seguridad en las actividades de ocio y tiempo libre en el medio natural.</p>
+        <p class="parrafo">Situaciones de emergencia en el medio natural.</p>
+        <p class="parrafo_2">e)	Desarrollo de actividades de seguimiento y evaluación de las actividades de ocio y tiempo libre:</p>
+        <p class="parrafo_2">Evaluación de proyectos de animación de ocio y tiempo libre:</p>
+        <p class="sangrado_2">Características.</p>
+        <p class="sangrado">Momentos de la evaluación.</p>
+        <p class="parrafo_2">Técnicas e instrumentos para la realización de la evaluación en el ámbito del ocio y tiempo libre:</p>
+        <p class="sangrado_2">Observación.</p>
+        <p class="sangrado">Entrevistas.</p>
+        <p class="sangrado">Cuestionarios.</p>
+        <p class="parrafo_2">Indicadores de evaluación.</p>
+        <p class="parrafo">Elaboración y cumplimentación de registros de seguimiento.</p>
+        <p class="parrafo">Elaboración de memorias e informes.</p>
+        <p class="parrafo">Importancia de la transmisión de la información para el desarrollo de proyectos de animación de ocio y tiempo libre.</p>
+        <p class="parrafo">Gestión de calidad en los proyectos y actividades de ocio y tiempo libre.</p>
+        <h5 class="articulo">4. Módulo Profesional: Dinamización grupal.</h5>
+        <p class="parrafo">Código: 1124</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Desarrollo de estrategias de creación de un grupo:</p>
+        <p class="parrafo_2">Principios de intervención con grupos. Iniciación y dinamización de procesos grupales: aplicación de técnicas orientadas a la creación de grupos en situación de ocio.</p>
+        <p class="parrafo">Análisis del ámbito de intervención de los técnicos superiores. Instalaciones hoteleras, campings, casas de colonias, campamentos, ludotecas, instalaciones deportivas y centros escolares en horario extraescolar, entre otros.</p>
+        <p class="parrafo">Psicología social aplicada a grupos.</p>
+        <p class="parrafo">Cognición social. Análisis de elementos relacionados con la cognición social: esquemas sociales y percepción social.</p>
+        <p class="parrafo">Motivación social. Emociones y motivaciones.</p>
+        <p class="parrafo">Grupo. Características. Elementos que forman un grupo. Tipos.</p>
+        <p class="parrafo">Valoración del respeto al otro como principio de interacción en un grupo.</p>
+        <p class="parrafo">Métodos activos y técnicas de participación grupal en animación turística. Importancia de la participación en la creación de grupos.</p>
+        <p class="parrafo_2">b) Dinamización de grupo:</p>
+        <p class="parrafo_2">Procesos y estructura de grupo:</p>
+        <p class="sangrado_2">Elementos estáticos y dinámicos del grupo. Estáticos: tamaño del grupo, grado de homogeneidad, características psicosociales de los miembros, estatus y poder. Dinámicos: microentorno, recursos, redes comunicativas, influencia, normas, conflictos, afiliación, roles, sistemas ideológicos y naturaleza de las tareas.</p>
+        <p class="parrafo_2">Fenómenos que afectan al grupo. La cohesión social. Factores que favorecen la cohesión grupal.</p>
+        <p class="parrafo">El liderazgo:</p>
+        <p class="sangrado_2">Tipos y funciones del liderazgo.</p>
+        <p class="sangrado">Habilidades para el desarrollo del liderazgo.</p>
+        <p class="sangrado">Liderazgo e inteligencia emocional.</p>
+        <p class="parrafo_2">Fases de desarrollo de un grupo.</p>
+        <p class="parrafo">Técnicas de dinámica de grupos como metodología de intervención. Espacios y medios necesarios.</p>
+        <p class="parrafo">Aplicación de técnicas de grupo:</p>
+        <p class="sangrado_2">Técnicas de presentación.</p>
+        <p class="sangrado">Técnicas de motivación.</p>
+        <p class="sangrado">Técnicas de trabajo.</p>
+        <p class="sangrado">Técnicas de comunicación.</p>
+        <p class="sangrado">Técnicas de resolución de conflictos.</p>
+        <p class="sangrado">Técnicas finales o de evaluación.</p>
+        <p class="parrafo_2">Papel del animador como iniciador y dinamizador de procesos grupales. Función relacional orientada al mantenimiento de un grupo: seguimiento grupal.</p>
+        <p class="parrafo_2">c) Selección de técnicas de comunicación:</p>
+        <p class="parrafo_2">El proceso de comunicación. Características y funciones: la interacción grupal, la retroalimentación, la comunicación interpersonal y la comunicación en grandes grupos.</p>
+        <p class="parrafo">Elementos en el proceso de la comunicación.</p>
+        <p class="parrafo">Estilos de comunicación. Asertividad.</p>
+        <p class="parrafo">Sistemas de comunicación. Tipos de comunicación: verbal y no verbal.</p>
+        <p class="parrafo">Aplicación de las nuevas tecnologías para la comunicación.</p>
+        <p class="parrafo">Barreras en la comunicación:</p>
+        <p class="sangrado_2">Dificultades más habituales. Comunicación y personas con discapacidad. Localización de las barreras: en el animador, en el usuario y en el entorno.</p>
+        <p class="sangrado">Estrategias de superación de barreras y de potenciación de la comunicación.</p>
+        <p class="parrafo_2">Habilidades sociales básicas de comunicación:</p>
+        <p class="sangrado_2">Características generales de las habilidades básicas de comunicación. Pautas de conducta en la atención a los participantes.</p>
+        <p class="sangrado">Escucha activa.</p>
+        <p class="parrafo_2">Tipos de estrategias para valorar los diferentes sistemas de comunicación.</p>
+        <p class="parrafo_2">d) Organización de equipos de trabajo:</p>
+        <p class="parrafo_2">Coordinación y dinamización de equipos de trabajo dentro de una organización.</p>
+        <p class="parrafo">El trabajo en equipo.</p>
+        <p class="parrafo">Comunicación horizontal y vertical en el equipo de trabajo.</p>
+        <p class="parrafo">Estrategias de distribución de tareas y funciones.</p>
+        <p class="parrafo">Técnicas de motivación y apoyo en el desarrollo de las funciones de los miembros del equipo de trabajo.</p>
+        <p class="parrafo">Conducción de reuniones. Tipos de reuniones. Técnicas.</p>
+        <p class="parrafo">Técnicas de información, motivación y orientación dentro del equipo de trabajo:</p>
+        <p class="sangrado_2">Formación de las personas que forman parte del equipo sobre las normas de seguridad de las actividades e instalaciones.</p>
+        <p class="sangrado">Supervisión y seguimiento de las tareas y funciones.</p>
+        <p class="parrafo_2">El ambiente de trabajo. Problemas relacionados con el ambiente de trabajo. Burning. Moobing.</p>
+        <p class="parrafo">Valoración de la promoción de la igualdad en la generación de equipos de trabajo.</p>
+        <p class="parrafo">Valoración de la importancia de los procesos de comunicación y coordinación dentro de un equipo de trabajo.</p>
+        <p class="parrafo_2">e) Aplicación de estrategias de solución de conflictos:</p>
+        <p class="parrafo_2">Los conflictos individuales y colectivos en el grupo. Causas y efectos en la integración grupal. Carácter del conflicto: funcional y disfuncional. Tipos de conflictos: de tareas, de relaciones y por los procesos.</p>
+        <p class="parrafo">La toma de decisiones. Fases del proceso de toma de decisiones.</p>
+        <p class="parrafo">Las actitudes de los grupos ante los conflictos.</p>
+        <p class="parrafo">Técnicas para la gestión y resolución del conflicto:</p>
+        <p class="sangrado_2">Negociación y mediación.</p>
+        <p class="sangrado">Debate, resolución de problemas y reestructuración cognitiva.</p>
+        <p class="sangrado">Técnicas y procedimiento.</p>
+        <p class="parrafo_2">Importancia de las estrategias de comunicación en la solución de problemas grupales.</p>
+        <p class="parrafo_2">f) Evaluación de los procesos de grupo y de la propia competencia social:</p>
+        <p class="parrafo_2">Recogida de datos. Técnicas.</p>
+        <p class="parrafo">Evaluación de la competencia social.</p>
+        <p class="parrafo">Evaluación de la estructura y procesos grupales. Técnicas de observación y sociometría básica. Evaluación de la situación y de la dinámica grupal.</p>
+        <p class="parrafo">Aplicación de las técnicas de investigación social al trabajo con grupos.</p>
+        <p class="parrafo">Análisis de estrategias e instrumentos para el estudio de grupos.</p>
+        <p class="parrafo">Valoración de la autoevaluación como estrategia para la mejora de la competencia social.</p>
+        <h5 class="articulo">5. Módulo Profesional: Animación y gestión cultural.</h5>
+        <p class="parrafo">Código: 1125</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de la intervención cultural:</p>
+        <p class="parrafo_2">Cultura y sociedad. Situación actual:</p>
+        <p class="sangrado_2">Producción y consumo cultural.</p>
+        <p class="parrafo_2">Animación, gestión y marketing cultural.</p>
+        <p class="parrafo">Sectores de intervención cultural.</p>
+        <p class="parrafo">Análisis de instituciones y políticas culturales:</p>
+        <p class="sangrado_2">Nivel europeo.</p>
+        <p class="sangrado">Estatal.</p>
+        <p class="sangrado">Autonómico.</p>
+        <p class="sangrado">Local.</p>
+        <p class="parrafo_2">Agentes culturales:</p>
+        <p class="sangrado_2">Administración.</p>
+        <p class="sangrado">Sector privado.</p>
+        <p class="sangrado">Sector comunitario.</p>
+        <p class="sangrado">Tercer sector.</p>
+        <p class="parrafo_2">Asociaciones y colectivos en el ámbito cultural:</p>
+        <p class="sangrado_2">Estudio y análisis.</p>
+        <p class="sangrado">El tejido asociativo en el marco del territorio.</p>
+        <p class="parrafo_2">Marco legal de la acción cultural:</p>
+        <p class="sangrado_2">Asociaciones culturales.</p>
+        <p class="sangrado">Fundaciones.</p>
+        <p class="sangrado">Patrimonio histórico-artístico.</p>
+        <p class="sangrado">Productos culturales y su exhibición.</p>
+        <p class="sangrado">Propiedad intelectual.</p>
+        <p class="parrafo_2">Análisis del territorio en la intervención cultural. Técnicas e instrumentos.</p>
+        <p class="parrafo">Necesidades y demandas culturales. Mercado cultural. Indicadores:</p>
+        <p class="sangrado_2">Hábitos culturales.</p>
+        <p class="sangrado">Fuentes de información sobre hábitos culturales.</p>
+        <p class="sangrado">Segmentación del mercado cultural.</p>
+        <p class="sangrado">Tipología de usuarios o consumidores culturales.</p>
+        <p class="sangrado">Procedimientos de estudio de preferencias de los usuarios o consumidores culturales.</p>
+        <p class="parrafo_2">Importancia del análisis del territorio para fundamentar la intervención.</p>
+        <p class="parrafo_2">b) Diseño de programaciones culturales:</p>
+        <p class="parrafo_2">Análisis del marco conceptual de la gestión cultural. Referentes teóricos:</p>
+        <p class="sangrado_2">Marcos institucionales y fundamentos de la política cultural o empresarial.</p>
+        <p class="parrafo_2">Sociedad de la información y el conocimiento en el marco de la gestión cultural:</p>
+        <p class="sangrado_2">Análisis de planificaciones estratégicas en el ámbito cultural.</p>
+        <p class="sangrado">Identificación de prioridades y criterios de actuación.</p>
+        <p class="parrafo_2">Elaboración de programaciones de gestión cultural:</p>
+        <p class="sangrado_2">Gestión estratégica. Diseño de organizaciones. Lógicas y procesos administrativos.</p>
+        <p class="parrafo_2">Análisis de proyectos y organizaciones culturales:</p>
+        <p class="sangrado_2">Instrumentos para la gestión de la cultura.</p>
+        <p class="sangrado">Recursos de información cultural.</p>
+        <p class="sangrado">Operadores de cultura.</p>
+        <p class="parrafo_2">Instrumentos para la gestión de la cultura a través de las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">Importancia de las tecnologías de la información y la comunicación en la gestión cultural.</p>
+        <p class="parrafo_2">c) Diseño de proyectos de animación cultural:</p>
+        <p class="parrafo_2">La animación cultural:</p>
+        <p class="sangrado_2">Antecedentes, evolución y situación actual.</p>
+        <p class="parrafo_2">La animación cultural con distintos colectivos.</p>
+        <p class="parrafo">Identificación de las necesidades especiales dentro del campo cultural con colectivos específicos. Accesibilidad y diseño para todos.</p>
+        <p class="parrafo">La dinamización cultural.</p>
+        <p class="parrafo">Análisis de modelos de participación en el ámbito de la cultura:</p>
+        <p class="sangrado_2">Instrumentos metodológicos para la planificación de proyectos de grupo.</p>
+        <p class="parrafo_2">Elaboración de proyectos de animación cultural. Estructura y características:</p>
+        <p class="sangrado_2">Análisis del territorio en los proyectos de animación cultural. Técnicas e instrumentos. Detección de necesidades y demandas.</p>
+        <p class="sangrado">La investigación de recursos para el desarrollo de proyectos de animación cultural.</p>
+        <p class="sangrado">Análisis de la metodología de intervención en la animación cultural.</p>
+        <p class="parrafo_2">Diseño de actividades de animación cultural. Organización de eventos, talleres, circuitos e itinerarios culturales, visitas guiadas, concursos, certámenes y otras formas de acercarse a la cultura y a la creatividad cultural.</p>
+        <p class="parrafo">Elaboración de agendas culturales.</p>
+        <p class="parrafo">Recursos humanos:</p>
+        <p class="sangrado_2">Voluntarios.</p>
+        <p class="sangrado">Amateurs.</p>
+        <p class="sangrado">Profesionales.</p>
+        <p class="parrafo_2">d) Organización de actividades de animación cultural:</p>
+        <p class="parrafo_2">El patrimonio cultural:</p>
+        <p class="sangrado_2">Análisis de usos y posibilidades como recurso para la animación cultural.</p>
+        <p class="sangrado">Organización de actividades de animación cultural relacionadas con el patrimonio cultural.</p>
+        <p class="parrafo_2">Entidades culturales:</p>
+        <p class="parrafo_2">Los productos culturales. Utilización y exhibición.</p>
+        <p class="parrafo">Los fondos de productos culturales como recurso para la animación cultural.</p>
+        <p class="parrafo">Bibliotecas y mediatecas:</p>
+        <p class="sangrado_2">Características. Fines, objetivos y funciones.</p>
+        <p class="sangrado">Estructura organizativa y funcional.</p>
+        <p class="sangrado">Servicios y programas.</p>
+        <p class="sangrado">Análisis de los usos y posibilidades de la biblioteca y la mediateca como recursos para la animación cultural.</p>
+        <p class="sangrado">Organización de actividades de animación cultural desde la biblioteca.</p>
+        <p class="sangrado">Papel del animador sociocultural en las bibliotecas y mediatecas.</p>
+        <p class="parrafo_2">Museos:</p>
+        <p class="sangrado_2">Características. Fines, objetivos y funciones.</p>
+        <p class="sangrado">Estructura organizativa y funcional.</p>
+        <p class="sangrado">Servicios y programas.</p>
+        <p class="sangrado">Análisis de los usos y posibilidades del museo como recurso para la animación cultural.</p>
+        <p class="sangrado">Educación museística. Organización de actividades de animación cultural desde el museo.</p>
+        <p class="sangrado">Papel del animador sociocultural en los museos.</p>
+        <p class="parrafo_2">Elaboración de guías de recursos culturales.</p>
+        <p class="parrafo">Importancia del patrimonio y los equipamientos culturales especializados como recursos para la animación.</p>
+        <p class="parrafo_2">e) Realización de actividades de gestión cultural:</p>
+        <p class="parrafo_2">Equipamientos e infraestructuras culturales:</p>
+        <p class="sangrado_2">Elaboración de inventarios de equipamientos e infraestructuras culturales.</p>
+        <p class="sangrado">Criterios para la selección de equipamientos e infraestructuras culturales.</p>
+        <p class="parrafo_2">Gestión de espacios y tiempos.</p>
+        <p class="parrafo">Gestión de recursos materiales y técnicos:</p>
+        <p class="sangrado_2">Análisis de necesidades.</p>
+        <p class="sangrado">Protocolos de alquiler y adquisición.</p>
+        <p class="sangrado">Protocolos de comprobación de equipamientos.</p>
+        <p class="parrafo_2">Gestión de permisos y autorizaciones.</p>
+        <p class="parrafo">Gestión de recursos humanos:</p>
+        <p class="sangrado_2">Distribución de funciones: instrumentos y protocolos de organización y protocolos de transmisión de la información.</p>
+        <p class="parrafo_2">Gestión de recursos financieros. Presupuestos públicos:</p>
+        <p class="sangrado_2">Conocimiento, aplicación y bases de ejecución.</p>
+        <p class="sangrado">Criterios de valoración económica de productos culturales.</p>
+        <p class="parrafo_2">Gestión de la documentación asociada a la logística y organización de eventos culturales:</p>
+        <p class="sangrado_2">Uso de tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">Importancia de la necesidad de optimizar los recursos.</p>
+        <p class="parrafo_2">f) Realización de actividades de animación cultural:</p>
+        <p class="parrafo_2">Actividades de animación cultural relacionadas con las expresiones culturales:</p>
+        <p class="sangrado_2">Las artes escénicas. La animación teatral.</p>
+        <p class="sangrado">Las artes plásticas.</p>
+        <p class="sangrado">Lenguajes y medios audiovisuales. Modelos de uso: fotografía, vídeo, radio, televisión y tecnologías de la información y la comunicación.</p>
+        <p class="sangrado">Las artes literarias.</p>
+        <p class="sangrado">Las artesanías.</p>
+        <p class="sangrado">El folclore.</p>
+        <p class="sangrado">La ciencia y la tecnología.</p>
+        <p class="parrafo_2">Desarrollo de actividades. Pautas de actuación.</p>
+        <p class="parrafo">Manejo básico de equipamientos y medios técnicos para la realización de actividades de animación cultural: tecnologías de la información y la comunicación, equipos audiovisuales y otros.</p>
+        <p class="parrafo">Importancia de respetar los protocolos de prevención y seguridad.</p>
+        <p class="parrafo_2">g) Realización de actividades de comunicación y marketing en el ámbito cultural:</p>
+        <p class="parrafo_2">Patrocinadores y mecenazgo en el ámbito de la cultura.</p>
+        <p class="parrafo">Comunicación y promoción de la cultura:</p>
+        <p class="sangrado_2">Objetivos de la publicidad en el ámbito de la cultura.</p>
+        <p class="sangrado">Política y acciones de comunicación: características y objetivos.</p>
+        <p class="parrafo_2">Difusión de proyectos culturales:</p>
+        <p class="sangrado_2">Marketing cultural como herramienta de promoción cultural e imagen institucional.</p>
+        <p class="parrafo_2">Elaboración del plan de marketing:</p>
+        <p class="sangrado_2">Estructura y funcionalidad.</p>
+        <p class="sangrado">Variables del marketing mix.</p>
+        <p class="sangrado">Implantación del plan de marketing.</p>
+        <p class="sangrado">Ética y responsabilidad en la comunicación de actividades culturales.</p>
+        <p class="parrafo_2">Difusión de actividades culturales a través de las tecnologías de la información y la comunicación:</p>
+        <p class="sangrado_2">Páginas web.</p>
+        <p class="sangrado">Boletines electrónicos.</p>
+        <p class="sangrado">Listas de distribución.</p>
+        <p class="sangrado">Gestores de contenido.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo">Responsabilidad social como estrategia de comunicación.</p>
+        <p class="parrafo_2">h) Realización de actividades de control, seguimiento y evaluación de la intervención cultural:</p>
+        <p class="parrafo_2">La evaluación en los proyectos de animación cultural:</p>
+        <p class="sangrado_2">Elementos para la evaluación.</p>
+        <p class="parrafo_2">Evaluación del plan de marketing y su desarrollo:</p>
+        <p class="sangrado_2">Indicadores de impacto y eficacia de las acciones.</p>
+        <p class="sangrado">Satisfacción del cliente.</p>
+        <p class="parrafo">Elementos para el análisis de eventos culturales.</p>
+        <p class="parrafo">La hoja de ruta y sistemas de medición.</p>
+        <p class="parrafo">Sistemas de gestión de calidad en el ámbito de la intervención cultural.</p>
+        <p class="parrafo">Los problemas operativos de la puesta en práctica de la intervención cultural.</p>
+        <h5 class="articulo">6. Módulo Profesional: Animación turística.</h5>
+        <p class="parrafo">Código: 1126</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización de la animación turística:</p>
+        <p class="parrafo_2">Aspectos históricos y conceptuales de la animación turística.</p>
+        <p class="parrafo">Marco legislativo de la animación turística.</p>
+        <p class="parrafo">Objetivos y funciones de los servicios de animación turística.</p>
+        <p class="parrafo">Ámbitos de aplicación de la animación turística:</p>
+        <p class="sangrado_2">Alojamientos.</p>
+        <p class="sangrado">Terminales de transportes.</p>
+        <p class="sangrado">Transportes.</p>
+        <p class="sangrado">Restauración.</p>
+        <p class="sangrado">Otros servicios turísticos: parques temáticos y museos, entre otros.</p>
+        <p class="parrafo_2">Tendencias y ámbitos emergentes en la animación turística.</p>
+        <p class="parrafo">El profesional de la animación turística:</p>
+        <p class="sangrado_2">Perfiles, tareas y deontología profesional.</p>
+        <p class="sangrado">Carrera profesional.</p>
+        <p class="parrafo_2">b) Organización del área de animación turística:</p>
+        <p class="parrafo_2">Área de animación turística.</p>
+        <p class="parrafo">Modelos de organización del área de animación turística.</p>
+        <p class="parrafo">Organización del área. Departamentalización. Organigramas.</p>
+        <p class="parrafo">Relaciones intradepartamentales e interdepartamentales.</p>
+        <p class="parrafo">La localización y el diseño de las instalaciones:</p>
+        <p class="sangrado_2">Accesibilidad.</p>
+        <p class="parrafo_2">Los recursos materiales del área de animación turística.</p>
+        <p class="parrafo">Importancia de la organización eficiente en el área o departamento de animación turística.</p>
+        <p class="parrafo_2">c) Realización de actividades de control de la gestión económica, financiera y administrativa del área de animación turística:</p>
+        <p class="parrafo_2">Gestión económica y financiera en el área de animación turística:</p>
+        <p class="sangrado_2">Características.</p>
+        <p class="parrafo_2">Elaboración de presupuestos:</p>
+        <p class="sangrado_2">Elementos.</p>
+        <p class="sangrado">Tipos.</p>
+        <p class="sangrado">Elaboración de presupuestos.</p>
+        <p class="sangrado">Control, desviaciones y medidas correctoras.</p>
+        <p class="parrafo_2">Cálculo e imputación de costes derivados de la gestión del área de animación turística.</p>
+        <p class="parrafo_2">Gestión administrativa:</p>
+        <p class="sangrado_2">Circuitos documentales e informativos en los servicios de animación turística.</p>
+        <p class="parrafo_2">Utilización de herramientas informáticas de gestión en animación turística.</p>
+        <p class="parrafo">Rigurosidad en el control de la gestión del área de animación turística.</p>
+        <p class="parrafo_2">d) Realización de actividades de gestión de recursos humanos del área de animación turística:</p>
+        <p class="parrafo_2">Manual de empresa:</p>
+        <p class="sangrado_2">Contenido y función.</p>
+        <p class="parrafo_2">Dirección de equipos de trabajo:</p>
+        <p class="sangrado_2">Sistemas de dirección.</p>
+        <p class="sangrado">Modelos.</p>
+        <p class="parrafo_2">Previsión de plantillas:</p>
+        <p class="sangrado_2">Determinación de puestos de trabajo.</p>
+        <p class="parrafo_2">Planificación del tiempo de trabajo del personal del área:</p>
+        <p class="sangrado_2">Turnos.</p>
+        <p class="sangrado">Horarios.</p>
+        <p class="sangrado">Calendarios.</p>
+        <p class="sangrado">Vacaciones.</p>
+        <p class="parrafo_2">Selección de personal:</p>
+        <p class="sangrado_2">Métodos.</p>
+        <p class="sangrado">Actividades.</p>
+        <p class="parrafo_2">Integración del personal:</p>
+        <p class="sangrado_2">Plan de acogida.</p>
+        <p class="sangrado">Programas de adaptación.</p>
+        <p class="parrafo_2">Utilización de aplicaciones informáticas para la gestión del personal.</p>
+        <p class="parrafo">Importancia de las herramientas informáticas en la gestión del personal.</p>
+        <p class="parrafo_2">e) Diseño de programas de animación turística:</p>
+        <p class="parrafo_2">Análisis de programas de animación turística:</p>
+        <p class="sangrado_2">Animación turística en función del público objetivo de la actividad.</p>
+        <p class="sangrado">Animación turística en función de la actividad.</p>
+        <p class="sangrado">Animación turística en función del momento de realización.</p>
+        <p class="parrafo_2">Elaboración de programas de animación turística.</p>
+        <p class="parrafo">Demandantes de los servicios de animación turística:</p>
+        <p class="sangrado_2">Tipologías.</p>
+        <p class="parrafo_2">Programas alternativos para contingencias.</p>
+        <p class="parrafo">Determinación de medidas de prevención y seguridad.</p>
+        <p class="parrafo_2">f) Desarrollo de veladas y espectáculos:</p>
+        <p class="parrafo_2">Veladas y espectáculos en el ámbito turístico:</p>
+        <p class="sangrado_2">Características.</p>
+        <p class="parrafo_2">Análisis de los tipos de actividades nocturnas:</p>
+        <p class="sangrado_2">Concursos culturales, musicales, lúdicos, shows, galas, noches temáticas, bailes y espectáculos contratados, entre otros.</p>
+        <p class="sangrado">Tendencias.</p>
+        <p class="parrafo_2">Estructuración de las actividades nocturnas:</p>
+        <p class="sangrado_2">Fases.</p>
+        <p class="sangrado">Temporalización.</p>
+        <p class="sangrado">Organización de recursos humanos y materiales.</p>
+        <p class="parrafo_2">Estrategias metodológicas para el desarrollo de actividades nocturnas.</p>
+        <p class="parrafo">Respuesta a contingencias. Programas alternativos.</p>
+        <p class="parrafo">Determinación de medidas de prevención y seguridad.</p>
+        <p class="parrafo_2">g) Realización del seguimiento y evaluación de los programas y actividades de animación turística:</p>
+        <p class="parrafo_2">Análisis del proceso de evaluación.</p>
+        <p class="parrafo">Determinación de técnicas, indicadores, criterios e instrumentos de evaluación.</p>
+        <p class="parrafo">Elaboración y cumplimentación de registros de seguimiento:</p>
+        <p class="sangrado_2">Memorias e informes.</p>
+        <p class="parrafo_2">La calidad. Concepto y características.</p>
+        <p class="parrafo">Gestión de calidad en los proyectos y actividades de animación turística.</p>
+        <p class="parrafo">Plan de calidad. Manual de calidad. Certificaciones de calidad. Tendencias en el mercado.</p>
+        <p class="parrafo">Utilización de tecnologías de la información y la comunicación para la gestión de la documentación asociada al proceso.</p>
+        <p class="parrafo">Importancia de la transmisión de la información para el desarrollo de proyectos y actividades de animación turística.</p>
+        <h5 class="articulo">7. Módulo Profesional: Metodología de la intervención social.</h5>
+        <p class="parrafo">Código: 0344</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Determinación de métodos, técnicas e instrumentos de análisis de la realidad:</p>
+        <p class="parrafo_2">Métodos y técnicas de la investigación social:</p>
+        <p class="sangrado_2">Conceptos y aspectos teóricos básicos.</p>
+        <p class="sangrado">La investigación-acción.</p>
+        <p class="sangrado">Técnicas e instrumentos cualitativos y cuantitativos.</p>
+        <p class="sangrado">Análisis de las técnicas básicas de muestreo.</p>
+        <p class="parrafo_2">Análisis de las principales fuentes y sistemas de registro de la información:</p>
+        <p class="sangrado_2">La observación.</p>
+        <p class="sangrado">La entrevista.</p>
+        <p class="sangrado">El cuestionario.</p>
+        <p class="sangrado">La encuesta.</p>
+        <p class="sangrado">La recopilación documental.</p>
+        <p class="parrafo">Elaboración y aplicación de instrumentos de recogida de información.</p>
+        <p class="parrafo">Posibilidades y limitaciones de las diferentes técnicas e instrumentos.</p>
+        <p class="parrafo">Las fuentes de información.</p>
+        <p class="parrafo">Fiabilidad y validez de la información.</p>
+        <p class="parrafo">Uso de las tecnologías de la información y la comunicación en la investigación social.</p>
+        <p class="parrafo">Análisis e interpretación de datos:</p>
+        <p class="sangrado_2">Métodos, técnicas e instrumentos.</p>
+        <p class="sangrado">Estadística básica.</p>
+        <p class="parrafo_2">Valoración de los aspectos éticos de la recogida de información.</p>
+        <p class="parrafo_2">b) Determinación de los elementos de proyectos de intervención social:</p>
+        <p class="parrafo_2">Modelos teóricos en la intervención social: ecológico y sistémico, entre otros.</p>
+        <p class="parrafo">La planificación en la intervención social:</p>
+        <p class="sangrado_2">Concepto, funciones y modelos teóricos.</p>
+        <p class="sangrado">Niveles de planificación: plan, programa y proyecto.</p>
+        <p class="sangrado">Tipos de planificación.</p>
+        <p class="sangrado">Principios generales y requisitos de la planificación.</p>
+        <p class="sangrado">Ventajas, inconvenientes y limitaciones de la planificación.</p>
+        <p class="parrafo_2">Técnicas de programación características de la intervención social.</p>
+        <p class="parrafo">El proceso de planificación. Fases y elementos:</p>
+        <p class="sangrado_2">Conceptos básicos.</p>
+        <p class="sangrado">Elementos metodológicos: estrategias y técnicas de intervención, actividades y tareas.</p>
+        <p class="sangrado">Técnicas de definición de tiempos.</p>
+        <p class="sangrado">Organización y gestión de los recursos materiales y humanos.</p>
+        <p class="sangrado">Análisis de la coherencia interna.</p>
+        <p class="sangrado">El plan de atención al cliente.</p>
+        <p class="sangrado">La retroalimentación.</p>
+        <p class="parrafo_2">Valoración del proyecto como eje de la intervención del técnico.</p>
+        <p class="parrafo_2">c) Determinación de estrategias de promoción y difusión de proyectos de intervención:</p>
+        <p class="parrafo_2">Conceptos básicos de publicidad y comunicación.</p>
+        <p class="parrafo">Publicidad y medios de comunicación en la intervención social:</p>
+        <p class="sangrado_2">Estrategias de promoción y difusión. Marketing.</p>
+        <p class="sangrado">Diseño de campañas de promoción y difusión de proyectos de intervención social.</p>
+        <p class="parrafo_2">Elaboración de materiales para la promoción y difusión de proyectos sociales: carteles, trípticos, entre otros.</p>
+        <p class="parrafo">Uso de tecnologías de la información y la comunicación en la promoción y difusión de proyectos sociales: procesadores de texto, presentaciones, radio y vídeo, entre otros.</p>
+        <p class="parrafo_2">d) Incorporación de la perspectiva de género en los proyectos de intervención social:</p>
+        <p class="parrafo_2">Análisis de la realidad desde la perspectiva de género:</p>
+        <p class="sangrado_2">Procesos y técnicas.</p>
+        <p class="parrafo_2">La perspectiva de género en el diseño de proyectos de intervención social:</p>
+        <p class="sangrado_2">Perspectiva histórica de la igualdad de oportunidades.</p>
+        <p class="sangrado">Teoría de la construcción de género.</p>
+        <p class="sangrado">Lenguaje, pensamiento y género.</p>
+        <p class="sangrado">Creencias, actitudes y comportamientos en igualdad entre hombres y mujeres.</p>
+        <p class="sangrado">Roles, estereotipos y valores en la igualdad de oportunidades de género.</p>
+        <p class="parrafo_2">Marco legal de la igualdad de oportunidades:</p>
+        <p class="sangrado_2">Políticas de igualdad.</p>
+        <p class="sangrado">Planes, programas y proyectos de igualdad de oportunidades.</p>
+        <p class="parrafo_2">Análisis de diferentes recursos y/u organismos que promueven la igualdad entre mujeres y hombres:</p>
+        <p class="sangrado_2">Tratamiento y transferencia de la información para la promoción de la igualdad entre hombres y mujeres y la conciliación de la vida familiar.</p>
+        <p class="parrafo_2">Protocolos internacionales. Guías y manuales de lenguaje no sexista.</p>
+        <p class="parrafo">Incorporación de la perspectiva de género en los instrumentos de promoción y difusión.</p>
+        <p class="parrafo_2">e) Definición de procedimientos de evaluación de proyectos de intervención social:</p>
+        <p class="parrafo_2">Evaluación de proyectos:</p>
+        <p class="sangrado_2">Concepto, funciones y modelos teóricos.</p>
+        <p class="sangrado">Principios y tipos de evaluación.</p>
+        <p class="sangrado">La evaluación como elemento de la programación.</p>
+        <p class="parrafo_2">Análisis del proceso de evaluación:</p>
+        <p class="sangrado_2">Fases.</p>
+        <p class="sangrado">Contenidos de la evaluación.</p>
+        <p class="sangrado">Organización de los recursos y actividades de evaluación.</p>
+        <p class="parrafo_2">Los soportes informáticos en el tratamiento y organización de la información.</p>
+        <p class="parrafo">Elaboración de informes y memorias.</p>
+        <p class="parrafo">La gestión de la calidad en los proyectos de intervención social.</p>
+        <p class="parrafo">Evaluación y seguimiento en las intervenciones para impulsar la igualdad entre hombres y mujeres.</p>
+        <p class="parrafo">Valoración de la objetividad en la evaluación.</p>
+        <h5 class="articulo">8. Módulo Profesional: Desarrollo comunitario.</h5>
+        <p class="parrafo">Código: 1128</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Diseño de proyectos comunitarios:</p>
+        <p class="parrafo_2">Análisis de la estructura comunitaria. Organización de la comunidad. Delimitación de estructuras comunitarias. Indicadores socioculturales:</p>
+        <p class="sangrado_2">Concepto de comunidad.</p>
+        <p class="sangrado">Elementos estructurales de la comunidad.</p>
+        <p class="sangrado">Territorio, población, demanda y recursos.</p>
+        <p class="sangrado">Red social, grupos, colectivos y barrio.</p>
+        <p class="parrafo_2">Desarrollo comunitario:</p>
+        <p class="sangrado_2">Concepciones del desarrollo.</p>
+        <p class="sangrado">Antecedentes históricos.</p>
+        <p class="sangrado">Contextos, ámbitos y sectores de intervención.</p>
+        <p class="sangrado">Ámbito rural y desarrollo comunitario.</p>
+        <p class="parrafo_2">Agentes del proceso comunitario:</p>
+        <p class="sangrado_2">Administración e instituciones.</p>
+        <p class="sangrado">Población y sus organizaciones.</p>
+        <p class="sangrado">Recursos técnicos y profesionales.</p>
+        <p class="parrafo_2">El equipo comunitario.</p>
+        <p class="parrafo">El dinamizador comunitario. Papel y funciones. Protocolos de presentación.</p>
+        <p class="parrafo">Creación y mantenimiento de relaciones con los agentes comunitarios. Estrategias.</p>
+        <p class="parrafo">Elaboración de bases de datos en el ámbito comunitario:</p>
+        <p class="sangrado_2">Selección, clasificación y archivo de la información. Principios básicos.</p>
+        <p class="sangrado">Criterios para su realización: fiabilidad, fácil actualización y aprovechamiento autónomo por parte de los miembros de la comunidad. Accesibilidad.</p>
+        <p class="sangrado">Mantenimiento y actualización de la información.</p>
+        <p class="parrafo_2">Análisis de programas y experiencias concretas de desarrollo comunitario.</p>
+        <p class="parrafo">Análisis participativo de la realidad:</p>
+        <p class="sangrado_2">Instrumentos para identificar las aspiraciones e intereses de las personas, colectivos, grupos e instituciones.</p>
+        <p class="sangrado">Técnicas e instrumentos de recogida de datos en el ámbito comunitario.</p>
+        <p class="parrafo_2">La planificación participativa:</p>
+        <p class="parrafo_2">La planificación participativa orientada a procesos y resultados: enfoque del marco lógico.</p>
+        <p class="parrafo_2">Valoración de la participación como eje del desarrollo comunitario.</p>
+        <p class="parrafo_2">b) Realización de actividades para promover la participación ciudadana en la construcción de procesos comunitarios:</p>
+        <p class="parrafo_2">Participación social y ciudadana:</p>
+        <p class="sangrado_2">Origen.</p>
+        <p class="sangrado">Historia.</p>
+        <p class="sangrado">Situación actual.</p>
+        <p class="parrafo_2">Voluntariado social:</p>
+        <p class="sangrado_2">Evolución histórica.</p>
+        <p class="sangrado">Marco legal del voluntariado a nivel internacional, estatal y autonómico.</p>
+        <p class="sangrado">Voluntariado y cooperación.</p>
+        <p class="sangrado">El papel del voluntariado en la actualidad.</p>
+        <p class="parrafo_2">Marco legal de la participación ciudadana:</p>
+        <p class="sangrado_2">Reglamentos de participación ciudadana.</p>
+        <p class="parrafo_2">Análisis de la participación comunitaria:</p>
+        <p class="sangrado_2">Técnicas e instrumentos.</p>
+        <p class="sangrado">Criterios e indicadores.</p>
+        <p class="parrafo_2">Análisis de los factores influyentes en el proceso de participación social:</p>
+        <p class="sangrado_2">Actitudes y motivación para la participación social.</p>
+        <p class="parrafo_2">Estrategias de participación. Sensibilización y motivación. Preparación y capacitación de la comunidad.</p>
+        <p class="parrafo">Apoyo social para la intervención comunitaria:</p>
+        <p class="sangrado_2">Redes sociales. Tipos y conformación de redes sociales.</p>
+        <p class="sangrado">Grupos de autoayuda.</p>
+        <p class="sangrado">El papel del profesional.</p>
+        <p class="parrafo_2">Los espacios como recurso metodológico.</p>
+        <p class="parrafo">Espacios de encuentro. Gestión participativa:</p>
+        <p class="sangrado_2">Protocolos de uso y funcionamiento.</p>
+        <p class="parrafo_2">Importancia de los espacios de encuentro como recurso para la participación.</p>
+        <p class="parrafo_2">c) Aplicación de recursos y estrategias para promover la comunicación y el intercambio de información entre los agentes comunitarios:</p>
+        <p class="parrafo_2">Técnicas comunicativas aplicadas a la participación social.</p>
+        <p class="parrafo">Factores que intervienen en la comunicación en el marco de la dinamización comunitaria.</p>
+        <p class="parrafo">Aplicación de métodos y técnicas para la detección de necesidades informativas en la comunidad.</p>
+        <p class="parrafo">Identificación de medios de comunicación en el entorno comunitario:</p>
+        <p class="sangrado_2">Medios formales e informales.</p>
+        <p class="sangrado">Investigación de recursos.</p>
+        <p class="parrafo_2">Realización de campañas informativas y formativas en el desarrollo comunitario.</p>
+        <p class="parrafo">Gestión de la información en el ámbito comunitario:</p>
+        <p class="sangrado_2">Cauces y fuentes de información.</p>
+        <p class="sangrado">Bases de datos.</p>
+        <p class="sangrado">Actualización de la información. Importancia.</p>
+        <p class="sangrado">Protocolos de intercambios de información. Criterios de elaboración: eficiencia en la recepción, adaptación a las características de los receptores, cauces, soportes, tiempos, períodos y rentabilización de los instrumentos.</p>
+        <p class="sangrado">Impacto de la información. Indicadores.</p>
+        <p class="parrafo_2">d) Realización de actuaciones de apoyo y soporte técnico al tejido asociativo:</p>
+        <p class="parrafo_2">Organizaciones no gubernamentales (ONG), fundaciones y asociaciones de carácter social:</p>
+        <p class="sangrado_2">Marco histórico.</p>
+        <p class="parrafo_2">Marco legal:</p>
+        <p class="sangrado_2">Ley de asociaciones.</p>
+        <p class="sangrado">Ley de fundaciones.</p>
+        <p class="parrafo_2">Proceso para la creación de una asociación/fundación. Características de cada fase.</p>
+        <p class="parrafo">Análisis de la estructura organizativa y funcional de las asociaciones y entidades sociales:</p>
+        <p class="sangrado_2">Organización del trabajo.</p>
+        <p class="sangrado">Comunicación.</p>
+        <p class="sangrado">Formación interna.</p>
+        <p class="sangrado">Gestión del personal.</p>
+        <p class="sangrado">Perfiles y funciones.</p>
+        <p class="parrafo_2">Organización administrativa: archivos y procedimientos.</p>
+        <p class="parrafo">Los recursos humanos en asociaciones, fundaciones y ONG.</p>
+        <p class="parrafo">Papel y funciones del profesional en el apoyo y soporte técnico al tejido asociativo.</p>
+        <p class="parrafo">La Administración pública en el apoyo asociativo.</p>
+        <p class="parrafo">Selección de recursos de apoyo al tejido asociativo:</p>
+        <p class="sangrado_2">Elaboración de bases de datos. Criterios para su elaboración.</p>
+        <p class="sangrado">Elaboración de guías. Criterios para su elaboración.</p>
+        <p class="parrafo_2">Obtención de recursos.</p>
+        <p class="parrafo">Tipos de financiación: subvenciones, convenios, contratos y prestación de servicios.</p>
+        <p class="parrafo_2">e) Desarrollo de procesos de mediación comunitaria:</p>
+        <p class="parrafo_2">Gestión de conflictos en el ámbito comunitario:</p>
+        <p class="sangrado_2">Características.</p>
+        <p class="sangrado">Definición y tipos de conflicto habituales.</p>
+        <p class="sangrado">Componentes del conflicto en el ámbito comunitario.</p>
+        <p class="sangrado">Ciclos del conflicto.</p>
+        <p class="parrafo_2">La mediación comunitaria:</p>
+        <p class="sangrado_2">Tipos, características y protagonistas en la gestión de conflictos en el ámbito comunitario.</p>
+        <p class="sangrado">El proceso de mediación en la dinamización comunitaria.</p>
+        <p class="sangrado">Principios de la mediación comunitaria.</p>
+        <p class="sangrado">Ámbitos de aplicación.</p>
+        <p class="sangrado">Beneficiarios de la mediación comunitaria.</p>
+        <p class="sangrado">Ventajas y desventajas de la mediación comunitaria.</p>
+        <p class="parrafo_2">Realización de procesos de mediación comunitaria:</p>
+        <p class="sangrado_2">Identificación de las etapas. Características de cada fase.</p>
+        <p class="sangrado">Aplicación de técnicas de gestión de conflictos en la comunidad.</p>
+        <p class="sangrado">Los acuerdos en la mediación comunitaria. Características y condiciones.</p>
+        <p class="sangrado">El papel de los implicados en la mediación comunitaria.</p>
+        <p class="sangrado">El profesional en el proceso de mediación. Funciones y habilidades.</p>
+        <p class="parrafo_2">Evaluación y seguimiento de los procesos de mediación:</p>
+        <p class="sangrado_2">Coordinación con evaluadores externos en la mediación comunitaria.</p>
+        <p class="parrafo_2">Cumplimentación de la documentación asociada al proceso de mediación.</p>
+        <p class="parrafo_2">f) Realización de actividades de evaluación de los proyectos comunitarios:</p>
+        <p class="parrafo_2">La evaluación en el ámbito comunitario: características y proceso.</p>
+        <p class="parrafo">Evaluación participativa:</p>
+        <p class="sangrado_2">Técnicas e instrumentos.</p>
+        <p class="sangrado">Adecuación de las técnicas e instrumentos a los diferentes agentes.</p>
+        <p class="parrafo_2">Evaluación de los procesos de participación. Instrumentos, criterios e indicadores.</p>
+        <p class="parrafo">Evaluación de las relaciones y nivel de coordinación entre los diferentes agentes. Instrumentos, criterios e indicadores.</p>
+        <p class="parrafo">Evaluación de las estrategias e instrumentos de comunicación. Instrumentos, criterios e indicadores. Indicadores de difusión e impacto de la información.</p>
+        <p class="parrafo">Coordinación con evaluadores externos.</p>
+        <p class="parrafo">Elaboración de informes y memorias en el ámbito comunitario:</p>
+        <p class="sangrado_2">Adecuación a los diferentes agentes comunitarios.</p>
+        <p class="parrafo_2">Presentación y difusión de resultados.</p>
+        <p class="parrafo">La gestión de la calidad en el ámbito comunitario.</p>
+        <h5 class="articulo">9. Módulo Profesional: Información juvenil.</h5>
+        <p class="parrafo">Código: 1129</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización del contexto de los servicios de información juvenil:</p>
+        <p class="parrafo_2">Análisis de los procesos de información, orientación y asesoramiento juvenil:</p>
+        <p class="sangrado_2">Procesos de información, orientación y asesoramiento en el ámbito de la juventud. Historia de la información juvenil.</p>
+        <p class="sangrado">Fundamentos y principios de la información juvenil.</p>
+        <p class="sangrado">La perspectiva de género en el análisis de los procesos de información, orientación y asesoramiento juvenil.</p>
+        <p class="parrafo_2">Organización de los servicios de información juvenil (SIJ):</p>
+        <p class="sangrado_2">La información juvenil en las políticas de juventud.</p>
+        <p class="sangrado">Marco legislativo y normativo de la información juvenil. Procedimiento administrativo. Protección de datos.</p>
+        <p class="sangrado">Tipología de los servicios de información juvenil.</p>
+        <p class="sangrado">Redes de información juvenil.</p>
+        <p class="sangrado">Sistemas de calidad en los servicios de información juvenil.</p>
+        <p class="parrafo_2">Gestión de los servicios de información juvenil (SIJ):</p>
+        <p class="sangrado_2">Recursos materiales en los servicios de información juvenil: elementos físicos. Organización de espacios informativos.</p>
+        <p class="sangrado">Recursos económicos: el presupuesto.</p>
+        <p class="sangrado">Subvenciones.</p>
+        <p class="sangrado">Recursos humanos en los servicios de información juvenil: perspectiva profesional. Coordinación entre profesionales.</p>
+        <p class="sangrado">Sinergias en la información juvenil: transversalidad, cooperación y trabajo en red. Recursos relacionales de la información juvenil.</p>
+        <p class="parrafo_2">b) Planificación de la intervención en información juvenil:</p>
+        <p class="parrafo_2">El perfil biopsicosocial de la realidad juvenil:</p>
+        <p class="sangrado_2">Características diferenciales de los entornos geográficos y socioculturales de intervención.</p>
+        <p class="sangrado">Técnicas de investigación social en el ámbito de la juventud.</p>
+        <p class="sangrado">Observatorios de juventud.</p>
+        <p class="sangrado">Fuentes de información y documentación sobre jóvenes. Observatorios de juventud, estudios sociológicos, bibliotecas especializadas, censos y publicaciones, entre otros.</p>
+        <p class="parrafo_2">La intervención en el trabajo con jóvenes. Información, equipamientos y actividades:</p>
+        <p class="sangrado_2">La planificación de la información juvenil: plan, programa y proyecto.</p>
+        <p class="parrafo">Elaboración y difusión de la información para jóvenes:</p>
+        <p class="sangrado_2">Diseño y organización de campañas informativas para la juventud.</p>
+        <p class="sangrado">Metodología de elaboración de la información para jóvenes: lenguajes expresivos. Ficha informativa.</p>
+        <p class="sangrado">Selección y tratamiento de la información y documentación en los espacios físicos y virtuales. Técnicas de información y documentación juvenil.</p>
+        <p class="sangrado">Difusión de información juvenil: soportes, publicaciones físicas y virtuales en la información para jóvenes.</p>
+        <p class="sangrado">Dinamización y marketing de la información para jóvenes.</p>
+        <p class="sangrado">Innovación en los proyectos de información e intervención socioeducativa con jóvenes: técnicas de creatividad y técnicas de motivación.</p>
+        <p class="sangrado">La difusión y la transferencia de buenas prácticas.</p>
+        <p class="parrafo_2">c) Selección de recursos de información para jóvenes:</p>
+        <p class="parrafo_2">Análisis de los recursos existentes para jóvenes:</p>
+        <p class="sangrado_2">Guías de información juvenil.</p>
+        <p class="sangrado">Recursos y servicios de vivienda: viviendas para jóvenes, ayudas a la vivienda para jóvenes, bolsas de alojamiento y alojamiento para universitarios.</p>
+        <p class="sangrado">Recursos de trabajo y servicios de empleo: portales de empleo, convocatorias y ofertas de empleo, información sobre el empleo público, redes de empleo, bolsas de trabajo, guías interactivas sociolaborales, Red Territorial de Oficinas de Emancipación Joven y Oficina Transfronteriza de Emancipación Joven.</p>
+        <p class="sangrado">Recursos de formación: escuelas de formación, tecnologías de la información y la comunicación, búsqueda activa de empleo, búsqueda a través de Internet, ayudas y subvenciones.</p>
+        <p class="sangrado">Recursos para el ocio y tiempo libre: red española de albergues juveniles, federación internacional de albergues juveniles, servicio de voluntariado (nacional y europeo) y club de idiomas.</p>
+        <p class="sangrado">Recursos para la movilidad: guías turísticas para jóvenes viajeros, alojamientos juveniles, residencias, albergues, campamentos y otras instalaciones. Organismos internacionales.</p>
+        <p class="parrafo_2">d) Realización de acciones de información y asesoramiento a los jóvenes:</p>
+        <p class="parrafo_2">Selección de programas para jóvenes:</p>
+        <p class="sangrado_2">Programas de información y asesoramiento: asesoría jurídica para jóvenes, asesoría psicosocial y asesoría académico-laboral. Eurodesk.</p>
+        <p class="sangrado">Programas de emancipación: emancipación, rentas de emancipación, emplea-joven y vivienda-joven.</p>
+        <p class="sangrado">Programas de proyectos europeos e intercambios juveniles.</p>
+        <p class="sangrado">Proyectos de intercambios de jóvenes (Europa, América Latina y otros): Planes de intercambios juveniles. Organismos internacionales.</p>
+        <p class="sangrado">Programas de participación juvenil y voluntariado: asociacionismo juvenil (constitución y tipos), subvenciones, planes de voluntarios para la cooperación, grupos ecologistas y voluntariado ambiental.</p>
+        <p class="sangrado">Programas de formación para jóvenes: encuentros tecnológicos, organización y gestión de cursos, encuentros, foros y jornadas, entre otros. Cursos de idiomas para jóvenes en el extranjero.</p>
+        <p class="sangrado">Otros programas.</p>
+        <p class="parrafo_2">Realización de acciones de información y asesoramiento sobre programas para jóvenes.</p>
+        <p class="parrafo">Aplicación de estrategias de asesoramiento. Pautas de actuación.</p>
+        <p class="parrafo_2">e) Desarrollo del seguimiento del proceso:</p>
+        <p class="parrafo_2">La evaluación en el proceso de información juvenil.</p>
+        <p class="parrafo">Metodología y herramientas de evaluación participativa.</p>
+        <p class="parrafo">Protocolos y registros de evaluación de actividades formativas de información juvenil.</p>
+        <p class="parrafo">Análisis de datos de las evaluaciones: contenidos y personal formador.</p>
+        <p class="parrafo">Elaboración de informes y memorias de las actividades formativas de información juvenil.</p>
+        <p class="parrafo">Valoración de la evaluación como elemento de calidad en futuras acciones formativas.</p>
+        <p class="parrafo">Apreciación de la importancia de la coordinación y el trabajo en equipo en la evaluación de la intervención.</p>
+        <p class="parrafo">La evaluación de la gestión de calidad en los servicios de información juvenil.</p>
+        <h5 class="articulo">10. Módulo Profesional: Intervención socioeducativa con jóvenes.</h5>
+        <p class="parrafo">Código: 1130</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Caracterización del contexto de la intervención socioeducativa con jóvenes:</p>
+        <p class="parrafo_2">La intervención socioeducativa con jóvenes en el ámbito de la educación no formal. Características.</p>
+        <p class="parrafo">Marco legislativo y competencial de la intervención socioeducativa con jóvenes en el ámbito de la educación no formal.</p>
+        <p class="parrafo">Análisis de las políticas juveniles en el ámbito estatal y autonómico:</p>
+        <p class="sangrado_2">Planes de juventud.</p>
+        <p class="parrafo_2">La educación no formal en las políticas de juventud. Objetivos educativos. Características y funciones. Importancia de la educación no formal en las políticas de juventud.</p>
+        <p class="parrafo">Valoración de la importancia de la intervención socioeducativa en los procesos de toma de decisiones por parte de la población joven.</p>
+        <p class="parrafo">Reconocimiento de la educación no formal. Procedimientos.</p>
+        <p class="parrafo_2">b) Diseño de acciones formativas dirigidas a la juventud:</p>
+        <p class="parrafo_2">Análisis de necesidades y demandas formativas de la población joven:</p>
+        <p class="sangrado_2">Métodos de detección de necesidades formativas.</p>
+        <p class="sangrado">Estrategias, técnicas, instrumentos y recursos.</p>
+        <p class="parrafo_2">Análisis del proceso de enseñanza-aprendizaje en la educación no formal. Características específicas. Dinámicas y metodologías de aprendizaje.</p>
+        <p class="parrafo">Diseño de proyectos formativos. Actividades formativas.</p>
+        <p class="parrafo">Análisis de métodos de educación activa. Participación como sistema de aprendizaje:</p>
+        <p class="sangrado_2">Valoración de la importancia de la educación no formal en el desarrollo de las actitudes de participación.</p>
+        <p class="parrafo_2">Tipos de acciones formativas:</p>
+        <p class="sangrado_2">Estrategias para la toma de decisiones. Orientación y asesoramiento.</p>
+        <p class="sangrado">Sensibilización.</p>
+        <p class="sangrado">Motivación a la participación.</p>
+        <p class="parrafo_2">Criterios de accesibilidad y diseño para todos en el diseño de las acciones formativas.</p>
+        <p class="parrafo">La perspectiva de género en los proyectos destinados a los jóvenes.</p>
+        <p class="parrafo">Valoración de la importancia de la educación no formal para el desarrollo integral de las personas jóvenes.</p>
+        <p class="parrafo_2">c) Organización de acciones formativas:</p>
+        <p class="parrafo_2">Análisis del perfil de los agentes formativos en la educación no formal. Papel y funciones. El educador de calle.</p>
+        <p class="parrafo">El trabajo en equipo con formadores:</p>
+        <p class="sangrado_2">Coordinación, metodologías y gestión.</p>
+        <p class="sangrado">Coordinación y cooperación interprofesional en el diseño y desarrollo de acciones formativas.</p>
+        <p class="sangrado">Posibilidades de las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo_2">Trabajo en red y redes de intervención socioeducativa:</p>
+        <p class="sangrado_2">Redes europeas, estatales y autonómicas.</p>
+        <p class="sangrado">Análisis de los procesos de creación, mantenimiento y uso de redes.</p>
+        <p class="sangrado">Centros coordinadores de redes de información en la formación para jóvenes. Funciones.</p>
+        <p class="sangrado">Estrategias para el trabajo en red.</p>
+        <p class="sangrado">Identificación de objetivos, necesidades y demandas de formación comunes.</p>
+        <p class="parrafo_2">Espacios de encuentro destinados a la población joven:</p>
+        <p class="sangrado_2">El servicio de información juvenil como espacio educativo.</p>
+        <p class="sangrado">Los espacios destinados a la creatividad.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo_2">Difusión de las ofertas formativas a través de las tecnologías de la información y la comunicación.</p>
+        <p class="parrafo">Valoración de la importancia de las tecnologías de la información y la comunicación en los procesos de intervención con jóvenes.</p>
+        <p class="parrafo_2">d) Desarrollo de acciones formativas en educación no formal:</p>
+        <p class="parrafo_2">Ámbitos de intervención socioeducativa:</p>
+        <p class="sangrado_2">Alfabetización informacional (ALFIN).</p>
+        <p class="sangrado">Desarrollo de habilidades sociales.</p>
+        <p class="sangrado">Educación en valores. Educación intercultural.</p>
+        <p class="sangrado">Promoción de hábitos saludables, de sostenibilidad y ciudadanía. Prevención de conductas de riesgo.</p>
+        <p class="sangrado">Prevención de la violencia de género.</p>
+        <p class="sangrado">Bases de la formación en procesos de emancipación.</p>
+        <p class="sangrado">Otros.</p>
+        <p class="parrafo_2">Realización de acciones formativas:</p>
+        <p class="sangrado_2">Fuentes documentales y de recursos.</p>
+        <p class="sangrado">Selección y elaboración de materiales.</p>
+        <p class="sangrado">Organización de infraestructuras y materiales.</p>
+        <p class="sangrado">Estrategias y pautas de actuación en el trabajo con jóvenes.</p>
+        <p class="parrafo_2">Valoración de la importancia de establecer un clima adecuado en el desarrollo de las acciones formativas.</p>
+        <p class="parrafo_2">e) Realización de actividades de evaluación de intervenciones socioeducativas con jóvenes:</p>
+        <p class="sangrado_2">Evaluación participativa en la educación no formal:</p>
+        <p class="sangrado">Estrategias, técnicas e instrumentos.</p>
+        <p class="parrafo_2">Estrategias de evaluación y reconocimiento del aprendizaje no formal.</p>
+        <p class="parrafo">Elaboración de protocolos y registros de evaluación de actividades formativas.</p>
+        <p class="parrafo">Estrategias y técnicas de análisis de datos de las evaluaciones.</p>
+        <p class="parrafo">Elaboración de informes y memorias de las actividades formativas.</p>
+        <p class="parrafo">La evaluación como elemento de calidad en la intervención socioeducativa con jóvenes:</p>
+        <p class="sangrado_2">Indicadores y criterios de calidad.</p>
+        <p class="parrafo_2">Valoración de la importancia de la participación de las personas destinatarias en el proceso de evaluación.</p>
+        <h5 class="articulo">11. Módulo Profesional: Contexto de la animación sociocultural.</h5>
+        <p class="parrafo">Código: 1131</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Contextualización de la animación sociocultural:</p>
+        <p class="parrafo_2">Características de la sociedad actual:</p>
+        <p class="sangrado_2">Sociedad del consumo y ocio.</p>
+        <p class="sangrado">Sociedad del bienestar.</p>
+        <p class="parrafo_2">Análisis de modelos de intervención sociocultural en la sociedad actual.</p>
+        <p class="parrafo">Educación no formal:</p>
+        <p class="sangrado_2">Características de la educación no formal.</p>
+        <p class="sangrado">Áreas de actuación de la educación no formal.</p>
+        <p class="sangrado">Medios de educación no formal.</p>
+        <p class="parrafo_2">Animación sociocultural y educación no formal.</p>
+        <p class="parrafo">Importancia de la configuración de la sociedad actual en el desarrollo de la animación sociocultural.</p>
+        <p class="parrafo_2">b) Caracterización de los procesos de animación sociocultural:</p>
+        <p class="parrafo_2">Pedagogía social y animación sociocultural.</p>
+        <p class="parrafo">La animación sociocultural.</p>
+        <p class="parrafo">Análisis de aspectos históricos y evolutivos de la animación:</p>
+        <p class="sangrado_2">Concepto y definición de animación sociocultural.</p>
+        <p class="sangrado">Evolución histórica del concepto de animación sociocultural.</p>
+        <p class="parrafo_2">Principios de la animación sociocultural.</p>
+        <p class="parrafo">Importancia de la animación sociocultural como promotora del desarrollo de la comunidad.</p>
+        <p class="parrafo_2">c) Determinación de las características de los colectivos de intervención:</p>
+        <p class="parrafo_2">Psicología evolutiva. Desarrollo evolutivo de las personas.</p>
+        <p class="parrafo">Características psicológicas y sociales de los destinatarios de la intervención sociocultural:</p>
+        <p class="sangrado_2">Infancia.</p>
+        <p class="sangrado">Juventud.</p>
+        <p class="sangrado">Adultos.</p>
+        <p class="sangrado">Tercera edad.</p>
+        <p class="sangrado">Personas con discapacidad.</p>
+        <p class="parrafo_2">Necesidades de los diferentes colectivos en intervención sociocultural:</p>
+        <p class="sangrado_2">Infancia y juventud.</p>
+        <p class="sangrado">Personas en situación de dependencia.</p>
+        <p class="sangrado">Personas en situación de exclusión social.</p>
+        <p class="parrafo_2">Organización de los diferentes espacios según las necesidades de los colectivos de intervención.</p>
+        <p class="parrafo">Prevención y seguridad en la intervención sociocultural.</p>
+        <p class="parrafo">Valoración del respeto y la tolerancia a las necesidades de los colectivos.</p>
+        <p class="parrafo_2">d) Caracterización de los ámbitos de animación sociocultural:</p>
+        <p class="parrafo_2">Ámbitos de intervención sociocultural:</p>
+        <p class="sangrado_2">Desarrollo comunitario.</p>
+        <p class="sangrado">Animación cultural.</p>
+        <p class="sangrado">Animación de ocio y tiempo libre.</p>
+        <p class="parrafo_2">Análisis de los diferentes ámbitos de intervención y las necesidades de los usuarios.</p>
+        <p class="parrafo">Animación sociocultural y tercera edad:</p>
+        <p class="sangrado_2">Recursos y equipamientos de animación para la tercera edad.</p>
+        <p class="parrafo_2">Animación sociocultural y personas con discapacidad:</p>
+        <p class="sangrado_2">Recursos y equipamientos de animación para las personas con discapacidad.</p>
+        <p class="parrafo_2">Funciones del animador sociocultural:</p>
+        <p class="sangrado_2">El animador sociocultural y las personas de la tercera edad.</p>
+        <p class="sangrado">El animador sociocultural y las personas con discapacidad.</p>
+        <p class="parrafo_2">Las nuevas tecnologías como fuente de información.</p>
+        <p class="parrafo">Importancia del respeto y la tolerancia en la intervención sociocultural.</p>
+        <p class="parrafo_2">e) Caracterización de servicios y programas de intervención sociocultural:</p>
+        <p class="parrafo_2">Marco legislativo de la animación sociocultural:</p>
+        <p class="sangrado_2">Estatal.</p>
+        <p class="sangrado">Autonómico.</p>
+        <p class="parrafo_2">Análisis de los servicios de intervención sociocultural.</p>
+        <p class="parrafo">Programas de animación sociocultural:</p>
+        <p class="sangrado_2">Infancia y juventud.</p>
+        <p class="sangrado">Personas de la tercera edad.</p>
+        <p class="sangrado">Personas con discapacidad.</p>
+        <p class="sangrado">Otros colectivos.</p>
+        <p class="parrafo_2">Servicios de animación sociocultural y nuevas tecnologías.</p>
+        <p class="parrafo">Accesibilidad en los servicios de intervención sociocultural:</p>
+        <p class="sangrado_2">Adecuación de los espacios a las personas en situación de dependencia.</p>
+        <h5 class="articulo">12. Módulo Profesional: Proyecto de animación sociocultural y turística.</h5>
+        <p class="parrafo">Código: 1132</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de necesidades del sector productivo y de la organización de la empresa:</p>
+        <p class="parrafo_2">Identificación de las funciones de los puestos de trabajo.</p>
+        <p class="parrafo">Estructura y organización empresarial del sector.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Tendencias del sector: productivas, económicas, organizativas, de empleo y otras.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Convenio colectivo aplicable al ámbito profesional.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">Sistemas de calidad y seguridad aplicables en el sector.</p>
+        <p class="parrafo_2">b) Diseño de proyectos relacionados con el sector:</p>
+        <p class="parrafo_2">Análisis de la realidad local, de la oferta empresarial del sector en la zona y del contexto en el que se va a desarrollar el módulo profesional de Formación en centros de trabajo.</p>
+        <p class="parrafo">Recopilación de información.</p>
+        <p class="parrafo">Estructura general de un proyecto.</p>
+        <p class="parrafo">Elaboración de un guion de trabajo.</p>
+        <p class="parrafo">Planificación de la ejecución del proyecto: objetivos, contenidos, recursos, metodología, actividades, temporalización y evaluación.</p>
+        <p class="parrafo">Viabilidad y oportunidad del proyecto.</p>
+        <p class="parrafo">Revisión de la normativa aplicable.</p>
+        <p class="parrafo_2">c) Planificación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Secuenciación de actividades.</p>
+        <p class="parrafo">Elaboración de instrucciones de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de prevención de riesgos.</p>
+        <p class="parrafo">Documentación necesaria para la planificación de la ejecución del proyecto.</p>
+        <p class="parrafo">Cumplimiento de normas de seguridad y ambientales.</p>
+        <p class="parrafo">Indicadores de garantía de la calidad del proyecto.</p>
+        <p class="parrafo_2">d) Definición de procedimientos de control y evaluación de la ejecución del proyecto:</p>
+        <p class="parrafo_2">Propuesta de soluciones a los objetivos planteados en el proyecto y justificación de las seleccionadas.</p>
+        <p class="parrafo">Definición del procedimiento de evaluación del proyecto.</p>
+        <p class="parrafo">Determinación de las variables susceptibles de evaluación.</p>
+        <p class="parrafo">Documentación necesaria para la evaluación del proyecto.</p>
+        <p class="parrafo">Control de calidad de proceso y producto final.</p>
+        <p class="parrafo">Registro de resultados.</p>
+        <h5 class="articulo">13. Módulo Profesional: Formación y orientación laboral.</h5>
+        <p class="parrafo">Código: 1133</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Búsqueda activa de empleo:</p>
+        <p class="parrafo_2">Valoración de la importancia de la formación permanente para la trayectoria laboral y profesional del técnico superior en Animación Sociocultural y Turística.</p>
+        <p class="parrafo">Análisis de los intereses, aptitudes y motivaciones personales para la carrera profesional.</p>
+        <p class="parrafo">Identificación de itinerarios formativos relacionados con el técnico superior en Animación Sociocultural y Turística.</p>
+        <p class="parrafo">Responsabilización del propio aprendizaje. Conocimiento de los requerimientos y de los frutos previstos.</p>
+        <p class="parrafo">Definición y análisis del sector profesional del título de Técnico Superior en Animación Sociocultural y Turística.</p>
+        <p class="parrafo">Planificación de la propia carrera:</p>
+        <p class="sangrado_2">Establecimiento de objetivos laborales, a medio y largo plazo, compatibles con necesidades y preferencias.</p>
+        <p class="sangrado">Objetivos realistas y coherentes con la formación actual y la proyectada.</p>
+        <p class="parrafo_2">Proceso de búsqueda de empleo en pequeñas, medianas y grandes empresas del sector.</p>
+        <p class="parrafo">Oportunidades de aprendizaje y empleo en Europa. Europass, Ploteus.</p>
+        <p class="parrafo">Técnicas e instrumentos de búsqueda de empleo.</p>
+        <p class="parrafo">Valoración del autoempleo como alternativa para la inserción profesional.</p>
+        <p class="parrafo">El proceso de toma de decisiones.</p>
+        <p class="parrafo">Establecimiento de una lista de comprobación personal de coherencia entre plan de carrera, formación y aspiraciones.</p>
+        <p class="parrafo_2">b) Gestión del conflicto y equipos de trabajo:</p>
+        <p class="parrafo_2">Valoración de las ventajas e inconvenientes del trabajo de equipo para la eficacia de la organización.</p>
+        <p class="parrafo">Clases de equipos en el sector de la animación sociocultural o turística según las funciones que desempeñan.</p>
+        <p class="parrafo">Análisis de la formación de los equipos de trabajo.</p>
+        <p class="parrafo">Características de un equipo de trabajo eficaz.</p>
+        <p class="parrafo">La participación en el equipo de trabajo. Análisis de los posibles roles de sus integrantes.</p>
+        <p class="parrafo">Definición de conflicto: características, fuentes y etapas del conflicto.</p>
+        <p class="parrafo">Métodos para la resolución o supresión del conflicto: mediación, conciliación y arbitraje.</p>
+        <p class="parrafo_2">c) Contrato de trabajo:</p>
+        <p class="parrafo_2">El derecho del trabajo.</p>
+        <p class="parrafo">Intervención de los poderes públicos en las relaciones laborales.</p>
+        <p class="parrafo">Análisis de la relación laboral individual.</p>
+        <p class="parrafo">Determinación de las relaciones laborales excluidas y relaciones laborales especiales.</p>
+        <p class="parrafo">Modalidades de contrato de trabajo y medidas de fomento de la contratación.</p>
+        <p class="parrafo">Derechos y deberes derivados de la relación laboral.</p>
+        <p class="parrafo">Condiciones de trabajo. Salario, tiempo de trabajo y descanso laboral.</p>
+        <p class="parrafo">Modificación, suspensión y extinción del contrato de trabajo.</p>
+        <p class="parrafo">Representación de los trabajadores.</p>
+        <p class="parrafo">Negociación colectiva como medio para la conciliación de los intereses de trabajadores y empresarios.</p>
+        <p class="parrafo">Análisis de un convenio colectivo aplicable al ámbito profesional del técnico superior en Animación Sociocultural y Turística.</p>
+        <p class="parrafo">Conflictos colectivos de trabajo.</p>
+        <p class="parrafo">Nuevos entornos de organización del trabajo: subcontratación y teletrabajo, entre otros.</p>
+        <p class="parrafo">Beneficios para los trabajadores en las nuevas organizaciones: flexibilidad y beneficios sociales, entre otros.</p>
+        <p class="parrafo_2">d) Seguridad Social, empleo y desempleo:</p>
+        <p class="parrafo_2">El sistema de la Seguridad Social como principio básico de solidaridad social.</p>
+        <p class="parrafo">Estructura del sistema de la Seguridad Social.</p>
+        <p class="parrafo">Determinación de las principales obligaciones de empresarios y trabajadores en materia de Seguridad Social: afiliación, altas, bajas y cotización.</p>
+        <p class="parrafo">La acción protectora de la Seguridad Social.</p>
+        <p class="parrafo">Clases, requisitos y cuantía de las prestaciones.</p>
+        <p class="parrafo">Concepto y situaciones protegibles por desempleo.</p>
+        <p class="parrafo">Sistemas de asesoramiento de los trabajadores respecto a sus derechos y deberes.</p>
+        <p class="parrafo_2">e) Evaluación de riesgos profesionales:</p>
+        <p class="parrafo_2">Importancia de la cultura preventiva en todas las fases de la actividad profesional.</p>
+        <p class="parrafo">Valoración de la relación entre trabajo y salud.</p>
+        <p class="parrafo">Análisis y determinación de las condiciones de trabajo.</p>
+        <p class="parrafo">El concepto de riesgo profesional. Análisis de factores de riesgo.</p>
+        <p class="parrafo">La evaluación de riesgos en la empresa como elemento básico de la actividad preventiva.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones de seguridad.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ambientales.</p>
+        <p class="parrafo">Análisis de riesgos ligados a las condiciones ergonómicas y psicosociales.</p>
+        <p class="parrafo">Riesgos específicos en el sector de la animación sociocultural o turística.</p>
+        <p class="parrafo">Determinación de los posibles daños a la salud del trabajador que pueden derivarse de las situaciones de riesgo detectadas.</p>
+        <p class="parrafo_2">f) Planificación de la prevención de riesgos en la empresa:</p>
+        <p class="parrafo_2">Derechos y deberes en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Responsabilidades en materia de prevención de riesgos laborales.</p>
+        <p class="parrafo">Gestión de la prevención en la empresa.</p>
+        <p class="parrafo">Representación de los trabajadores en materia preventiva.</p>
+        <p class="parrafo">Organismos públicos relacionados con la prevención de riesgos laborales.</p>
+        <p class="parrafo">Planificación de la prevención en la empresa.</p>
+        <p class="parrafo">Planes de emergencia y de evacuación en entornos de trabajo.</p>
+        <p class="parrafo">Elaboración de un plan de emergencia en una pequeña o mediana empresa del sector.</p>
+        <p class="parrafo_2">g) Aplicación de medidas de prevención y protección en la empresa:</p>
+        <p class="parrafo_2">Determinación de las medidas de prevención y protección individual y colectiva.</p>
+        <p class="parrafo">Protocolo de actuación ante una situación de emergencia.</p>
+        <p class="parrafo">Formación a los trabajadores en materia de planes de emergencia.</p>
+        <p class="parrafo">Vigilancia de la salud de los trabajadores.</p>
+        <h5 class="articulo">14. Módulo Profesional: Empresa e iniciativa emprendedora.</h5>
+        <p class="parrafo">Código: 1134</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Iniciativa emprendedora:</p>
+        <p class="parrafo_2">Innovación y desarrollo económico. Principales características de la innovación en la actividad de animación sociocultural o turística (materiales, tecnología y organización de la producción, entre otras).</p>
+        <p class="parrafo">La cultura emprendedora como necesidad social.</p>
+        <p class="parrafo">El carácter emprendedor.</p>
+        <p class="parrafo">Factores claves de los emprendedores: iniciativa, creatividad y formación.</p>
+        <p class="parrafo">La colaboración entre emprendedores.</p>
+        <p class="parrafo">La actuación de los emprendedores como empleados de una empresa relacionada con la animación sociocultural o turística.</p>
+        <p class="parrafo">La actuación de los emprendedores como empresarios en el sector de la animación sociocultural o turística.</p>
+        <p class="parrafo">El riesgo en la actividad emprendedora.</p>
+        <p class="parrafo">Concepto de empresario. Requisitos para el ejercicio de la actividad empresarial.</p>
+        <p class="parrafo">Objetivos personales versus objetivos empresariales.</p>
+        <p class="parrafo">Plan de empresa: la idea de negocio en el ámbito de la animación sociocultural o turística.</p>
+        <p class="parrafo">Buenas prácticas de cultura emprendedora en la actividad de la animación sociocultural o turística y en el ámbito local.</p>
+        <p class="parrafo_2">b) La empresa y su entorno:</p>
+        <p class="parrafo_2">Funciones básicas de la empresa.</p>
+        <p class="parrafo">La empresa como sistema.</p>
+        <p class="parrafo">El entorno general de la empresa.</p>
+        <p class="parrafo">Análisis del entorno general de una empresa relacionada con la animación sociocultural o turística.</p>
+        <p class="parrafo">El entorno específico de la empresa.</p>
+        <p class="parrafo">Análisis del entorno específico de una empresa relacionada con la animación sociocultural o turística.</p>
+        <p class="parrafo">Relaciones de una empresa de animación sociocultural o turística con su entorno.</p>
+        <p class="parrafo">Relaciones de una empresa de animación sociocultural o turística con el conjunto de la sociedad.</p>
+        <p class="parrafo">La cultura de la empresa: imagen corporativa.</p>
+        <p class="parrafo">La responsabilidad social.</p>
+        <p class="parrafo">El balance social.</p>
+        <p class="parrafo">La ética empresarial.</p>
+        <p class="parrafo">Responsabilidad social y ética de las empresas del sector de la animación sociocultural o turística.</p>
+        <p class="parrafo_2">c) Creación y puesta en marcha de una empresa:</p>
+        <p class="parrafo_2">Concepto de empresa.</p>
+        <p class="parrafo">Tipos de empresa.</p>
+        <p class="parrafo">La responsabilidad de los propietarios de la empresa.</p>
+        <p class="parrafo">La fiscalidad en las empresas.</p>
+        <p class="parrafo">Elección de la forma jurídica. Dimensión y número de socios.</p>
+        <p class="parrafo">Trámites administrativos para la constitución de una empresa.</p>
+        <p class="parrafo">Viabilidad económica y viabilidad financiera de una empresa relacionada con la animación sociocultural o turística.</p>
+        <p class="parrafo">Análisis de las fuentes de financiación y elaboración del presupuesto de una empresa relacionada con la animación sociocultural o turística.</p>
+        <p class="parrafo">Ayudas, subvenciones e incentivos fiscales para las pymes relacionadas con la animación sociocultural o turística.</p>
+        <p class="parrafo">Plan de empresa: elección de la forma jurídica, estudio de viabilidad económica y financiera, trámites administrativos y gestión de ayudas y subvenciones.</p>
+        <p class="parrafo_2">d) Función administrativa:</p>
+        <p class="parrafo_2">Concepto de contabilidad y nociones básicas.</p>
+        <p class="parrafo">Operaciones contables: registro de la información económica de una empresa.</p>
+        <p class="parrafo">La contabilidad como imagen fiel de la situación económica.</p>
+        <p class="parrafo">Análisis de la información contable.</p>
+        <p class="parrafo">Obligaciones fiscales de las empresas.</p>
+        <p class="parrafo">Requisitos y plazos para la presentación de documentos oficiales.</p>
+        <p class="parrafo">Gestión administrativa de una empresa relacionada con la animación sociocultural o turística.</p>
+        <h5 class="articulo">15. Módulo Profesional: Formación en centros de trabajo.</h5>
+        <p class="parrafo">Código: 1135</p>
+        <p class="parrafo">Contenidos:</p>
+        <p class="parrafo_2">a) Identificación de la estructura y organización empresarial:</p>
+        <p class="parrafo_2">Estructura y organización empresarial del sector de la animación sociocultural o turística.</p>
+        <p class="parrafo">Actividad de la empresa y su ubicación en el sector de la animación sociocultural o turística.</p>
+        <p class="parrafo">Organigrama de la empresa. Relación funcional entre departamentos.</p>
+        <p class="parrafo">Organigrama logístico de la empresa. Proveedores, clientes y canales de comercialización.</p>
+        <p class="parrafo">Procedimientos de trabajo en el ámbito de la empresa. Sistemas y métodos de trabajo.</p>
+        <p class="parrafo">Recursos humanos en la empresa: requisitos de formación y de competencias profesionales, personales y sociales asociadas a los diferentes puestos de trabajo.</p>
+        <p class="parrafo">Sistema de calidad establecido en el centro de trabajo.</p>
+        <p class="parrafo">Sistema de seguridad establecido en el centro de trabajo.</p>
+        <p class="parrafo_2">b) Aplicación de hábitos éticos y laborales:</p>
+        <p class="parrafo_2">Actitudes personales: empatía, puntualidad.</p>
+        <p class="parrafo">Actitudes profesionales: orden, limpieza, responsabilidad y seguridad.</p>
+        <p class="parrafo">Actitudes ante la prevención de riesgos laborales y ambientales.</p>
+        <p class="parrafo">Jerarquía en la empresa. Comunicación con el equipo de trabajo.</p>
+        <p class="parrafo">Documentación de las actividades profesionales: métodos de clasificación, codificación, renovación y eliminación.</p>
+        <p class="parrafo">Reconocimiento y aplicación de las normas internas de la empresa, instrucciones de trabajo, procedimientos normalizados de trabajo y otros.</p>
+        <p class="parrafo_2">c) Realización de operaciones de preparación de la actividad de animación sociocultural o turística:</p>
+        <p class="parrafo_2">Identificación de la documentación asociada a la preparación de la actividad.</p>
+        <p class="parrafo">Interpretación de instrucciones para la preparación de la actividad.</p>
+        <p class="parrafo">Aplicación de la normativa y procedimientos de control.</p>
+        <p class="parrafo">Acondicionamiento de espacios.</p>
+        <p class="parrafo">Adecuación de la actividad a las pautas y criterios establecidos en la programación.</p>
+        <p class="parrafo">Identificación de necesidades de las personas destinatarias de la actividad.</p>
+        <p class="parrafo">Relación con las personas usuarias.</p>
+        <p class="parrafo">Identificación de dificultades en la organización de la actividad.</p>
+        <p class="parrafo">Respeto a la intimidad de las personas usuarias.</p>
+        <p class="parrafo_2">d) Desarrollo de las actividades previstas en el plan de trabajo:</p>
+        <p class="parrafo_2">Documentación asociada al desarrollo de la actividad.</p>
+        <p class="parrafo">Interpretación de instrucciones para la realización de la actividad.</p>
+        <p class="parrafo">Aplicación de los procedimientos establecidos para la realización de las tareas.</p>
+        <p class="parrafo">Aplicación de criterios deontológicos en el desarrollo de la actividad.</p>
+        <p class="parrafo">Confidencialidad de la información.</p>
+        <p class="parrafo">Actitudes en la relación con las personas usuarias.</p>
+        <p class="parrafo">Utilización de recursos técnicos.</p>
+        <p class="parrafo_2">e) Cumplimiento de los criterios de seguridad e higiene:</p>
+        <p class="parrafo_2">Normas higiénico-sanitarias.</p>
+        <p class="parrafo">Identificación de comportamientos de riesgo higiénico-sanitario o de seguridad.</p>
+        <p class="parrafo">Adecuación de la vestimenta a la actividad de animación sociocultural o turística.</p>
+        <p class="parrafo">Identificación de las normas de prevención de riesgos laborales.</p>
+        <p class="parrafo">Respeto por la conservación del medio ambiente.</p>
+        <p class="parrafo">Aplicación de normas relacionadas con el cuidado medioambiental.</p>
+        <p class="parrafo_2">f) Análisis del servicio prestado:</p>
+        <p class="parrafo_2">Determinación de las actividades de evaluación.</p>
+        <p class="parrafo">Documentación asociada al control y seguimiento de la actividad.</p>
+        <p class="parrafo">Procedimientos e instrumentos de gestión de la calidad.</p>
+        <p class="parrafo">Aplicación de los instrumentos de evaluación.</p>
+        <p class="parrafo">Análisis y comunicación de la información recogida.</p>
+        <p class="parrafo">Autoevaluación de la propia actividad.</p>
+        <h5 class="anexo_num">ANEXO II</h5>
+        <h5 class="anexo_tit">Secuenciación y distribución horaria semanal de los módulos profesionales</h5>
+        <p class="centro_cursiva">Ciclo Formativo de Grado Superior: Animación Sociocultural y Turística</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Módulo profesional</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Duración (horas)</p>
+        </th>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Primer curso </p>
+          <p class="cabeza_tabla">(h/semana)</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Segundo curso</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">2 trimestres </p>
+          <p class="cabeza_tabla">(h/semana)</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">1 trimestre (horas)</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1123. Actividades de ocio y tiempo libre <sup>(2)</sup>.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1124. Dinamización grupal <sup>(2)</sup>.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">105</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1125. Animación y gestión cultural.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">210</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0344. Metodología de la intervención social <sup>(2)</sup>.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">110</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1128. Desarrollo comunitario.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">105</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1131. Contexto de la animación sociocultural.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">120</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">4</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1133. Formación y orientación laboral.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">90</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0020. Primeros auxilios <sup>(1) (2)</sup>.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">0179. Inglés <sup>(2)</sup>.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">130</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">6</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1126. Animación turística.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">135</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">7</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1129. Información juvenil.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">100</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1130. Intervención socioeducativa con jóvenes.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">95</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">5</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1134. Empresa e iniciativa emprendedora.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">3</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Horario reservado para el módulo impartido en inglés.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">2</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1135. Formación en centros de trabajo.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">400</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">1132. Proyecto de animación sociocultural y turística.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Total en el ciclo formativo ...............</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">2000</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_centro">30</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">440</p>
+        </td>
+      </tr>
+    </table>
+        <p class="cita"><sup>(1)</sup> Módulos profesionales soporte.</p>
+        <p class="cita"><sup>(2)</sup> Módulos profesionales transversales a otros títulos de Formación Profesional.</p>
+        <h5 class="anexo_num">ANEXO III</h5>
+        <h5 class="anexo_tit">Módulos susceptibles de ser impartidos en lengua inglesa</h5>
+        <p class="parrafo_2">1123. Actividades de ocio y tiempo libre.</p>
+        <p class="parrafo">1125. Animación y gestión cultural.</p>
+        <p class="parrafo">0344. Metodología de la intervención social.</p>
+        <p class="parrafo">1126. Animación turística.</p>
+        <p class="parrafo">1129. Información juvenil.</p>
+        <p class="parrafo">1130. Intervención socioeducativa con jóvenes.</p>
+        <h5 class="anexo_num">ANEXO IV</h5>
+        <h5 class="anexo_tit">Espacios y equipamientos mínimos</h5>
+        <p class="parrafo_2">Espacios:</p>
+        <table class="tabla">
+      <tr>
+        <th rowspan="2">
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th colspan="2">
+          <p class="cabeza_tabla">Superficie m²</p>
+        </th>
+      </tr>
+      <tr>
+        <th>
+          <p class="cabeza_tabla">30 alumnos</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">20 alumnos</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Sala gimnasio con vestuarios, duchas y almacén.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">480</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">480</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica de animación sociocultural y turística.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">60</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_der">40</p>
+        </td>
+      </tr>
+    </table>
+        <p class="parrafo_2">Equipamientos mínimos:</p>
+        <table class="tabla">
+      <tr>
+        <th>
+          <p class="cabeza_tabla">Espacio formativo</p>
+        </th>
+        <th>
+          <p class="cabeza_tabla">Equipamiento</p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula polivalente.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Mobiliario escolar: mesas, sillas, armarios y pizarra.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos y medios informáticos: ordenadores en red y programas específicos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipos y medios audiovisuales.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Sala gimnasio con vestuarios, duchas y almacén.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Colchonetas y tapices de gimnasia. </p>
+          <p class="cuerpo_tabla_izq">Espalderas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Bancos suecos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Elementos blandos de salto y plintos.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Trampolines y minitrampolines.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_izq">Aula técnica de animación sociocultural y turística.</p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Equipamiento básico de escenografía: audición e iluminación. </p>
+          <p class="cuerpo_tabla_izq">Teatro de guiñol portátil y marionetas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Material para expresión plástica y modelado.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Instrumentos musicales de percusión: triángulo, claves, crótalos, metalófono y pandero, entre otros.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Material de caracterización: maquillaje y utillaje básico.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Espejo grande de pared.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Telas.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Juegos de mesa</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p class="cuerpo_tabla_centro">   </p>
+        </td>
+        <td>
+          <p class="cuerpo_tabla_izq">Juegos tradicionales: rana, bolos y petanca, entre otros.</p>
+        </td>
+      </tr>
+    </table>
+      </div>
+      <!-- #textoxslt -->
+    </div>
+    <!-- #DOdocText -->
+    <input name="tabs" type="radio" id="tab-analisis" class="input"/>
+    <label for="tab-analisis" class="label">Análisis</label>
+    <div class="panel" id="panelAnalisis">
+      <div id="analisis" class="analisisDoc">
+<h4>ANÁLISIS</h4>
+<ul class="bullet-boe">
+  <li>Rango: Orden</li>
+  <li>Fecha de disposición: 23/01/2013</li>
+  <li>Fecha de publicación: 31/01/2013</li>
+  <li>Fecha de entrada en vigor: 01/02/2013</li>
+  <li>Aplicable en la forma indicada en la disposición adicional 2.</li>
+</ul>
+<h5 id="refpost">Referencias posteriores</h5>
+<div class="fuera">&#13;
+                              <ul>&#13;
+                              <li><a href="#ver-panel-contenido">Ordenado por contenido</a></li>&#13;
+                              <li><a href="#ver-panel-fecha">Ordenado por fecha</a></li>&#13;
+                              </ul>&#13;
+                              </div><div class="refpost-wrapper"><input type="radio" id="refpost-contenido" name="orden-refpost"/><input type="radio" id="refpost-fecha" name="orden-refpost" checked="checked"/><fieldset class="refpost-selector"><legend>Criterio de ordenación: </legend><label for="refpost-contenido" class="etiqueta-visual">&#13;
+                  por contenido&#13;
+           </label><label for="refpost-fecha" class="etiqueta-visual">&#13;
+                  por fecha&#13;
+           </label></fieldset>&#13;
+        <div class="refpost-contenedor">&#13;
+                              &#13;
+            <div id="ver-panel-contenido" class="refpost-panel refpost-panel-contenido">&#13;
+                <p class="fuera">Ordenado por contenido</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+            <div id="ver-panel-fecha" class="refpost-panel refpost-panel-fecha">&#13;
+                 <p class="fuera">Ordenado por fecha</p>&#13;
+                <ul class="bullet-boe">&#13;
+      <li>SE DEROGA en la forma indicada, por Orden EFD/659/2024, de 25 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2024-13181">BOE-A-2024-13181</a>).</li>
+&#13;
+                </ul>&#13;
+            </div>&#13;
+                              &#13;
+        </div>&#13;
+ </div>&#13;
+                              &#13;
+    <h5>Referencias anteriores</h5>
+<ul class="bullet-boe">
+  <li>DE CONFORMIDAD con el Real Decreto 1684/2011, de 18 de noviembre (Ref. <a href="/buscar/doc.php?id=BOE-A-2011-20272">BOE-A-2011-20272</a>).</li>
+  <li>CITA:
+    <ul class="bullet-boe">
+      <li>Ley Orgánica 2/2006, de 3 de mayo (Ref. <a href="/buscar/doc.php?id=BOE-A-2006-7899">BOE-A-2006-7899</a>).</li>
+      <li>Ley Orgánica 5/2002, de 19 de junio (Ref. <a href="/buscar/doc.php?id=BOE-A-2002-12018">BOE-A-2002-12018</a>).</li>
+    </ul>
+  </li>
+</ul>
+<h5>Materias</h5>
+<ul class="bullet-boe">
+  <li>Catálogo Nacional de Cualificaciones Profesionales</li>
+  <li>Currículo</li>
+  <li>Enseñanza de Formación Profesional</li>
+  <li>Formación profesional</li>
+  <li>Ocio</li>
+  <li>Turismo</li>
+</ul>
+</div>
+    </div>
+  </div>
+</div>
+<p class="linkSubir"><a href="#top">subir</a></p>
+      </div> <!-- .pool -->
+    </div> <!-- #contenedor -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="otros-enlaces">
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace"><a href="/contactar/" accesskey="3">Contactar</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php">Sobre la sede electr&oacute;nica</a></div></li>
+            <li><div class="enlace"><a href="/informacion/mapa_web/" accesskey="2">Mapa</a></div></li>
+            <li><div class="enlace"><a href="/informacion/aviso_legal/index.php">Aviso legal</a></div></li>
+            <li><div class="enlace"><a href="/informacion/accesibilidad/" accesskey="0">Accesibilidad</a></div></li>
+            <li><div class="enlace"><a href="/informacion/index.php#proteccion-de-datos">Protecci&oacute;n de datos</a></div></li>
+            <li><div class="enlace"><a href="/informacion/sistema_interno_informacion.php">Sistema Interno de Informaci&oacute;n</a></div></li>
+            <li><div class="enlace"><a href="/informacion/tutoriales/">Tutoriales</a></div></li>
+            <li><div class="enlace"><a href="/transparencia/empleo/">Empleo en la AEBOE</a></div></li>
+            </ul>
+            </div>
+          </div>
+          <div class="espacio"></div>
+          <div class="grupo-otros-enlaces">
+          	<div class="lista-pie">
+          	<ul>
+            <li><div class="enlace icono"><a href="/rss/" lang="es" title="RSS"><img src="/imagenes/home/rss_32.png" srcset="/imagenes/home/rss_32.svg" alt="RSS"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=tw" lang="es" title="boegob, el BOE en X"><img src="/imagenes/home/twitter_32.png" srcset="/imagenes/home/twitter_32.svg"  alt="X"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=fb" lang="es" title="El BOE en Facebook"><img src="/imagenes/home/facebook_32.png" srcset="/imagenes/home/facebook_32.svg" alt="Facebook"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=ln" lang="es" title="El BOE en LinkedIn"><img src="/imagenes/home/linkedin_32.png" srcset="/imagenes/home/linkedin_32.svg" alt="LinkedIn"></a></div></li>
+            <li><div class="enlace icono"><a href="/redes_sociales?pag=yt" lang="es" title="El BOE en YouTube"><img src="/imagenes/home/youtube_32.png" srcset="/imagenes/home/youtube_32.svg" alt="YouTube"></a></div></li>
+            </ul>
+            </div>
+          </div>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p class="nombre-organismo">Agencia Estatal Bolet&iacute;n Oficial del Estado</p>
+        <p class="direccion-organismo"><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/js/desplegable.js"></script>
+  </body>
+</html>
