@@ -39,8 +39,7 @@ errores están en `sprint-14/02_baseline.ipynb` §5–§8.
 .                              # raíz del repositorio del equipo
 ├── README.md                  # este archivo (puerta de entrada y guía reproducible)
 ├── requirements.txt           # dependencias con versiones fijas
-├── .gitignore                 # excluye .venv, cachés, credenciales y copias de seguridad
-└── sprint-14/                 # definición, datos, EDA y baseline (26–30/11)
+├── sprint-14/                 # definición, datos, EDA y baseline (26–30/11)
     ├── ficha_proyecto.md      # ficha corregida tras el dictamen GO del 26/11
     ├── plan_datos_licencias.md
     ├── banco_preguntas.csv    # 40 preguntas: 20 directas / 8 varias fuentes / 8 sin respuesta / 4 engañosas
