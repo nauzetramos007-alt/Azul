@@ -1,0 +1,16 @@
+# ==============================================================================
+# Dependencias del proyecto
+# ==============================================================================
+
+# Procesamiento y análisis de datos
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# Visualización de datos
+matplotlib
+
+# Procesamiento de documentos PDF (scripts del pipeline)
+PyMuPDF
