@@ -306,3 +306,5 @@ ni a los datos.**
 > alucinaciones), publicar los commits de las dos personas con sus cuentas, comparar el tiempo del sistema
 > con el del equipo en las mismas condiciones y evaluar las mitigaciones sobre el modelo final de S15.
 > Ninguna de esas cuatro cosas está hecha, así que no se puntúan.
+
+REVISADO 30/11/2026
