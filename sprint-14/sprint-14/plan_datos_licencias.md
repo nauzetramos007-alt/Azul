@@ -406,3 +406,5 @@ Respuesta explícita a la pregunta del dictamen («responded en el plan de datos
 verificable porque la ruta del servicio devolvía «página no encontrada». **Se ha localizado el aviso legal
 del servicio de consulta del catálogo** (`https://todofp.es/buscadorgradosfp/avisoLegal/ES`) y su texto está
 transcrito en §2. La corrección 4 queda **cerrada por completo**.
+
+REVISADO 30/11/2026
