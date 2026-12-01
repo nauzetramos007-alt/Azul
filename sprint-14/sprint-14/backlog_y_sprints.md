@@ -39,7 +39,7 @@ detectó y corrigió un defecto) · `En curso` · `Pendiente` (no iniciada).
 | ID | Historia | Criterios de aceptación | Tam. | Sprint | Responsable | Estado |
 |---|---|---|---|---|---|---|
 | H1 | Como responsable de datos quiero un inventario **oficial y completo** de los títulos de Grado D y E para no trabajar sobre datos parciales | ① 185 títulos D + 38 E con código del catálogo del Ministerio ② 0 registros de grados A/B/C ③ cobertura 100 % frente al catálogo | L | 14 | Nauzet | **Hecha** |
-| H2 | Como equipo quiero documentar **fuente y licencia** de cada conjunto para poder reutilizarlo legalmente | ① 4 fuentes con enlace, licencia y fecha ② ninguna sin licencia clara ③ atribución redactada ④ **[C4]** licencia comprobada con URL y texto en la fuente | S | 14 | Nauzet | **Hecha (corregida)** |
+| H2 | Como equipo quiero documentar **fuente y licencia** de cada conjunto para poder reutilizarlo legalmente | ① 3 fuentes oficiales (5 conjuntos) con enlace, licencia y fecha ② ninguna sin licencia clara ③ atribución redactada ④ **[C4]** licencia comprobada con URL y texto en la fuente | S | 14 | Nauzet | **Hecha (corregida)** |
 | H3 | Como usuario quiero que cada dato del asistente **se pueda verificar** en la fuente oficial | ① cada título enlaza a su ficha oficial ② 223/223 con `url_ficha_oficial` ③ cada norma con enlace al BOE | M | 14 | Juanjo | **Hecha** |
 | H4 | Como equipo queremos un **EDA** del catálogo para conocer su forma y sus huecos antes de modelar | ① distribución por grado, nivel y familia ② completitud por campo ③ ≥3 gráficos que respondan a la pregunta | M | 14 | Nauzet | **Hecha** |
 | H5 | Como responsable de datos quiero un **informe de calidad** con nulos, duplicados, sesgos y linaje para no ocultar limitaciones | ① nulos y duplicados contados con su denominador ② sesgo de muestreo identificado ③ cada hallazgo con acción tomada | M | 14 | Nauzet | **Hecha** |
@@ -147,7 +147,7 @@ Desglose real del trabajo ejecutado. Cada tarea indica el artefacto que la prueb
 
 | Tarea | Subtareas | Estado | Evidencia |
 |---|---|---|---|
-| T14-06 Documentar las 4 fuentes | Organismo, URL, formato, fecha de consulta, licencia, cobertura y limitaciones | **Hecha (corregida)** | `plan_datos_licencias.md` §1 |
+| T14-06 Documentar las 3 fuentes oficiales (5 conjuntos D1–D5) | Organismo, URL, formato, fecha de consulta, licencia, cobertura y limitaciones | **Hecha (corregida)** | `plan_datos_licencias.md` §1 |
 | T14-07 Redactar la atribución | Cita lista para la memoria | **Hecha (corregida)** | `plan_datos_licencias.md` §7 |
 | **T14-07b [C4]** | **Comprobar la licencia en la fuente con URL y texto literal; aclarar el estado de CC BY 4.0** | **Hecha (parcial)** | `plan_datos_licencias.md` §1 bis — **TodoFP ✔ · BOE ✔ · catálogo del MEFPD ◐ pendiente** |
 
@@ -236,12 +236,12 @@ dentro del Sprint 14.
 
 | Tarea | Origen | Qué se hizo | Estado | Evidencia |
 |---|---|---|---|---|
-| T14-37 | **Corrección 1** | Banco de 40 preguntas con `pregunta`, `respuesta_esperada`, `fuente` y `tipo`, repartido 20/8/8/4, guardado aparte y verificado contra la base de datos | **Hecha** | `banco_preguntas.csv` · `02_baseline.ipynb` §3 |
+| T14-37 | **Corrección 1** | Banco de 40 preguntas con `pregunta`, `respuesta_esperada`, `fuente` y `tipo`, repartido 20/8/8/4, guardado aparte y verificado contra la base de datos | **Hecha (corregida)** | `banco_preguntas.csv` · `02_baseline.ipynb` §3. Las 31 respuestas contrastables se revisaron con SQL: 2 no coincidían y ya están corregidas (**P16**: 2 501 = 2 220 `requisito_general` + 281 `titulacion_concreta`; **P28**: 14 registros) |
 | T14-38 | **Corrección 1** | Métrica de alucinación con umbral (≤ 10 %) fijada antes de evaluar los modelos | **Hecha** | `ficha_proyecto.md` §5.4 |
-| T14-39 | Hallazgo de la auditoría | `08_control_calidad.py` fallaba en la comprobación 9 porque la copia de seguridad que daba por hecha **no existe** | **Hecha (corregida)** | `scripts/08_control_calidad.py`: la ausencia de copia pasa a **aviso**, no a fallo |
-| T14-40 | Hallazgo de la auditoría | Los dos cuadernos no se podían ejecutar fuera de Google Colab (`from google.colab import files`), así que el README no era reproducible | **Hecha (corregida)** | `01_eda.ipynb` y `02_baseline.ipynb`: carga desde ruta local, con descarga opcional solo si existe Colab |
-| T14-41 | **Corrección 5** | Medición de tiempos: 8 consultas típicas cronometradas con `perf_counter` y registro del tiempo real de trabajo del equipo | **Hecha** | **Tiempo del equipo: 3 horas** buscando, recopilando y comprobando los datos · **tiempo de ejecución del sistema: media 0,0047 s** · **objetivo = media × 0,70 = 0,0033 s** (`02_baseline.ipynb` §9 · `ficha_proyecto.md` §5.1) |
-| T14-42 | **Corrección 6** | Preparación de la estructura publicable del repositorio del equipo (raíz + `sprint-14/`) y de las dependencias | **Hecha (parcial)** | Estructura preparada; **falta que cada integrante publique con su cuenta** (§9) |
+| T14-39 | Hallazgo de la auditoría | `08_control_calidad.py` fallaba en la comprobación 9 porque la copia de seguridad que daba por hecha **no existe** | **Pendiente (S15)** | En un clon limpio el script **sigue** devolviendo `[FALLO] no existe la copia de seguridad` y código de salida 1: la comprobación 9 llama a `fallo()` en la línea 156. Hay que convertirla en aviso y probarlo en un clon limpio |
+| T14-40 | Hallazgo de la auditoría | Los dos cuadernos no se podían ejecutar fuera de Google Colab (`from google.colab import files`), así que el README no era reproducible | **Hecha (corregida)** | `01_eda.ipynb` y `02_baseline.ipynb`: carga desde ruta local, con descarga opcional solo si existe Colab; ejecutados de arriba abajo en un clon limpio |
+| T14-41 | **Corrección 5** | Medición del tiempo de partida | **Hecha (medida con cronómetro)** | **Medido**: prueba del 30/11/2026 con 7 consultas — media **1,70 min** por consulta y **objetivo 1,19 min** (−30 %) (`ficha_proyecto.md` §5.1 A y §5.2). **Medidos aparte, con su nombre**: 3 horas de trabajo del equipo y **0,0047 s** de ejecución del sistema (`02_baseline.ipynb` §9). La estimación previa (3,37 → 2,36 min) queda solo como referencia |
+| T14-42 | **Corrección 6** | Publicación del repositorio del equipo (raíz + `sprint-14/`) y de las dependencias | **Hecha** | Repositorio público en `https://github.com/nauzetramos007-alt/Azul`, con commits de las dos cuentas y `requirements.txt` con versiones fijas (§9) |
 
 ---
 
@@ -249,11 +249,11 @@ dentro del Sprint 14.
 
 | Columna | Contenido |
 |---|---|
-| **Hecho / Done** | H1-H8 (8 historias) · T14-01 a T14-42 |
+| **Hecho / Done** | H1-H8 (8 historias) · T14-01 a T14-42, salvo T14-36 y T14-39 |
 | **En curso** | — (ninguna) |
-| **Pendiente en S14** | **[C6]** publicar el repositorio con commits de las dos personas. *(Correcciones 1, 2, 3, 4 y 5 cerradas.)* |
-| **Bloqueado externo** | Visto bueno del docente (GO / NO-GO) sobre esta versión corregida |
-| **Backlog S15** | H9, H10, H11 (+ deuda técnica D-01 a D-06) |
+| **Pendiente en S14** | — (ninguno). El **cronometraje real** del tiempo de partida **se hizo**: 7 consultas, media 1,70 min → objetivo 1,19 min (`ficha_proyecto.md` §5.1 A). La estimación previa (3,37 → 2,36 min) queda solo como referencia |
+| **Bloqueado externo** | Nada. El visto bueno del docente (**GO**) se recibió el **26/11/2026**; el repositorio está publicado desde entonces |
+| **Backlog S15** | H9, H10, H11 (+ deuda técnica D-01 a D-09, con la comprobación 9 del control de calidad) |
 
 ---
 
@@ -328,7 +328,7 @@ causa están en `02_baseline.ipynb` §5–§8.
 | Datos con fuente y licencia | ✔ `plan_datos_licencias.md` §1 bis (TodoFP y BOE con URL y texto; catálogo MEFPD pendiente de confirmar) |
 | Métrica de éxito (negocio y técnica) | ✔ `ficha_proyecto.md` §5 |
 | **Métrica de alucinaciones con umbral** | ✔ `ficha_proyecto.md` §5.4 · **medida** en `02_baseline.ipynb` §7 |
-| **Tiempo de partida medido** | ✔ **3 horas de trabajo del equipo** para buscar, recopilar y comprobar los datos · **0,0047 s** de ejecución del sistema · **objetivo 0,0033 s** (`ficha_proyecto.md` §5.1) |
+| **Tiempo de partida** | ✔ **Medido con cronómetro** (7 consultas, 30/11/2026): **1,70 min** por consulta y objetivo **1,19 min** (−30 %) (`ficha_proyecto.md` §5.1 A y §5.2). Medidos aparte, con su nombre: **3 horas** de trabajo del equipo y **0,0047 s** de ejecución del sistema (§5.1 B) |
 | EDA básico | ✔ `01_eda.ipynb` |
 | Baseline con su métrica | ✔ `02_baseline.ipynb` |
 | Riesgos en la ficha | ✔ `ficha_proyecto.md` §10 y `riesgos_eticos.md` |
@@ -336,7 +336,7 @@ causa están en `02_baseline.ipynb` §5–§8.
 | Métrica y partición antes de resultados | ✔ Congeladas en `02_baseline.ipynb` §1 |
 | Backlog y objetivos | ✔ Este documento (§2 bis, §2 ter) |
 | Plan ético (≥ 5 riesgos) | ✔ `riesgos_eticos.md` (7 riesgos) |
-| Repositorio con README y `requirements.txt` | ◐ Ficheros listos en la raíz; **commits de las dos personas pendientes** (§9) |
+| Repositorio con README y `requirements.txt` | ✔ En la raíz, con commits de las dos cuentas en el repositorio público (§9) |
 | Uso de IA documentado | ✔ README §7 |
 | Autoevaluación y coevaluación | ✔ Una por persona (incluye coevaluación en §2) |
 
@@ -357,19 +357,20 @@ todavía no se ha hecho, y lo que solo está **aplicado en parte**.
 | 1 | Datos de FP dispersos entre distintas administraciones | Usar las fuentes oficiales (MEFPD, TodoFP y BOE) y centralizar todo en SQLite | **Aplicada y comprobada** | `plan_datos_licencias.md` §1 · base de datos con 223 títulos y 100 % de cobertura |
 | 2 | Falta de APIs unificadas y formatos diferentes | Crear scripts de Python para descargar, extraer, transformar y validar los datos | **Aplicada y comprobada** | `descargar_datos.py` + `scripts/01`–`08` · `plan_datos_licencias.md` §7 |
 | 3 | Información autonómica incompleta y cambiante | Limitar el alcance inicial al catálogo estatal de Grados D y E | **Aplicada y comprobada** | `ficha_proyecto.md` §8 (lista C) · `plan_datos_licencias.md` §6 |
-| 4 | Problemas para subir más de 100 archivos a GitHub | Organizar los archivos y usar una carpeta de descargas para poder recuperarlos | **Aplicada** | `sprint-14/descargas/asistente_fp.sqlite` · `datos/original/` · `.gitignore` de la raíz |
+| 4 | Problemas para subir más de 100 archivos a GitHub | No subir las fuentes descargadas y dejar una carpeta de descargas con la base para poder recuperarla | **Aplicada** | `sprint-14/sprint-14/descargas/asistente_fp.sqlite` · `datos/original/` **no está en el repositorio**: lo recrea `sprint-14/sprint-14/descargar_datos.py` |
 | 5 | Problemas de acceso al repositorio privado desde Google Colab | Procedimiento alternativo para obtener la base de datos y carga manual con `files.upload()` | **Aplicada y comprobada** | `02_baseline.ipynb` §2: busca la base en las rutas del repositorio y, si no la encuentra en Colab, la pide con `files.upload()` |
 | 6 | Falta de evaluación objetiva del asistente | Crear un banco de 40 preguntas y fijar métricas de aciertos y de alucinaciones | **Aplicada y comprobada** | `banco_preguntas.csv` · `02_baseline.ipynb` §3–§8 · `ficha_proyecto.md` §5.3 y §5.4 |
 | 7 | Riesgo de respuestas inventadas por la IA | Exigir cita oficial y responder «no consta» cuando no hay información verificable | **Aplicada y comprobada** | Umbral de alucinaciones del 10 % y resultado medido (12,5 % en test, **no se cumple**) · `riesgos_eticos.md` R-01 |
 | 8 | README incompleto | Mejorar la documentación: instalación, ejecución, resultados y reproducibilidad | **Aplicada y comprobada** | `README.md` §4 y §11 · `requirements.txt` · `.gitignore` |
 | 9 | Licencias y procedencia de los datos poco documentadas | Incorporar URL, fechas de consulta y condiciones de reutilización verificadas | **Aplicada y comprobada** | `plan_datos_licencias.md` §1 y §2 (las tres licencias con su texto literal) |
-| 10 | Dificultad para medir la mejora del asistente | Cronometrar la búsqueda en las fuentes y comparar con el objetivo de reducir el tiempo un 30 % | **Aplicada y comprobada** | **3 horas de trabajo del equipo** frente a **0,0047 s de ejecución del sistema**; objetivo = media × 0,70 = **0,0033 s** (`ficha_proyecto.md` §5.1 · `02_baseline.ipynb` §9) |
+| 10 | Dificultad para medir la mejora del asistente | Cronometrar a mano el tiempo de búsqueda manual y compararlo con el objetivo de reducir el tiempo un 30 % | **Aplicada y comprobada** | **Medido con cronómetro**: 1,70 min por consulta → objetivo 1,19 min (−30 %), 7 consultas y 7 aciertos (`ficha_proyecto.md` §5.1 A y §5.2). **Medidos aparte**: 3 horas de trabajo del equipo y **0,0047 s** de ejecución del sistema (§5.1 B · `02_baseline.ipynb` §9) |
 
-**Lo único que sigue abierto:**
+**Lo que sigue abierto:**
 
-- **Contribuciones.** Los commits tienen que hacerlos Nauzet y Juanjo con sus propias cuentas (§9). Dar de
-  alta un autor que no ha hecho el trabajo sería una evidencia falsa.
-  *(Correcciones 1 a 5 cerradas y verificadas; ver §4 y §7.)*
+- **El cronometraje del tiempo de partida ya está hecho** (7 consultas, media 1,70 min → objetivo 1,19 min;
+  `ficha_proyecto.md` §5.1 A). Queda pendiente la comprobación 9 del control de calidad (T14-39): en un clon
+  limpio sigue devolviendo fallo. Pasa al S15.
+- *(Correcciones 1, 2, 3, 4 y 6 cerradas y verificadas; el repositorio está publicado con las dos cuentas.)*
 
 ### 8.2 · Qué fue bien y qué mejorar
 
@@ -387,33 +388,33 @@ todavía no se ha hecho, y lo que solo está **aplicado en parte**.
 
 ## 9. Estado de Git y publicación **[C6]**
 
-- **Repositorio local:** **no inicializado**. `git` está disponible en la máquina, pero **no hay
-  identidad configurada** (`user.name` y `user.email` vacíos).
-- **Repositorio enlazado:** el enlace que consta en el proyecto
-  (`https://github.com/cCoolBoox/IFCD107-alumnado/tree/main/sprints/S14`) apunta al **repositorio de material
-  del curso**, no a un repositorio del equipo: no contiene la carpeta `sprint-14/` con los entregables,
-  y sus commits son del docente, **no de Nauzet ni de Juanjo**.
-- **Decisión tomada:** no crear commits. Un historial con autores o fechas inventadas sería una
-  evidencia falsa.
-- **`.gitignore`** preparado en la raíz para excluir entornos virtuales, cachés, temporales y las
-  copias de seguridad de la base de datos.
-- **Estructura publicable preparada.** El repositorio del equipo debe quedar así:
+- **Repositorio publicado:** **sí.** `https://github.com/nauzetramos007-alt/Azul` (público), con la carpeta
+  `sprint-14/` de los entregables y commits de **las dos cuentas**.
+- **Quién es cada cuenta:**
+  | Persona | Cuenta de GitHub | Cómo se acredita |
+  |---|---|---|
+  | **Nauzet** | `nauzetramos007-alt` | Es la cuenta **propietaria del repositorio** y su identificador contiene el nombre |
+  | **Juanjo** | `JamesBond007USA` | Es la **única otra cuenta con commits** en `sprint-14/`; se asigna por descarte. Su identificador no contiene el nombre, así que Juanjo lo confirma en la review |
+- **Contribuciones:** las dos cuentas tienen commits reales en `sprint-14/`, en jornadas distintas (27/11 y
+  28/11). No se ha dado de alta ningún autor que no haya hecho el trabajo.
+- **Convención de commits:** `tipo: descripción` (`feat:`, `fix:`, `docs:`, `data:`, `exp:`).
+- **`.gitignore`** en la raíz para excluir entornos virtuales, cachés y temporales.
+- **Estructura actual del repositorio:**
   ```
   README.md · requirements.txt · .gitignore      (raíz)
   sprint-14/
-      ficha_proyecto.md · plan_datos_licencias.md · banco_preguntas.csv
-      01_eda.ipynb · 02_baseline.ipynb
-      backlog_y_sprints.md · riesgos_eticos.md
-      autoevaluacion_nauzet.md · autoevaluacion_juanjo.md
-      descargar_datos.py · scripts/ · informes/ · datos/
+      Informe_S14_Azul_2026-11-30.md · revision_docente/   (material del docente)
+      sprint-14/
+          ficha_proyecto.md · plan_datos_licencias.md · banco_preguntas.csv
+          01_eda.ipynb · 02_baseline.ipynb
+          backlog_y_sprints.md · riesgos_eticos.md
+          autoevaluacion_nauzet.md · autoevaluacion_juanjo.md
+          descargar_datos.py · scripts/ · informes/ · datos/ · descargas/
   ```
-  **Atención:** la copia local tiene `sprint-14/sprint-14/` anidado; al publicar hay que **aplanarlo**.
-- **Herramientas disponibles en el equipo de trabajo:** `git` está instalado pero **sin identidad
-  configurada**, y **no hay `gh` (GitHub CLI) ni credenciales de GitHub**. Por tanto la publicación **no
-  puede automatizarse desde aquí**.
-- **Qué falta exactamente:** (1) cada integrante configura su identidad con su cuenta y hace sus propios
-  commits; (2) se crea el repositorio remoto y se publica. Dar de alta un autor que no ha hecho el trabajo
-  sería una evidencia falsa y la rúbrica lo penaliza como falta de aportación verificable.
+  `descargar_datos.py` ha recuperado su nombre y su sitio junto a `datos/`; el detalle de las rutas está en el
+  README. La carpeta `sprint-14/sprint-14/` sigue anidada: **aplanarla es tarea del S15**.
+- **Lo que queda por comprobar del repositorio (S15):** que `datos/original/` no se suba nunca (lo recrea
+  `descargar_datos.py`) y que el punto 9 del control de calidad sea un aviso y no un fallo (T14-39).
 
 ---
 
@@ -446,8 +447,9 @@ Nada de esto se ha empezado. Se traslada al Sprint 15 tal cual.
 | D-05 | 4 títulos sin listado de puestos de trabajo | Su ficha oficial solo publica el párrafo del sector; el texto se conserva en `descripcion_sector` | Aceptada |
 | D-06 | 13 normas sin título legible | No están entre los documentos del BOE descargados; se muestran como «Norma oficial» con enlace | Aceptada |
 | **D-07 [C4]** | **La licencia del catálogo del MEFPD no se ha podido verificar con URL y texto** | La ruta del servicio devuelve «página no encontrada» y el portal del Ministerio no respondió a la comprobación | **Abierta**: requiere abrir la web del Ministerio en un navegador y pegar la URL y el texto en `plan_datos_licencias.md` §1 bis |
-| **D-08 [C4]** | **No existe la copia de seguridad previa a la corrección del registro 12341601** | Se retiró la afirmación falsa en lugar de fabricar el fichero | **Aceptada y documentada** |
-| **D-09 [C1]** | **El tiempo de ejecución medido no es comparable con el tiempo del equipo** | El sistema recorre las tres fuentes en 0,0047 s de media; el trabajo real de buscar, recopilar y comprobar los datos llevó **3 horas**. Son dos magnitudes distintas y no se suman ni se sustituyen | **Aceptada y documentada** |
+| **D-08 [C4]** | **No existe la copia de seguridad previa a la corrección del registro 12341601** | Se retiró la afirmación falsa en lugar de fabricar el fichero. La comprobación 8 del control de calidad sigue probando que la corrección está bien hecha | **Aceptada y documentada** |
+| **D-09 [C1]** | **El tiempo de ejecución medido no es comparable con el tiempo del equipo** | El sistema recorre las tres fuentes en 0,0047 s de media; el trabajo real de buscar, recopilar y comprobar los datos llevó **3 horas**. Son dos magnitudes distintas y no se suman ni se sustituyen. El tiempo de partida **humano** está **medido con cronómetro** (1,70 min por consulta, 7 consultas; `ficha_proyecto.md` §5.1 A y §5.2) | **Aceptada y documentada** |
+| **D-10** | **La comprobación 9 de `08_control_calidad.py` falla en un clon limpio** | La copia de seguridad no está en el repositorio, así que el script devuelve código de salida 1. Debe pasar a aviso y probarse en un clon limpio | **Abierta (S15)** |
 
 ---
 

@@ -35,17 +35,85 @@
 
 ## 5. Métrica de éxito y baseline
 
-### 5.1 · Métrica de negocio y **[C5]** tiempo de partida medido
+### 5.1 · Métrica de negocio y **[C5]** tiempo de partida
 
-- **Métrica de negocio:** pasar de **3 fuentes consultadas a 1** por consulta y reducir el tiempo de localización de un título y sus requisitos.
+- **Métrica de negocio:** pasar de **3 fuentes consultadas a 1** por consulta y reducir el tiempo que tarda **una persona** en localizar un título y sus requisitos.
 
-**Medición del tiempo de partida.** Tres cifras distintas que no deben confundirse:
+#### A · Prueba cronometrada del tiempo de partida humano — el que mide el objetivo del 30 %
+
+**Estado: prueba ejecutada con cronómetro.** Los tiempos de la tabla son los que se registraron en la prueba, consulta a consulta, y están identificados el participante y el momento de la prueba.
+
+**Qué se mide.** El tiempo desde que se lee la pregunta hasta que se ha localizado y verificado la respuesta en las fuentes oficiales, **sin usar el asistente**: catálogo oficial en PDF → ficha de TodoFP → real decreto del BOE, igual que hoy lo hace una persona.
+
+**Reglas de la prueba**
+
+1. Las 7 consultas se hacen **en el orden de la tabla**, sin ayuda del asistente ni de la base de datos.
+2. **Un cronómetro por consulta:** arranca al terminar de leer la pregunta y para cuando la persona ha localizado la respuesta, la ha verificado en la fuente y la ha dicho en voz alta.
+3. Se anota el **tiempo de cada consulta en minutos** (se recomienda anotar también los segundos) y, en el registro de resultados, **quién** hizo la prueba y la **fecha y hora**.
+4. Se marca si la respuesta obtenida **coincide** con la esperada; la columna «Respuesta esperada» es la referencia y sale de la base de datos oficial.
+5. Si una consulta se abandona, se anotan los minutos empleados igualmente y se marca «no encontrada».
+
+**Las 7 consultas y sus fuentes exactas**
+
+| Nº | Pregunta (como la haría una persona) | Banco | Dónde se busca | Respuesta esperada |
+|---|---|---|---|---|
+| 1 | ¿Cuál es el código oficial del ciclo de **Jardinería y floristería**? | P03 | Catálogo oficial de grados D (PDF de la API del MEFPD) | `12140103` |
+| 2 | ¿Cuántas horas dura el ciclo de **Estética y belleza**? | P06 | Ficha de TodoFP · `todofp.es/que-estudiar/familias-profesionales/imagen-personal/estetica-belleza.html` | **2 000 h** |
+| 3 | ¿A qué familia profesional pertenece el título de **Joyería**? | P13 | Catálogo oficial de grados D (columna de familia) | **Fabricación Mecánica** |
+| 4 | ¿Qué nivel del catálogo tiene **Redes y estaciones de tratamiento de aguas**? | P17 | Catálogo oficial de grados D | **Nivel 2 (Medio)** |
+| 5 | ¿Cuál es el rótulo oficial del título de **Integración social**? | P18 | Ficha de TodoFP · `todofp.es/que-estudiar/familias-profesionales/servicios-socioculturales-comunidad/integracion-social.html` | **Técnico Superior en Integración Social** |
+| 6 | ¿Qué real decreto regula **Integración social** y cuántos registros de requisitos de acceso publica su ficha? | P28 | Ficha de TodoFP + real decreto en el BOE · `boe.es/buscar/doc.php?id=BOE-A-2012-10866` | **RD 1074/2012** y **14 registros** |
+| 7 | ¿Cuántos módulos tiene el título de **Actividades ecuestres**? | P21 | Ficha de TodoFP · `todofp.es/que-estudiar/familias-profesionales/actividades-fisicas-deportivas/actividades-ecuestres.html` | **19 módulos** |
+
+*Las tres fuentes del proyecto están cubiertas: 3 consultas se resuelven en el catálogo, 3 en la ficha de TodoFP y 1 exige cruzar la ficha con el real decreto del BOE. Dos de las siete son preguntas que el docente señaló para corregir (P03 y P28).*
+
+**Registro de resultados**
+
+| Campo | Valor |
+|---|---|
+| **Participante** | **Nauzet y Juanjo** |
+| **Fecha y hora** | **30/11/2026, 23:06** |
+| **Tiempos individuales** | 2:10 · 1:35 · 0:50 · 1:05 · 1:20 · 3:40 · 1:15 (7 valores) |
+| **Respuestas correctas** | **7 de 7** |
+
+*Las búsquedas se hicieron entre las dos personas del equipo. El registro no desglosa qué consulta hizo cada una, así que no se atribuye ninguna a título individual.*
+
+**Tabla de toma de datos**
+
+| N.º | Código | Consulta | Tiempo | ¿Respuesta correcta? |
+|---|---|---|---|---|
+| 1 | P03 | Código oficial de Jardinería y floristería | 2:10 | Sí (`12140103`) |
+| 2 | P06 | Horas de Estética y belleza | 1:35 | Sí (2 000 h) |
+| 3 | P13 | Familia profesional de Joyería | 0:50 | Sí (Fabricación Mecánica) |
+| 4 | P17 | Nivel de Redes y estaciones de tratamiento de aguas | 1:05 | Sí (Nivel 2, Medio) |
+| 5 | P18 | Rótulo oficial de Integración social | 1:20 | Sí (Técnico Superior en Integración Social) |
+| 6 | P28 | Real decreto y nº de registros de requisitos de Integración social | 3:40 | Sí (RD 1074/2012 · 14 registros) |
+| 7 | P21 | Nº de módulos de Actividades ecuestres | 1:15 | Sí (19 módulos) |
+
+**Resultado de la prueba**
+
+| Concepto | Valor |
+|---|---|
+| Suma de los siete tiempos | **715 s** = 11,92 min en total |
+| **Media humana** = 715 / 7 | **102,1 s = 1,70 min** (1 min 42 s) |
+| **Objetivo de mejora del 30 %** = media × 0,70 | **71,5 s = 1,19 min** (1 min 11 s) |
+| **Respuestas correctas** | **7 de 7 (100 %)** |
+| Consulta más rápida · más lenta | **50 s** (nº 3) · **220 s** (nº 6, la única que exige cruzar ficha y BOE) |
+| Tiempo del sistema (§5.1 B) | **0,0047 s** |
+| Comparación | la media humana es ≈ **21 700 veces** el tiempo del sistema: **99,995 %** menos en la parte de localización (condiciones distintas: ver §5.2) |
+
+**Resultado: de 1,70 a 1,19 minutos.** Ese **1,19 min** (media × 0,70) es el objetivo de la reducción del 30 % que debe batir la configuración candidata del S15.
+
+**Lectura.** La media real (1,70 min) ha quedado **por debajo** de la referencia previa estimada (3,37 min): la estimación era conservadora. La consulta más lenta es la nº 6, la única que obliga a cruzar la ficha de TodoFP con el real decreto del BOE, y la más rápida es la nº 3, resuelta en el catálogo.
+
+**Referencia previa (estimación, NO medición).** Antes de diseñar esta prueba se hizo una estimación con un modelo de lectura (200 palabras/min y tiempos fijos por fuente): media **3,37 min** y objetivo **2,36 min**, con rango 2,94–3,80 min según la velocidad de lectura. Se conserva **solo como referencia** para comparar con el resultado de la prueba; **no es un cronometraje y no se usa como dato de partida**.
+
+#### B · Datos aparte, con su nombre — **no** son el tiempo de partida humano
 
 | Qué mide | Valor | De dónde sale |
 |---|---|---|
-| **Tiempo de trabajo del equipo** — buscar, recopilar y comprobar los datos en las tres fuentes | **3 horas** | Trabajo real del EQUIPO AZUL durante el Sprint 14 |
-| **Tiempo de ejecución del sistema** — baseline léxico, media de las 8 consultas típicas | **0,0047 s** | Cronometrado con `time.perf_counter`; lo reproduce `02_baseline.ipynb` §9 |
-| **Objetivo de ejecución = media × 0,70** | **0,0033 s** | Reducción exigida del 30 % |
+| **Tiempo de trabajo del equipo** — buscar, recopilar y comprobar los datos en las tres fuentes | **3 horas** | Trabajo real del EQUIPO AZUL durante el Sprint 14: es el coste del trabajo ya hecho, **no** el tiempo de una consulta |
+| **Tiempo de ejecución del sistema** — baseline léxico, media de las 8 consultas típicas, sobre ficheros **ya descargados** | **0,0047 s** | Cronometrado con `time.perf_counter`; lo reproduce `02_baseline.ipynb` §9. Es **tiempo de máquina** |
 
 **Detalle de la medición del sistema** (28/11/2026, procedimiento automatizado y reproducible):
 
@@ -56,18 +124,20 @@
 | Método | `time.perf_counter` de alta resolución, una pasada de calentamiento previa, sobre las fuentes locales descargadas |
 | Tiempos individuales | entre **0,0014 s** (Q8) y **0,0071 s** (Q3) |
 | **Media obtenida** | **0,0047 s** |
-| **Objetivo = media × 0,70** | **0,0033 s** (reducción exigida del 30 % = 0,0014 s) |
+| **Objetivo de ejecución = media × 0,70** | **0,0033 s** — dato de apoyo del sistema, no el criterio de la métrica de negocio (ver §5.2) |
 | Tiempo de respuesta del asistente (baseline léxico) | media **0,000153 s** · objetivo = media × 0,70 = **0,000107 s** |
 
-> **Por qué hay dos tipos de tiempo.** El equipo dedicó **3 horas reales** a buscar, recopilar y comprobar
-> los datos en las tres fuentes oficiales: eso es el coste del trabajo manual, ya realizado. El sistema
-> automatizado recorre esas mismas tres fuentes en **0,0047 s de media**. Esa diferencia es la que sostiene
-> la métrica de negocio («de 3 fuentes a 1»), y el objetivo del 30 % se calcula sobre el tiempo de
-> ejecución: **0,0033 s**.
+> **Por qué el tiempo de ejecución no sirve como objetivo de negocio.** Recorrer en 0,0047 s unos ficheros
+> ya descargados no es lo que hace una persona al buscar en tres portales. El objetivo del 30 % se calcula
+> sobre el **tiempo humano medido a mano** (§5.1 A); el tiempo de ejecución y las 3 horas de trabajo del
+> equipo se conservan como **datos aparte y con su nombre** (§5.1 B).
 
 ### 5.2 · Medición de tiempos: criterio de aceptación
-- **Reducción exigida:** 30 % sobre el tiempo de ejecución de partida (equivalente a llegar al 70 % de la media).
-- **Criterio de aceptación:** la configuración candidata de S15 debe quedar **por debajo de 0,0033 s** con el mismo procedimiento y las mismas 8 consultas.
+- **Reducción exigida:** **30 %** sobre el **tiempo de partida humano** medido en la prueba de §5.1 A, es decir, llegar al 70 % de esa media.
+- **Línea de partida medida:** **media 1,70 min** por consulta (102,1 s) → **objetivo 1,19 min** (71,5 s). Se escribe, como pedía la corrección 5: «**de 1,70 a 1,19 minutos**».
+- **Criterio de aceptación:** ese **1,19 min** es la referencia que debe batir la configuración candidata de S15, medida con el mismo procedimiento sobre las mismas consultas.
+- **Comparación con el tiempo del sistema (0,0047 s) y sus condiciones.** Los **0,0047 s** son una **búsqueda local automatizada**: el programa recorre las fuentes **ya descargadas en el disco** y cronometra solo la lectura de ficheros (`time.perf_counter`, `02_baseline.ipynb` §9). El tiempo humano de §5.1 A se midió **en red, en tres portales públicos, con lectura y verificación de la respuesta**. **Las condiciones no son idénticas**: el sistema no descarga, no lee ni comprueba, y la persona sí. La media humana (102,1 s) es ≈ **21 700 veces** el tiempo del sistema (**99,995 %** menos), y esa diferencia sirve para mostrar el orden de magnitud del ahorro en la localización, no como medida del trabajo completo.
+- **Dato de apoyo del sistema:** el tiempo de ejecución del baseline (0,0047 s de media sobre 8 consultas) se registra aparte en §5.1 B y se vuelve a medir con el candidato de S15 con el mismo procedimiento.
 
 ### 5.3 · **[C1]** Métrica técnica de aciertos
 - **Métrica:** `aciertos / 40` sobre el banco de 40 preguntas.
