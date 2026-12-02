@@ -168,46 +168,47 @@ veredicto** hasta hacer una medición homogénea en S16.
 
 ## 3. Estructura del repositorio
 
+# Estructura del proyecto – Sprint 15
+
 ```text
-.                              # raíz del repositorio del equipo
-├── README.md                  # este archivo (puerta de entrada y guía reproducible)
-├── requirements.txt           # dependencias del Sprint 14 (ver nota al final de §3)
-├── .gitignore                 # excluye .venv, cachés, credenciales y copias de seguridad
-├── sprint-14/                 # definición, datos, EDA y baseline (26–30/11)
-│   ├── ficha_proyecto.md      # ficha corregida tras el dictamen GO del 26/11
-│   ├── plan_datos_licencias.md
-│   ├── banco_preguntas.csv    # 40 preguntas: 20 directas / 8 varias fuentes / 8 sin respuesta / 4 engañosas
-│   ├── 01_eda.ipynb
-│   ├── 02_baseline.ipynb
-│   ├── backlog_y_sprints.md
-│   ├── riesgos_eticos.md
-│   ├── autoevaluacion_nauzet.md
-│   ├── autoevaluacion_juanjo.md
-│   ├── descargar_datos.py     # descarga reanudable de las fuentes oficiales
-│   ├── scripts/               # pipeline: catálogo → TodoFP → BOE → BD → control
-│   ├── informes/              # informe de calidad e inventario de campos
-│   └── datos/                 # original/ · procesados/ · db/asistente_fp.sqlite
-└── sprint-15/                 # modelos, comparación y evaluación única (1–3/12)
-    ├── registro.csv                  # 25 pruebas reales, 12 columnas de la plantilla oficial
-    ├── 03_modelos.ipynb              # 33 celdas (23 de código): los cinco pasos del reto
-    ├── justificacion_candidato.md    # 1 página + tabla de 25 pruebas + revisión con la rúbrica
-    ├── modelo_candidato.joblib       # artefacto del candidato (1 040 KB), sin clases propias
-    ├── metadatos.json                # modelo, configuración, versiones, semilla, fecha, métricas, límites
-    ├── explicacion_modelo.png        # importancia por permutación (2 paneles)
-    ├── autoevaluacion_nauzet.md      # autoevaluación + coevaluación
-    └── autoevaluacion_juanjo.md      # autoevaluación + coevaluación
+sprint-15/
+│
+├── README.md
+├── requirements.txt
+│
+└── sprint-15/
+    │
+    ├── 03_modelos.ipynb
+    ├── autoevaluacion_juanjo.md
+    ├── autoevaluacion_nauzet.md
+    ├── banco_preguntas.csv
+    ├── explicacion_modelo.png
+    ├── justificacion_candidato.md
+    ├── metadatos.json
+    ├── modelo_candidato.joblib
+    ├── registro.csv
+    │
+    └── descargas/asistente_fp.sqlite
 ```
 
-* `autoevaluacion_nauzet.md` y `autoevaluacion_juanjo.md` contienen, cada uno, la **autoevaluación y la
-  coevaluación** de esa persona (también las de `sprint-14/`).
-* **Dónde están realmente los ficheros.** En el espacio de trabajo de la entrega, la carpeta `sprint-15/` del
-  repositorio corresponde a `Proyecto_S15/` y contiene **exactamente los ocho ficheros** de arriba; este
-  `README.md` vive en la raíz. El paquete entregable `Proyecto_S15_Rev_Definitivo.zip` incluye esos **nueve**
-  ficheros.
-* **Nota sobre `requirements.txt`** (pendiente, no hecho): el fichero del Sprint 14 **todavía no incluye**
-  `scikit-learn` ni `joblib`, que el cuaderno de S15 necesita, ni `requests` para la prueba opcional del LLM.
-  Hasta que se añadan (**tarea de S16**), la reproducción de `03_modelos.ipynb` exige instalarlos a mano con las
-  versiones de §4.
+## Descripción de los archivos
+
+| Archivo | Descripción |
+|---|---|
+| `README.md` | Documentación principal del proyecto. |
+| `requirements.txt` | Dependencias necesarias para ejecutar el proyecto. |
+| `03_modelos.ipynb` | Notebook con el desarrollo y entrenamiento de modelos. |
+| `autoevaluacion_juanjo.md` | Autoevaluación individual de Juanjo. |
+| `autoevaluacion_nauzet.md` | Autoevaluación individual de Nauzet. |
+| `banco_preguntas.csv` | Banco de preguntas del proyecto. |
+| `explicacion_modelo.png` | Imagen explicativa del modelo. |
+| `justificacion_candidato.md` | Justificación del modelo candidato seleccionado. |
+| `metadatos.json` | Metadatos asociados al proyecto. |
+| `modelo_candidato.joblib` | Modelo entrenado y guardado. |
+| `registro.csv` | Registro de datos del proyecto. |
+| `descargas/` | Directorio destinado a los archivos descargados. |
+
+
 
 ---
 
