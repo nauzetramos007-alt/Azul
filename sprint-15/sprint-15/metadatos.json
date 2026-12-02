@@ -1,0 +1,112 @@
+{
+  "proyecto": "Asistente de FP · Brief 3 · curso IFCD107",
+  "equipo": "EQUIPO AZUL · Nauzet y Juanjo",
+  "sprint": "Sprint 15 · El mejor modelo, demostrado",
+  "modelo": "TFIDF_1_1+alcance_LR_C1.0",
+  "nivel_de_complejidad": 2,
+  "configuracion": {
+    "recuperador": "TF-IDF de palabras (n-gramas 1-1, sublinear_tf) + similitud del coseno",
+    "indice": "223 títulos · campos indexados: denominacion, rotulo_oficial, nivel_grado, duracion, familia, modulos, perfiles, continuacion, acceso",
+    "politica_de_abstencion": "clasificador de alcance (regresión logística, class_weight=balanced) sobre 12 rasgos de la pregunta; si P(la pregunta se pueda responder) < umbral -> «No consta»",
+    "umbral_abstencion": 0.5221,
+    "umbral_abstencion_nota": "elegido con las 24 preguntas de desarrollo (validación interna de 3 pliegues). En la validación cruzada 5x3 cada pliegue elige el suyo y se resume con la mediana de metricas.validacion_cv_5x3.umbral_mediana",
+    "rasgos_de_alcance": [
+      "n_tokens",
+      "n_digitos",
+      "max_cos_tfidf",
+      "max_bm25",
+      "concentracion_bm25",
+      "max_cobertura",
+      "cobertura_denominacion",
+      "ratio_solape",
+      "n_cues_fuera_alcance",
+      "n_cues_recuento",
+      "tiene_cues_fuera",
+      "peticion_explicita"
+    ],
+    "representaciones": {
+      "recuperador": "TF-IDF n-gramas 1-1, sublinear_tf",
+      "rasgos_del_clasificador": "TF-IDF n-gramas 1-2, sublinear_tf",
+      "bm25_para_los_rasgos": {
+        "k1": 1.5,
+        "b": 0.75,
+        "normalizacion": "por suma de IDF de la consulta"
+      }
+    },
+    "lector": "recuperar y leer sobre la base SQLite (el campo que pide la pregunta)"
+  },
+  "hiperparametros": {
+    "C": 1.0,
+    "clasificador_alcance": "LogisticRegression",
+    "n_rasgos": 12,
+    "recuperador": "TF-IDF palabra 1-1 + coseno"
+  },
+  "versiones": {
+    "python": "3.12.4",
+    "numpy": "2.0.0",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.9.0",
+    "joblib": "1.6.0"
+  },
+  "semilla": 42,
+  "fecha_de_ejecucion": "2026-11-28 21:18:33",
+  "datos": {
+    "fuente": "Sprint 14 · banco_preguntas.csv (40 preguntas) + asistente_fp.sqlite (223 títulos)",
+    "datos_hash": "99e8b7c6",
+    "particion": "24 desarrollo / 16 test (estratificada por tipo, semilla 42)",
+    "test_evaluado_una_sola_vez": true
+  },
+  "metricas": {
+    "metrica_principal": "acierto (regla congelada en el Sprint 14)",
+    "validacion_cv_5x3": {
+      "media": 0.6667,
+      "desviacion": 0.1767,
+      "evaluaciones": 15,
+      "recall@1": 1.0,
+      "mrr@5": 1.0,
+      "umbral_mediana": 0.242,
+      "tiempo_s": 1.248
+    },
+    "test": {
+      "acierto": 0.4375,
+      "aciertos": 7,
+      "n": 16,
+      "alucinaciones": 0.0,
+      "tiempo_s": 0.4204
+    },
+    "referencia_baseline_S14": {
+      "acierto_validacion_cv": 0.3733,
+      "acierto_test_publicado_S14": 0.25,
+      "alucinaciones_test_publicado_S14": 0.125
+    }
+  },
+  "artefacto": {
+    "fichero": "modelo_candidato.joblib",
+    "tamano_kb": 1040.0,
+    "contenido": [
+      "vectorizador y matriz TF-IDF del recuperador (1-1)",
+      "vectorizador y matriz TF-IDF de los rasgos (1-2)",
+      "clasificador de alcance ajustado",
+      "corpus de tokens, IDF y longitudes para BM25",
+      "ids, códigos, URLs, nº de módulos y campos de los 223 títulos",
+      "umbral de abstención, k1/b y vocabulario de fuera de alcance",
+      "métricas y partición"
+    ],
+    "nota": "se guarda como datos + objetos de scikit-learn, SIN clases propias, para que joblib.load funcione en cualquier Python; la receta de inferencia es predecir_asistente() del cuaderno, comprobada contra las mismas decisiones"
+  },
+  "como_se_eligio": "con validación cruzada 5x3 sobre las 24 preguntas de desarrollo: dentro del ruido, se eligió el modelo más simple y rápido. El test no se usó para elegir.",
+  "como_reproducirlo": {
+    "pasos": [
+      "ejecutar 03_modelos.ipynb de arriba abajo con SEMILLA = 42",
+      "el cuaderno rehace registro.csv, este modelo y su explicación"
+    ],
+    "recarga": "art = joblib.load('modelo_candidato.joblib'); predecir_asistente(art, pregunta) con la función del cuaderno"
+  },
+  "limitaciones": [
+    "10 de las 40 preguntas piden recuentos o listados: el lector no los produce (regla congelada de S14)",
+    "el alcance es el catálogo estatal: sin centros, plazas, notas de corte, precios ni calendario",
+    "con 24 preguntas de desarrollo, cada pliegue tiene 4-5 preguntas: las diferencias pequeñas son ruido",
+    "el clasificador de alcance usa un vocabulario de fuera de alcance tomado del alcance declarado en S14"
+  ]
+}
