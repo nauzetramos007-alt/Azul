@@ -35,30 +35,56 @@ errores están en `sprint-14/02_baseline.ipynb` §5–§8.
 
 ## 3. Estructura del repositorio
 
+```
+# Estructura del Sprint 14 – Proyecto Azul
+
+## Árbol de directorios
+
 ```text
-.                              # raíz del repositorio del equipo
-├── README.md                  # este archivo (puerta de entrada y guía reproducible)
-├── requirements.txt           # dependencias con versiones fijas
-├── ficha_proyecto.md      # ficha corregida tras el dictamen GO del 26/11
-├── plan_datos_licencias.md
-├── banco_preguntas.csv    # 40 preguntas: 20 directas / 8 varias fuentes / 8 sin respuesta / 4 engañosas
+sprint-14/
+│
+├── descargas/
+│   └── asistente_fp.sqlite
+│
+├── revision_docente/
+│
 ├── 01_eda.ipynb
 ├── 02_baseline.ipynb
-├── backlog_y_sprints.md
-├── riesgos_eticos.md
-├── autoevaluacion_nauzet.md
+│
+├── Informe_S14_Azul_2026-11-30.md
+├── README.md
+│
 ├── autoevaluacion_juanjo.md
-├── descargar_datos.py     # descarga reanudable de las fuentes oficiales
-    
-    ├── informes/              # informe de calidad e inventario de campos
-    └── datos/
-        ├── original/          # fuentes descargadas, sin modificar (+ manifiesto_descargas.json)
-        ├── procesados/        # CSV y JSON intermedios
-        └── db/                # asistente_fp.sqlite
+├── autoevaluacion_nauzet.md
+│
+├── backlog_y_sprints.md
+├── banco_preguntas.csv
+├── descargar_datos.py
+├── ficha_proyecto.md
+├── plan_datos_licencias.md
+├── requirements.txt
+└── riesgos_eticos.md
 ```
 
-`autoevaluacion_nauzet.md` y `autoevaluacion_juanjo.md` contienen, cada uno, la **autoevaluación y la
-coevaluación** de esa persona.
+## Descripción de archivos y carpetas
+
+| Archivo / Carpeta | Descripción |
+|---|---|
+| `descargas/` | Almacena los datos descargados y la base de datos SQLite. |
+| `revision_docente/` | Contiene los documentos para la revisión del profesorado. |
+| `01_eda.ipynb` | Realiza el análisis exploratorio de los datos. |
+| `02_baseline.ipynb` | Desarrolla y evalúa el modelo baseline. |
+| `Informe_S14_Azul_2026-11-30.md` | Recoge el informe y los resultados del sprint. |
+| `README.md` | Explica la organización del proyecto. |
+| `autoevaluacion_juanjo.md` | Contiene la autoevaluación de Juanjo. |
+| `autoevaluacion_nauzet.md` | Contiene la autoevaluación de Nauzet. |
+| `backlog_y_sprints.md` | Documenta las tareas y la planificación de los sprints. |
+| `banco_preguntas.csv` | Almacena el banco de preguntas. |
+| `descargar_datos.py` | Script para descargar los datos. |
+| `ficha_proyecto.md` | Describe los objetivos y características del proyecto. |
+| `plan_datos_licencias.md` | Documenta la gestión y las licencias de los datos. |
+| `requirements.txt` | Contiene las dependencias necesarias para ejecutar el proyecto. |
+| `riesgos_eticos.md` | Identifica los riesgos éticos del proyecto y sus medidas preventivas. |
 
 ---
 
