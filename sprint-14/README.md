@@ -39,26 +39,17 @@ errores están en `sprint-14/02_baseline.ipynb` §5–§8.
 .                              # raíz del repositorio del equipo
 ├── README.md                  # este archivo (puerta de entrada y guía reproducible)
 ├── requirements.txt           # dependencias con versiones fijas
-├── sprint-14/                 # definición, datos, EDA y baseline (26–30/11)
-    ├── ficha_proyecto.md      # ficha corregida tras el dictamen GO del 26/11
-    ├── plan_datos_licencias.md
-    ├── banco_preguntas.csv    # 40 preguntas: 20 directas / 8 varias fuentes / 8 sin respuesta / 4 engañosas
-    ├── 01_eda.ipynb
-    ├── 02_baseline.ipynb
-    ├── backlog_y_sprints.md
-    ├── riesgos_eticos.md
-    ├── autoevaluacion_nauzet.md
-    ├── autoevaluacion_juanjo.md
-    ├── descargar_datos.py     # descarga reanudable de las fuentes oficiales
-    ├── scripts/               # pipeline: catálogo → TodoFP → BOE → BD → control
-    │   ├── 01_extraer_catalogo.py
-    │   ├── 02_extraer_todofp.py
-    │   ├── 03_extraer_boe.py
-    │   ├── 04_construir_db.py
-    │   ├── 05_validar_db.py
-    │   ├── 06_inventario_campos.py
-    │   ├── 07_informe_calidad.py
-    │   └── 08_control_calidad.py
+├── ficha_proyecto.md      # ficha corregida tras el dictamen GO del 26/11
+├── plan_datos_licencias.md
+├── banco_preguntas.csv    # 40 preguntas: 20 directas / 8 varias fuentes / 8 sin respuesta / 4 engañosas
+├── 01_eda.ipynb
+├── 02_baseline.ipynb
+├── backlog_y_sprints.md
+├── riesgos_eticos.md
+├── autoevaluacion_nauzet.md
+├── autoevaluacion_juanjo.md
+├── descargar_datos.py     # descarga reanudable de las fuentes oficiales
+    
     ├── informes/              # informe de calidad e inventario de campos
     └── datos/
         ├── original/          # fuentes descargadas, sin modificar (+ manifiesto_descargas.json)
