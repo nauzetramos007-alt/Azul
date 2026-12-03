@@ -548,8 +548,7 @@ son las del modelo, **no** las de este repositorio, y no se incluyen en el artef
 > con el del equipo en las mismas condiciones y evaluar las mitigaciones sobre el modelo final de S15.
 > Ninguna de esas cuatro cosas está hecha, así que no se puntúan.
 
-NOTA: 
-Adelantamos el trabajo para anticiparnos y prevenir posibles errores o dificultades que pudieran surgir durante el desarrollo del proyecto.
+# NOTA: Adelantamos el trabajo para anticiparnos y prevenir posibles errores o dificultades que pudieran surgir durante el desarrollo del proyecto.
 
 ---
 
