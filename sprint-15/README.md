@@ -175,20 +175,17 @@ sprint-15/
 │
 ├── README.md
 ├── requirements.txt
+├── 03_modelos.ipynb
+├── autoevaluacion_juanjo.md
+├── autoevaluacion_nauzet.md
+├── banco_preguntas.csv
+├── explicacion_modelo.png
+├── justificacion_candidato.md
+├── metadatos.json
+├── modelo_candidato.joblib
+├── registro.csv
 │
-└── sprint-15/
-    │
-    ├── 03_modelos.ipynb
-    ├── autoevaluacion_juanjo.md
-    ├── autoevaluacion_nauzet.md
-    ├── banco_preguntas.csv
-    ├── explicacion_modelo.png
-    ├── justificacion_candidato.md
-    ├── metadatos.json
-    ├── modelo_candidato.joblib
-    ├── registro.csv
-    │
-    └── descargas/asistente_fp.sqlite
+└── descargas/asistente_fp.sqlite
 ```
 
 ## Descripción de los archivos
