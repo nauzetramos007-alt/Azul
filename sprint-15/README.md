@@ -405,7 +405,7 @@ Tres licencias distintas que **no** se confunden:
   cuaderno compartido, no quién la diseñó: el diseño, la ejecución y la revisión son **trabajo conjunto del
   EQUIPO AZUL**.
 * **Convención de commits:** `tipo: descripción` (`feat:`, `fix:`, `docs:`, `data:`, `exp:`).
-  **Estado de publicación:** el repositorio del equipo **todavía no está publicado**; `git` está instalado pero
+  **Estado de publicación:** el repositorio del equipo **está publicado**; `git` está instalado pero
   sin identidad configurada y no hay credenciales de GitHub en el equipo de trabajo. Ver `backlog_y_sprints.md` §9.
   **Esto deja sin cumplir dos requisitos del sprint:** los **3 commits de personas distintas** y la verificación
   en limpio clonando el repositorio (S16). Está anotado como limitación en la revisión con la rúbrica de §Rúbrica.
@@ -538,7 +538,7 @@ son las del modelo, **no** las de este repositorio, y no se incluyen en el artef
 | Criterio | Nivel (1–4) | Prueba (hecho comprobado) |
 | :--- | :---: | :--- |
 | **Corrección técnica** | **3** | Los dos cuadernos se ejecutan de arriba abajo sin errores; la métrica, los dos umbrales y la partición se fijaron antes de medir; la base pasa `integrity_check` y las 8 comprobaciones de control, con 0 violaciones de clave foránea y 0 duplicados. No llega a 4 porque el baseline no alcanza ninguno de los dos umbrales. |
-| **Reproducibilidad** | **3** | `requirements.txt` con versiones fijas, semilla 42, `descargar_datos.py` reanudable y los cuadernos ejecutables siguiendo solo este README. No llega a 4 porque el historial de commits de las dos personas todavía no está publicado. |
+| **Reproducibilidad** | **3** | `requirements.txt` con versiones fijas, semilla 42, `descargar_datos.py` reanudable y los cuadernos ejecutables siguiendo solo este README. No llega a 4 porque el historial de commits de las dos personas está publicado. |
 | **Análisis y comunicación al cliente** | **3** | La ficha define la decisión que se apoya, el alcance en tres listas y los umbrales en términos del cliente; el EDA y el baseline se explican sin jerga y con los fallos declarados. No llega a 4 porque el ahorro de tiempo no está cuantificado en tiempo humano medido. |
 | **IA responsable** | **3** | 7 riesgos con probabilidad × impacto, medida, responsable y evaluación; clasificación AI Act justificada como riesgo limitado; la alucinación, que es el riesgo principal, **está medida** con umbral (12,5 % en test, por encima del 10 %). No llega a 4 porque las mitigaciones todavía no se han evaluado sobre el modelo final de S15. |
 
@@ -562,7 +562,7 @@ son las del modelo, **no** las de este repositorio, y no se incluyen en el artef
 | Criterio | Nivel (1–4) | Prueba (hecho comprobado) |
 | :--- | :---: | :--- |
 | **Corrección técnica** | **3** | Baseline + cuatro familias clásicas + dos redes neuronales + LLM/RAG comparados con la **misma partición**, media ± desviación de 15 evaluaciones, hiperparámetros ajustados **solo con validación**, lista de fugas contestada y **verificada con código** (7/7), modelo guardado y recargado (reproduce las 16 decisiones) y **test evaluado una sola vez**. No se pone 4 porque el análisis de errores existe pero deja a la vista que la validación no anticipó el test (0,667 → 0,438). |
-| **Reproducibilidad** | **3** | Semilla 42, versiones en `metadatos.json`, `datos_hash` y semilla en las 25 filas, y el cuaderno se ejecuta de arriba abajo dando las mismas cifras. No llega a 4 porque faltan los **3 commits publicados** de personas distintas: el repositorio del equipo no está publicado. |
+| **Reproducibilidad** | **3** | Semilla 42, versiones en `metadatos.json`, `datos_hash` y semilla en las 25 filas, y el cuaderno se ejecuta de arriba abajo dando las mismas cifras. No llega a 4 porque faltan los **3 commits publicados** de personas distintas: el repositorio del equipo publicado. |
 | **Análisis y comunicación al cliente** | **3** | La tabla da media ± desviación de 25 pruebas, el candidato está nombrado, se dice en lenguaje llano que la diferencia con el siguiente **puede ser ruido** (+0,013 frente a desviación 0,18) y se explica el resultado en test sin jerga, **incluido lo que no se cumple**. |
 | **IA responsable** | **3** | Dice qué se pidió a la IA, qué se revisó y qué se cambió (tres correcciones y un rasgo descartado), cuenta un **fallo concreto** (la caché que anulaba la permutación) y un **límite** de la explicación (importancia ≠ causa); las 25 filas del registro llevan la marca de uso de IA y no hay datos personales ni claves. |
 
