@@ -1,0 +1,3 @@
+La comparación confirma que las copias de S16 son idénticas byte a byte a sus originales. Por tanto, se deben utilizar estos dos archivos:
+- Banco: Proyecto_S14_Rev_OK\sprint-14\banco_preguntas.csv
+- Modelo: Proyecto_S15_Rev_OK\modelo_candidato.joblib
