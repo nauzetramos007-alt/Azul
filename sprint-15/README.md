@@ -550,6 +550,7 @@ son las del modelo, **no** las de este repositorio, y no se incluyen en el artef
 
 ## NOTA: Adelantamos el trabajo para anticiparnos y prevenir posibles errores o dificultades que pudieran surgir durante el desarrollo del proyecto.
 
+
 ---
 
 ## Revisión con la rúbrica (Sprint 15)
