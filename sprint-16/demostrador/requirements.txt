@@ -1,0 +1,26 @@
+# Dependencias del demostrador del Asistente de FP · EQUIPO AZUL · Sprint 16
+# Curso IFCD107 · Brief 3
+#
+# Versiones FIJAS, las mismas con las que se entrenó y evaluó el modelo (metadatos.json de S15).
+# Versión de Python requerida: 3.12 (probado en 3.12.4).
+#
+# Instalación:
+#     python -m venv .venv
+#     .venv\Scripts\activate            # en Linux/macOS: source .venv/bin/activate
+#     pip install -r requirements.txt
+#
+# Nota: la biblioteca estándar (json, re, os, unicodedata, hashlib) no se instala.
+# sklearn y joblib son imprescindibles: el artefacto del Sprint 15 es un joblib con objetos de
+# scikit-learn. np/pd se usan dentro de la lógica de recuperación.
+
+# --- interfaz del demostrador
+streamlit==1.40.2
+
+# --- modelo, artefacto y matrices de recuperación
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.0.0
+pandas==2.2.2
+
+# --- pruebas automáticas (pytest -q)
+pytest==8.3.4
