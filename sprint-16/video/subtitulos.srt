@@ -1,0 +1,49 @@
+1
+00:00:00,000 --> 00:00:14,955
+Presentamos el asistente inteligente de Formación Profesional del Equipo AZUL, Nauzet y Juanjo. Un sistema que responde preguntas
+sobre el catálogo oficial de FP citando siempre la fuente, y que reconoce cuándo no tiene el dato.
+
+2
+00:00:15,555 --> 00:00:34,645
+La interfaz es un buscador: se escribe la pregunta en lenguaje natural y el sistema localiza el título, lee el campo pedido y lo
+acompaña del enlace oficial. En la barra lateral están el modelo, su umbral de abstención y el resultado medido: diez aciertos de dieciséis, ninguna alucinación.
+
+3
+00:00:35,245 --> 00:00:49,565
+Primera consulta: ¿cuántas horas dura el ciclo de Estética y belleza? El sistema identifica el título
+citado y devuelve dos mil horas, con su código oficial y la ficha de TodoFP para comprobarlo.
+
+4
+00:00:50,165 --> 00:01:04,290
+Segundo ejemplo: el código oficial de Integración social. Responde con el identificador exacto, la confianza
+del sistema y la probabilidad frente al umbral: la decisión se explica, no se esconde.
+
+5
+00:01:04,890 --> 00:01:18,500
+Y también contesta a qué familia profesional pertenece cada título: Joyería, Fabricación
+Mecánica. Del mismo modo responde Sistemas microinformáticos y redes: Informática y Comunicaciones.
+
+6
+00:01:19,100 --> 00:01:33,310
+Ahora una pregunta de recuento: cuántos títulos de Grado D de nivel superior hay en el catálogo. El
+sistema se abstiene y lo explica: no sabe contar, y prefiere decir no consta antes que inventar una cifra.
+
+7
+00:01:33,910 --> 00:01:45,895
+Lo mismo ocurre con los centros donde se imparte un ciclo. El catálogo estatal no
+los incluye, así que la respuesta es no consta, acompañada del enlace oficial donde consultarlo.
+
+8
+00:01:46,495 --> 00:01:55,130
+Y si el título no existe, el sistema no improvisa: avisa de
+que hay que comprobar la denominación antes de dar por buena una respuesta.
+
+9
+00:01:55,730 --> 00:02:05,725
+Ni siquiera cuando se le pide expresamente que se invente una cifra
+razonable. El asistente no estima: solo repite datos de las fuentes oficiales.
+
+10
+00:02:06,325 --> 00:02:22,485
+En la evaluación sobre el banco de cuarenta preguntas acierta diez de dieciséis, sin ninguna alucinación. Es un
+demostrador honesto: informa, cita la fuente y se detiene donde no puede responder. Equipo AZUL, Nauzet y Juanjo.
