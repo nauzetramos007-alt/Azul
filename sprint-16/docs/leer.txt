@@ -1,0 +1,41 @@
+La comparación confirma que las copias de S16 son idénticas byte a byte a sus originales. Por tanto, se deben utilizar estos dos archivos:
+- Banco: Proyecto_S14_Rev_OK\sprint-14\banco_preguntas.csv
+- Modelo: Proyecto_S15_Rev_OK\modelo_candidato.joblib
+ESTRUCTURA FINAL OBLIGATORIA
+
+La carpeta de destino debe quedar exactamente así:
+
+Proyecto_S16_Entrega_2/
+├── README.md
+├── notebooks/
+│   └── 04_evaluacion.ipynb
+├── demostrador/
+│   ├── logica.py
+│   ├── app.py
+│   ├── requirements.txt
+│   └── tests/
+│       └── test_logica.py
+├── docs/
+│   ├── riesgos_eticos.md
+│   ├── model_card.md
+│   └── memoria_tecnica.pdf
+├── autoevaluacion_nauzet.md
+├── autoevaluacion_juanjo.md
+├── Descargas/
+│   └── banco_preguntas.csv
+└── modelo/
+    ├── modelo_candidato.joblib
+    ├── metadatos.json
+    └── metricas_s16.json
+
+3. PROCEDENCIA DE LOS ARCHIVOS
+
+Los 11 entregables principales deben proceder de las versiones definitivas ya revisadas de S16.
+
+Descargas/banco_preguntas.csv: utilizar el archivo confirmado de Proyecto_S14_Rev_OK\sprint-14\banco_preguntas.csv.
+
+modelo/modelo_candidato.joblib: utilizar el archivo confirmado de Proyecto_S15_Rev_OK\modelo_candidato.joblib.
+
+modelo/metadatos.json: utilizar la versión de S15/S16 previamente comprobada como idéntica.
+
+modelo/metricas_s16.json: utilizar el archivo generado y validado en S16.
