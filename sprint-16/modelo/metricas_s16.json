@@ -1,0 +1,165 @@
+{
+  "proyecto": "Asistente de FP · Brief 3 · IFCD107",
+  "equipo": "EQUIPO AZUL · Nauzet y Juanjo",
+  "sprint": "Sprint 16 · evaluación, IA responsable y entrega",
+  "modelo": "TFIDF_1_1+alcance_LR_C1.0",
+  "fecha_de_ejecucion": "2026-11-29 10:48",
+  "huellas": {
+    "banco_sha256": "769673579a5b63aee76ab141ee61ae9f6aa9aa02ec58a63ad4bdfcd24015aab6",
+    "artefacto_sha256": "b201ca254417ce2885dce7264a52d48181baa2716c8a2c3dbc6ab92b9ce1a32b",
+    "datos_hash_s16": "76967357",
+    "datos_hash_s15": "99e8b7c6"
+  },
+  "entorno": {
+    "python": "3.12.4",
+    "numpy": "2.0.0",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.9.0",
+    "sistema": "Windows"
+  },
+  "semilla": 42,
+  "umbral_abstencion": 0.5221,
+  "particion": {
+    "desarrollo": 24,
+    "test": 16,
+    "semilla": 42
+  },
+  "test_se_leyo": {
+    "veces_en_s16": 2,
+    "veces_en_todo_el_proyecto": 3,
+    "detalle": "1 en el Sprint 15 (evaluación única y congelada) + 2 en el Sprint 16 (reproducción en §2.1 y medición del antes/después en §11)",
+    "motivos": [
+      "reproducir la medición única que ya se hizo en el Sprint 15",
+      "medir el ANTES y el DESPUÉS de la mitigación M-4 (elegida y validada en desarrollo)"
+    ],
+    "politica": "nada se elige con el test: la regla se elige y valida en desarrollo; el test solo reproduce la medición anterior y mide el antes/después",
+    "advertencia": "la segunda lectura del Sprint 16 se hizo sobre una regla diseñada a partir del análisis de errores del test de S15, así que la comparación 7/16 -> 10/16 es CONDICIONADA y no una evaluación independiente (ver README §2.3)"
+  },
+  "antes": {
+    "desarrollo": {
+      "conjunto": "desarrollo (en ajuste)",
+      "n": 24,
+      "aciertos": 18,
+      "acierto": 0.75,
+      "alucinaciones": 0,
+      "contesta": 11,
+      "no_consta": 13,
+      "enganiosas": 0
+    },
+    "test": {
+      "conjunto": "test (publicada)",
+      "n": 16,
+      "aciertos": 7,
+      "acierto": 0.4375,
+      "alucinaciones": 0,
+      "contesta": 6,
+      "no_consta": 10,
+      "enganiosas": 1
+    },
+    "test_ic95": [
+      0.1875,
+      0.6875
+    ]
+  },
+  "mitigacion": {
+    "id": "M-4",
+    "nombre": "manda el título citado en la pregunta",
+    "regla": "si el sistema iba a contestar y la pregunta cita un título entre «» pidiendo un campo suyo, se resuelve el título por la cita (Jaccard de la denominación) y se lee ese campo; si la cita no coincide con ningún título del catálogo, se responde «No consta»",
+    "jaccard_minimo": 0.8,
+    "sensibilidad_0.6_1.0": "idéntica",
+    "elegida_con": "desarrollo (neutral) + diagnóstico del análisis de errores de S15",
+    "descartadas": [
+      "M-1 umbral por señal de alcance",
+      "M-2 abstención en recuentos",
+      "M-3 umbral global 0,30"
+    ]
+  },
+  "despues": {
+    "desarrollo": {
+      "conjunto": "desarrollo",
+      "n": 24,
+      "aciertos": 18,
+      "acierto": 0.75,
+      "alucinaciones": 0,
+      "contesta": 11,
+      "no_consta": 13,
+      "enganiosas": 0
+    },
+    "test": {
+      "conjunto": "test",
+      "n": 16,
+      "aciertos": 10,
+      "acierto": 0.625,
+      "alucinaciones": 0,
+      "contesta": 6,
+      "no_consta": 10,
+      "enganiosas": 1
+    },
+    "test_ic95": [
+      0.375,
+      0.875
+    ]
+  },
+  "subgrupos_test": {
+    "abstencion": {
+      "conjunto": "abstencion",
+      "n": 3,
+      "aciertos": 3,
+      "acierto": 1.0,
+      "alucinaciones": 0,
+      "contesta": 0,
+      "no_consta": 3,
+      "enganiosas": 0
+    },
+    "agregado": {
+      "conjunto": "agregado",
+      "n": 4,
+      "aciertos": 0,
+      "acierto": 0.0,
+      "alucinaciones": 0,
+      "contesta": 1,
+      "no_consta": 3,
+      "enganiosas": 1
+    },
+    "correccion": {
+      "conjunto": "correccion",
+      "n": 2,
+      "aciertos": 2,
+      "acierto": 1.0,
+      "alucinaciones": 0,
+      "contesta": 0,
+      "no_consta": 2,
+      "enganiosas": 0
+    },
+    "dato": {
+      "conjunto": "dato",
+      "n": 3,
+      "aciertos": 2,
+      "acierto": 0.6666666666666666,
+      "alucinaciones": 0,
+      "contesta": 3,
+      "no_consta": 0,
+      "enganiosas": 0
+    },
+    "titulo": {
+      "conjunto": "titulo",
+      "n": 4,
+      "aciertos": 0,
+      "acierto": 0.0,
+      "alucinaciones": 0,
+      "contesta": 2,
+      "no_consta": 2,
+      "enganiosas": 0
+    }
+  },
+  "limitaciones": [
+    "10 de las 40 preguntas piden recuentos o listados: el lector no los produce y la métrica congelada no puede acreditarlos (techo 30/40); la mejora 7/16 -> 10/16 es una comparación CONDICIONADA (diseño informado por los errores del test), no una evaluación independiente",
+    "el alcance es el catálogo estatal: sin centros, plazas, notas de corte, precios ni calendario",
+    "el test se leyó dos veces dentro del Sprint 16 (tres en todo el proyecto: la evaluación única de S15 y dos aquí); la última midió una regla ya elegida en desarrollo",
+    "con 16 preguntas de test el intervalo de confianza es ancho: no se puede afirmar significación",
+    "la familia profesional no es analizable por subgrupo (n = 1 por familia en test)",
+    "la lectura de campos se hace desde el artefacto, no desde la base SQLite (no incluida en la entrega)"
+  ]
+}
